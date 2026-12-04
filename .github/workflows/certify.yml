@@ -1,0 +1,76 @@
+# nina-ha-plugin's certification, level 1 (nina-live docs/design/plugins.md: the plugin's owner certifies its
+# composition): its packages' images against domains/images.golden, built where they are composed (nina-narratives
+# devices/, which links them from here), then the catalog's whole certification (sitl/certify.sh) with this
+# version of the plugin in it. No LLM, no Nina: it costs nothing.
+name: certify
+
+on:
+  push:
+    branches: [main, 'ci-*']   # ci-*: the workflow's own work, tried before main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: certify-${{ github.ref }}
+  cancel-in-progress: true
+
+# The tools the catalog is certified with: a bump is a change to review (its goldens and baseline with it).
+# PIN_ names: metisc and metis-agent read METIS_* themselves (METIS_CATALOG is the catalog root).
+env:
+  PIN_METIS_LANG: e6b115099fc25d498d597e88fa3a482aa9136a48
+  PIN_METISPY: 0570c4b4455f6d46b1bab8bfa72a567737278a76
+  PIN_METIS_CATALOG: 22a418ba19344f999fa79ec2ccc92766f800ea0e
+  PIN_METIS_LOOP: 7013647c3ef47c65dfd03b9d6942c0bae3d2ce58
+  PIN_METIS_WORLDS: bae4d8ed38d1fafb394b6d445024194c7521655e
+  PIN_METIS_AGENT: 3f6a0e875f5e67cce1d4eb5b578fef0a8a56acac
+
+jobs:
+  certify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: nina-office-worker}
+      - uses: actions/checkout@v4
+        with: {repository: nina-ai-dev/nina-narratives, ref: main, path: nina-narratives}
+      - uses: actions/checkout@v4
+        with: {repository: metis-lang-dev/metis-lang, ref: '${{ env.PIN_METIS_LANG }}', path: perotheia-packages/metis-lang}
+      - uses: actions/checkout@v4
+        with: {repository: metis-lang-dev/metispy, ref: '${{ env.PIN_METISPY }}', path: perotheia-packages/metispy}
+      - uses: actions/checkout@v4
+        with: {repository: metis-lang-dev/metis-catalog, ref: '${{ env.PIN_METIS_CATALOG }}', path: perotheia-packages/metis-catalog}
+      - uses: actions/checkout@v4
+        with: {repository: metis-lang-dev/metis-loop, ref: '${{ env.PIN_METIS_LOOP }}', path: perotheia-packages/metis-loop}
+      - uses: actions/checkout@v4
+        with: {repository: metis-lang-dev/metis-worlds, ref: '${{ env.PIN_METIS_WORLDS }}', path: perotheia-packages/metis-worlds}
+      - uses: actions/checkout@v4
+        with: {repository: metis-lang-dev/metis-agent, ref: '${{ env.PIN_METIS_AGENT }}', path: perotheia-packages/metis-agent}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-go@v5
+        with: {go-version-file: nina-narratives/sitl/semworld-step/go.mod, cache: false}
+      - name: metisc, kept between runs (by the pinned metis-lang)
+        id: metisc
+        uses: actions/cache@v4
+        with: {path: perotheia-packages/metis-lang/src/metisc, key: "metisc-ubuntu-24.04-${{ env.PIN_METIS_LANG }}"}
+      - name: metisc (OCaml, stdlib only)
+        if: steps.metisc.outputs.cache-hit != 'true'   # installing OCaml took 24 minutes on 2026-12-01
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ocaml-nox
+          make -s -C perotheia-packages/metis-lang/src metisc
+      - name: metis-agent's Python, the loop's (no model libraries)
+        run: |
+          python -m venv venv
+          venv/bin/pip install -q PyYAML==6.0.3 pytest==9.1.1 numpy==2.5.4 aiohttp==3.14.5
+          for p in metispy metis-catalog metis-loop/sdk metis-worlds/libs/semantic-world metis-agent/py; do
+            venv/bin/pip install -q --no-deps -e "perotheia-packages/$p"
+          done
+      - name: certify the Office Worker (its image, Volume II's twelve chapters)
+        env:
+          METISC: ${{ github.workspace }}/perotheia-packages/metis-lang/src/metisc
+          METIS_PY: ${{ github.workspace }}/venv/bin/python
+          NINA_NARRATIVES: ${{ github.workspace }}/nina-narratives
+        run: bash nina-office-worker/certify.sh

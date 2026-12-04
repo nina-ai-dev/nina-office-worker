@@ -7,7 +7,6 @@ binds:
   role: community-organizer
   called: communication assistant
   charter: charter/office.md
-  voice: charter/office-voice.md
   map: world/office.map.json
   composition: domains/composition.yaml
   principals: principals.yaml
