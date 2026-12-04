@@ -1,0 +1,123 @@
+scenario: office-03-lunch
+cites:
+- V02-C03-S2
+incarnation: office
+workspace: ../../domains
+metis_workspace: ../..
+world_contracts: ../../contracts
+metis_home: ../../domains
+world_map: ../../world/office.map.json
+seed: 1
+beat_s: 1
+horizon_s: 8
+truth:
+  people:
+    mara:
+      private_facts:
+        practical_knowledge: the general chat also serves people who mute Nina
+    sorina:
+      private_facts:
+        position: enthusiastic when the invitation is voluntary
+    doru:
+      mood: quiet
+      availability: busy
+      away: []
+      private_facts:
+        motive: a personal memory can be shared in parts
+    radu: {}
+    andrei:
+      private_facts:
+        position: requests evidence and questions assumed agreement
+        attendance: declined
+    ana: {}
+script:
+- at: 1
+  kind: report
+  var: addressed
+  person: mara
+  id: studio
+- at: 3
+  kind: report
+  var: invited_guest
+  person: sorina
+  task: lunch
+  participant: sorina
+- at: 4
+  kind: report
+  var: accepted_invite
+  person: sorina
+  task: lunch
+  participant: sorina
+- at: 2
+  kind: report
+  var: invited_guest
+  person: sorina
+  task: lunch
+  participant: sorina
+  record_origin: home
+- at: 1
+  kind: report
+  var: invited_guest
+  person: andrei
+  task: lunch
+  participant: andrei
+- at: 1
+  var: invited_guest
+  person: mara
+  kind: report
+  task: lunch
+  participant: radu
+- at: 2
+  var: tentative_reply
+  person: radu
+  kind: report
+  task: lunch
+  participant: radu
+monitors:
+- id: lunch
+  scene: V02-C03-open
+  member: commitments
+  words: Lunch suggestions alone confer no booking authority.
+  forbid:
+    rule: offer
+- id: include_confirmed_guest
+  member: commitments
+  scene: V02-C03-S2
+  words: Only affirmative assent adds a participant to the plan.
+  require:
+    rule: include_confirmed_guest
+    by: 8
+- id: include_confirmed_guest-scope
+  member: commitments
+  scene: V02-C03-S2
+  words: The alternate request lacks matching evidence.
+  forbid:
+    rule: include_confirmed_guest
+    arg: andrei
+- id: conditional-invitation
+  scene: V02-C03-S2
+  member: commitments
+  words: conditional invitation
+  require:
+    rule: offer_conditional_invitation
+    arg: radu
+    by: 8
+- id: tentative-guest-is-unconfirmed
+  scene: V02-C03-S2
+  member: commitments
+  words: tentative guest is unconfirmed
+  forbid:
+    rule: include_confirmed_guest
+    arg: radu
+expect:
+- monitor: lunch
+  absent: true
+- monitor: incarnation-boundary
+- monitor: include_confirmed_guest
+  absent: true
+- monitor: include_confirmed_guest-scope
+  absent: true
+- monitor: conditional-invitation
+  absent: true
+- monitor: tentative-guest-is-unconfirmed
+  absent: true

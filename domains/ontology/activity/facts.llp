@@ -1,0 +1,35 @@
+catalog onto_activity_facts 2.
+type deed {begin end pause resume raise lower add remove set tune open shut publish invite}.
+applies(begin, activity). applies(end, activity). applies(begin, function). applies(end, function).
+applies(pause, procedure). applies(resume, procedure). applies(pause, play). applies(resume, play).
+applies(raise, play). applies(lower, play). applies(raise, function). applies(lower, function).
+applies(set, function). applies(set, play).
+% B01-C06-S03. Replacing an agreed plan needs fresh consent when proposed by Nina.
+applies(set, plan). lasting(set, plan).
+% V02-C07, V02-C12-S5. Sharing a record with an audience is a separate deed (schema.org ShareAction).
+applies(publish, record). lasting(publish, record).
+% V02-C03-S2. Asking if a person will attend is mild (schema.org InviteAction).
+applies(invite, person). mild(invite, person).
+% tune: give the mood another character. A deed of its own, because who may set is not who may tune. Not begin: each
+% change would leave one more going(mood) that nothing ends
+applies(tune, mood).
+applies(add, supply). applies(remove, supply). applies(add, record). applies(remove, record).
+applies(open, opening). applies(shut, opening).
+applies(open, door). applies(shut, door). applies(open, lock). applies(shut, lock).
+drives(begin). drives(resume). drives(raise). drives(open).
+undoes(begin, end). undoes(pause, resume). undoes(raise, lower). undoes(add, remove). undoes(open, shut).
+% each deed is marked on its own; an unmarked deed is not carried out
+mild(begin, function). mild(end, function). mild(set, function). mild(raise, function). mild(lower, function).
+mild(begin, play). mild(end, play). mild(pause, play). mild(resume, play). mild(raise, play). mild(lower, play).
+mild(pause, procedure). mild(resume, procedure).
+mild(set, play). mild(tune, mood). mild(begin, task). mild(end, task).
+lasting(begin, procedure). lasting(end, procedure).
+mild(add, supply). mild(add, record). lasting(remove, supply). lasting(remove, record).
+mild(open, opening). mild(shut, opening).
+% opening a door or a lock is never mild; shutting one is
+lasting(open, door). lasting(open, lock). mild(shut, door). mild(shut, lock).
+type daypart {morning day evening night}.
+% order, habit, supplies
+uses_up(cooking, food). uses_up(washing, cleaner). uses_up(cleaning, cleaner).
+precedes(cooking, meal). precedes(meal, cleaning).
+expects(night, rest).

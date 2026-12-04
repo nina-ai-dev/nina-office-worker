@@ -1,0 +1,6 @@
+default: consent
+roles:
+  manager: {standing: owner, scope: studio}
+  community: {standing: member, scope: opted_in_channel}
+  visitors: {standing: guest, scope: own_conversation}
+publication: contributor_review

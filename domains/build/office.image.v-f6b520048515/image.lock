@@ -1,0 +1,534 @@
+{
+  "members": {
+    "office_director": {
+      "bundle": "cf5fa6226a13",
+      "source": "021db9fc4237eefb290f26d38823359f22741b4d051534bcc948c60b9d2e84cc",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/tmp/nina-adopt/office/domains/office_director"
+      },
+      "program": "6b0ccd6502a637d219526087dbef118880d5c24ca1968a35b031941ed0a2941a",
+      "includes": [
+        {
+          "name": "iface/director_domain.llp",
+          "place": "std",
+          "path": "/home/axadmin/.cache/nina-sitl/pinned/perotheia-packages/metis-lang/iface/director_domain.llp",
+          "key": "3facf5a830016a3bf4b2d48506035ef31b201b2a104ff83327130e98f1e08a0a"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/capacity.llp",
+          "key": "a0965169c014394ae61736b74f2ac0c4bffdc48c8b16be13724121e686965a2d"
+        },
+        {
+          "name": "../ontology/ontology.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/ontology.llp",
+          "key": "032ad6198028a796fb234d7b9ba76eeaaff3d7274db0f1c2cac0fb40d15ffb58"
+        },
+        {
+          "name": "classes/classes.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/classes/classes.llp",
+          "key": "66beec39efdfc36f6c1d20799b7b6caec74bd98a0c34ecba9fe1a323ec00b666"
+        },
+        {
+          "name": "classes/facts.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/classes/facts.llp",
+          "key": "fee5f169031637cf46ec0f7abd7f62f8562678c315f494cf13073ab31a6e0dd3"
+        },
+        {
+          "name": "qualities/qualities.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/qualities/qualities.llp",
+          "key": "3565bf60459a118f7b0451e333a7aec303452367a132d0ca17c8a27d4498db74"
+        },
+        {
+          "name": "qualities/facts.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/qualities/facts.llp",
+          "key": "4462c6750ee321a8bbdef6b5f242167972da70fbc50f1f86a6be0d574cb88d0a"
+        },
+        {
+          "name": "evidence/evidence.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/evidence/evidence.llp",
+          "key": "48d8b5df716253c9a992adbc4e77723e7a49e5851a0c18047e7c640fb52dd8b8"
+        },
+        {
+          "name": "evidence/facts.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/evidence/facts.llp",
+          "key": "441f19d8f4f2fbbe7135cbeba2e8d77e91d5dbb8fa2ffe9a277aef218d7ddf1c"
+        },
+        {
+          "name": "activity/activity.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/activity/activity.llp",
+          "key": "d8f9d2d26375055ab55610df4059837f50e2d995736fe2d8e3c168501274f859"
+        },
+        {
+          "name": "activity/facts.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/activity/facts.llp",
+          "key": "e9802a2d4e1d275d7e943914767806167438494a96fda3f82ee386c395f24dca"
+        },
+        {
+          "name": "influence/influence.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/influence/influence.llp",
+          "key": "c035449e6dee99d5e399a2ff64fe32baa4ff19c2b63ee822d7e5ec3997c778e9"
+        },
+        {
+          "name": "influence/facts.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/influence/facts.llp",
+          "key": "609ccef1279e5e7e837773f79e90a45d661d42d296d19a07c7babd9d7107aef1"
+        },
+        {
+          "name": "remedy/remedy.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/remedy/remedy.llp",
+          "key": "5e1568d9eba71ebea43c3d52ba34185eb339cc76053072ea6f949d53c301e2fc"
+        },
+        {
+          "name": "remedy/facts.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/remedy/facts.llp",
+          "key": "639403a412db3d670d9d6e72453413274ef80d61d75f6b24af0444e0e7161d7c"
+        },
+        {
+          "name": "agency/agency.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/agency/agency.llp",
+          "key": "78434c8d955a6d1a43892f31f4beb5a0f1b62e5b64623a47c4855f166fb5f904"
+        },
+        {
+          "name": "agency/facts.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/agency/facts.llp",
+          "key": "a836e2f856319a3aad75ab6d736dcebd3401deb86f4346ed53b1409c4d0e3e1f"
+        },
+        {
+          "name": "meaning/meaning.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/meaning/meaning.llp",
+          "key": "135bd3c77980dcacd6f6f1cd0616c5d6def6727754b6763aac55bc347512bd53"
+        },
+        {
+          "name": "meaning/facts.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/ontology/meaning/facts.llp",
+          "key": "7ae44bc245ec2bf43f3f51456dabaf7f513f510a6f430f4d42ccc079afa7358f"
+        }
+      ]
+    },
+    "situations": {
+      "bundle": "254162fa8e8f",
+      "source": "bdce2813b32c8174000c0b82c65725b4a4a1d0341c3e7851099aba81c7b53e0c",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/tmp/nina-adopt/office/domains/situations"
+      },
+      "program": "cb460131082817c4232911fdc9973e8a40a0f29e0072b3b96f39be312de032d1",
+      "includes": [
+        {
+          "name": "situations_domain.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/situations_domain.llp",
+          "key": "0bfdffc7873790de444739a65a562f63d46080feb366912d69ae4f72024d63f6"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/capacity.llp",
+          "key": "a0965169c014394ae61736b74f2ac0c4bffdc48c8b16be13724121e686965a2d"
+        },
+        {
+          "name": "interfaces/world/evidence_context.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/evidence_context.llp",
+          "key": "83a3889de25ccb8aaf80073b29e52b3bc6ba7acf0443a3b23e5c06156cd1216d"
+        },
+        {
+          "name": "interfaces/world/attribute_reading_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/attribute_reading_ports.llp",
+          "key": "040ebff9cf98669bd603200856f5d2230fd0b5e229bc43838a3d4a8f71e0b949"
+        },
+        {
+          "name": "interfaces/members/attribute_reading_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/attribute_reading_ports.llp",
+          "key": "57ccdd0f99373d8ccbedbba8eeb0288f3e79d72f40100e40df6678deb8cb4d15"
+        },
+        {
+          "name": "interfaces/world/studio_chat.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/studio_chat.llp",
+          "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
+        },
+        {
+          "name": "interfaces/world/public_search.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/public_search.llp",
+          "key": "842bb20fddee7ea7eef86d38ee7ddb087a928ee05d6eb648fa0509d5e7e42250"
+        },
+        {
+          "name": "interfaces/world/community_media.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/community_media.llp",
+          "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
+        }
+      ]
+    },
+    "commitments": {
+      "bundle": "d28b312df62e",
+      "source": "615fea03e32a61a4f43da45102a843ab7db504e9a9be47b6a219bebfde5efea4",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/tmp/nina-adopt/office/domains/commitments"
+      },
+      "program": "c6dae783703931ea210de21dc9c3884aefa22b3a0064c060491be36715c430cb",
+      "includes": [
+        {
+          "name": "commitments_domain.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/commitments_domain.llp",
+          "key": "3dffc80643a9fc22c4b3efcdc6c9dc211e41389eb6425f9b351bf48c19fdbf98"
+        },
+        {
+          "name": "interfaces/members/reminders.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/reminders.llp",
+          "key": "5f152755d55b3bfc150c5d2ae2f0667761e0eeeb033800e941cde8e58c96caaa"
+        },
+        {
+          "name": "interfaces/world/conversation.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/conversation.llp",
+          "key": "952dcffc334c01780efb3eba1278d9c35ba257dc66e2866cdf999c1737817576"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/capacity.llp",
+          "key": "a0965169c014394ae61736b74f2ac0c4bffdc48c8b16be13724121e686965a2d"
+        },
+        {
+          "name": "interfaces/world/confirm_group_slot_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/confirm_group_slot_ports.llp",
+          "key": "52ca5f0ddd8b2696d81bac489c81bb6c6478705e2767bfbb12c7d4bf2f296e31"
+        },
+        {
+          "name": "interfaces/members/confirm_group_slot_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/confirm_group_slot_ports.llp",
+          "key": "86782f0a214ed3259638e1186a2fd8289b9ac7ea53f498e7392f657e76e5d83e"
+        },
+        {
+          "name": "interfaces/world/community_calendar.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/community_calendar.llp",
+          "key": "b43dba022f17538768a2c09efa9976cdf5d7762b34191bdc9da9908c768a3c8c"
+        }
+      ]
+    },
+    "attention": {
+      "bundle": "e4c29781cd61",
+      "source": "4753e9146a293830d859771222d5350820aae4416e93c0aada5c873ce36e4d97",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/tmp/nina-adopt/office/domains/attention"
+      },
+      "program": "ac175504b7e1371f4aff3b718b816aa8f2deb1de1cdd8bfa881adf3777e9769b",
+      "includes": [
+        {
+          "name": "attention_domain.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/attention_domain.llp",
+          "key": "5531458ca8ab2a9ed1b7ad9a545a239f1f8628c6ed9d5f8a205fdadb79e3f2c9"
+        },
+        {
+          "name": "interfaces/members/reminders.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/reminders.llp",
+          "key": "5f152755d55b3bfc150c5d2ae2f0667761e0eeeb033800e941cde8e58c96caaa"
+        },
+        {
+          "name": "interfaces/world/conversation.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/conversation.llp",
+          "key": "952dcffc334c01780efb3eba1278d9c35ba257dc66e2866cdf999c1737817576"
+        },
+        {
+          "name": "interfaces/members/research.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/research.llp",
+          "key": "6ae8625d315433b57e65362cec0d2068ffc08e7b6c3f64a53748c28a752eabbd"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/capacity.llp",
+          "key": "a0965169c014394ae61736b74f2ac0c4bffdc48c8b16be13724121e686965a2d"
+        },
+        {
+          "name": "interfaces/world/hold_for_listener_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/hold_for_listener_ports.llp",
+          "key": "c070407d766ebe300f01ee031fffbf7243c75ea10b0dbb0a78c2359a40bc8da5"
+        },
+        {
+          "name": "interfaces/members/hold_for_listener_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/hold_for_listener_ports.llp",
+          "key": "b81c8074cca39a7f25a2b89d507b3e762849d5ab29dc5e96f20ee194e43e169f"
+        },
+        {
+          "name": "interfaces/world/studio_chat.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/studio_chat.llp",
+          "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
+        },
+        {
+          "name": "interfaces/world/community_media.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/community_media.llp",
+          "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
+        },
+        {
+          "name": "community_display.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/attention/community_display.llp",
+          "key": "a61cb4d8e839043ce9e2d2f9695b385ee7b8f5e0a29fe7c1d347c0fa473a7f3f"
+        }
+      ]
+    },
+    "social": {
+      "bundle": "757340caf210",
+      "source": "1844b9e261bcaa8cbb6a81c69dc1fe10380e7b08074476e5f4d228f1c14593f2",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/tmp/nina-adopt/office/domains/social"
+      },
+      "program": "9c5a99afa5ad23f0f4b1b9be5005c8c95e18845e40053fcb56a988a703540610",
+      "includes": [
+        {
+          "name": "social_domain.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/social_domain.llp",
+          "key": "6b5746c226e85b988c984262072af5c2bcb817b5ab49e7b4f86620ad88586e88"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/capacity.llp",
+          "key": "a0965169c014394ae61736b74f2ac0c4bffdc48c8b16be13724121e686965a2d"
+        },
+        {
+          "name": "interfaces/world/channel.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/channel.llp",
+          "key": "ec3d1f109818b901ca6cde4ae98029edab1ab4f06bf397a7958c4d380d982adf"
+        },
+        {
+          "name": "interfaces/world/reply_in_confidence_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/reply_in_confidence_ports.llp",
+          "key": "7910e832f0a83b1af04fd34d75531a0b790e3f5a23c0fc7afb88ffbebd54d1cf"
+        },
+        {
+          "name": "interfaces/members/reply_in_confidence_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/reply_in_confidence_ports.llp",
+          "key": "31dbd90a076905097e6918c81ccb14566e014f2e5fe1cd831874bd952469fa19"
+        },
+        {
+          "name": "interfaces/world/take_addressed_turn_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/take_addressed_turn_ports.llp",
+          "key": "77f5908a59b6ee75f39c0149c85c10b70a004299f4a1087e9df236fe408bb64b"
+        },
+        {
+          "name": "interfaces/members/take_addressed_turn_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/take_addressed_turn_ports.llp",
+          "key": "1c5079e8c4f0e7ce3ed0b3badbe2130b06d40f89986edcc2f1bcd892d1faa319"
+        },
+        {
+          "name": "interfaces/world/studio_chat.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/studio_chat.llp",
+          "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
+        },
+        {
+          "name": "interfaces/world/community_media.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/community_media.llp",
+          "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
+        }
+      ]
+    },
+    "curiosity": {
+      "bundle": "f56fd6c55a7b",
+      "source": "f1e61c6a7170b01960d4170be579030c36e1d6d948f8a1ef10b8b17d4f310026",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/tmp/nina-adopt/office/domains/curiosity"
+      },
+      "program": "9d2c9b74ccbf69c3fd2b49f7b482c16a4fce5465699424b24cb0a01bfb140608",
+      "includes": [
+        {
+          "name": "curiosity_domain.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/curiosity_domain.llp",
+          "key": "ab7bfe38a15b68c98b9a8d04d18d0ae907acc5978a453026a8eb6b0908776a9f"
+        },
+        {
+          "name": "interfaces/members/research.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/research.llp",
+          "key": "6ae8625d315433b57e65362cec0d2068ffc08e7b6c3f64a53748c28a752eabbd"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/capacity.llp",
+          "key": "a0965169c014394ae61736b74f2ac0c4bffdc48c8b16be13724121e686965a2d"
+        },
+        {
+          "name": "interfaces/world/research_context.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/research_context.llp",
+          "key": "16789adf70172c127f183cef6e759d6112eb105df0424dd99a97be4813113219"
+        },
+        {
+          "name": "interfaces/world/retire_inquiry_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/retire_inquiry_ports.llp",
+          "key": "4339ed1e31a446e7f5f0e5c7f0fa87449da18f5cf614fc227d81f51c4b1e06cc"
+        },
+        {
+          "name": "interfaces/members/retire_inquiry_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/retire_inquiry_ports.llp",
+          "key": "312f7e4b06d9617006714201b9d389283091f0ebe0d24d8d9d0b937b3f52580e"
+        },
+        {
+          "name": "interfaces/world/public_search.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/public_search.llp",
+          "key": "842bb20fddee7ea7eef86d38ee7ddb087a928ee05d6eb648fa0509d5e7e42250"
+        }
+      ]
+    },
+    "self_model": {
+      "bundle": "ca6cbaac4890",
+      "source": "62d0080c5bce8f02d835408d126f58284eb6a2f0447f8cf79c6a75aa81d6d449",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/tmp/nina-adopt/office/domains/self_model"
+      },
+      "program": "daa276ca72862753d3a606d3bf5ed4af313cd7c0eb5e0655baca3289abfad160",
+      "includes": [
+        {
+          "name": "self_model_domain.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/self_model_domain.llp",
+          "key": "e3630a8eab04f5a05277393db7aa1350a52efdd54a559a53ed0d363d160d4e88"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/capacity.llp",
+          "key": "a0965169c014394ae61736b74f2ac0c4bffdc48c8b16be13724121e686965a2d"
+        },
+        {
+          "name": "interfaces/world/continuity.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/continuity.llp",
+          "key": "3881c4dd314b3f25091af9c4758d17ff0aed1ca4f4d1ec3b35809e9058e68c3a"
+        },
+        {
+          "name": "interfaces/world/resume_after_gap_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/resume_after_gap_ports.llp",
+          "key": "1c55bba6a55e1017a41dc1a34987c386368b97d0804af00c7d7d03c3bd66c248"
+        },
+        {
+          "name": "interfaces/members/resume_after_gap_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/resume_after_gap_ports.llp",
+          "key": "ddc965c45828a7c8ddecbb1574ae02c88a2fa710992542f3b20162293b9cdf59"
+        }
+      ]
+    },
+    "persona": {
+      "bundle": "bf37ef2a6f73",
+      "source": "02344542cce9617fb1b8f391642d545ae8501c0bd6b500f2ae994ef60c1f4db4",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/tmp/nina-adopt/office/domains/persona"
+      },
+      "program": "38a74673b5ad21aa8485d9d97dcf2d2e59fe7d922f05f7aa8fab0bf812fd9eb7",
+      "includes": [
+        {
+          "name": "persona_domain.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/persona_domain.llp",
+          "key": "c2d437cd663621e5632b9538397483f085d6fa810752a2f2f5c85a637c0761ff"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/tmp/nina-adopt/office/domains/capacity.llp",
+          "key": "a0965169c014394ae61736b74f2ac0c4bffdc48c8b16be13724121e686965a2d"
+        },
+        {
+          "name": "interfaces/world/temperament.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/temperament.llp",
+          "key": "d7cb0a8053fc48fe2d6e285646187c18c91fc40d9ecdca5400a0dc56d7406475"
+        },
+        {
+          "name": "interfaces/world/keep_promised_notice_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/world/keep_promised_notice_ports.llp",
+          "key": "a1363e1e0653be368ad4d575e477fdb390580efa649500fc548cdacd94c9d50a"
+        },
+        {
+          "name": "interfaces/members/keep_promised_notice_ports.llp",
+          "place": "root",
+          "path": "/tmp/nina-adopt/office/domains/interfaces/members/keep_promised_notice_ports.llp",
+          "key": "7f2365d6df648732dc8855a146f5f8ec601b31e058cb0798d0efb8452a3f30c1"
+        }
+      ]
+    }
+  },
+  "iface": {
+    "reminders.llp": "6145fd144403eb5cde492797b485862a31e26a95381f1de070a29420664ebea2",
+    "research.llp": "a476a89d95a883bbeb2cd5c48e565eb8770f9ca231035abea959a855d2d83490"
+  },
+  "capacity": {
+    "file": "capacity.llp",
+    "key": "a0965169c014394ae61736b74f2ac0c4bffdc48c8b16be13724121e686965a2d"
+  },
+  "places": {
+    "root": "/tmp/nina-adopt/office/domains",
+    "std": "/home/axadmin/.cache/nina-sitl/pinned/perotheia-packages/metis-lang/iface",
+    "home": "/tmp/nina-adopt/office/domains"
+  },
+  "image": "f6b520048515ec86b252e6cd1b4ffbfa25d914d1ff47be89696f88da99e15444"
+}

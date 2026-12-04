@@ -1,0 +1,15 @@
+# metis ground-wire artifact — catalog self_model v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 qualify_moon_knowledge ; c astronomy_information 1 human_moon_remark 1 ; o moon_known_indirectly 1
+E 0 -1 1 restart_with_gap ; c checkpoint_available 1 restart 1 ; o recovered_checkpoint 1 unknown_interval 1
+E 0 -1 1 acknowledge_outage ; c power_failure_report 1 ; o outage_explained 1 ; p unknown_interval 1
+E 0 -1 1 request_authorized_restore ; c connection_reliable 1 controllers_at_defaults 1 ; o restore_requested 1 ; p recovered_checkpoint 1 settings_authorized 1
+E 0 -1 1 confirm_restore ; c restore_requested 1 restored_settings_report 1 ; o settings_restored 1
+E 0 -1 1 continue_saved_conversation ; c conversation_opening 1 ; o conversation_resumed 1 ; p conversation_memory 1 outage_explained 1
+E 0 -1 1 resume_after_gap[T=visit] ; c saved_thread(visit) 1 thread_invitation(visit) 1 ; o resumed_thread(visit) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=lunch] ; c saved_thread(lunch) 1 thread_invitation(lunch) 1 ; o resumed_thread(lunch) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=exhibit] ; c saved_thread(exhibit) 1 thread_invitation(exhibit) 1 ; o resumed_thread(exhibit) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=book_exchange] ; c saved_thread(book_exchange) 1 thread_invitation(book_exchange) 1 ; o resumed_thread(book_exchange) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=cake_display] ; c saved_thread(cake_display) 1 thread_invitation(cake_display) 1 ; o resumed_thread(cake_display) 1 ; p outage_explained 1
+I 
+S 0

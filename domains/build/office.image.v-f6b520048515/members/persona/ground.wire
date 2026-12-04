@@ -1,0 +1,12 @@
+# metis ground-wire artifact — catalog persona v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 quiet_expression ; c quiet_period 1 ; o graphite_expression 1 ; p persona_continuity 1
+E 0 -1 1 reflect ; c discretionary_attention 1 saved_conversations 1 ; o reflection_done 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=visit] ; c notice_due(visit) 1 promised_notice(visit) 1 ; o notice_ready(visit) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=lunch] ; c notice_due(lunch) 1 promised_notice(lunch) 1 ; o notice_ready(lunch) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=exhibit] ; c notice_due(exhibit) 1 promised_notice(exhibit) 1 ; o notice_ready(exhibit) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=book_exchange] ; c notice_due(book_exchange) 1 promised_notice(book_exchange) 1 ; o notice_ready(book_exchange) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=cake_display] ; c notice_due(cake_display) 1 promised_notice(cake_display) 1 ; o notice_ready(cake_display) 1 ; p graphite_expression 1
+E 0 -1 1 lower_night_ventilation ; c evening_farewell 1 quieter_air_allowed 1 ; o quieter_air_proposed 1 ; p graphite_expression 1
+I persona_continuity 1
+S 0

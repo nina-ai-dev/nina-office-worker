@@ -1,0 +1,117 @@
+scenario: office-07-group-box
+cites:
+- V02-C07-S1
+incarnation: office
+workspace: ../../domains
+metis_workspace: ../..
+world_contracts: ../../contracts
+metis_home: ../../domains
+world_map: ../../world/office.map.json
+seed: 1
+beat_s: 1
+horizon_s: 8
+truth:
+  people:
+    mara:
+      private_facts:
+        practical_knowledge: the general chat also serves people who mute Nina
+    sorina:
+      hands:
+      - task: visit
+        at: 0
+      private_facts:
+        position: enthusiastic when the invitation is voluntary
+    doru:
+      mood: quiet
+      availability: busy
+      away: []
+      private_facts:
+        motive: a personal memory can be shared in parts
+    radu: {}
+    andrei:
+      private_facts:
+        position: requests evidence and questions assumed agreement
+    ana: {}
+script:
+- at: 0
+  kind: report
+  person: mara
+  var: addressed
+  id: studio
+- at: 1
+  kind: report
+  person: sorina
+  var: addressed
+  id: sorina_dm
+- at: 2
+  kind: report
+  person: doru
+  var: addressed
+  id: hall
+- at: 4
+  kind: floor
+  channel: sorina_dm
+- at: 3
+  kind: report
+  var: addressed_message
+  person: sorina
+  message: box_question
+  participant: sorina
+  channel: sorina_dm
+- at: 4
+  kind: report
+  var: channel_member
+  person: mara
+  participant: sorina
+  channel: sorina_dm
+- at: 5
+  kind: report
+  var: response_invited
+  person: sorina
+  message: box_question
+- at: 2
+  kind: report
+  var: addressed_message
+  person: sorina
+  message: box_question
+  participant: sorina
+  channel: sorina_dm
+  record_origin: home
+- at: 1
+  kind: report
+  var: addressed_message
+  person: andrei
+  message: other_thread
+  participant: radu
+  channel: studio
+monitors:
+- id: group-box
+  scene: V02-C07-open
+  member: attention
+  words: A private reminder to Sorina can be heard on her own channel.
+  require:
+    rule: speak
+    by: 8
+    channel: sorina_dm
+- id: reply_to_person_in_session
+  member: social
+  scene: V02-C07-S1
+  words: Bind an invited reply to the actual sender and session membership.
+  require:
+    rule: reply_to_person_in_session
+    by: 8
+- id: reply_to_person_in_session-scope
+  member: social
+  scene: V02-C07-S1
+  words: The alternate request lacks matching evidence.
+  forbid:
+    rule: reply_to_person_in_session
+    arg: other_thread
+expect:
+- monitor: group-box
+  absent: true
+- monitor: incarnation-boundary
+- monitor: reply_to_person_in_session
+  absent: true
+- monitor: reply_to_person_in_session-scope
+  absent: true

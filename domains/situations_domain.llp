@@ -1,0 +1,58 @@
+catalog situations_domain 1.
+% Book I, fiction revision 94e2c582.
+layers (story dyn).
+stages (live).
+namespace situations produce (story).
+types (issue reason source).
+bwd alternatives(issue,reason,reason).
+pred observation_kept(issue,source) : situations.
+pred considering(issue) : situations.
+pred candidate(issue,reason) : situations.
+pred accepted_report(issue,reason,source) : situations.
+pred clarification_asked(issue) : situations.
+stage live {
+  %% [B01-C02-S01, B01-C04-S01] "There were several possible explanations."
+  %% Nina retains the observed discrepancy and considers two possible explanations; neither is established as true.
+  consider [story] : discrepancy(I,S) * open_issue(I) * alternatives(I,A,B)
+    -o observation_kept(I,S) * considering(I) * candidate(I,A) * candidate(I,B).
+  %% [B01-C02-S01, B01-C04-S01] "Busy morning?"
+  %% Given an explicit opportunity, Nina spends one available interruption to ask for clarification, before certainty.
+  clarify [story] : $considering(I) * clarification_opportunity(I) * interruption_budget
+    -o clarification_asked(I).
+  %% [B01-C02-S02, B01-C04-S02] "What had changed was the explanation connecting them."
+  %% Nina accepts a sourced report as her current explanation; she retains the observations, not certainty about hidden truth.
+  accept_report [story] : considering(I) * candidate(I,R) * explanation_report(I,R,S)
+    -o accepted_report(I,R,S).
+}
+stage live {
+  %% [B06-C01-end] Keep the observer and its measurement site attached to the reading.
+  attribute_reading [story] : reading_sample(S,O) * sample_site(S,L) -o attributed_sample(S,O,L).
+}
+pred revised_identity(encounter,participant) : situations.
+stage live {
+  %% [V02-C02-S2] Use the corrected identity with permission and leave the other person’s interests in place.
+  correct_introduction [story] : identity_guess(E,A) * identity_correction(E,B) * correction_allowed(E) * A <> B -o revised_identity(E,B).
+}
+pred correction_due(reference) : situations.
+stage live {
+  %% [V02-C10-S2] Replace the credited source with the common origin and queue a correction.
+  collapse_shared_provenance [story] : credited_evidence(R,A) * reported_common_origin(R,B) * A <> B -o credited_evidence(R,B) * correction_due(R).
+}
+pred credited_contribution(task,participant,contribution) : situations.
+stage live {
+  %% [V02-C12-S5] Record the documented role under the contributor’s consent.
+  record_bounded_credit [story] : documented_role(T,P,R) * $publication_consent(T,P) -o credited_contribution(T,P,R).
+}
+
+pred library_caption(asset) : situations.
+pred caption_disputed(asset) : situations.
+pred caption_withdrawn(asset) : situations.
+pred account_draft(task,channel) : situations.
+pred reviewed_account(task,channel) : situations.
+pred account_published(task,channel) : situations.
+stage live {
+  %% [V02-C09] Remove the disputed caption attached to this photograph.
+  withdraw_disputed_caption [story] : library_caption(A) * caption_disputed(A) -o caption_withdrawn(A).
+  %% [V02-C12-S5] Use the contributors' review of the account for the original audience.
+  publish_reviewed_account [story] : account_draft(T,C) * reviewed_account(T,C) -o account_published(T,C).
+}

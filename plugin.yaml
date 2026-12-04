@@ -1,0 +1,18 @@
+name: office-worker
+version: 0.1.0
+kind: knowledge
+line: "The studio's communication assistant"
+binds:
+  premises: office
+  role: community-organizer
+  called: communication assistant
+  charter: charter/office.md
+  voice: charter/office-voice.md
+  map: world/office.map.json
+  composition: domains/composition.yaml
+  principals: principals.yaml
+  day: day.yaml
+  initiative: initiative.yaml
+  escalate: {channel: communication}
+  tasks: {plugins: [google-services, communication]}
+fixtures: scenarios/cognition/

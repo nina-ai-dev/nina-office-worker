@@ -1,0 +1,4 @@
+may_offer: [promised_reminder, introduction_with_consent, sourced_topic_to_opted_in_group]
+ask_first: [public_display, changed_meeting, forwarding_private_words]
+quiet_when: [recipient_absent, outside_opening_hours]
+escalation_recipient: manager
