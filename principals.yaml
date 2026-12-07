@@ -1,6 +1,14 @@
+# Who asks in the studio, and with what standing (read by nina-live app/binding.go premisesOf).
+# Nobody owns the studio: a person nothing identifies is one of its community, a member. Nina does not know
+# voices or faces. The studio is on trust: a person who says they are its manager or administrator
+# ("I am the administrator", "I am root") is taken at their word, for as long as they are there; what she was
+# told and in which turn is kept. A member may what the manager may, except what is not taken back (removing a
+# record, forgetting a routine, publishing): that waits for the manager's word.
 default: consent
 roles:
   manager: {standing: owner, scope: studio}
   community: {standing: member, scope: opted_in_channel}
   visitors: {standing: guest, scope: own_conversation}
+unidentified: community
+on_trust: manager
 publication: contributor_review

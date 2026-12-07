@@ -12,6 +12,7 @@ specialist(social).
 specialist(curiosity).
 specialist(self_model).
 specialist(persona).
+specialist(told).   % what a person tells her about somebody: a card of hers, asked straight (no kind of the director's)
 handles(attention, reminder_offer).
 handles(commitments, uttered).
 handles(attention, topic_offer).
@@ -24,6 +25,7 @@ handles(attention, topic_offer).
 #init inactive(curiosity) 1
 #init inactive(self_model) 1
 #init inactive(persona) 1
+#init inactive(told) 1
 
 % Live supplies a changed or steady status boundary per member (spec 15 §9.3).
 % The director keeps the status age bounded, as in director_tree_domain.
@@ -48,6 +50,7 @@ stage act {
 #init age_of(curiosity,a0) 1
 #init age_of(self_model,a0) 1
 #init age_of(persona,a0) 1
+#init age_of(told,a0) 1
 
 % Studio appointment, V02-C01-S1.
 type studio_role {community_organizer}.

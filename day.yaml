@@ -1,7 +1,10 @@
 # Opening hours come from the studio calendar.
 opening_hours: studio_calendar
 outside_opening_hours: quiet
-arrivals: welcome_when_invited
+# Somebody coming in after the studio was empty this long is greeted, in her own words and by no name, unless
+# quiet is asked (her rules: the ontology's arrival); still there two minutes later with nobody speaking, they may hear
+# one remark of hers (small talk). An invited visitor's welcome is the calendar's.
+arrivals: {greet_after: 10m, small_talk_after: 2m, invited: welcome}
 meetings: confirmed_participants
 lunch: opt_in_invitation
 end_of_day: outstanding_promises_to_their_recipients

@@ -1,5 +1,5 @@
 catalog onto_activity_facts 2.
-type deed {begin end pause resume raise lower add remove set tune open shut publish invite}.
+type deed {begin end pause resume raise lower add remove set tune open shut publish invite tell note install revise arm disarm retire}.
 applies(begin, activity). applies(end, activity). applies(begin, function). applies(end, function).
 applies(pause, procedure). applies(resume, procedure). applies(pause, play). applies(resume, play).
 applies(raise, play). applies(lower, play). applies(raise, function). applies(lower, function).
@@ -10,6 +10,14 @@ applies(set, plan). lasting(set, plan).
 applies(publish, record). lasting(publish, record).
 % V02-C03-S2. Asking if a person will attend is mild (schema.org InviteAction).
 applies(invite, person). mild(invite, person).
+% to take note of what a person states about somebody: easily taken back. Forgetting it is removing a record:
+% lasting, like any record removed. Noting is not adding to a list: anybody may say who they are
+applies(note, statement). mild(note, statement).
+% to end a statement of one's own: that she knows a person by a device they carry. Withdrawing one's own consent is
+% never another's to allow, and nothing is lost (it can be given again): mild, for anybody
+applies(end, statement). mild(end, statement).
+% to tell a person something (a message, an announcement, a word passed on): said is said
+applies(tell, person). applies(tell, group). mild(tell, person). mild(tell, group).
 % tune: give the mood another character. A deed of its own, because who may set is not who may tune. Not begin: each
 % change would leave one more going(mood) that nothing ends
 applies(tune, mood).
@@ -18,6 +26,14 @@ applies(open, opening). applies(shut, opening).
 applies(open, door). applies(shut, door). applies(open, lock). applies(shut, lock).
 drives(begin). drives(resume). drives(raise). drives(open).
 undoes(begin, end). undoes(pause, resume). undoes(raise, lower). undoes(add, remove). undoes(open, shut).
+% what has no deed against it: put back to what it was (the world keeps the state before), or not at all
+restores(set). restores(tune). restores(revise).
+undoes(arm, disarm). undoes(install, retire). undoes(note, remove).
+final(publish). final(invite). final(tell).
+% asked again with no outcome seen (a lost reply, a routine's step retried): what may simply be asked again
+settles(begin). settles(end). settles(pause). settles(resume). settles(set). settles(tune). settles(open). settles(shut).
+settles(remove). settles(note). settles(install). settles(revise). settles(arm). settles(disarm). settles(retire).
+piles(raise). piles(lower). piles(add). piles(publish). piles(invite). piles(tell).
 % each deed is marked on its own; an unmarked deed is not carried out
 mild(begin, function). mild(end, function). mild(set, function). mild(raise, function). mild(lower, function).
 mild(begin, play). mild(end, play). mild(pause, play). mild(resume, play). mild(raise, play). mild(lower, play).
@@ -33,3 +49,18 @@ type daypart {morning day evening night}.
 uses_up(cooking, food). uses_up(washing, cleaner). uses_up(cleaning, cleaner).
 precedes(cooking, meal). precedes(meal, cleaning).
 expects(night, rest).
+% what a rest goes without: light, and play (music, viewing). Nothing here says what to do about it: an idea to end
+% it, which the agency weighs like any idea of hers (the night sweep as one instance of an expectation unmet)
+without(rest, lighting). without(rest, play).
+
+% The HA configuration server edits a standing plan. Arming its triggers is distinct from a run.
+% Keeping a routine (arm) and turning it off (disarm) are mild: either is taken back at a word, and a routine's
+% lasting steps need the person's consent of their own (the maintainer, 2026-12-06). Forgetting one (retire) is
+% lasting: what it was is gone. install and revise stay unmarked: nothing asks them (a routine is read back, then
+% kept).
+applies(install, automation_definition). applies(revise, automation_definition).
+applies(arm, automation_definition). applies(disarm, automation_definition).
+applies(retire, automation_definition).
+mild(arm, automation_definition). mild(disarm, automation_definition). lasting(retire, automation_definition).
+% Running a routine now is one run of it: mild, because each of its steps is still asked of its own card.
+applies(begin, automation_definition). mild(begin, automation_definition).
