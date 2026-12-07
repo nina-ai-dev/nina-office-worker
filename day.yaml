@@ -1,6 +1,7 @@
-# Opening hours come from the studio calendar.
-opening_hours: studio_calendar
-outside_opening_hours: quiet
+# Opening hours: 08:00 to 19:00 (the maintainer, 2026-12-07). A timed socket powers the Pi off outside them, so
+# nothing has to keep her quiet then: she is not there.
+opening_hours: {from: "08:00", to: "19:00"}
+outside_opening_hours: off   # the socket's
 # Somebody coming in after the studio was empty this long is greeted, in her own words and by no name, unless
 # quiet is asked (her rules: the ontology's arrival); still there two minutes later with nobody speaking, they may hear
 # one remark of hers (small talk). An invited visitor's welcome is the calendar's.
