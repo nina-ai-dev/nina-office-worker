@@ -1,7 +1,7 @@
 name: office
 capacity: capacity.llp
 interfaces: [interfaces/members/reminders.llp, interfaces/members/research.llp]
-specialists: [situations, commitments, attention, social, curiosity, self_model, persona]
+specialists: [situations, commitments, attention, social, curiosity, self_model, persona, told]
 direct: office_director
 planner: attention
 response: 2
