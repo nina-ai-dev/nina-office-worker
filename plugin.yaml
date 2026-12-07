@@ -13,5 +13,5 @@ binds:
   day: day.yaml
   initiative: initiative.yaml
   escalate: {channel: communication}
-  tasks: {plugins: [google-services, communication]}
+  tasks: {plugins: [google-services, communication, host]}   # host: the owner's phone near (its near events), the machine's state
 fixtures: scenarios/cognition/
