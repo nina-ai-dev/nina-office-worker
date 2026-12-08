@@ -11,5 +11,5 @@ host: nina_world.host:music   # the runtime's world host (interfaces/README.md):
 intent: {spec: intent.yaml}
 clock: {beats: 1, period: 1}
 records: records/
-commands: [play, switch, something, something_new, something_else, something_new_one, again, off, off_none, up, down, night, away, mood_play, mood_switch, yield, resume]
+commands: [play, switch, something, something_new, something_first, something_else, something_new_one, again, again_first, off, off_none, up, down, night, away, mood_play, mood_switch, yield, resume]
 world: {in: [], out: [mood_pick]}
