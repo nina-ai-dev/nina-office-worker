@@ -1,0 +1,7 @@
+% The place capacity the persona's own units read (nina-narratives workspaces/persona/domains/shared/place_world.llp
+% includes it): the slot a premises fills. The studio's: its members (the office's capacity, ../capacity.llp) and the
+% place's three modes, which the persona's music sweeps (present, absent, quiet; nothing reports them here yet, so no
+% mode rule fires).
+catalog place_capacity 1.
+include "../capacity.llp".
+type scene {present absent quiet}.
