@@ -1,7 +1,14 @@
 {
   "rooms": {
     "hall": {
-      "name": "studio hall"
+      "name": "studio hall",
+      "words": [
+        "office",
+        "studio",
+        "studio hall",
+        "hall",
+        "in here"
+      ]
     }
   },
   "lights": {},
