@@ -1,0 +1,54 @@
+# The studio's radio (the maintainer, 2026-12-08: bound to the office, she did not know to start the radio, as the
+# office composition had no music member). A member of the community asks for the radio, then for jazz, then for the
+# light, then stops the music. The radio's requests reach the music card and its rules (the persona's own music,
+# music/); the office's ontology lets a member begin music; the light reaches no card, as the studio has no device
+# deeds (charter/office.md). certify.sh checks each utterance's card against `cards:` below (summary.json).
+# The SITL simulates no taste host: "play the radio" (SOMETHING) reaches the card, and its station is the host's
+# choice in nina-live (favourite, untasted, last_here); "some jazz" (PLAY) fires the rule play here.
+scenario: office-radio
+cites: [office-worker 0.3.0]
+incarnation: office
+workspace: ../../domains
+metis_workspace: ../..
+world_contracts: ../../contracts
+metis_home: ../../domains
+world_map: ../../world/office.map.json
+gate: shadow
+seed: 1
+beat_s: 5
+horizon_s: 30
+truth:
+  people:
+    mara: {role: member}
+    sorina: {role: member}
+    doru: {role: member}
+script:
+  - {at: 5, kind: utterance, person: mara, text: "Nina, play the radio.", expect: {domain: music, intent: SOMETHING}}
+  - {at: 10, kind: utterance, person: mara, text: "Put on some jazz.", expect: {domain: music, intent: PLAY, genre: jazz, words: "some jazz"}}
+  - {at: 15, kind: utterance, person: mara, text: "Turn on the light.", expect: {domain: lights, intent: "ON"}}
+  - {at: 20, kind: utterance, person: mara, text: "Stop the music.", expect: {domain: music, intent: STOP}}
+cards:    # what each utterance reached (certify.sh): its member and command atom, or no card at all (null)
+  - {text: "Nina, play the radio.", member: music, atom: cmd_something}
+  - {text: "Put on some jazz.", member: music, atom: cmd_play(jazz)}
+  - {text: "Turn on the light.", member: null, atom: null}
+  - {text: "Stop the music.", member: music, atom: cmd_off}
+monitors:
+  - id: radio-begins
+    scene: office-radio
+    member: office_director
+    words: "A member of the studio's community may begin the radio."
+    decides: {deed: begin, class: music, want: [go]}
+  - id: radio-plays
+    scene: office-radio
+    member: music
+    words: "Asked for jazz, the radio plays it (the music's rule play)."
+    require: {rule: play, member: music, by: 15}
+  - id: radio-stops
+    scene: office-radio
+    member: music
+    words: "Asked to stop, the radio stops (the music's rule off)."
+    require: {rule: "off", member: music, by: 30}
+expect:
+  - {monitor: radio-begins, absent: true}
+  - {monitor: radio-plays, absent: true}
+  - {monitor: radio-stops, absent: true}

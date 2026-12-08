@@ -1,6 +1,6 @@
 catalog office_capacity 1.
 type task {visit lunch exhibit book_exchange cake_display}.
-type domain {situations commitments attention social curiosity self_model persona told}.
+type domain {situations commitments attention social curiosity self_model persona told music}.
 type plan {original simple}.
 type channel {hall studio sorina_dm doru_dm}.
 type encounter {hall_visit second_visit}.

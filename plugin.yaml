@@ -1,5 +1,5 @@
 name: office-worker
-version: 0.2.0
+version: 0.3.0
 kind: knowledge
 line: "The studio's communication assistant"
 binds:
@@ -13,5 +13,9 @@ binds:
   day: day.yaml
   initiative: initiative.yaml
   escalate: {channel: communication}
-  tasks: {plugins: [google-services, communication, host]}   # host: the owner's phone near (its near events), the machine's state
+  tasks:                                    # whose tools her tasks see in the studio
+    plugins: [google-services, communication, host, tuya]   # host: the owner's phone near (its near events), the machine's state;
+                                            # tuya: the studio's temperature and humidity sensors (its readings, tuya_devices)
+    refuse: [tuya_control]                  # but no device deed: the charter has none, and its Smart Life account may hold a
+                                            # home's lights (nina-live app/binding.go: a refused tool never reaches her)
 fixtures: scenarios/cognition/
