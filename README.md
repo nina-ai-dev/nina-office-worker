@@ -9,11 +9,11 @@ workspaces/persona/domains: music/, shared/place_world.llp, shared/offers.llp, i
 included as it is. Those files are copies only because the plugin is installed alone; certify.sh fails when one differs
 from the persona's, so they are copied again, never edited here. The office fills the place's capacity
 (domains/shared/place_capacity.llp: its own capacity and the place's modes). Its own scenarios (scenarios/premises/)
-run after the chapters: office-radio checks that the radio's requests reach the music card and its rules, and that a
-light reaches no card.
+run after the chapters: office-radio checks that the radio's requests reach the music card and its rules (and, since
+0.4.0, that the light and the room's temperature reach the home's cards).
 
-The office admits the tuya plugin for its temperature and humidity sensors (tuya_devices, read only) and refuses its
-tuya_control (binds: tasks: refuse, nina-live's binding): no device deed in the studio.
+From 0.3.0 to 0.3.1 the office admitted the tuya plugin for its sensors only and refused its tuya_control; 0.4.0 undoes
+that (below).
 
 ## On top of the home (0.4.0)
 
@@ -24,4 +24,8 @@ rooms and devices come from the home's providers' discovery (`binds.map: discove
 home is admitted with it, so `binds.tasks.plugins` lists only the office's own. The 0.3.0 workaround is gone: Tuya is
 not listed, `tuya_control` is not refused, the hall has no special words, and the charter no longer says there is
 no house. A device deed is decided as at home: by the home's rules, the studio's principals and her ontology.
-Needs nina-live with `premises/office-on-home` (a composition on top of the home admits its providers).
+Needs nina-live 35dbacf or later (a composition on top of the home admits its providers); a studio with no home
+provider, or one with a single light (its map discovered from the provider's devices alone), needs nina-live's
+office/home-0.4.0 (76e4e10) and metis-runtime c4b8c0a: with them she says plainly what the studio does not have.
+nina-live `scripts/harness/office.sh` runs the office on localhost with `HOME_PROVIDER=fake` (an invented studio:
+a thermometer and a light) or `none`.
