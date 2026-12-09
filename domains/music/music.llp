@@ -3,7 +3,7 @@
 %
 % The person's taste is the semantic world's (semworld taste): every station Nina has played is an
 % item with free tags (its genre, the directory's tags, the person's own words once kept), and the
-% person's kept and skipped are evidence for that station at that time of day; the place's character
+% person's kept and skipped are evidence for that station at that time of day; the home's character
 % leans before the person has said anything (catalog/character.yaml). The host reads it: the
 % favourite now, something else, something never tried (the base's favourite, runner_up, explore,
 % untasted, last_here), and binds each genre to its station.
@@ -11,30 +11,30 @@
 % The music's own: a genre asked by name (or the person's own words: gx, the host's search over
 % the taste, then the directory); the volume (while the person and she talk, her host pauses the radio: the dialogue's
 % hush, nina-live music/hush.go; no rule of the floor here any more);
-% a scene's wish from the director (quiet fades it to a whisper, absent stops it).
+% a scene's wish from the director (night fades it to a whisper, away stops it).
 catalog music 1.
 provenance text "music: radio on MPD, the taste's lifted rules over genres; by name or the person's words; paused by her host while the person and she talk" "2026-11-24".
 layers (dyn).
 stages (serve).
-include "../shared/place_world.llp".
-include "../iface/place.llp".
+include "../shared/home_world.llp".
+include "../iface/home.llp".
 include "../shared/offers.llp".   % the genres (gx: the person's own words)
 include "../taste_domain.llp".
 
-pred cmd_play(offer) : place.           % by name (the person's words in the payload)
-pred cmd_louder : place.
-pred cmd_quieter : place.
-pred louder : place.
-pred quieter : place.
-pred whisper : place.
-pred video_started : place.             % the host: a video with its sound began on one of her screens
-pred video_ended : place.               % ... and none plays with its sound any more
-pred audible : place.                   % the radio is heard (no video over it)
-pred hushed : place.                    % ... or waits, paused, for the video to end
-pred hush : place.                      % the host: pause the radio
-pred back : place.                      % the host: the radio again where it paused
-pred mood_pick(mood, offer) : place.    % the host: what each mood would play now (the taste, in the mood's tags)
-pred moody(mood) : place.
+pred cmd_play(offer) : home.           % by name (the person's words in the payload)
+pred cmd_louder : home.
+pred cmd_quieter : home.
+pred louder : home.
+pred quieter : home.
+pred whisper : home.
+pred video_started : home.             % the host: a video with its sound began on one of her screens
+pred video_ended : home.               % ... and none plays with its sound any more
+pred audible : home.                   % the radio is heard (no video over it)
+pred hushed : home.                    % ... or waits, paused, for the video to end
+pred hush : home.                      % the host: pause the radio
+pred back : home.                      % the host: the radio again where it paused
+pred mood_pick(mood, offer) : home.    % the host: what each mood would play now (the taste, in the mood's tags)
+pred moody(mood) : home.
 
 stage serve {
   %% I put on {O}.
@@ -66,26 +66,26 @@ stage serve {
   %% The video is over; no radio waited.
   resume_free [dyn] : video_ended * $audible -o ().
 
-  % ── the place's mood, a level of the world (the premises supplies it), expressed once per change (moodseen) ──
+  % ── the home's mood, a level of the world (the scenes conclude it), expressed once per change (moodseen) ──
   %% For a {M} mood: {O}.
-  mood_play [dyn] : $place_mood(yes, M) * moodseen(X) * othermood(X, M) * idle * $mood_pick(M, O) -o moodseen(M) * active(O) * engage(O) * moody(M).
+  mood_play [dyn] : $home_mood(yes, M) * moodseen(X) * othermood(X, M) * idle * $mood_pick(M, O) -o moodseen(M) * active(O) * engage(O) * moody(M).
   %% The mood turns {M}: {O}.
-  mood_switch [dyn] : $place_mood(yes, M) * moodseen(X) * othermood(X, M) * active(A) * $mood_pick(M, O) -o moodseen(M) * active(O) * engage(O) * moody(M).
+  mood_switch [dyn] : $home_mood(yes, M) * moodseen(X) * othermood(X, M) * active(A) * $mood_pick(M, O) -o moodseen(M) * active(O) * engage(O) * moody(M).
 
-  % ── the place's mode, a level of the world, swept once per change (swept) ──
-  %% Quiet time: the music fades to a whisper.
-  night [dyn] : $place_mode(yes, quiet) * swept(M) * other(M, quiet) * $active(O) -o swept(quiet) * whisper.
-  %% Quiet time; the music was not playing.
-  quiet_idle [dyn] : $place_mode(yes, quiet) * swept(M) * other(M, quiet) * $idle -o swept(quiet).
+  % ── the home's mode, a level of the world, swept once per change (swept) ──
+  %% Good night: the music fades to a whisper.
+  night [dyn] : $home_mode(yes, night) * swept(M) * other(M, night) * $active(O) -o swept(night) * whisper.
+  %% Good night; the music was not playing.
+  night_idle [dyn] : $home_mode(yes, night) * swept(M) * other(M, night) * $idle -o swept(night).
   %% Everyone is out: I stop the music.
-  away [dyn] : $place_mode(yes, absent) * swept(M) * other(M, absent) * active(O) -o swept(absent) * idle * release.
+  away [dyn] : $home_mode(yes, away) * swept(M) * other(M, away) * active(O) -o swept(away) * idle * release.
   %% Everyone is out; the music was not playing.
-  absent_idle [dyn] : $place_mode(yes, absent) * swept(M) * other(M, absent) * $idle -o swept(absent).
+  away_idle [dyn] : $home_mode(yes, away) * swept(M) * other(M, away) * $idle -o swept(away).
   %% Welcome back: the music stays as it is.
-  place_present [dyn] : $place_mode(yes, present) * swept(M) * other(M, present) -o swept(present).
+  scene_home [dyn] : $home_mode(yes, home) * swept(M) * other(M, home) -o swept(home).
 }
 
 #init idle 1
 #init audible 1
-#init swept(present) 1
+#init swept(home) 1
 #init moodseen(none) 1

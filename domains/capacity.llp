@@ -1,6 +1,6 @@
 catalog office_capacity 1.
 type task {visit lunch exhibit book_exchange cake_display}.
-type domain {situations commitments attention social curiosity self_model persona told music}.
+include "shared/home_map.llp".   % the home's map and the members (the domain type): the household's, with the office's own members
 type plan {original simple}.
 type channel {hall studio sorina_dm doru_dm}.
 type encounter {hall_visit second_visit}.

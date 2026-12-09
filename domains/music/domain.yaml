@@ -1,8 +1,4 @@
-# Music: the studio's radio, the persona's own music member (nina-narratives workspaces/persona/domains/music: its
-# music.llp, intent.yaml and bridge.yaml are copies kept byte-equal, certify.sh checks them). The office's manifest:
-# the persona's, without its routed ask_music (the office's cards are asked straight, as told) and without its
-# beliefs on the place's mode and mood: nothing in the studio reports them (no scenes member, no provider of them), so
-# the unit's mode and mood rules never fire here. The host is nina-live's (music/).
+# Music: internet radio on MPD through Home Assistant, a taste learned per time of day, paused while the person and she talk (her host's hush). The host is nina-live's (music/).
 display: the music
 line: "music: radio on MPD, your taste learned per time of day, paused while you talk to her"
 voice: line
@@ -12,4 +8,7 @@ intent: {spec: intent.yaml}
 clock: {beats: 1, period: 1}
 records: records/
 commands: [play, switch, something, something_new, something_first, something_else, something_new_one, again, again_first, off, off_none, up, down, night, away, mood_play, mood_switch, yield, resume]
+shared: {ask_music: in}   # the home composition: a scene's wish (iface/home.llp)
+beliefs: {mode_b: {port: mode, one: M}, mood_b: {port: mood_new, one: M}}   # mood: the one set since her start (metis-worlds mood_new)
+levels: {home_mode: {from: {belief: mode}, at: [0.5], names: ["no", "yes"]}, home_mood: {from: {belief: mood_new}, at: [0.5], names: ["no", "yes"]}}   # the home's mode/mood from the world (the scenes conclude it)
 world: {in: [], out: [mood_pick]}

@@ -4,7 +4,7 @@ include "iface/director_domain.llp".
 include "../capacity.llp".
 include "../ontology/ontology.llp".
 #init office_consent 1
-type kind {reminder_offer uttered topic_offer}.
+type kind {ask_lights ask_air ask_media ask_comfort ask_scenes ask_timers ask_agenda ask_music ask_habits ask_glow ask_temperament ask_escalate ask_routines ask_told reminder_offer uttered topic_offer scene_light_scope apply_light_scope}.
 planner(attention).
 specialist(situations).
 specialist(commitments).
@@ -12,8 +12,38 @@ specialist(social).
 specialist(curiosity).
 specialist(self_model).
 specialist(persona).
-specialist(told).   % what a person tells her about somebody: a card of hers, asked straight (no kind of the director's)
-specialist(music).  % the studio's radio: the persona's own music (music/), a card of hers, asked straight
+specialist(lights).
+specialist(air).
+specialist(media).
+specialist(comfort).
+specialist(scenes).
+specialist(timers).
+specialist(agenda).
+specialist(music).
+specialist(habits).
+specialist(glow).
+specialist(temperament).
+specialist(escalate).
+specialist(routines).
+specialist(told).
+% the home under the office (the maintainer, 2026-12-09: Office Worker on top of Home): the person's goal to a card
+% arrives as its ask_<pkg> kind (iface/home.llp); the home's skills are the home's own packages, as in a house.
+handles(lights, ask_lights).
+handles(air, ask_air).
+handles(media, ask_media).
+handles(comfort, ask_comfort).
+handles(scenes, ask_scenes).
+handles(timers, ask_timers).
+handles(agenda, ask_agenda).
+handles(music, ask_music).
+handles(habits, ask_habits).
+handles(glow, ask_glow).
+handles(temperament, ask_temperament).
+handles(escalate, ask_escalate).
+handles(routines, ask_routines).
+handles(told, ask_told).
+handles(lights, apply_light_scope).
+rename(scene_light_scope, apply_light_scope, apply_light_scope).
 handles(attention, reminder_offer).
 handles(commitments, uttered).
 handles(attention, topic_offer).
@@ -26,8 +56,20 @@ handles(attention, topic_offer).
 #init inactive(curiosity) 1
 #init inactive(self_model) 1
 #init inactive(persona) 1
-#init inactive(told) 1
+#init inactive(lights) 1
+#init inactive(air) 1
+#init inactive(media) 1
+#init inactive(comfort) 1
+#init inactive(scenes) 1
+#init inactive(timers) 1
+#init inactive(agenda) 1
 #init inactive(music) 1
+#init inactive(habits) 1
+#init inactive(glow) 1
+#init inactive(temperament) 1
+#init inactive(escalate) 1
+#init inactive(routines) 1
+#init inactive(told) 1
 
 % Live supplies a changed or steady status boundary per member (spec 15 §9.3).
 % The director keeps the status age bounded, as in director_tree_domain.
@@ -40,6 +82,8 @@ pred changed(domain) : dir.
 pred tick_s(domain) : dir.
 pred age_of(domain,age) : dir.
 stage act {
+  %% The lighting card takes the scene's scope.
+  forward_light_scope [dyn] : seen(scene_light_scope) -o forward(lights, apply_light_scope).
   %% The status of {D} changed on this boundary.
   status_reset [dyn] : changed(D) * age_of(D,A) -o age_of(D,a0).
   %% The status of {D} held for another boundary.
@@ -52,8 +96,20 @@ stage act {
 #init age_of(curiosity,a0) 1
 #init age_of(self_model,a0) 1
 #init age_of(persona,a0) 1
-#init age_of(told,a0) 1
+#init age_of(lights,a0) 1
+#init age_of(air,a0) 1
+#init age_of(media,a0) 1
+#init age_of(comfort,a0) 1
+#init age_of(scenes,a0) 1
+#init age_of(timers,a0) 1
+#init age_of(agenda,a0) 1
 #init age_of(music,a0) 1
+#init age_of(habits,a0) 1
+#init age_of(glow,a0) 1
+#init age_of(temperament,a0) 1
+#init age_of(escalate,a0) 1
+#init age_of(routines,a0) 1
+#init age_of(told,a0) 1
 
 % Studio appointment, V02-C01-S1.
 type studio_role {community_organizer}.

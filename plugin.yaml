@@ -1,5 +1,5 @@
 name: office-worker
-version: 0.3.1
+version: 0.4.0
 kind: knowledge
 line: "The studio's communication assistant"
 binds:
@@ -7,15 +7,14 @@ binds:
   role: community-organizer
   called: communication assistant
   charter: charter/office.md
-  map: world/office.map.json
+  map: discover                             # the home's providers find the studio's rooms and devices, as in a house
+                                            # (world/office.map.json is the SITL's studio)
   composition: domains/composition.yaml
   principals: principals.yaml
   day: day.yaml
   initiative: initiative.yaml
   escalate: {channel: communication}
-  tasks:                                    # whose tools her tasks see in the studio
-    plugins: [google-services, communication, host, tuya]   # host: the owner's phone near (its near events), the machine's state;
-                                            # tuya: the studio's temperature and humidity sensors (its readings, tuya_devices)
-    refuse: [tuya_control]                  # but no device deed: the charter has none, and its Smart Life account may hold a
-                                            # home's lights (nina-live app/binding.go: a refused tool never reaches her)
+  tasks:                                    # whose tools her tasks see in the studio, besides the home's own providers
+    plugins: [google-services, communication, host]   # (any plugin with home: true is the home's, admitted with it:
+                                            # nina-live app/binding.go, a composition on top of the home)
 fixtures: scenarios/cognition/

@@ -14,3 +14,14 @@ light reaches no card.
 
 The office admits the tuya plugin for its temperature and humidity sensors (tuya_devices, read only) and refuses its
 tuya_control (binds: tasks: refuse, nina-live's binding): no device deed in the studio.
+
+## On top of the home (0.4.0)
+
+Office Worker sits on top of Home (the maintainer, 2026-12-09): the two are orthogonal. Sensing and building
+management are the home's skills here as in a house: the composition includes the home's packages as they are
+(domains/SOURCES.md says where each comes from) beside the office's own members, under one director. The studio's
+rooms and devices come from the home's providers' discovery (`binds.map: discover`); any plugin that provides the
+home is admitted with it, so `binds.tasks.plugins` lists only the office's own. The 0.3.0 workaround is gone: Tuya is
+not listed, `tuya_control` is not refused, the hall has no special words, and the charter no longer says there is
+no house. A device deed is decided as at home: by the home's rules, the studio's principals and her ontology.
+Needs nina-live with `premises/office-on-home` (a composition on top of the home admits its providers).

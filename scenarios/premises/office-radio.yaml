@@ -1,12 +1,12 @@
-# The studio's radio (the maintainer, 2026-12-08: bound to the office, she did not know to start the radio, as the
-# office composition had no music member). A member of the community asks for the radio, then for jazz, then for the
-# light, then stops the music. The radio's requests reach the music card and its rules (the persona's own music,
-# music/); the office's ontology lets a member begin music; the light reaches no card, as the studio has no device
-# deeds (charter/office.md). certify.sh checks each utterance's card against `cards:` below (summary.json).
-# The SITL simulates no taste host: "play the radio" (SOMETHING) reaches the card, and its station is the host's
-# choice in nina-live (favourite, untasted, last_here); "some jazz" (PLAY) fires the rule play here.
+# The studio on top of the home (the maintainer, 2026-12-09: Office Worker on top of Home; sensing and devices stay
+# the home's skills). A member of the community asks for the radio, for jazz, for the light, how warm it is, then
+# stops the music. Each request reaches the home's own card: the radio and the light are deeds the office's ontology
+# lets a member begin (mild); the temperature is a reading and passes as one. certify.sh checks each utterance's card
+# against `cards:` below (summary.json). The SITL simulates no taste host: "play the radio" reaches the card, and its
+# station is the host's choice in nina-live. The light and the room are the studio's own (l1, r1: the words of
+# world/office.map.json, written into the lights' and comfort's cards by nina-live's catalog/world/gen_map.py).
 scenario: office-radio
-cites: [office-worker 0.3.0]
+cites: [office-worker 0.4.0]
 incarnation: office
 workspace: ../../domains
 metis_workspace: ../..
@@ -25,12 +25,14 @@ truth:
 script:
   - {at: 5, kind: utterance, person: mara, text: "Nina, play the radio.", expect: {domain: music, intent: SOMETHING}}
   - {at: 10, kind: utterance, person: mara, text: "Put on some jazz.", expect: {domain: music, intent: PLAY, genre: jazz, words: "some jazz"}}
-  - {at: 15, kind: utterance, person: mara, text: "Turn on the light.", expect: {domain: lights, intent: "ON"}}
+  - {at: 15, kind: utterance, person: mara, text: "Turn on the studio light.", expect: {domain: lights, intent: "ON", device: "studio light"}}
+  - {at: 17, kind: utterance, person: mara, text: "How warm is it in here?", expect: {domain: comfort, intent: QUERY, room: "studio"}}
   - {at: 20, kind: utterance, person: mara, text: "Stop the music.", expect: {domain: music, intent: STOP}}
 cards:    # what each utterance reached (certify.sh): its member and command atom, or no card at all (null)
   - {text: "Nina, play the radio.", member: music, atom: cmd_something}
   - {text: "Put on some jazz.", member: music, atom: cmd_play(jazz)}
-  - {text: "Turn on the light.", member: null, atom: null}
+  - {text: "Turn on the studio light.", member: lights, atom: cmd_light_on(l1)}   # the home's lights card, the studio's own light (world/office.map.json)
+  - {text: "How warm is it in here?", member: comfort, atom: cmd_comfort(r1)}     # the home's comfort card, the studio hall: a reading, no deed
   - {text: "Stop the music.", member: music, atom: cmd_off}
 monitors:
   - id: radio-begins

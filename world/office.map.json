@@ -1,6 +1,7 @@
 {
+  "_doc": "The SITL's studio under the home's device roles (domains/shared/home_map.llp: r1 the studio hall). Its devices are invented; a deployment's come from its home providers' discovery and never enter this public repository.",
   "rooms": {
-    "hall": {
+    "r1": {
       "name": "studio hall",
       "words": [
         "office",
@@ -11,9 +12,29 @@
       ]
     }
   },
-  "lights": {},
-  "radar": {},
+  "lights": {
+    "l1": {
+      "room": "r1",
+      "words": [
+        "light",
+        "studio light",
+        "hall light"
+      ],
+      "entity": "light.sim_studio_lamp"
+    }
+  },
   "units": {},
+  "tvs": {},
+  "ir": {},
+  "radar": {
+    "r1": "binary_sensor.sim_studio_presence"
+  },
+  "thermometers": {
+    "r1": {
+      "temperature": "sensor.sim_studio_temperature",
+      "humidity": "sensor.sim_studio_humidity"
+    }
+  },
   "channels": {
     "hall": {
       "kind": "public",
