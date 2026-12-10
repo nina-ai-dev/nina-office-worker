@@ -1,0 +1,3044 @@
+{
+ "format": "metis-sidecar/1",
+ "catalog": "routines",
+ "key": "44190f62a500efd732569a7292e9ee2fbbeaed852c35ca7a843793807a08f78e",
+ "extensions": [],
+ "init": {
+  "free(r1)": 1,
+  "free(r2)": 1,
+  "free(r3)": 1,
+  "free(r4)": 1,
+  "free(r5)": 1,
+  "free(r6)": 1,
+  "free(r7)": 1,
+  "free(r8)": 1
+ },
+ "steps": 0,
+ "stages": [
+  "serve"
+ ],
+ "events": [
+  {
+   "i": 0,
+   "canon": 5,
+   "name": "propose",
+   "rule": "propose",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Here is the routine as I understood it. Say yes and I keep it."
+  },
+  {
+   "i": 1,
+   "canon": 6,
+   "name": "propose_unsound",
+   "rule": "propose_unsound",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't make a routine of that: it names something that is not here."
+  },
+  {
+   "i": 2,
+   "canon": 0,
+   "name": "arm",
+   "rule": "arm",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I keep the routine, and it is on."
+  },
+  {
+   "i": 3,
+   "canon": 1,
+   "name": "arm_unknown",
+   "rule": "arm_unknown",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I have no such routine to turn on."
+  },
+  {
+   "i": 4,
+   "canon": 2,
+   "name": "disarm",
+   "rule": "disarm",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "The routine is off. I keep it."
+  },
+  {
+   "i": 5,
+   "canon": 3,
+   "name": "disarm_unknown",
+   "rule": "disarm_unknown",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I have no such routine to turn off."
+  },
+  {
+   "i": 6,
+   "canon": 9,
+   "name": "revise",
+   "rule": "revise",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Here is the routine as it would be now. Say yes and I change it."
+  },
+  {
+   "i": 7,
+   "canon": 10,
+   "name": "revise_unsound",
+   "rule": "revise_unsound",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't change it to that: it names something that is not here."
+  },
+  {
+   "i": 8,
+   "canon": 11,
+   "name": "revise_unknown",
+   "rule": "revise_unknown",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I have no such routine to change."
+  },
+  {
+   "i": 9,
+   "canon": 7,
+   "name": "retire",
+   "rule": "retire",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I forget the routine."
+  },
+  {
+   "i": 10,
+   "canon": 8,
+   "name": "retire_unknown",
+   "rule": "retire_unknown",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I have no such routine to forget."
+  },
+  {
+   "i": 11,
+   "canon": 4,
+   "name": "list",
+   "rule": "list",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Here are the routines."
+  },
+  {
+   "i": 12,
+   "canon": 23,
+   "name": "show",
+   "rule": "show",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Here is what the routine does."
+  },
+  {
+   "i": 13,
+   "canon": 22,
+   "name": "show_unknown",
+   "rule": "show_unknown",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I have no such routine."
+  },
+  {
+   "i": 14,
+   "canon": 14,
+   "name": "run_now[R=r1]",
+   "rule": "run_now",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I run the routine now: {R}."
+  },
+  {
+   "i": 15,
+   "canon": 15,
+   "name": "run_now[R=r2]",
+   "rule": "run_now",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I run the routine now: {R}."
+  },
+  {
+   "i": 16,
+   "canon": 16,
+   "name": "run_now[R=r3]",
+   "rule": "run_now",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I run the routine now: {R}."
+  },
+  {
+   "i": 17,
+   "canon": 17,
+   "name": "run_now[R=r4]",
+   "rule": "run_now",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I run the routine now: {R}."
+  },
+  {
+   "i": 18,
+   "canon": 18,
+   "name": "run_now[R=r5]",
+   "rule": "run_now",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I run the routine now: {R}."
+  },
+  {
+   "i": 19,
+   "canon": 19,
+   "name": "run_now[R=r6]",
+   "rule": "run_now",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I run the routine now: {R}."
+  },
+  {
+   "i": 20,
+   "canon": 20,
+   "name": "run_now[R=r7]",
+   "rule": "run_now",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I run the routine now: {R}."
+  },
+  {
+   "i": 21,
+   "canon": 21,
+   "name": "run_now[R=r8]",
+   "rule": "run_now",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I run the routine now: {R}."
+  },
+  {
+   "i": 22,
+   "canon": 12,
+   "name": "run_full",
+   "rule": "run_full",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't run it now: too many routines are under way."
+  },
+  {
+   "i": 23,
+   "canon": 13,
+   "name": "run_unknown",
+   "rule": "run_unknown",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I have no such routine to run."
+  },
+  {
+   "i": 24,
+   "canon": 41,
+   "name": "start[R=r1]",
+   "rule": "start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Its moment came: routine {R} starts."
+  },
+  {
+   "i": 25,
+   "canon": 43,
+   "name": "start[R=r2]",
+   "rule": "start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Its moment came: routine {R} starts."
+  },
+  {
+   "i": 26,
+   "canon": 45,
+   "name": "start[R=r3]",
+   "rule": "start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Its moment came: routine {R} starts."
+  },
+  {
+   "i": 27,
+   "canon": 47,
+   "name": "start[R=r4]",
+   "rule": "start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Its moment came: routine {R} starts."
+  },
+  {
+   "i": 28,
+   "canon": 49,
+   "name": "start[R=r5]",
+   "rule": "start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Its moment came: routine {R} starts."
+  },
+  {
+   "i": 29,
+   "canon": 51,
+   "name": "start[R=r6]",
+   "rule": "start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Its moment came: routine {R} starts."
+  },
+  {
+   "i": 30,
+   "canon": 53,
+   "name": "start[R=r7]",
+   "rule": "start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Its moment came: routine {R} starts."
+  },
+  {
+   "i": 31,
+   "canon": 55,
+   "name": "start[R=r8]",
+   "rule": "start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Its moment came: routine {R} starts."
+  },
+  {
+   "i": 32,
+   "canon": 56,
+   "name": "start_full",
+   "rule": "start_full",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A routine's moment came and too many are under way: it did not start."
+  },
+  {
+   "i": 33,
+   "canon": 153,
+   "name": "test_unmet[R=r1]",
+   "rule": "test_unmet",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did not go on: what it asks of the world did not hold."
+  },
+  {
+   "i": 34,
+   "canon": 154,
+   "name": "test_unmet[R=r2]",
+   "rule": "test_unmet",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did not go on: what it asks of the world did not hold."
+  },
+  {
+   "i": 35,
+   "canon": 155,
+   "name": "test_unmet[R=r3]",
+   "rule": "test_unmet",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did not go on: what it asks of the world did not hold."
+  },
+  {
+   "i": 36,
+   "canon": 156,
+   "name": "test_unmet[R=r4]",
+   "rule": "test_unmet",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did not go on: what it asks of the world did not hold."
+  },
+  {
+   "i": 37,
+   "canon": 157,
+   "name": "test_unmet[R=r5]",
+   "rule": "test_unmet",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did not go on: what it asks of the world did not hold."
+  },
+  {
+   "i": 38,
+   "canon": 158,
+   "name": "test_unmet[R=r6]",
+   "rule": "test_unmet",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did not go on: what it asks of the world did not hold."
+  },
+  {
+   "i": 39,
+   "canon": 159,
+   "name": "test_unmet[R=r7]",
+   "rule": "test_unmet",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did not go on: what it asks of the world did not hold."
+  },
+  {
+   "i": 40,
+   "canon": 160,
+   "name": "test_unmet[R=r8]",
+   "rule": "test_unmet",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did not go on: what it asks of the world did not hold."
+  },
+  {
+   "i": 41,
+   "canon": 114,
+   "name": "step[R=r1]",
+   "rule": "step",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did a step."
+  },
+  {
+   "i": 42,
+   "canon": 116,
+   "name": "step[R=r2]",
+   "rule": "step",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did a step."
+  },
+  {
+   "i": 43,
+   "canon": 118,
+   "name": "step[R=r3]",
+   "rule": "step",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did a step."
+  },
+  {
+   "i": 44,
+   "canon": 120,
+   "name": "step[R=r4]",
+   "rule": "step",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did a step."
+  },
+  {
+   "i": 45,
+   "canon": 122,
+   "name": "step[R=r5]",
+   "rule": "step",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did a step."
+  },
+  {
+   "i": 46,
+   "canon": 124,
+   "name": "step[R=r6]",
+   "rule": "step",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did a step."
+  },
+  {
+   "i": 47,
+   "canon": 126,
+   "name": "step[R=r7]",
+   "rule": "step",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did a step."
+  },
+  {
+   "i": 48,
+   "canon": 128,
+   "name": "step[R=r8]",
+   "rule": "step",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} did a step."
+  },
+  {
+   "i": 49,
+   "canon": 98,
+   "name": "step_refused[R=r1]",
+   "rule": "step_refused",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was refused. It goes on with the next."
+  },
+  {
+   "i": 50,
+   "canon": 100,
+   "name": "step_refused[R=r2]",
+   "rule": "step_refused",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was refused. It goes on with the next."
+  },
+  {
+   "i": 51,
+   "canon": 102,
+   "name": "step_refused[R=r3]",
+   "rule": "step_refused",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was refused. It goes on with the next."
+  },
+  {
+   "i": 52,
+   "canon": 104,
+   "name": "step_refused[R=r4]",
+   "rule": "step_refused",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was refused. It goes on with the next."
+  },
+  {
+   "i": 53,
+   "canon": 106,
+   "name": "step_refused[R=r5]",
+   "rule": "step_refused",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was refused. It goes on with the next."
+  },
+  {
+   "i": 54,
+   "canon": 108,
+   "name": "step_refused[R=r6]",
+   "rule": "step_refused",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was refused. It goes on with the next."
+  },
+  {
+   "i": 55,
+   "canon": 110,
+   "name": "step_refused[R=r7]",
+   "rule": "step_refused",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was refused. It goes on with the next."
+  },
+  {
+   "i": 56,
+   "canon": 112,
+   "name": "step_refused[R=r8]",
+   "rule": "step_refused",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was refused. It goes on with the next."
+  },
+  {
+   "i": 57,
+   "canon": 66,
+   "name": "step_yielded[R=r1]",
+   "rule": "step_yielded",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} left a step alone: a person had just set that by hand."
+  },
+  {
+   "i": 58,
+   "canon": 68,
+   "name": "step_yielded[R=r2]",
+   "rule": "step_yielded",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} left a step alone: a person had just set that by hand."
+  },
+  {
+   "i": 59,
+   "canon": 70,
+   "name": "step_yielded[R=r3]",
+   "rule": "step_yielded",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} left a step alone: a person had just set that by hand."
+  },
+  {
+   "i": 60,
+   "canon": 72,
+   "name": "step_yielded[R=r4]",
+   "rule": "step_yielded",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} left a step alone: a person had just set that by hand."
+  },
+  {
+   "i": 61,
+   "canon": 74,
+   "name": "step_yielded[R=r5]",
+   "rule": "step_yielded",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} left a step alone: a person had just set that by hand."
+  },
+  {
+   "i": 62,
+   "canon": 76,
+   "name": "step_yielded[R=r6]",
+   "rule": "step_yielded",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} left a step alone: a person had just set that by hand."
+  },
+  {
+   "i": 63,
+   "canon": 78,
+   "name": "step_yielded[R=r7]",
+   "rule": "step_yielded",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} left a step alone: a person had just set that by hand."
+  },
+  {
+   "i": 64,
+   "canon": 80,
+   "name": "step_yielded[R=r8]",
+   "rule": "step_yielded",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} left a step alone: a person had just set that by hand."
+  },
+  {
+   "i": 65,
+   "canon": 82,
+   "name": "step_unseen[R=r1]",
+   "rule": "step_unseen",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was done, and the world did not see it happen."
+  },
+  {
+   "i": 66,
+   "canon": 84,
+   "name": "step_unseen[R=r2]",
+   "rule": "step_unseen",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was done, and the world did not see it happen."
+  },
+  {
+   "i": 67,
+   "canon": 86,
+   "name": "step_unseen[R=r3]",
+   "rule": "step_unseen",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was done, and the world did not see it happen."
+  },
+  {
+   "i": 68,
+   "canon": 88,
+   "name": "step_unseen[R=r4]",
+   "rule": "step_unseen",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was done, and the world did not see it happen."
+  },
+  {
+   "i": 69,
+   "canon": 90,
+   "name": "step_unseen[R=r5]",
+   "rule": "step_unseen",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was done, and the world did not see it happen."
+  },
+  {
+   "i": 70,
+   "canon": 92,
+   "name": "step_unseen[R=r6]",
+   "rule": "step_unseen",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was done, and the world did not see it happen."
+  },
+  {
+   "i": 71,
+   "canon": 94,
+   "name": "step_unseen[R=r7]",
+   "rule": "step_unseen",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was done, and the world did not see it happen."
+  },
+  {
+   "i": 72,
+   "canon": 96,
+   "name": "step_unseen[R=r8]",
+   "rule": "step_unseen",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "A step of routine {R} was done, and the world did not see it happen."
+  },
+  {
+   "i": 73,
+   "canon": 57,
+   "name": "wait[R=r1]",
+   "rule": "wait",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} waits."
+  },
+  {
+   "i": 74,
+   "canon": 58,
+   "name": "wait[R=r2]",
+   "rule": "wait",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} waits."
+  },
+  {
+   "i": 75,
+   "canon": 59,
+   "name": "wait[R=r3]",
+   "rule": "wait",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} waits."
+  },
+  {
+   "i": 76,
+   "canon": 60,
+   "name": "wait[R=r4]",
+   "rule": "wait",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} waits."
+  },
+  {
+   "i": 77,
+   "canon": 61,
+   "name": "wait[R=r5]",
+   "rule": "wait",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} waits."
+  },
+  {
+   "i": 78,
+   "canon": 62,
+   "name": "wait[R=r6]",
+   "rule": "wait",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} waits."
+  },
+  {
+   "i": 79,
+   "canon": 63,
+   "name": "wait[R=r7]",
+   "rule": "wait",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} waits."
+  },
+  {
+   "i": 80,
+   "canon": 64,
+   "name": "wait[R=r8]",
+   "rule": "wait",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} waits."
+  },
+  {
+   "i": 81,
+   "canon": 161,
+   "name": "resume[R=r1]",
+   "rule": "resume",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} goes on."
+  },
+  {
+   "i": 82,
+   "canon": 162,
+   "name": "resume[R=r2]",
+   "rule": "resume",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} goes on."
+  },
+  {
+   "i": 83,
+   "canon": 163,
+   "name": "resume[R=r3]",
+   "rule": "resume",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} goes on."
+  },
+  {
+   "i": 84,
+   "canon": 164,
+   "name": "resume[R=r4]",
+   "rule": "resume",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} goes on."
+  },
+  {
+   "i": 85,
+   "canon": 165,
+   "name": "resume[R=r5]",
+   "rule": "resume",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} goes on."
+  },
+  {
+   "i": 86,
+   "canon": 166,
+   "name": "resume[R=r6]",
+   "rule": "resume",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} goes on."
+  },
+  {
+   "i": 87,
+   "canon": 167,
+   "name": "resume[R=r7]",
+   "rule": "resume",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} goes on."
+  },
+  {
+   "i": 88,
+   "canon": 168,
+   "name": "resume[R=r8]",
+   "rule": "resume",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} goes on."
+  },
+  {
+   "i": 89,
+   "canon": 25,
+   "name": "finish[R=r1]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is finished."
+  },
+  {
+   "i": 90,
+   "canon": 27,
+   "name": "finish[R=r2]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is finished."
+  },
+  {
+   "i": 91,
+   "canon": 29,
+   "name": "finish[R=r3]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is finished."
+  },
+  {
+   "i": 92,
+   "canon": 31,
+   "name": "finish[R=r4]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is finished."
+  },
+  {
+   "i": 93,
+   "canon": 33,
+   "name": "finish[R=r5]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is finished."
+  },
+  {
+   "i": 94,
+   "canon": 35,
+   "name": "finish[R=r6]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is finished."
+  },
+  {
+   "i": 95,
+   "canon": 37,
+   "name": "finish[R=r7]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is finished."
+  },
+  {
+   "i": 96,
+   "canon": 39,
+   "name": "finish[R=r8]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is finished."
+  },
+  {
+   "i": 97,
+   "canon": 130,
+   "name": "stop_running[R=r1]",
+   "rule": "stop_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped."
+  },
+  {
+   "i": 98,
+   "canon": 133,
+   "name": "stop_running[R=r2]",
+   "rule": "stop_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped."
+  },
+  {
+   "i": 99,
+   "canon": 136,
+   "name": "stop_running[R=r3]",
+   "rule": "stop_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped."
+  },
+  {
+   "i": 100,
+   "canon": 139,
+   "name": "stop_running[R=r4]",
+   "rule": "stop_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped."
+  },
+  {
+   "i": 101,
+   "canon": 142,
+   "name": "stop_running[R=r5]",
+   "rule": "stop_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped."
+  },
+  {
+   "i": 102,
+   "canon": 145,
+   "name": "stop_running[R=r6]",
+   "rule": "stop_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped."
+  },
+  {
+   "i": 103,
+   "canon": 148,
+   "name": "stop_running[R=r7]",
+   "rule": "stop_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped."
+  },
+  {
+   "i": 104,
+   "canon": 151,
+   "name": "stop_running[R=r8]",
+   "rule": "stop_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped."
+  },
+  {
+   "i": 105,
+   "canon": 131,
+   "name": "stop_waiting[R=r1]",
+   "rule": "stop_waiting",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped while it waited."
+  },
+  {
+   "i": 106,
+   "canon": 134,
+   "name": "stop_waiting[R=r2]",
+   "rule": "stop_waiting",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped while it waited."
+  },
+  {
+   "i": 107,
+   "canon": 137,
+   "name": "stop_waiting[R=r3]",
+   "rule": "stop_waiting",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped while it waited."
+  },
+  {
+   "i": 108,
+   "canon": 140,
+   "name": "stop_waiting[R=r4]",
+   "rule": "stop_waiting",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped while it waited."
+  },
+  {
+   "i": 109,
+   "canon": 143,
+   "name": "stop_waiting[R=r5]",
+   "rule": "stop_waiting",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped while it waited."
+  },
+  {
+   "i": 110,
+   "canon": 146,
+   "name": "stop_waiting[R=r6]",
+   "rule": "stop_waiting",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped while it waited."
+  },
+  {
+   "i": 111,
+   "canon": 149,
+   "name": "stop_waiting[R=r7]",
+   "rule": "stop_waiting",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped while it waited."
+  },
+  {
+   "i": 112,
+   "canon": 152,
+   "name": "stop_waiting[R=r8]",
+   "rule": "stop_waiting",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} is stopped while it waited."
+  },
+  {
+   "i": 113,
+   "canon": 40,
+   "name": "restore[R=r1]",
+   "rule": "restore",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} carries on after a restart."
+  },
+  {
+   "i": 114,
+   "canon": 42,
+   "name": "restore[R=r2]",
+   "rule": "restore",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} carries on after a restart."
+  },
+  {
+   "i": 115,
+   "canon": 44,
+   "name": "restore[R=r3]",
+   "rule": "restore",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} carries on after a restart."
+  },
+  {
+   "i": 116,
+   "canon": 46,
+   "name": "restore[R=r4]",
+   "rule": "restore",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} carries on after a restart."
+  },
+  {
+   "i": 117,
+   "canon": 48,
+   "name": "restore[R=r5]",
+   "rule": "restore",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} carries on after a restart."
+  },
+  {
+   "i": 118,
+   "canon": 50,
+   "name": "restore[R=r6]",
+   "rule": "restore",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} carries on after a restart."
+  },
+  {
+   "i": 119,
+   "canon": 52,
+   "name": "restore[R=r7]",
+   "rule": "restore",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} carries on after a restart."
+  },
+  {
+   "i": 120,
+   "canon": 54,
+   "name": "restore[R=r8]",
+   "rule": "restore",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} carries on after a restart."
+  },
+  {
+   "i": 121,
+   "canon": 169,
+   "name": "resume_gone[R=r1]",
+   "rule": "resume_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 122,
+   "canon": 170,
+   "name": "resume_gone[R=r2]",
+   "rule": "resume_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 123,
+   "canon": 171,
+   "name": "resume_gone[R=r3]",
+   "rule": "resume_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 124,
+   "canon": 172,
+   "name": "resume_gone[R=r4]",
+   "rule": "resume_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 125,
+   "canon": 173,
+   "name": "resume_gone[R=r5]",
+   "rule": "resume_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 126,
+   "canon": 174,
+   "name": "resume_gone[R=r6]",
+   "rule": "resume_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 127,
+   "canon": 175,
+   "name": "resume_gone[R=r7]",
+   "rule": "resume_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 128,
+   "canon": 176,
+   "name": "resume_gone[R=r8]",
+   "rule": "resume_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 129,
+   "canon": 129,
+   "name": "stop_waiting_gone[R=r1]",
+   "rule": "stop_waiting_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 130,
+   "canon": 132,
+   "name": "stop_waiting_gone[R=r2]",
+   "rule": "stop_waiting_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 131,
+   "canon": 135,
+   "name": "stop_waiting_gone[R=r3]",
+   "rule": "stop_waiting_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 132,
+   "canon": 138,
+   "name": "stop_waiting_gone[R=r4]",
+   "rule": "stop_waiting_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 133,
+   "canon": 141,
+   "name": "stop_waiting_gone[R=r5]",
+   "rule": "stop_waiting_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 134,
+   "canon": 144,
+   "name": "stop_waiting_gone[R=r6]",
+   "rule": "stop_waiting_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 135,
+   "canon": 147,
+   "name": "stop_waiting_gone[R=r7]",
+   "rule": "stop_waiting_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 136,
+   "canon": 150,
+   "name": "stop_waiting_gone[R=r8]",
+   "rule": "stop_waiting_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 137,
+   "canon": 113,
+   "name": "step_gone[R=r1]",
+   "rule": "step_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 138,
+   "canon": 115,
+   "name": "step_gone[R=r2]",
+   "rule": "step_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 139,
+   "canon": 117,
+   "name": "step_gone[R=r3]",
+   "rule": "step_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 140,
+   "canon": 119,
+   "name": "step_gone[R=r4]",
+   "rule": "step_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 141,
+   "canon": 121,
+   "name": "step_gone[R=r5]",
+   "rule": "step_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 142,
+   "canon": 123,
+   "name": "step_gone[R=r6]",
+   "rule": "step_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 143,
+   "canon": 125,
+   "name": "step_gone[R=r7]",
+   "rule": "step_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 144,
+   "canon": 127,
+   "name": "step_gone[R=r8]",
+   "rule": "step_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 145,
+   "canon": 97,
+   "name": "step_no_gone[R=r1]",
+   "rule": "step_no_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 146,
+   "canon": 99,
+   "name": "step_no_gone[R=r2]",
+   "rule": "step_no_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 147,
+   "canon": 101,
+   "name": "step_no_gone[R=r3]",
+   "rule": "step_no_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 148,
+   "canon": 103,
+   "name": "step_no_gone[R=r4]",
+   "rule": "step_no_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 149,
+   "canon": 105,
+   "name": "step_no_gone[R=r5]",
+   "rule": "step_no_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 150,
+   "canon": 107,
+   "name": "step_no_gone[R=r6]",
+   "rule": "step_no_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 151,
+   "canon": 109,
+   "name": "step_no_gone[R=r7]",
+   "rule": "step_no_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 152,
+   "canon": 111,
+   "name": "step_no_gone[R=r8]",
+   "rule": "step_no_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 153,
+   "canon": 65,
+   "name": "step_hand_gone[R=r1]",
+   "rule": "step_hand_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 154,
+   "canon": 67,
+   "name": "step_hand_gone[R=r2]",
+   "rule": "step_hand_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 155,
+   "canon": 69,
+   "name": "step_hand_gone[R=r3]",
+   "rule": "step_hand_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 156,
+   "canon": 71,
+   "name": "step_hand_gone[R=r4]",
+   "rule": "step_hand_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 157,
+   "canon": 73,
+   "name": "step_hand_gone[R=r5]",
+   "rule": "step_hand_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 158,
+   "canon": 75,
+   "name": "step_hand_gone[R=r6]",
+   "rule": "step_hand_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 159,
+   "canon": 77,
+   "name": "step_hand_gone[R=r7]",
+   "rule": "step_hand_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 160,
+   "canon": 79,
+   "name": "step_hand_gone[R=r8]",
+   "rule": "step_hand_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 161,
+   "canon": 81,
+   "name": "step_lost_gone[R=r1]",
+   "rule": "step_lost_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 162,
+   "canon": 83,
+   "name": "step_lost_gone[R=r2]",
+   "rule": "step_lost_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 163,
+   "canon": 85,
+   "name": "step_lost_gone[R=r3]",
+   "rule": "step_lost_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 164,
+   "canon": 87,
+   "name": "step_lost_gone[R=r4]",
+   "rule": "step_lost_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 165,
+   "canon": 89,
+   "name": "step_lost_gone[R=r5]",
+   "rule": "step_lost_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 166,
+   "canon": 91,
+   "name": "step_lost_gone[R=r6]",
+   "rule": "step_lost_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 167,
+   "canon": 93,
+   "name": "step_lost_gone[R=r7]",
+   "rule": "step_lost_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 168,
+   "canon": 95,
+   "name": "step_lost_gone[R=r8]",
+   "rule": "step_lost_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 169,
+   "canon": 24,
+   "name": "finish_gone[R=r1]",
+   "rule": "finish_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 170,
+   "canon": 26,
+   "name": "finish_gone[R=r2]",
+   "rule": "finish_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 171,
+   "canon": 28,
+   "name": "finish_gone[R=r3]",
+   "rule": "finish_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 172,
+   "canon": 30,
+   "name": "finish_gone[R=r4]",
+   "rule": "finish_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 173,
+   "canon": 32,
+   "name": "finish_gone[R=r5]",
+   "rule": "finish_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 174,
+   "canon": 34,
+   "name": "finish_gone[R=r6]",
+   "rule": "finish_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 175,
+   "canon": 36,
+   "name": "finish_gone[R=r7]",
+   "rule": "finish_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  },
+  {
+   "i": 176,
+   "canon": 38,
+   "name": "finish_gone[R=r8]",
+   "rule": "finish_gone",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Routine {R} was over already."
+  }
+ ],
+ "cards": [
+  {
+   "name": "routines",
+   "text": "routines: what she does by herself when its moment comes, each step asked of its card",
+   "relation": "served",
+   "moves": [],
+   "effects": [],
+   "slots": [
+    "run",
+    "routines_act"
+   ]
+  }
+ ],
+ "queries": [],
+ "script": [
+  {
+   "name": "routines",
+   "relation": "served",
+   "text": "routines: what she does by herself when its moment comes, each step asked of its card",
+   "clauses": [
+    {
+     "name": "propose",
+     "stage": "serve",
+     "doc": "Here is the routine as I understood it. Say yes and I keep it.",
+     "premises": [
+      {
+       "atom": "cmd_propose",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "sound",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "done(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "propose_unsound",
+     "stage": "serve",
+     "doc": "I can't make a routine of that: it names something that is not here.",
+     "premises": [
+      {
+       "atom": "cmd_propose",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "unsound",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "arm",
+     "stage": "serve",
+     "doc": "I keep the routine, and it is on.",
+     "premises": [
+      {
+       "atom": "cmd_arm",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "known",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "done(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "arm_unknown",
+     "stage": "serve",
+     "doc": "I have no such routine to turn on.",
+     "premises": [
+      {
+       "atom": "cmd_arm",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "unknown",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "disarm",
+     "stage": "serve",
+     "doc": "The routine is off. I keep it.",
+     "premises": [
+      {
+       "atom": "cmd_disarm",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "known",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "done(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "disarm_unknown",
+     "stage": "serve",
+     "doc": "I have no such routine to turn off.",
+     "premises": [
+      {
+       "atom": "cmd_disarm",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "unknown",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "revise",
+     "stage": "serve",
+     "doc": "Here is the routine as it would be now. Say yes and I change it.",
+     "premises": [
+      {
+       "atom": "cmd_revise",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "known",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "sound",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "done(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "revise_unsound",
+     "stage": "serve",
+     "doc": "I can't change it to that: it names something that is not here.",
+     "premises": [
+      {
+       "atom": "cmd_revise",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "known",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unsound",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "revise_unknown",
+     "stage": "serve",
+     "doc": "I have no such routine to change.",
+     "premises": [
+      {
+       "atom": "cmd_revise",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "unknown",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "retire",
+     "stage": "serve",
+     "doc": "I forget the routine.",
+     "premises": [
+      {
+       "atom": "cmd_retire",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "known",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "done(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "retire_unknown",
+     "stage": "serve",
+     "doc": "I have no such routine to forget.",
+     "premises": [
+      {
+       "atom": "cmd_retire",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "unknown",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "list",
+     "stage": "serve",
+     "doc": "Here are the routines.",
+     "premises": [
+      {
+       "atom": "cmd_list",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "show",
+     "stage": "serve",
+     "doc": "Here is what the routine does.",
+     "premises": [
+      {
+       "atom": "cmd_show",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "known",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "show_unknown",
+     "stage": "serve",
+     "doc": "I have no such routine.",
+     "premises": [
+      {
+       "atom": "cmd_show",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "unknown",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "run_now",
+     "stage": "serve",
+     "doc": "I run the routine now: {R}.",
+     "premises": [
+      {
+       "atom": "cmd_run",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "known",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "started(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "done(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "run_full",
+     "stage": "serve",
+     "doc": "I can't run it now: too many routines are under way.",
+     "premises": [
+      {
+       "atom": "cmd_run",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "known",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "full",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "run_unknown",
+     "stage": "serve",
+     "doc": "I have no such routine to run.",
+     "premises": [
+      {
+       "atom": "cmd_run",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "unknown",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(routines)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "start",
+     "stage": "serve",
+     "doc": "Its moment came: routine {R} starts.",
+     "premises": [
+      {
+       "atom": "moment",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "started(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "start_full",
+     "stage": "serve",
+     "doc": "A routine's moment came and too many are under way: it did not start.",
+     "premises": [
+      {
+       "atom": "moment",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "full",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "missed",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "test_unmet",
+     "stage": "serve",
+     "doc": "Routine {R} did not go on: what it asks of the world did not hold.",
+     "premises": [
+      {
+       "atom": "unmet(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "skipped(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "step",
+     "stage": "serve",
+     "doc": "Routine {R} did a step.",
+     "premises": [
+      {
+       "atom": "step_ok(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "did(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "step_refused",
+     "stage": "serve",
+     "doc": "A step of routine {R} was refused. It goes on with the next.",
+     "premises": [
+      {
+       "atom": "step_no(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "declined(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "step_yielded",
+     "stage": "serve",
+     "doc": "Routine {R} left a step alone: a person had just set that by hand.",
+     "premises": [
+      {
+       "atom": "step_hand(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "yielded(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "step_unseen",
+     "stage": "serve",
+     "doc": "A step of routine {R} was done, and the world did not see it happen.",
+     "premises": [
+      {
+       "atom": "step_lost(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "unseen(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "wait",
+     "stage": "serve",
+     "doc": "Routine {R} waits.",
+     "premises": [
+      {
+       "atom": "pause(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "waiting(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "waited(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "resume",
+     "stage": "serve",
+     "doc": "Routine {R} goes on.",
+     "premises": [
+      {
+       "atom": "wake(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "waiting(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "resumed(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "finish",
+     "stage": "serve",
+     "doc": "Routine {R} is finished.",
+     "premises": [
+      {
+       "atom": "finish(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "finished(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "stop_running",
+     "stage": "serve",
+     "doc": "Routine {R} is stopped.",
+     "premises": [
+      {
+       "atom": "stop(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "under_way(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "halted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "stop_waiting",
+     "stage": "serve",
+     "doc": "Routine {R} is stopped while it waited.",
+     "premises": [
+      {
+       "atom": "stop(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "waiting(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "halted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "restore",
+     "stage": "serve",
+     "doc": "Routine {R} carries on after a restart.",
+     "premises": [
+      {
+       "atom": "held(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "waiting(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "kept(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "resume_gone",
+     "stage": "serve",
+     "doc": "Routine {R} was over already.",
+     "premises": [
+      {
+       "atom": "wake(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
+     "name": "stop_waiting_gone",
+     "stage": "serve",
+     "doc": "Routine {R} was over already.",
+     "premises": [
+      {
+       "atom": "stop(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
+     "name": "step_gone",
+     "stage": "serve",
+     "doc": "Routine {R} was over already.",
+     "premises": [
+      {
+       "atom": "step_ok(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
+     "name": "step_no_gone",
+     "stage": "serve",
+     "doc": "Routine {R} was over already.",
+     "premises": [
+      {
+       "atom": "step_no(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
+     "name": "step_hand_gone",
+     "stage": "serve",
+     "doc": "Routine {R} was over already.",
+     "premises": [
+      {
+       "atom": "step_hand(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
+     "name": "step_lost_gone",
+     "stage": "serve",
+     "doc": "Routine {R} was over already.",
+     "premises": [
+      {
+       "atom": "step_lost(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
+     "name": "finish_gone",
+     "stage": "serve",
+     "doc": "Routine {R} was over already.",
+     "premises": [
+      {
+       "atom": "finish(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [],
+     "target": null
+    }
+   ],
+   "atoms": [
+    {
+     "name": "light_in",
+     "doc": ""
+    },
+    {
+     "name": "unit_in",
+     "doc": ""
+    },
+    {
+     "name": "tv_in",
+     "doc": ""
+    },
+    {
+     "name": "has_unit",
+     "doc": ""
+    },
+    {
+     "name": "no_unit",
+     "doc": ""
+    },
+    {
+     "name": "home_mode",
+     "doc": ""
+    },
+    {
+     "name": "home_mood",
+     "doc": ""
+    },
+    {
+     "name": "mode_b",
+     "doc": ""
+    },
+    {
+     "name": "mood_b",
+     "doc": ""
+    },
+    {
+     "name": "swept",
+     "doc": ""
+    },
+    {
+     "name": "moodseen",
+     "doc": ""
+    },
+    {
+     "name": "occupied",
+     "doc": ""
+    },
+    {
+     "name": "empty",
+     "doc": ""
+    },
+    {
+     "name": "vacant",
+     "doc": ""
+    },
+    {
+     "name": "unsensed",
+     "doc": ""
+    },
+    {
+     "name": "someone_home",
+     "doc": ""
+    },
+    {
+     "name": "nobody_home",
+     "doc": ""
+    },
+    {
+     "name": "home_unsensed",
+     "doc": ""
+    },
+    {
+     "name": "day",
+     "doc": ""
+    },
+    {
+     "name": "night",
+     "doc": ""
+    },
+    {
+     "name": "running",
+     "doc": ""
+    },
+    {
+     "name": "stopped",
+     "doc": ""
+    },
+    {
+     "name": "heater_on",
+     "doc": ""
+    },
+    {
+     "name": "heater_off",
+     "doc": ""
+    },
+    {
+     "name": "unit_ok",
+     "doc": ""
+    },
+    {
+     "name": "unit_missing",
+     "doc": ""
+    },
+    {
+     "name": "on_b",
+     "doc": ""
+    },
+    {
+     "name": "power",
+     "doc": ""
+    },
+    {
+     "name": "entered",
+     "doc": ""
+    },
+    {
+     "name": "left_home",
+     "doc": ""
+    },
+    {
+     "name": "came_home",
+     "doc": ""
+    },
+    {
+     "name": "dawn",
+     "doc": ""
+    },
+    {
+     "name": "ask_lights",
+     "doc": ""
+    },
+    {
+     "name": "ask_air",
+     "doc": ""
+    },
+    {
+     "name": "ask_media",
+     "doc": ""
+    },
+    {
+     "name": "ask_comfort",
+     "doc": ""
+    },
+    {
+     "name": "ask_scenes",
+     "doc": ""
+    },
+    {
+     "name": "ask_timers",
+     "doc": ""
+    },
+    {
+     "name": "ask_agenda",
+     "doc": ""
+    },
+    {
+     "name": "ask_music",
+     "doc": ""
+    },
+    {
+     "name": "ask_habits",
+     "doc": ""
+    },
+    {
+     "name": "ask_glow",
+     "doc": ""
+    },
+    {
+     "name": "ask_temperament",
+     "doc": ""
+    },
+    {
+     "name": "ask_escalate",
+     "doc": ""
+    },
+    {
+     "name": "ask_routines",
+     "doc": ""
+    },
+    {
+     "name": "ask_told",
+     "doc": ""
+    },
+    {
+     "name": "scene_light_scope",
+     "doc": ""
+    },
+    {
+     "name": "apply_light_scope",
+     "doc": ""
+    },
+    {
+     "name": "free",
+     "doc": ""
+    },
+    {
+     "name": "under_way",
+     "doc": ""
+    },
+    {
+     "name": "waiting",
+     "doc": ""
+    },
+    {
+     "name": "moment",
+     "doc": ""
+    },
+    {
+     "name": "full",
+     "doc": ""
+    },
+    {
+     "name": "unmet",
+     "doc": ""
+    },
+    {
+     "name": "step_ok",
+     "doc": ""
+    },
+    {
+     "name": "step_no",
+     "doc": ""
+    },
+    {
+     "name": "step_hand",
+     "doc": ""
+    },
+    {
+     "name": "step_lost",
+     "doc": ""
+    },
+    {
+     "name": "pause",
+     "doc": ""
+    },
+    {
+     "name": "wake",
+     "doc": ""
+    },
+    {
+     "name": "finish",
+     "doc": ""
+    },
+    {
+     "name": "stop",
+     "doc": ""
+    },
+    {
+     "name": "held",
+     "doc": ""
+    },
+    {
+     "name": "cmd_propose",
+     "doc": ""
+    },
+    {
+     "name": "cmd_arm",
+     "doc": ""
+    },
+    {
+     "name": "cmd_disarm",
+     "doc": ""
+    },
+    {
+     "name": "cmd_revise",
+     "doc": ""
+    },
+    {
+     "name": "cmd_retire",
+     "doc": ""
+    },
+    {
+     "name": "cmd_run",
+     "doc": ""
+    },
+    {
+     "name": "cmd_list",
+     "doc": ""
+    },
+    {
+     "name": "cmd_show",
+     "doc": ""
+    },
+    {
+     "name": "sound",
+     "doc": ""
+    },
+    {
+     "name": "unsound",
+     "doc": ""
+    },
+    {
+     "name": "known",
+     "doc": ""
+    },
+    {
+     "name": "unknown",
+     "doc": ""
+    },
+    {
+     "name": "done",
+     "doc": ""
+    },
+    {
+     "name": "refused",
+     "doc": ""
+    },
+    {
+     "name": "said",
+     "doc": ""
+    },
+    {
+     "name": "started",
+     "doc": ""
+    },
+    {
+     "name": "missed",
+     "doc": ""
+    },
+    {
+     "name": "skipped",
+     "doc": ""
+    },
+    {
+     "name": "did",
+     "doc": ""
+    },
+    {
+     "name": "declined",
+     "doc": ""
+    },
+    {
+     "name": "yielded",
+     "doc": ""
+    },
+    {
+     "name": "unseen",
+     "doc": ""
+    },
+    {
+     "name": "waited",
+     "doc": ""
+    },
+    {
+     "name": "resumed",
+     "doc": ""
+    },
+    {
+     "name": "finished",
+     "doc": ""
+    },
+    {
+     "name": "halted",
+     "doc": ""
+    },
+    {
+     "name": "kept",
+     "doc": ""
+    }
+   ],
+   "missing": {
+    "clause_doc": [],
+    "atom_doc": [
+     "light_in",
+     "unit_in",
+     "tv_in",
+     "has_unit",
+     "no_unit",
+     "home_mode",
+     "home_mood",
+     "mode_b",
+     "mood_b",
+     "swept",
+     "moodseen",
+     "occupied",
+     "empty",
+     "vacant",
+     "unsensed",
+     "someone_home",
+     "nobody_home",
+     "home_unsensed",
+     "day",
+     "night",
+     "running",
+     "stopped",
+     "heater_on",
+     "heater_off",
+     "unit_ok",
+     "unit_missing",
+     "on_b",
+     "power",
+     "entered",
+     "left_home",
+     "came_home",
+     "dawn",
+     "ask_lights",
+     "ask_air",
+     "ask_media",
+     "ask_comfort",
+     "ask_scenes",
+     "ask_timers",
+     "ask_agenda",
+     "ask_music",
+     "ask_habits",
+     "ask_glow",
+     "ask_temperament",
+     "ask_escalate",
+     "ask_routines",
+     "ask_told",
+     "scene_light_scope",
+     "apply_light_scope",
+     "free",
+     "under_way",
+     "waiting",
+     "moment",
+     "full",
+     "unmet",
+     "step_ok",
+     "step_no",
+     "step_hand",
+     "step_lost",
+     "pause",
+     "wake",
+     "finish",
+     "stop",
+     "held",
+     "cmd_propose",
+     "cmd_arm",
+     "cmd_disarm",
+     "cmd_revise",
+     "cmd_retire",
+     "cmd_run",
+     "cmd_list",
+     "cmd_show",
+     "sound",
+     "unsound",
+     "known",
+     "unknown",
+     "done",
+     "refused",
+     "said",
+     "started",
+     "missed",
+     "skipped",
+     "did",
+     "declined",
+     "yielded",
+     "unseen",
+     "waited",
+     "resumed",
+     "finished",
+     "halted",
+     "kept"
+    ]
+   }
+  }
+ ],
+ "ir": null
+}

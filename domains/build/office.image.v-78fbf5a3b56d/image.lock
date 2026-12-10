@@ -1,0 +1,1075 @@
+{
+  "members": {
+    "office_director": {
+      "bundle": "ec4efbe34493",
+      "source": "d1db4347825b6dbd1d65979f5458bd8c01c1ae1ab066635d9e673d0b98fe5c94",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/office_director"
+      },
+      "program": "476452a961b7ff3ec975fc86a101b58da270d4dfbec6aa881d18f94b9324ca18",
+      "includes": [
+        {
+          "name": "iface/director_domain.llp",
+          "place": "std",
+          "path": "/build/metis-lang/iface/director_domain.llp",
+          "key": "3facf5a830016a3bf4b2d48506035ef31b201b2a104ff83327130e98f1e08a0a"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/capacity.llp",
+          "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
+        },
+        {
+          "name": "shared/home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../ontology/ontology.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/ontology.llp",
+          "key": "032ad6198028a796fb234d7b9ba76eeaaff3d7274db0f1c2cac0fb40d15ffb58"
+        },
+        {
+          "name": "classes/classes.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/classes/classes.llp",
+          "key": "66beec39efdfc36f6c1d20799b7b6caec74bd98a0c34ecba9fe1a323ec00b666"
+        },
+        {
+          "name": "classes/facts.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/classes/facts.llp",
+          "key": "66b79d0c26e5cbc600c8d72e06f30b53db01b69813ba18ef05d0d27b03bef5f8"
+        },
+        {
+          "name": "qualities/qualities.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/qualities/qualities.llp",
+          "key": "356d2a32714aeed22defdb1d26e6cc75abc03cca3f16ec0adb6ca3ad37123442"
+        },
+        {
+          "name": "qualities/facts.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/qualities/facts.llp",
+          "key": "4462c6750ee321a8bbdef6b5f242167972da70fbc50f1f86a6be0d574cb88d0a"
+        },
+        {
+          "name": "evidence/evidence.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/evidence/evidence.llp",
+          "key": "48d8b5df716253c9a992adbc4e77723e7a49e5851a0c18047e7c640fb52dd8b8"
+        },
+        {
+          "name": "evidence/facts.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/evidence/facts.llp",
+          "key": "441f19d8f4f2fbbe7135cbeba2e8d77e91d5dbb8fa2ffe9a277aef218d7ddf1c"
+        },
+        {
+          "name": "activity/activity.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/activity/activity.llp",
+          "key": "b29dcd6c6611cabd8e3eb42405635b1c27c115ab3dcb69f9a2a13f90784bc62d"
+        },
+        {
+          "name": "activity/facts.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/activity/facts.llp",
+          "key": "445d1f802edbc141ec9d145b272b070a527302277010c8c30a0695a36d59509d"
+        },
+        {
+          "name": "influence/influence.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/influence/influence.llp",
+          "key": "28e18525fac8506333b471bba1cd4b56e88700cca17b3669801d655e504d3a93"
+        },
+        {
+          "name": "influence/facts.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/influence/facts.llp",
+          "key": "95fe088cdbfb592315e40d2370b3ab251c6e1cc6301b63232ed139a74a261d0a"
+        },
+        {
+          "name": "remedy/remedy.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/remedy/remedy.llp",
+          "key": "58f9234478080e315a1a24e24dbeccc12f0ea01fba450666735b56171f2537d9"
+        },
+        {
+          "name": "remedy/facts.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/remedy/facts.llp",
+          "key": "639403a412db3d670d9d6e72453413274ef80d61d75f6b24af0444e0e7161d7c"
+        },
+        {
+          "name": "agency/agency.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/agency/agency.llp",
+          "key": "7ba5a283553f8df71cb715d6a2ecf251422c610ccf3fe1fa03d90e95fab19031"
+        },
+        {
+          "name": "agency/facts.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/agency/facts.llp",
+          "key": "2c83c21c2407b8634796dc0825b3b811cf7f8d56de0658ef9bbe3258953f0910"
+        },
+        {
+          "name": "meaning/meaning.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/meaning/meaning.llp",
+          "key": "135bd3c77980dcacd6f6f1cd0616c5d6def6727754b6763aac55bc347512bd53"
+        },
+        {
+          "name": "meaning/facts.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/meaning/facts.llp",
+          "key": "7ae44bc245ec2bf43f3f51456dabaf7f513f510a6f430f4d42ccc079afa7358f"
+        }
+      ]
+    },
+    "lights": {
+      "bundle": "c6daa78bfd88",
+      "source": "2a039be25c1a4b804eb2c5103782278089da91c92db8ed0418bbb1cb6504ba22",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/lights"
+      },
+      "program": "399094d8da7579047d3e471b717b3fe4eb36f5e9a755d16bb1af148079ee5164",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        },
+        {
+          "name": "lights_which.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/lights/lights_which.llp",
+          "key": "7140c68ab9e2215c117465ef525b244f09c508bd34831d32e2f68be737540b5e"
+        },
+        {
+          "name": "lights_fan.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/lights/lights_fan.llp",
+          "key": "5de824364c9efdb8c984bd103fbb24e2b3475be9cbf794e6930253e3b7fdd1c7"
+        },
+        {
+          "name": "../shared/scene_roles.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/scene_roles.llp",
+          "key": "97e83de0187d940aae11c2704c590f4dfcc25f2a6c5f105f68186be4f761a750"
+        }
+      ]
+    },
+    "air": {
+      "bundle": "e2ee45c253ab",
+      "source": "0dbc075b0f1ae15b9343f19c1bac0276fbe8cbb45e1d38c5a01c25a4433f642b",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/air"
+      },
+      "program": "53d17312cf54ceb16696eaef132b0c6636a7e903280e3bc53d057dc3280e59d0",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        },
+        {
+          "name": "air_which.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/air/air_which.llp",
+          "key": "479f8e8b183c2d63f9c81d3d8ea9ea1b138b5b0561eb9e191ecb812cb52428d9"
+        },
+        {
+          "name": "air_fan.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/air/air_fan.llp",
+          "key": "756535786010a4e8a2dbfe068184c6e27b87b03243170376ea161c2e24a5c04d"
+        }
+      ]
+    },
+    "media": {
+      "bundle": "e55fcd65f856",
+      "source": "4759259b8d67753ecab872c41dfeafd3ba0dd19b73ba03ecefcb572919028afe",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/media"
+      },
+      "program": "455a1ed71426c484d3e80f55605db34c3c35166bba98df15ed28998d08b7cd86",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        },
+        {
+          "name": "media_fan.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/media/media_fan.llp",
+          "key": "b5c0158d38b16b8708ff732143f4df8d72eb6bbdea85e0739bb33023ca75983d"
+        }
+      ]
+    },
+    "comfort": {
+      "bundle": "6f789a061c6b",
+      "source": "6307316db803cb0e76db94b1636b2b4c2517bc3ec8b2dcc0974cabee726806c3",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/comfort"
+      },
+      "program": "74500fad04e92d8f455f85fca6ce79ffeb0b6bebc19dd23d7379d5abbe46ae89",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        }
+      ]
+    },
+    "scenes": {
+      "bundle": "e091b4bf7be2",
+      "source": "4e5df2790cdb23f8892c8ed1fb64f80143ff73c576bd17b5520c3f0d4a9ab125",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/scenes"
+      },
+      "program": "a2c9603a1847eaedab70db7a187e7ab7302d3673e894f3aeac3b78ce5c319f44",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        },
+        {
+          "name": "../shared/scene_roles.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/scene_roles.llp",
+          "key": "97e83de0187d940aae11c2704c590f4dfcc25f2a6c5f105f68186be4f761a750"
+        }
+      ]
+    },
+    "timers": {
+      "bundle": "c0409b092eab",
+      "source": "caf90429ec6731d97d92254a49a754f33aeee0c2066082f9ae571fe78c641a83",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/timers"
+      },
+      "program": "896baef2dd9cf5943140754a7a203d55ab49ab1622274c97a84e3bb5e31d8549",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        }
+      ]
+    },
+    "agenda": {
+      "bundle": "2efc813e8cf3",
+      "source": "ff27a2450346c885e66b95ba769afb1a989cc67b085118e6062c87736bf710e1",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/agenda"
+      },
+      "program": "0635d2de8b0d67a97ce842815da1c035a084e24f376dc9656cb25e3e218ce3a8",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        }
+      ]
+    },
+    "music": {
+      "bundle": "7dcba68710b3",
+      "source": "58f7829dd494fabb785a9ecb5f0d7c751cab5d17972bf071ac97a244507b6168",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/music"
+      },
+      "program": "a8afe8b32f10c34e04388455246578692416a9686dcb399f870f96acd6d0f294",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        },
+        {
+          "name": "../shared/offers.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/offers.llp",
+          "key": "a16180472a56e0dccd872e003d1a8d7d124f20dea12bbb1da54f0c12d27437cc"
+        },
+        {
+          "name": "../taste_domain.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/taste_domain.llp",
+          "key": "eca1eea8a9de6f46f1a54fbba3f0d40f2abe82cc3022daf559f99ff66dcb6fc6"
+        }
+      ]
+    },
+    "habits": {
+      "bundle": "00bff430cc5a",
+      "source": "fe5484b5c56e7bcd928a2ce099dcd8c506fb7bba01fe9df62fe944c722b04f77",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/habits"
+      },
+      "program": "cfc44ea1a7955eb4a1d9b48717f804edeb0c30a495f3fab1c6e6c2fcb8467f16",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        },
+        {
+          "name": "../shared/again.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/again.llp",
+          "key": "d8cc52f14914b8520d4ebf178d7786a7e1b0612f6572697bda573e3db9ce7b3a"
+        }
+      ]
+    },
+    "glow": {
+      "bundle": "879f3808540e",
+      "source": "dd6899e53aa1dea41183643b16a18122a3a6147011e93bd1dee2fae92cc019f9",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/glow"
+      },
+      "program": "7ee66125208c7070dd6abde8bd86b053097e84010ca9002fe7da360093ae3fd9",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        },
+        {
+          "name": "../shared/offers.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/offers.llp",
+          "key": "a16180472a56e0dccd872e003d1a8d7d124f20dea12bbb1da54f0c12d27437cc"
+        },
+        {
+          "name": "../taste_domain.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/taste_domain.llp",
+          "key": "eca1eea8a9de6f46f1a54fbba3f0d40f2abe82cc3022daf559f99ff66dcb6fc6"
+        }
+      ]
+    },
+    "temperament": {
+      "bundle": "c2287b046031",
+      "source": "1861e4a1529e73c4fda6c399149cfc6c9362e7fd2ef3bb143647f4b96e2aae1b",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/temperament"
+      },
+      "program": "ba9ed370a22ac07667e8782d339e2cd9bb592e375a9721cfa185cebb9fdb4688",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        }
+      ]
+    },
+    "escalate": {
+      "bundle": "dda3d7c7cf35",
+      "source": "ff2700b2bafd852e535de9b33cef4a40fb631e87be4fef4cf8a6ea40764f5790",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/escalate"
+      },
+      "program": "6e9bf6909fe56d9d25f3ba85df3f1622e10e1bcc4c066c10d28c2a401886ea0d",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        }
+      ]
+    },
+    "routines": {
+      "bundle": "0dbb2c846a27",
+      "source": "4e8212fc9d8bc3d4eb58517a1e11ae058faf1f3edd9efb68a18be924d0479d96",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/routines"
+      },
+      "program": "44190f62a500efd732569a7292e9ee2fbbeaed852c35ca7a843793807a08f78e",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        }
+      ]
+    },
+    "told": {
+      "bundle": "4eb5170ffb64",
+      "source": "a66295d1dc30db17bf96426463e61fee3d2a41086be5ed50ea920d241b5afd43",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/told"
+      },
+      "program": "608dbed8898721a2e69ccbc83539affd463307d24d175976ad0a5338778f6eab",
+      "includes": [
+        {
+          "name": "../shared/home_world.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
+          "key": "b5204a03a505f868bab318ede3037f6dd284d2e022d96f2e0e4936a4e8d2697f"
+        },
+        {
+          "name": "home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "../iface/home.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/iface/home.llp",
+          "key": "38230d07af54b03afa22289f5d2cc55951a2fbc63aa0ab61a29f119c3da43312"
+        }
+      ]
+    },
+    "situations": {
+      "bundle": "254162fa8e8f",
+      "source": "f0c75f944900da622214db0f33136660969820bb40749658a3a710f961e5fb46",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/situations"
+      },
+      "program": "cb460131082817c4232911fdc9973e8a40a0f29e0072b3b96f39be312de032d1",
+      "includes": [
+        {
+          "name": "situations_domain.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/situations_domain.llp",
+          "key": "0bfdffc7873790de444739a65a562f63d46080feb366912d69ae4f72024d63f6"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/capacity.llp",
+          "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
+        },
+        {
+          "name": "shared/home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "interfaces/world/evidence_context.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/evidence_context.llp",
+          "key": "83a3889de25ccb8aaf80073b29e52b3bc6ba7acf0443a3b23e5c06156cd1216d"
+        },
+        {
+          "name": "interfaces/world/attribute_reading_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/attribute_reading_ports.llp",
+          "key": "040ebff9cf98669bd603200856f5d2230fd0b5e229bc43838a3d4a8f71e0b949"
+        },
+        {
+          "name": "interfaces/members/attribute_reading_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/attribute_reading_ports.llp",
+          "key": "57ccdd0f99373d8ccbedbba8eeb0288f3e79d72f40100e40df6678deb8cb4d15"
+        },
+        {
+          "name": "interfaces/world/studio_chat.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/studio_chat.llp",
+          "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
+        },
+        {
+          "name": "interfaces/world/public_search.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/public_search.llp",
+          "key": "842bb20fddee7ea7eef86d38ee7ddb087a928ee05d6eb648fa0509d5e7e42250"
+        },
+        {
+          "name": "interfaces/world/community_media.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/community_media.llp",
+          "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
+        }
+      ]
+    },
+    "commitments": {
+      "bundle": "d28b312df62e",
+      "source": "a676eefcf826a5baa069c2978f231b50941b4ccbe60ffe29a89060b4281befef",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/commitments"
+      },
+      "program": "c6dae783703931ea210de21dc9c3884aefa22b3a0064c060491be36715c430cb",
+      "includes": [
+        {
+          "name": "commitments_domain.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/commitments_domain.llp",
+          "key": "3dffc80643a9fc22c4b3efcdc6c9dc211e41389eb6425f9b351bf48c19fdbf98"
+        },
+        {
+          "name": "interfaces/members/reminders.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/reminders.llp",
+          "key": "5f152755d55b3bfc150c5d2ae2f0667761e0eeeb033800e941cde8e58c96caaa"
+        },
+        {
+          "name": "interfaces/world/conversation.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/conversation.llp",
+          "key": "952dcffc334c01780efb3eba1278d9c35ba257dc66e2866cdf999c1737817576"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/capacity.llp",
+          "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
+        },
+        {
+          "name": "shared/home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "interfaces/world/confirm_group_slot_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/confirm_group_slot_ports.llp",
+          "key": "52ca5f0ddd8b2696d81bac489c81bb6c6478705e2767bfbb12c7d4bf2f296e31"
+        },
+        {
+          "name": "interfaces/members/confirm_group_slot_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/confirm_group_slot_ports.llp",
+          "key": "86782f0a214ed3259638e1186a2fd8289b9ac7ea53f498e7392f657e76e5d83e"
+        },
+        {
+          "name": "interfaces/world/community_calendar.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/community_calendar.llp",
+          "key": "b43dba022f17538768a2c09efa9976cdf5d7762b34191bdc9da9908c768a3c8c"
+        }
+      ]
+    },
+    "attention": {
+      "bundle": "e4c29781cd61",
+      "source": "bf4ae5ffb54044211dbb93aca67dc160be08383ec11e110a9af51cef827688d4",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/attention"
+      },
+      "program": "ac175504b7e1371f4aff3b718b816aa8f2deb1de1cdd8bfa881adf3777e9769b",
+      "includes": [
+        {
+          "name": "attention_domain.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/attention_domain.llp",
+          "key": "5531458ca8ab2a9ed1b7ad9a545a239f1f8628c6ed9d5f8a205fdadb79e3f2c9"
+        },
+        {
+          "name": "interfaces/members/reminders.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/reminders.llp",
+          "key": "5f152755d55b3bfc150c5d2ae2f0667761e0eeeb033800e941cde8e58c96caaa"
+        },
+        {
+          "name": "interfaces/world/conversation.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/conversation.llp",
+          "key": "952dcffc334c01780efb3eba1278d9c35ba257dc66e2866cdf999c1737817576"
+        },
+        {
+          "name": "interfaces/members/research.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/research.llp",
+          "key": "6ae8625d315433b57e65362cec0d2068ffc08e7b6c3f64a53748c28a752eabbd"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/capacity.llp",
+          "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
+        },
+        {
+          "name": "shared/home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "interfaces/world/hold_for_listener_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/hold_for_listener_ports.llp",
+          "key": "c070407d766ebe300f01ee031fffbf7243c75ea10b0dbb0a78c2359a40bc8da5"
+        },
+        {
+          "name": "interfaces/members/hold_for_listener_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/hold_for_listener_ports.llp",
+          "key": "b81c8074cca39a7f25a2b89d507b3e762849d5ab29dc5e96f20ee194e43e169f"
+        },
+        {
+          "name": "interfaces/world/studio_chat.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/studio_chat.llp",
+          "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
+        },
+        {
+          "name": "interfaces/world/community_media.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/community_media.llp",
+          "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
+        },
+        {
+          "name": "community_display.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/attention/community_display.llp",
+          "key": "a61cb4d8e839043ce9e2d2f9695b385ee7b8f5e0a29fe7c1d347c0fa473a7f3f"
+        }
+      ]
+    },
+    "social": {
+      "bundle": "757340caf210",
+      "source": "3ee4a2bf89b1732890b55cd6cb22905df7a348500a6acddfa07f78bfc1363730",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/social"
+      },
+      "program": "9c5a99afa5ad23f0f4b1b9be5005c8c95e18845e40053fcb56a988a703540610",
+      "includes": [
+        {
+          "name": "social_domain.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/social_domain.llp",
+          "key": "6b5746c226e85b988c984262072af5c2bcb817b5ab49e7b4f86620ad88586e88"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/capacity.llp",
+          "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
+        },
+        {
+          "name": "shared/home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "interfaces/world/channel.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/channel.llp",
+          "key": "ec3d1f109818b901ca6cde4ae98029edab1ab4f06bf397a7958c4d380d982adf"
+        },
+        {
+          "name": "interfaces/world/reply_in_confidence_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/reply_in_confidence_ports.llp",
+          "key": "7910e832f0a83b1af04fd34d75531a0b790e3f5a23c0fc7afb88ffbebd54d1cf"
+        },
+        {
+          "name": "interfaces/members/reply_in_confidence_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/reply_in_confidence_ports.llp",
+          "key": "31dbd90a076905097e6918c81ccb14566e014f2e5fe1cd831874bd952469fa19"
+        },
+        {
+          "name": "interfaces/world/take_addressed_turn_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/take_addressed_turn_ports.llp",
+          "key": "77f5908a59b6ee75f39c0149c85c10b70a004299f4a1087e9df236fe408bb64b"
+        },
+        {
+          "name": "interfaces/members/take_addressed_turn_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/take_addressed_turn_ports.llp",
+          "key": "1c5079e8c4f0e7ce3ed0b3badbe2130b06d40f89986edcc2f1bcd892d1faa319"
+        },
+        {
+          "name": "interfaces/world/studio_chat.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/studio_chat.llp",
+          "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
+        },
+        {
+          "name": "interfaces/world/community_media.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/community_media.llp",
+          "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
+        }
+      ]
+    },
+    "curiosity": {
+      "bundle": "f56fd6c55a7b",
+      "source": "b2c41dc572cacb0ba37570a604411ec85650b59b1e8d87536f507a1188e6347f",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/curiosity"
+      },
+      "program": "9d2c9b74ccbf69c3fd2b49f7b482c16a4fce5465699424b24cb0a01bfb140608",
+      "includes": [
+        {
+          "name": "curiosity_domain.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/curiosity_domain.llp",
+          "key": "ab7bfe38a15b68c98b9a8d04d18d0ae907acc5978a453026a8eb6b0908776a9f"
+        },
+        {
+          "name": "interfaces/members/research.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/research.llp",
+          "key": "6ae8625d315433b57e65362cec0d2068ffc08e7b6c3f64a53748c28a752eabbd"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/capacity.llp",
+          "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
+        },
+        {
+          "name": "shared/home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "interfaces/world/research_context.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/research_context.llp",
+          "key": "16789adf70172c127f183cef6e759d6112eb105df0424dd99a97be4813113219"
+        },
+        {
+          "name": "interfaces/world/retire_inquiry_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/retire_inquiry_ports.llp",
+          "key": "4339ed1e31a446e7f5f0e5c7f0fa87449da18f5cf614fc227d81f51c4b1e06cc"
+        },
+        {
+          "name": "interfaces/members/retire_inquiry_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/retire_inquiry_ports.llp",
+          "key": "312f7e4b06d9617006714201b9d389283091f0ebe0d24d8d9d0b937b3f52580e"
+        },
+        {
+          "name": "interfaces/world/public_search.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/public_search.llp",
+          "key": "842bb20fddee7ea7eef86d38ee7ddb087a928ee05d6eb648fa0509d5e7e42250"
+        }
+      ]
+    },
+    "self_model": {
+      "bundle": "ca6cbaac4890",
+      "source": "812ded2c957a0df9ce591aa103e82fa3223da6900889ec0632163a5eb5412e24",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/self_model"
+      },
+      "program": "daa276ca72862753d3a606d3bf5ed4af313cd7c0eb5e0655baca3289abfad160",
+      "includes": [
+        {
+          "name": "self_model_domain.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/self_model_domain.llp",
+          "key": "e3630a8eab04f5a05277393db7aa1350a52efdd54a559a53ed0d363d160d4e88"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/capacity.llp",
+          "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
+        },
+        {
+          "name": "shared/home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "interfaces/world/continuity.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/continuity.llp",
+          "key": "3881c4dd314b3f25091af9c4758d17ff0aed1ca4f4d1ec3b35809e9058e68c3a"
+        },
+        {
+          "name": "interfaces/world/resume_after_gap_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/resume_after_gap_ports.llp",
+          "key": "1c55bba6a55e1017a41dc1a34987c386368b97d0804af00c7d7d03c3bd66c248"
+        },
+        {
+          "name": "interfaces/members/resume_after_gap_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/resume_after_gap_ports.llp",
+          "key": "ddc965c45828a7c8ddecbb1574ae02c88a2fa710992542f3b20162293b9cdf59"
+        }
+      ]
+    },
+    "persona": {
+      "bundle": "bf37ef2a6f73",
+      "source": "ed46138110afcecc49dfe888a851781f4e19eec95379f26da2d817e97f2eb118",
+      "host": "manifest",
+      "dir": {
+        "place": "dir",
+        "path": "/build/office-worker/domains/persona"
+      },
+      "program": "38a74673b5ad21aa8485d9d97dcf2d2e59fe7d922f05f7aa8fab0bf812fd9eb7",
+      "includes": [
+        {
+          "name": "persona_domain.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/persona_domain.llp",
+          "key": "c2d437cd663621e5632b9538397483f085d6fa810752a2f2f5c85a637c0761ff"
+        },
+        {
+          "name": "../capacity.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/capacity.llp",
+          "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
+        },
+        {
+          "name": "shared/home_map.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
+          "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+        },
+        {
+          "name": "interfaces/world/temperament.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/temperament.llp",
+          "key": "d7cb0a8053fc48fe2d6e285646187c18c91fc40d9ecdca5400a0dc56d7406475"
+        },
+        {
+          "name": "interfaces/world/keep_promised_notice_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/world/keep_promised_notice_ports.llp",
+          "key": "a1363e1e0653be368ad4d575e477fdb390580efa649500fc548cdacd94c9d50a"
+        },
+        {
+          "name": "interfaces/members/keep_promised_notice_ports.llp",
+          "place": "root",
+          "path": "/build/office-worker/domains/interfaces/members/keep_promised_notice_ports.llp",
+          "key": "7f2365d6df648732dc8855a146f5f8ec601b31e058cb0798d0efb8452a3f30c1"
+        }
+      ]
+    }
+  },
+  "iface": {
+    "home.llp": "00173e803419fdd169fffb69713711fdcb2fbbb18d33c2bdd64f474f7779474d",
+    "reminders.llp": "6145fd144403eb5cde492797b485862a31e26a95381f1de070a29420664ebea2",
+    "research.llp": "a476a89d95a883bbeb2cd5c48e565eb8770f9ca231035abea959a855d2d83490"
+  },
+  "capacity": {
+    "file": "home_map.llp",
+    "key": "e63b55d5dbf0a87522021d1349aad8e94c7b88d9a622f8071de67c4228f320b6"
+  },
+  "places": {
+    "root": "/build/office-worker/domains",
+    "std": "/build/metis-lang/iface",
+    "home": "/build/office-worker/domains"
+  },
+  "image": "78fbf5a3b56d5be9711f70d1b7420fc37fa80a0927941143f8d6504135ccf06c"
+}

@@ -1,3 +1,7 @@
 # the metis loops' own state (records, sessions, scratch)
 /.metis/
-domains/build/
+# the built composition IS shipped (domains/build/office.image.v-<image.golden>): a machine running nina-core has no
+# compiler, and the marketplace installs this repository as it is (pero, 2026-12-10). Other builds are not.
+domains/build/*
+!domains/build/office.build
+!domains/build/office.image.v-78fbf5a3b56d/

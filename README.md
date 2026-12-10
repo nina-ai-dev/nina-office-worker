@@ -18,6 +18,11 @@ that (below).
 0.4.1 admits the search plugin: her web search is a tasks' tool, and since nina-core it comes from that plugin
 (pero lost her web search on 2026-12-10, moving off Docker, where it was her core's own).
 
+0.4.2 ships its built composition again (domains/build/office.image.v-78fbf5a3b56d, image.golden's; built from
+these domains by metisc at metis-lang adc3080, its lock's build paths made neutral): after 0.1.0 it had left the
+repository, and a machine with no compiler could run no newer office (its home controls were disabled). A change
+of the rules: rebuild, replace the folder and its name in .gitignore, with image.golden.
+
 ## On top of the home (0.4.0)
 
 Office Worker sits on top of Home (the maintainer, 2026-12-09): the two are orthogonal. Sensing and building

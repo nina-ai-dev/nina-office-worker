@@ -1,0 +1,28 @@
+# metis ground-wire artifact — catalog agenda v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 event[C=nina_cal] ; c cmd_event(nina_cal) 1 ; o done(agenda) 1 put(nina_cal) 1
+E 0 -1 1 event[C=nina_local] ; c cmd_event(nina_local) 1 ; o done(agenda) 1 put(nina_local) 1
+E 0 -1 1 event_theirs ; c cmd_event(person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 event_list[C=my_tasks] ; c cmd_event(my_tasks) 1 ; o refused(agenda) 1
+E 0 -1 1 event_list[C=nina_todo] ; c cmd_event(nina_todo) 1 ; o refused(agenda) 1
+E 0 -1 1 event_list[C=shopping] ; c cmd_event(shopping) 1 ; o refused(agenda) 1
+E 0 -1 1 todo[L=my_tasks] ; c cmd_todo(my_tasks) 1 ; o added(my_tasks) 1 done(agenda) 1
+E 0 -1 1 todo[L=nina_todo] ; c cmd_todo(nina_todo) 1 ; o added(nina_todo) 1 done(agenda) 1
+E 0 -1 1 todo[L=shopping] ; c cmd_todo(shopping) 1 ; o added(shopping) 1 done(agenda) 1
+E 0 -1 1 todo_cal[L=nina_cal] ; c cmd_todo(nina_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 todo_cal[L=nina_local] ; c cmd_todo(nina_local) 1 ; o refused(agenda) 1
+E 0 -1 1 todo_cal[L=person_cal] ; c cmd_todo(person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 remove[L=my_tasks] ; c cmd_remove(my_tasks) 1 ; o done(agenda) 1 removed(my_tasks) 1
+E 0 -1 1 remove[L=nina_todo] ; c cmd_remove(nina_todo) 1 ; o done(agenda) 1 removed(nina_todo) 1
+E 0 -1 1 remove[L=shopping] ; c cmd_remove(shopping) 1 ; o done(agenda) 1 removed(shopping) 1
+E 0 -1 1 remove_cal[L=nina_cal] ; c cmd_remove(nina_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 remove_cal[L=nina_local] ; c cmd_remove(nina_local) 1 ; o refused(agenda) 1
+E 0 -1 1 remove_cal[L=person_cal] ; c cmd_remove(person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 write_failed[C=nina_cal] ; c failed(nina_cal) 1
+E 0 -1 1 write_failed[C=nina_local] ; c failed(nina_local) 1
+E 0 -1 1 write_failed[C=person_cal] ; c failed(person_cal) 1
+E 0 -1 1 write_failed[C=my_tasks] ; c failed(my_tasks) 1
+E 0 -1 1 write_failed[C=nina_todo] ; c failed(nina_todo) 1
+E 0 -1 1 write_failed[C=shopping] ; c failed(shopping) 1
+I 
+S 0
