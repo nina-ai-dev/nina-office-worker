@@ -1,0 +1,38 @@
+# Somebody comes into the studio, and lingers (s-4de01fc6; nina-live core/greet.go tells her rules these occasions:
+# arose(arrival,here) when somebody comes in after the place was empty, arose(lingering,here) when they are still
+# there and nobody spoke). Her rules say a word now (say_now) unless quiet was asked (then it is kept: say_later, and a
+# greeting kept is not said later: core/greet.go says only what is said now). The same occasions as the ontology's
+# sims 115-118 (agency), here through the office's own director. certify.sh checks `arisings:` against what the
+# director concluded on each beat (summary.json); a case marked observed is run and recorded, never failed.
+scenario: office-arrival
+cites: [office-worker 0.4.2]
+incarnation: office
+workspace: ../../domains
+metis_workspace: ../..
+world_contracts: ../../contracts
+metis_home: ../../domains
+world_map: ../../world/office.map.json
+ontology: true
+seed: 1
+beat_s: 5
+horizon_s: 50
+truth:
+  people:
+    mara: {role: member}
+    sorina: {role: member}
+    doru: {role: member}
+script:
+  - {at: 5, kind: arose, what: arrival}                     # (a) somebody comes in, no quiet: a word now
+  - {at: 10, kind: quiet, asked: true}                       # somebody asks for quiet
+  - {at: 15, kind: arose, what: arrival}                    # (b) somebody comes in while quiet is asked: no word
+  - {at: 20, kind: arose, what: lingering}                  # (d) somebody lingers while quiet is asked: no remark
+  - {at: 25, kind: quiet, asked: false}                       # quiet is over
+  - {at: 30, kind: arose, what: lingering}                  # (c) somebody lingers, nobody spoke, no quiet: a remark
+  - {at: 35, kind: noted, deed: begin, what: meeting}       # a meeting begins in the studio (the calendar's)
+  - {at: 40, kind: arose, what: arrival}                    # (e) somebody comes in during the meeting: observed
+arisings:   # what her rules concluded on each occasion (certify.sh): said now, or not
+  - {at: 5, what: arrival, said: true}
+  - {at: 15, what: arrival, said: false}
+  - {at: 20, what: lingering, said: false}
+  - {at: 30, what: lingering, said: true}
+  - {at: 40, what: arrival, observed: true}   # the rules have no occasion of their own for a gathering going on (yet)

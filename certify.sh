@@ -2,7 +2,7 @@
 # certify.sh: the Office Worker's certification: the persona's units it reuses checked byte-equal with nina-narratives',
 # its image built and compared with image.golden, Volume II's twelve chapter fixtures through nina-narratives' SITL
 # (NINA_NARRATIVES: its checkout; METISC: the pinned compiler), then the premises' own scenarios (scenarios/premises:
-# the radio), each with the cards its utterances must reach.
+# the radio, each utterance with the card it must reach; arrival, each occasion with what her rules say).
 set -euo pipefail
 cd "$(dirname "$0")"
 : "${METISC:?set the pinned compiler}" "${NINA_NARRATIVES:?set the SITL checkout}"
@@ -51,8 +51,22 @@ for want in sc.get('cards') or []:
         bad.append('%r: reached %s %s, and no card should take it' % (want['text'], u['member'], u['atom']))
     elif want['atom'] is not None and (u['member'], u['atom']) != (want['member'], want['atom']):
         bad.append('%r: reached %s %s (%s), not %s %s' % (want['text'], u['member'], u['atom'], u.get('why'), want['member'], want['atom']))
+arose = {(a['at'], a['what']): a for a in summary.get('arisings') or []}
+for want in sc.get('arisings') or []:   # an occasion here: whether her rules say it now (an observed case: recorded only)
+    a = arose.get((want['at'], want['what']))
+    if a is None:
+        bad.append('%s at %s: never told' % (want['what'], want['at']))
+    elif want.get('observed'):
+        print('%s: observed, %s at %s%s: %s (%s)' % (sc['scenario'], want['what'], want['at'], ' (quiet)' if a['quiet'] else '',
+                                                   'said now' if a['said'] else 'not said', ', '.join(a.get('fired') or [])))
+    elif bool(a['said']) != bool(want['said']):
+        bad.append('%s at %s: %s, not %s (%s)' % (want['what'], want['at'], 'said' if a['said'] else 'not said',
+                                                  'said' if want['said'] else 'not said', a.get('why') or a.get('fired')))
 if bad:
     sys.exit('%s: %s' % (sc['scenario'], '; '.join(bad)))
-print('%s: %d utterances reached their cards' % (sc['scenario'], len(sc.get('cards') or [])))
+if sc.get('cards'):
+    print('%s: %d utterances reached their cards' % (sc['scenario'], len(sc['cards'])))
+if sc.get('arisings'):
+    print('%s: %d occasions as her rules say' % (sc['scenario'], sum(1 for w in sc['arisings'] if not w.get('observed'))))
 EOF
 done
