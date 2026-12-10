@@ -15,6 +15,9 @@ run after the chapters: office-radio checks that the radio's requests reach the 
 From 0.3.0 to 0.3.1 the office admitted the tuya plugin for its sensors only and refused its tuya_control; 0.4.0 undoes
 that (below).
 
+0.4.1 admits the search plugin: her web search is a tasks' tool, and since nina-core it comes from that plugin
+(pero lost her web search on 2026-12-10, moving off Docker, where it was her core's own).
+
 ## On top of the home (0.4.0)
 
 Office Worker sits on top of Home (the maintainer, 2026-12-09): the two are orthogonal. Sensing and building
