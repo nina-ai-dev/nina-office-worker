@@ -8,8 +8,14 @@ type urgency {urgent plain}.
 % a withdrawal ("…no, leave it"), a report of somebody else's words and a farewell leave it; a condition ("if it
 % freezes, …") makes it wait for what it depends on (the maintainer, 2026-12-06: the interpretation is the model's,
 % what becomes of it is the rules').
-type force {request question supposition condition withdrawal report farewell}.
+% A statement ("it is mild outside", "I've just started cooking pasta") tells how something is and asks for nothing:
+% with no word for it, its interpreter called such a turn a request, and a deed was done that nobody asked for (the
+% live gate, 2026-12-10: jazz begun on a remark about the weather, a timer set on a remark about the pasta).
+type force {request question supposition condition withdrawal report farewell statement}.
 leaves(question). leaves(supposition). leaves(withdrawal). leaves(report). leaves(farewell).
+% What a statement does give is itself, to take note of ("I'm vegetarian"): noting it is what was asked. Any other
+% deed its words bring to mind is left.
+tells(statement). noting(note).
 waits(condition).
 free(owner). free(member).
 may(guest, begin). may(guest, end). may(guest, pause). may(guest, resume). may(guest, raise). may(guest, lower).
@@ -34,4 +40,8 @@ barred(standing, note). barred(standing, install). barred(standing, revise). bar
 barred(guest, install). barred(guest, revise). barred(guest, arm). barred(guest, disarm). barred(guest, retire).
 barred(service, install). barred(service, revise). barred(service, arm). barred(service, disarm). barred(service, retire).
 barred(nina, note).   % her own word is no statement (the world refuses it too)
+% travel: a place on a journey is reserved or given back only at a person's own request, never as her idea, a
+% routine's step, a guest's or a service's
+barred(nina, reserve). barred(nina, release). barred(standing, reserve). barred(standing, release).
+barred(guest, reserve). barred(guest, release). barred(service, reserve). barred(service, release).
 barred(nina, install). barred(nina, revise). barred(nina, arm). barred(nina, disarm). barred(nina, retire).

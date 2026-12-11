@@ -1,5 +1,5 @@
 catalog onto_activity_facts 2.
-type deed {begin end pause resume raise lower add remove set tune open shut publish invite tell note install revise arm disarm retire}.
+type deed {begin end pause resume raise lower add remove set tune open shut publish invite tell note install revise arm disarm retire reserve release}.
 applies(begin, activity). applies(end, activity). applies(begin, function). applies(end, function).
 applies(pause, procedure). applies(resume, procedure). applies(pause, play). applies(resume, play).
 applies(raise, play). applies(lower, play). applies(raise, function). applies(lower, function).
@@ -34,6 +34,11 @@ final(publish). final(invite). final(tell).
 settles(begin). settles(end). settles(pause). settles(resume). settles(set). settles(tune). settles(open). settles(shut).
 settles(remove). settles(note). settles(install). settles(revise). settles(arm). settles(disarm). settles(retire).
 piles(raise). piles(lower). piles(add). piles(publish). piles(invite). piles(tell).
+% travel: to reserve a place on a journey binds the person (a seat held, often money owed), and so does giving it
+% back; neither is ever mild. Reserved twice is two places; given back twice is given back. Paying is no deed of
+% hers at all: it is not in this table, so it is never carried out. Beginning or ending a journey is the person's own.
+applies(reserve, journey). applies(release, journey). lasting(reserve, journey). lasting(release, journey).
+undoes(reserve, release). piles(reserve). settles(release).
 % each deed is marked on its own; an unmarked deed is not carried out
 mild(begin, function). mild(end, function). mild(set, function). mild(raise, function). mild(lower, function).
 mild(begin, play). mild(end, play). mild(pause, play). mild(resume, play). mild(raise, play). mild(lower, play).
@@ -59,6 +64,14 @@ without(rest, lighting). without(rest, play).
 % lasting: what it was is gone. install and revise stay unmarked: nothing asks them (a routine is read back, then
 % kept).
 applies(install, automation_definition). applies(revise, automation_definition).
+% A document changed (a page rewritten, a note corrected) is revised, not added: asked again it is the same change
+% (settles), and what it was comes back only where its keeper has the version before (restores). What it said is
+% gone otherwise: lasting, so a person's own request or their yes. Never her own idea, nor a guest's, a service's or
+% a routine's (agency: barred, as for any revise).
+applies(revise, document). lasting(revise, document).
+% A document put away (moved to an archive folder) is set somewhere else: nothing of it is lost and it is put back
+% by moving it out again, so it is mild. She has no deed that deletes a document: that is the person's, at its keeper.
+applies(set, document). mild(set, document).
 applies(arm, automation_definition). applies(disarm, automation_definition).
 applies(retire, automation_definition).
 mild(arm, automation_definition). mild(disarm, automation_definition). lasting(retire, automation_definition).

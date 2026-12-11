@@ -10,6 +10,7 @@ changed here; a difference is a re-sync. certify.sh checks nina-narratives' own 
 | lights, air, media, comfort, scenes, glow, shared/scene_roles.llp | nina-ha-plugin domains/ | 482928c |
 | agenda | nina-google-plugin domains/ | fdd47aa |
 | iface/home.llp, iface/home.yaml, shared/home_world.llp, shared/live_map.llp, shared/home_map.llp | nina-household-plugin domains/ | 7f353b0 |
+| ontology/ (its .llp files: her ontology, the security protocol and the pursuit with it) | nina-narratives ontology/ | e7e98d6 |
 
 shared/home_map.llp differs from the household's in one line: its members' type (`type domain`) also names the
 office's own members (situations, commitments, attention, social, curiosity, self_model, persona).
