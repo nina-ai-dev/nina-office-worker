@@ -4,10 +4,14 @@
 # version of the plugin in it. No LLM, no Nina: it costs nothing.
 name: certify
 
+# Only when its domain logic changes (the user, 2026-12-12): every file but its prose (Markdown, the licence), since
+# its premises, scenarios, world and copies of the catalog's units are all read by certify.sh.
 on:
   push:
     branches: [main, 'ci-*']   # ci-*: the workflow's own work, tried before main
+    paths-ignore: ['**/*.md', 'LICENSE', 'NOTICE']
   pull_request:
+    paths-ignore: ['**/*.md', 'LICENSE', 'NOTICE']
   workflow_dispatch:
 
 permissions:
