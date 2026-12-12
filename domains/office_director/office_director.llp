@@ -4,7 +4,7 @@ include "iface/director_domain.llp".
 include "../capacity.llp".
 include "../ontology/ontology.llp".
 #init office_consent 1
-type kind {ask_lights ask_air ask_media ask_comfort ask_scenes ask_timers ask_agenda ask_music ask_habits ask_glow ask_temperament ask_escalate ask_routines ask_told reminder_offer uttered topic_offer scene_light_scope apply_light_scope}.
+type kind {ask_lights ask_air ask_comfort ask_scenes ask_timers ask_agenda ask_music ask_habits ask_glow ask_temperament ask_escalate ask_routines ask_told reminder_offer uttered topic_offer scene_light_scope apply_light_scope}.
 planner(attention).
 specialist(situations).
 specialist(commitments).
@@ -14,7 +14,6 @@ specialist(self_model).
 specialist(persona).
 specialist(lights).
 specialist(air).
-specialist(media).
 specialist(comfort).
 specialist(scenes).
 specialist(timers).
@@ -30,7 +29,6 @@ specialist(told).
 % arrives as its ask_<pkg> kind (iface/home.llp); the home's skills are the home's own packages, as in a house.
 handles(lights, ask_lights).
 handles(air, ask_air).
-handles(media, ask_media).
 handles(comfort, ask_comfort).
 handles(scenes, ask_scenes).
 handles(timers, ask_timers).
@@ -58,7 +56,6 @@ handles(attention, topic_offer).
 #init inactive(persona) 1
 #init inactive(lights) 1
 #init inactive(air) 1
-#init inactive(media) 1
 #init inactive(comfort) 1
 #init inactive(scenes) 1
 #init inactive(timers) 1
@@ -98,7 +95,6 @@ stage act {
 #init age_of(persona,a0) 1
 #init age_of(lights,a0) 1
 #init age_of(air,a0) 1
-#init age_of(media,a0) 1
 #init age_of(comfort,a0) 1
 #init age_of(scenes,a0) 1
 #init age_of(timers,a0) 1

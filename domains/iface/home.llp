@@ -1,7 +1,7 @@
 % home — the home's crossing preds. The scenes package concludes mode and mood into the world.
 % The lighting sweep crosses through the director with its exception, if there is one.
 catalog home_iface 1.
-provenance text "the home's crossing preds: a scene's wish to the lights, the air and the media" "2026-11-24".
+provenance text "the home's crossing preds: a scene's wish to the lights and the air" "2026-11-24".
 types (scene room light).
 
 namespace home_iface produce (dyn).
@@ -11,7 +11,6 @@ namespace home_iface produce (dyn).
 % runtime keeps the call itself: one at a time). No rule produces or consumes them.
 pred ask_lights : home_iface.
 pred ask_air : home_iface.
-pred ask_media : home_iface.
 pred ask_comfort : home_iface.
 pred ask_scenes : home_iface.
 pred ask_timers : home_iface.

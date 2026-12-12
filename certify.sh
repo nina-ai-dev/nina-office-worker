@@ -15,6 +15,14 @@ for unit in timers/timers.llp music/music.llp music/intent.yaml music/bridge.yam
             told/told.llp escalate/escalate.llp shared/again.llp shared/offers.llp taste_domain.llp; do
   cmp -s "domains/$unit" "$home/$unit" || { echo "certify: domains/$unit differs from the home's ($home/$unit): copy it again" >&2; exit 1; }
 done
+# Her ontology, the same: one ontology and one security protocol for every premises (the user, 2026-12-12: the office
+# has no consent mechanism of its own). Each of its rule files is a copy of nina-narratives' ontology/, none added.
+mine=$(cd domains/ontology && find . -name '*.llp' | sort)
+theirs=$(cd "$NINA_NARRATIVES/ontology" && find . -name '*.llp' -not -path '*/sim/*' | sort)
+[ "$mine" = "$theirs" ] || { echo "certify: domains/ontology's rule files are not nina-narratives' ontology/'s: copy it again" >&2; diff <(echo "$mine") <(echo "$theirs") >&2; exit 1; }
+for unit in $mine; do
+  cmp -s "domains/ontology/$unit" "$NINA_NARRATIVES/ontology/$unit" || { echo "certify: domains/ontology/$unit differs from nina-narratives' ontology/$unit: copy it again" >&2; exit 1; }
+done
 step="$NINA_NARRATIVES/sitl/semworld-step"
 [ -x "$step/semworld-step" ] || (cd "$step" && go build -o semworld-step .)   # the world fold the SITL runs
 report=$(cd domains && METIS_HOME="$PWD" "$METISC" build .)

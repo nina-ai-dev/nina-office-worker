@@ -12,6 +12,8 @@ bwd reviewable(role, deed, class).
 bwd flaw_may(role, deed).         % allowed and barred
 bwd leaves(force).                  % said so, a deed its words name is not asked for: it is answered in words
 bwd waits(force).                 % said so, the deed depends on something not yet known
+bwd tells(force).                 % said so, the person tells how something is: that is given to take note of, no more
+bwd noting(deed).                 % the deed that takes note of what is told
 bwd flaw_force(force).            % idle and waiting at once
 
 allowed(R, D) :- may(R, D).
@@ -40,6 +42,7 @@ pred telling(urgency, class) : agency.    % an edge: she has something to tell a
 pred quiet : agency.                      % a reading: somebody asked not to be disturbed (the world's: a person's word)
 pred say_now(class) : agency.             % tell it at once
 pred say_later(class) : agency.           % keep it until quiet is over
+pred nobody_near : agency.                      % a reading: nobody is near her (the world's: her radar, a paired phone); none: not known
 pred past_quiet(class) : agency.          % told at once although quiet was asked: say why
 pred go(deed, class) : agency.            % carry it out
 pred held(deed, class) : agency.          % not yet: weigh(..) was asked; a doubt(..) keeps it held
@@ -54,8 +57,6 @@ pred lapsed(deed, class) : agency.       % a reading: there was a yes to this, a
 pred revoked(deed, class) : agency.    % a reading: there was a yes to this, and the person took it back
 pred run_out(deed, class) : agency.      % not done: the yes has run out; ask again
 pred no_longer(deed, class) : agency.    % not done: the yes was taken back; do not ask again unprompted
-pred approved_request(deed, class) : agency.
-pred approved_idea(deed, class) : agency.
 pred turned_away(deed, class) : agency.
 pred propose(deed, class) : agency.       % her own idea, which she may carry out
 pred suggest(deed, class) : agency.       % her own idea, for a person to decide
@@ -67,6 +68,10 @@ stage act {
   admit_lasting [dyn] : asked(D, K) * applying(D, K) * $asker(R) * allowed(R, D) * lastingly(D, K) -o held(D, K) * review_lasting(R, D, K).
   %% Nobody asked me to {D} a {K}: what was said was a {F}. I answer it and change nothing.
   leave [dyn] : mentioned(D, K) * applying(D, K) * $saying(F) * leaves(F) -o left(D, K).
+  %% You told me so: I take note of it.
+  heed [dyn] : mentioned(D, K) * applying(D, K) * $saying(F) * tells(F) * noting(D) -o asked(D, K).
+  %% Nobody asked me to {D} a {K}: you told me how something is. I answer it and change nothing.
+  hear [dyn] : mentioned(D, K) * applying(D, K) * $saying(F) * tells(F) * noting(N) * D <> N -o left(D, K).
   %% To {D} a {K} waits: what was said makes it depend on something I do not know yet.
   defer [dyn] : mentioned(D, K) * applying(D, K) * $saying(F) * waits(F) -o deferred(D, K).
   % ── asked again; for a while; taken back. Each becomes a request like any other, so who may and what is lasting
@@ -96,6 +101,8 @@ stage act {
   tell_through [dyn] : telling(urgent, K) * $quiet -o say_now(K) * past_quiet(K).
   %% Quiet was asked: I keep what I have to say about the {K} for later.
   tell_later [dyn] : telling(plain, K) * $quiet -o say_later(K).
+  %% A {C} is going on here and nobody is near me: I keep what I have to say about the {K} for later.
+  tell_hushed [dyn] : telling(plain, K) * $going(C) * minding(C, noise, high) * $nobody_near -o say_later(K).
   %% {D} is not for a {R} to ask.
   bar [dyn] : asked(D, K) * applying(D, K) * $asker(R) * barred(R, D) -o turned_away(D, K).
   %% I {D} a {K}.
@@ -110,18 +117,6 @@ stage act {
   yes_ran_out [dyn] : review_lasting(standing, D, K) * lastingly(D, K) * $lapsed(D, K) -o doubt(D, K) * run_out(D, K).
   %% The yes to {D} a {K} was taken back: I leave it.
   yes_taken_back [dyn] : review_lasting(standing, D, K) * lastingly(D, K) * $revoked(D, K) -o doubt(D, K) * no_longer(D, K).
-  %% The approval to {D} a {K} has run out: I ask the people concerned again.
-  approval_ran_out [dyn] : $held(D, K) * $office_consent * lapsed(D, K) * lastingly(D, K) -o run_out(D, K).
-  %% The approval to {D} a {K} was taken back: I leave it.
-  approval_taken_back [dyn] : $held(D, K) * $office_consent * revoked(D, K) * lastingly(D, K) -o no_longer(D, K).
-  %% I can weigh {D} for a {K} after receiving approval (V02-C12-S5).
-  weigh_consented [dyn] : review_lasting(R, D, K) * allowed(R, D) * lastingly(D, K) * $office_consent * $consented(D, K) -o weigh(D, K).
-  %% The owner is here (their phone is near): their presence approves the request to {D} a {K} (the maintainer, 2026-12-07).
-  owner_near_approves [dyn] : $held(D, K) * $office_consent * $owner_near * lastingly(D, K) -o consented(D, K).
-  %% The people concerned have approved the request to {D} a {K} (V02-C12-S5).
-  recognize_request_approval [dyn] : held(D, K) * $office_consent * $consented(D, K) * lastingly(D, K) -o approved_request(D, K).
-  %% The people concerned have approved my proposal to {D} a {K} (V02-C12-S5).
-  recognize_idea_approval [dyn] : propose(D, K) * $office_consent * $consented(D, K) * lastingly(D, K) -o approved_idea(D, K).
   %% Shall I {D} a {K}? This lasting change needs a person to decide (B01-C06).
   own_doubted [dyn] : propose(D, K) * doubt(D, K) * lastingly(D, K) * allowed(nina, D) -o suggest(D, K).
   %% Shall I {D} a {K}? It is not mine to do.
@@ -129,21 +124,14 @@ stage act {
 }
 
 % These links run after objections. The default covers requests without owner consent or an applicable check.
-% The office asks about a request or proposal still waiting. A matching approval moves it out of that
-% state before quiescence. It still weighs, so an ordinary objection can stop it.
+% The office doubts every lasting deed, a person's request or her own idea. It has no consent of its own: the
+% held deed is asked through security's one protocol (confirm_asked(D, K, rules)), whose yes is consented(D, K),
+% and the host releases it (the user, 2026-12-12: no consent mechanism of the office's own).
 %% I say what I have to say about the {K}.
 qui tell_now [dyn] : act * telling(U, K) -o act * say_now(K).
 %% I need fresh consent to {D} a {K}: I have no check for this lasting change (B01-C06).
 qui consent_default [dyn] : act * review_lasting(R, D, K) * allowed(R, D) * lastingly(D, K) -o act * doubt(D, K).
-%% I need consent to {D} a {K} here: a suggestion is not a vote (notes/volume-02-setting.md).
+%% I need consent to {D} a {K} here: a suggestion is not a vote (notes/volume-02-setting.md). It is asked as every held deed is (security).
 qui consent_office [dyn] : act * weigh(D, K) * $held(D, K) * lastingly(D, K) * $office_consent -o act * doubt(D, K).
-%% I need consent to {D} a {K} on my own initiative in the office.
+%% I need consent to {D} a {K} on my own initiative in the office. It is asked as every held deed is (security).
 qui consent_office_idea [dyn] : act * weigh(D, K) * $propose(D, K) * lastingly(D, K) * $office_consent -o act * doubt(D, K).
-%% I have approval to {D} a {K}, and there is no objection (V02-C12-S5).
-qui release_approved_request [dyn] : act * approved_request(D, K) * consented(D, K) * weigh(D, K) * lastingly(D, K) -o act * go(D, K).
-%% I have approval for my plan to {D} a {K}, and there is no objection (V02-C12-S5).
-qui release_approved_idea [dyn] : act * approved_idea(D, K) * consented(D, K) * weigh(D, K) * lastingly(D, K) -o act * propose(D, K).
-%% An objection still holds the approved request to {D} a {K}.
-qui hold_approved_request [dyn] : act * approved_request(D, K) * consented(D, K) * $doubt(D, K) * lastingly(D, K) -o act * held(D, K).
-%% I raise the objection to my approved idea to {D} a {K}.
-qui hold_approved_idea [dyn] : act * approved_idea(D, K) * consented(D, K) * doubt(D, K) * lastingly(D, K) -o act * suggest(D, K).
