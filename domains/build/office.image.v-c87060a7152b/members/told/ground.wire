@@ -1,0 +1,15 @@
+# metis ground-wire artifact — catalog told v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 keep_device ; c cmd_keep(device) 1 ; o said(keep) 1
+E 0 -1 1 keep_other ; c cmd_keep(other) 1 ; o refused(keep) 1
+E 0 -1 1 keep_named ; c cmd_keep(named) 1 ; o said(keep) 1
+E 0 -1 1 keep_part ; c cmd_keep(part) 1 ; o said(keep) 1
+E 0 -1 1 keep_away ; c cmd_keep(away) 1 ; o said(keep) 1
+E 0 -1 1 forget_other ; c cmd_forget(other) 1 ; o refused(forget) 1
+E 0 -1 1 forget_named ; c cmd_forget(named) 1 ; o said(forget) 1
+E 0 -1 1 forget_part ; c cmd_forget(part) 1 ; o said(forget) 1
+E 0 -1 1 forget_device ; c cmd_forget(device) 1 ; o said(forget) 1
+E 0 -1 1 unlink_device ; c cmd_unlink(device) 1 ; o said(forget) 1
+E 0 -1 1 forget_away ; c cmd_forget(away) 1 ; o said(forget) 1
+I 
+S 0

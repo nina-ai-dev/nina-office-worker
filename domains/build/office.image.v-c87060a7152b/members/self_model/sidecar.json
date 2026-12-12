@@ -1,0 +1,445 @@
+{
+ "format": "metis-sidecar/1",
+ "catalog": "self_model",
+ "key": "daa276ca72862753d3a606d3bf5ed4af313cd7c0eb5e0655baca3289abfad160",
+ "extensions": [],
+ "init": {},
+ "steps": 0,
+ "stages": [
+  "live"
+ ],
+ "events": [
+  {
+   "i": 0,
+   "canon": 0,
+   "name": "qualify_moon_knowledge",
+   "rule": "qualify_moon_knowledge",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C07-S02] \"not because she could see it herself.\""
+  },
+  {
+   "i": 1,
+   "canon": 1,
+   "name": "restart_with_gap",
+   "rule": "restart_with_gap",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S01] \"There were no events from which to remember them.\""
+  },
+  {
+   "i": 2,
+   "canon": 4,
+   "name": "acknowledge_outage",
+   "rule": "acknowledge_outage",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S01] \"I don't know what happened while I was offline.\""
+  },
+  {
+   "i": 3,
+   "canon": 2,
+   "name": "request_authorized_restore",
+   "rule": "request_authorized_restore",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S03] \"after their connection became reliable.\""
+  },
+  {
+   "i": 4,
+   "canon": 5,
+   "name": "confirm_restore",
+   "rule": "confirm_restore",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S03] \"She restored the authorized household settings\""
+  },
+  {
+   "i": 5,
+   "canon": 3,
+   "name": "continue_saved_conversation",
+   "rule": "continue_saved_conversation",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S04] \"a reasonably good one for things that did.\""
+  },
+  {
+   "i": 6,
+   "canon": 10,
+   "name": "resume_after_gap[T=visit]",
+   "rule": "resume_after_gap",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S04] Resume a saved thread only after acknowledging the missing interval."
+  },
+  {
+   "i": 7,
+   "canon": 9,
+   "name": "resume_after_gap[T=lunch]",
+   "rule": "resume_after_gap",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S04] Resume a saved thread only after acknowledging the missing interval."
+  },
+  {
+   "i": 8,
+   "canon": 8,
+   "name": "resume_after_gap[T=exhibit]",
+   "rule": "resume_after_gap",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S04] Resume a saved thread only after acknowledging the missing interval."
+  },
+  {
+   "i": 9,
+   "canon": 6,
+   "name": "resume_after_gap[T=book_exchange]",
+   "rule": "resume_after_gap",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S04] Resume a saved thread only after acknowledging the missing interval."
+  },
+  {
+   "i": 10,
+   "canon": 7,
+   "name": "resume_after_gap[T=cake_display]",
+   "rule": "resume_after_gap",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C08-S04] Resume a saved thread only after acknowledging the missing interval."
+  }
+ ],
+ "cards": [
+  {
+   "name": "self_model",
+   "text": null,
+   "relation": "served",
+   "moves": [],
+   "effects": [],
+   "slots": []
+  }
+ ],
+ "queries": [],
+ "script": [
+  {
+   "name": "self_model",
+   "relation": "served",
+   "text": null,
+   "clauses": [
+    {
+     "name": "qualify_moon_knowledge",
+     "stage": "live",
+     "doc": "[B01-C07-S02] \"not because she could see it herself.\"",
+     "premises": [
+      {
+       "atom": "astronomy_information",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "human_moon_remark",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "moon_known_indirectly",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "restart_with_gap",
+     "stage": "live",
+     "doc": "[B01-C08-S01] \"There were no events from which to remember them.\"",
+     "premises": [
+      {
+       "atom": "restart",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "checkpoint_available",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "recovered_checkpoint",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "unknown_interval",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "acknowledge_outage",
+     "stage": "live",
+     "doc": "[B01-C08-S01] \"I don't know what happened while I was offline.\"",
+     "premises": [
+      {
+       "atom": "unknown_interval",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power_failure_report",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "outage_explained",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "request_authorized_restore",
+     "stage": "live",
+     "doc": "[B01-C08-S03] \"after their connection became reliable.\"",
+     "premises": [
+      {
+       "atom": "settings_authorized",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "connection_reliable",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "controllers_at_defaults",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "recovered_checkpoint",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "restore_requested",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "confirm_restore",
+     "stage": "live",
+     "doc": "[B01-C08-S03] \"She restored the authorized household settings\"",
+     "premises": [
+      {
+       "atom": "restore_requested",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "restored_settings_report",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "settings_restored",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "continue_saved_conversation",
+     "stage": "live",
+     "doc": "[B01-C08-S04] \"a reasonably good one for things that did.\"",
+     "premises": [
+      {
+       "atom": "conversation_memory",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "outage_explained",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "conversation_opening",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "conversation_resumed",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "resume_after_gap",
+     "stage": "live",
+     "doc": "[B01-C08-S04] Resume a saved thread only after acknowledging the missing interval.",
+     "premises": [
+      {
+       "atom": "saved_thread(T)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "thread_invitation(T)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "outage_explained",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "resumed_thread(T)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    }
+   ],
+   "atoms": [
+    {
+     "name": "moon_known_indirectly",
+     "doc": ""
+    },
+    {
+     "name": "controllers_at_defaults",
+     "doc": ""
+    },
+    {
+     "name": "conversation_memory",
+     "doc": ""
+    },
+    {
+     "name": "conversation_opening",
+     "doc": ""
+    },
+    {
+     "name": "conversation_resumed",
+     "doc": ""
+    },
+    {
+     "name": "outage_explained",
+     "doc": ""
+    },
+    {
+     "name": "recovered_checkpoint",
+     "doc": ""
+    },
+    {
+     "name": "restore_requested",
+     "doc": ""
+    },
+    {
+     "name": "settings_authorized",
+     "doc": ""
+    },
+    {
+     "name": "settings_restored",
+     "doc": ""
+    },
+    {
+     "name": "unknown_interval",
+     "doc": ""
+    },
+    {
+     "name": "restart",
+     "doc": ""
+    },
+    {
+     "name": "checkpoint_available",
+     "doc": ""
+    },
+    {
+     "name": "power_failure_report",
+     "doc": ""
+    },
+    {
+     "name": "restored_settings_report",
+     "doc": ""
+    },
+    {
+     "name": "connection_reliable",
+     "doc": ""
+    },
+    {
+     "name": "human_moon_remark",
+     "doc": ""
+    },
+    {
+     "name": "astronomy_information",
+     "doc": ""
+    },
+    {
+     "name": "saved_thread",
+     "doc": ""
+    },
+    {
+     "name": "thread_invitation",
+     "doc": ""
+    },
+    {
+     "name": "resumed_thread",
+     "doc": ""
+    }
+   ],
+   "missing": {
+    "clause_doc": [],
+    "atom_doc": [
+     "moon_known_indirectly",
+     "controllers_at_defaults",
+     "conversation_memory",
+     "conversation_opening",
+     "conversation_resumed",
+     "outage_explained",
+     "recovered_checkpoint",
+     "restore_requested",
+     "settings_authorized",
+     "settings_restored",
+     "unknown_interval",
+     "restart",
+     "checkpoint_available",
+     "power_failure_report",
+     "restored_settings_report",
+     "connection_reliable",
+     "human_moon_remark",
+     "astronomy_information",
+     "saved_thread",
+     "thread_invitation",
+     "resumed_thread"
+    ]
+   }
+  }
+ ],
+ "ir": null
+}

@@ -1,0 +1,846 @@
+{
+  "format": "metis-image/1",
+  "name": "office",
+  "composition_key": "f4a71260b2beb246facfa85c0a4195defbfae126e76b57a0d2f4a5a12072e3c2",
+  "toolchain": {
+    "metisc": "metisc",
+    "spec": [15, 16, 17]
+  },
+  "capacity": {
+    "domain": ["devices", "air", "comfort", "scenes", "timers", "agenda", "music", "habits", "glow", "temperament", "escalate", "routines", "told", "situations", "commitments", "attention", "social", "curiosity", "self_model", "persona"],
+    "resource": [],
+    "key": "a0203d72642709899e0aea80f3500148b9abdd9b92e242d7aca89c4500c88e3f"
+  },
+  "protocol": {
+    "file": "",
+    "key": "",
+    "tokens": {
+      "tick": "injected",
+      "tick_s": "injected",
+      "changed": "injected"
+    }
+  },
+  "planner": "attention",
+  "director": {
+    "name": "office_director",
+    "generated": false,
+    "facts": ["specialist(devices).", "specialist(air).", "specialist(comfort).", "specialist(scenes).", "specialist(timers).", "specialist(agenda).", "specialist(music).", "specialist(habits).", "specialist(glow).", "specialist(temperament).", "specialist(escalate).", "specialist(routines).", "specialist(told).", "specialist(situations).", "specialist(commitments).", "specialist(social).", "specialist(curiosity).", "specialist(self_model).", "specialist(persona).", "planner(attention).", "handles(devices, ask_devices).", "handles(air, ask_air).", "handles(comfort, ask_comfort).", "handles(scenes, ask_scenes).", "handles(timers, ask_timers).", "handles(agenda, ask_agenda).", "handles(music, ask_music).", "handles(habits, ask_habits).", "handles(glow, ask_glow).", "handles(temperament, ask_temperament).", "handles(escalate, ask_escalate).", "handles(routines, ask_routines).", "handles(told, ask_told).", "handles(commitments, uttered).", "handles(attention, reminder_offer).", "handles(attention, topic_offer)."],
+    "kinds": ["ask_agenda", "ask_air", "ask_comfort", "ask_devices", "ask_escalate", "ask_glow", "ask_habits", "ask_music", "ask_routines", "ask_scenes", "ask_temperament", "ask_timers", "ask_told", "reminder_offer", "topic_offer", "uttered"]
+  },
+  "members": [
+    {
+      "name": "office_director",
+      "role": "direct",
+      "bundle": "members/office_director",
+      "bundle_key": "9ea4fa159f76",
+      "wire_key": "a5a274ea1669de8f64b85ab9769abe0053fd42afdcb963ea4293aa27722bfcef",
+      "source_key": "aa73e242413b222f8d0326daddf9b28d91e9b0e090769465326cab6fe4defa63",
+      "program": "office_director.llp",
+      "generated": false,
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "Office director",
+      "line": "Routes reminder proposals, research offers and utterance receipts.",
+      "voice": "line"
+    },
+    {
+      "name": "devices",
+      "role": "specialist",
+      "bundle": "members/devices",
+      "bundle_key": "6ec9f38da374",
+      "wire_key": "56533ece41cb327dcb0480bfcaffd26234a184beae1dfc623cc9e82b49f9afff",
+      "source_key": "249f76a51d217fdb32437d169977be7bd10a0713f911afe344c4c5e1a9093d1e",
+      "program": "devices.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_devices": "in"
+      },
+      "status": {},
+      "levels": {
+        "scope": {
+          "from": {
+            "belief": "subject_scope"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        },
+        "able": {
+          "from": {
+            "belief": "subject_can"
+          },
+          "at": ["0.000000001"],
+          "names": ["none", "any"]
+        },
+        "reach": {
+          "from": {
+            "belief": "subject_reach"
+          },
+          "at": ["0.000000001"],
+          "names": ["none", "any"]
+        },
+        "fits": {
+          "from": {
+            "belief": "subject_fits"
+          },
+          "at": ["0.000000001"],
+          "names": ["none", "any"]
+        },
+        "settled": {
+          "from": {
+            "belief": "subject_so"
+          },
+          "at": ["0.999999999"],
+          "names": ["no", "yes"]
+        },
+        "is": {
+          "from": {
+            "belief": "subject_is"
+          },
+          "at": ["0.000000001"],
+          "names": ["none", "any"]
+        },
+        "marked": {
+          "from": {
+            "belief": "subject_marked"
+          },
+          "at": ["0.000000001"],
+          "names": ["none", "any"]
+        },
+        "climate": {
+          "from": {
+            "belief": "subject_climate"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        }
+      },
+      "beliefs": {
+        "scope_b": {
+          "port": "subject_scope",
+          "one": "S"
+        },
+        "can_b": {
+          "port": "subject_can"
+        },
+        "reach_b": {
+          "port": "subject_reach"
+        },
+        "fits_b": {
+          "port": "subject_fits"
+        },
+        "so_b": {
+          "port": "subject_so"
+        },
+        "is_b": {
+          "port": "subject_is"
+        },
+        "marked_b": {
+          "port": "subject_marked"
+        },
+        "climate_b": {
+          "port": "subject_climate"
+        }
+      },
+      "display": "the home's devices",
+      "line": "the home's devices: lights and the rest, by name, room, floor or the whole home: on and off, a level, a mode, open and shut, play and pause",
+      "voice": "line"
+    },
+    {
+      "name": "air",
+      "role": "specialist",
+      "bundle": "members/air",
+      "bundle_key": "270ebee2a771",
+      "wire_key": "53d17312cf54ceb16696eaef132b0c6636a7e903280e3bc53d057dc3280e59d0",
+      "source_key": "f125627346c1e9a959aeae21e010b3d9bda5473085d26f9cd81ec2602600b986",
+      "program": "air.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_air": "in"
+      },
+      "status": {},
+      "levels": {
+        "power": {
+          "from": {
+            "belief": "unit_on"
+          },
+          "at": ["0.05", "0.95"],
+          "names": ["off", "unconfirmed", "on"]
+        },
+        "outside": {
+          "from": {
+            "belief": "out_cold"
+          },
+          "at": ["0.5"],
+          "names": ["mild_out", "cold_out"]
+        },
+        "home_mode": {
+          "from": {
+            "belief": "mode"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        }
+      },
+      "beliefs": {
+        "on_b": {
+          "port": "unit_on"
+        },
+        "out_cold_b": {
+          "port": "out_cold"
+        },
+        "mode_b": {
+          "port": "mode",
+          "one": "M"
+        }
+      },
+      "display": "the ventilation",
+      "line": "the ventilation: read the recuperators' running status and speed, change settings, or get advice when it turns cold outside",
+      "voice": "own"
+    },
+    {
+      "name": "comfort",
+      "role": "specialist",
+      "bundle": "members/comfort",
+      "bundle_key": "ef3435d47103",
+      "wire_key": "74500fad04e92d8f455f85fca6ce79ffeb0b6bebc19dd23d7379d5abbe46ae89",
+      "source_key": "426a14a59c2acc97a9072fda73c1852f43f3ae7a53da23eada312fbbb7e82488",
+      "program": "comfort.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_comfort": "in"
+      },
+      "status": {},
+      "levels": {
+        "presence": {
+          "from": {
+            "belief": "present"
+          },
+          "at": ["0.3", "0.7"],
+          "names": ["nobody", "maybe_someone", "someone"]
+        },
+        "chill": {
+          "from": {
+            "belief": "cold"
+          },
+          "at": ["0.5", "0.9"],
+          "names": ["not_cold", "maybe_cold", "cold"]
+        },
+        "heat": {
+          "from": {
+            "belief": "warm"
+          },
+          "at": ["0.5", "0.9"],
+          "names": ["not_warm", "maybe_warm", "warm"]
+        },
+        "damp": {
+          "from": {
+            "belief": "humid"
+          },
+          "at": ["0.5", "0.9"],
+          "names": ["dry", "maybe_humid", "humid"]
+        },
+        "power": {
+          "from": {
+            "belief": "unit_on"
+          },
+          "at": ["0.05", "0.95"],
+          "names": ["off", "unconfirmed", "on"]
+        }
+      },
+      "beliefs": {
+        "present_b": {
+          "port": "present"
+        },
+        "cold_b": {
+          "port": "cold"
+        },
+        "warm_b": {
+          "port": "warm"
+        },
+        "humid_b": {
+          "port": "humid"
+        },
+        "on_b": {
+          "port": "unit_on"
+        }
+      },
+      "display": "the comfort advice",
+      "line": "comfort: a room turning cold, warm or humid, and what would help; AIM keeps a room to a temperature or humidity the person names (a goal: nothing is switched), UNAIM takes it back",
+      "voice": "third"
+    },
+    {
+      "name": "scenes",
+      "role": "specialist",
+      "bundle": "members/scenes",
+      "bundle_key": "b282e5624e1b",
+      "wire_key": "a9d6ccebc96e1ca2dcdd932b6b41abb8355428e6fa9ac40013da9e89c1d9a10e",
+      "source_key": "a92405a8dd50c17c3baad7e9b0f45a3f8b04fa94bde531c0235cec13cf59de67",
+      "program": "scenes.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_scenes": "in"
+      },
+      "status": {},
+      "display": "the home",
+      "line": "scenes: the home's mode (home, night, away) at a word; away suggested when the home empties, the night's end at dawn",
+      "voice": "own"
+    },
+    {
+      "name": "timers",
+      "role": "specialist",
+      "bundle": "members/timers",
+      "bundle_key": "75142b039bfd",
+      "wire_key": "896baef2dd9cf5943140754a7a203d55ab49ab1622274c97a84e3bb5e31d8549",
+      "source_key": "34a0839a4369451c55ed49e2acb2820482f5c7cfc30e26a6bc65f53c14dc717a",
+      "program": "timers.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_timers": "in"
+      },
+      "status": {},
+      "levels": {
+        "home_mode": {
+          "from": {
+            "belief": "mode"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        }
+      },
+      "beliefs": {
+        "mode_b": {
+          "port": "mode",
+          "one": "M"
+        }
+      },
+      "display": "the timers",
+      "line": "timers: countdowns and alarms, ones that come back, and reminders for when the home goes away, to night or back home; cancel one by its number, or all",
+      "voice": "line"
+    },
+    {
+      "name": "agenda",
+      "role": "specialist",
+      "bundle": "members/agenda",
+      "bundle_key": "e86a7d2b29bb",
+      "wire_key": "87c47bfb5c91819014b81b4f80bedec8343ad2f670ab55031cc508fb60f8d372",
+      "source_key": "a233a554a6279e04bd3e81913f7f874f2caac9ccdff603e298899aff1dbac9cf",
+      "program": "agenda.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_agenda": "in"
+      },
+      "status": {},
+      "display": "the agenda",
+      "line": "agenda: Nina's events on her own calendar and her to-dos on your task list, through Home Assistant",
+      "voice": "line"
+    },
+    {
+      "name": "music",
+      "role": "specialist",
+      "bundle": "members/music",
+      "bundle_key": "5680047ae65e",
+      "wire_key": "f986073d68a869ccd74e58459d750ec2ac78e9e4840833c3ee8f840e1804897c",
+      "source_key": "0d4556cfeced05e78d1a593b448f6e77b72432ec37ae19d3710748127846b79c",
+      "program": "music.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_music": "in"
+      },
+      "status": {},
+      "levels": {
+        "home_mode": {
+          "from": {
+            "belief": "mode"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        },
+        "home_mood": {
+          "from": {
+            "belief": "mood_new"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        }
+      },
+      "beliefs": {
+        "mode_b": {
+          "port": "mode",
+          "one": "M"
+        },
+        "mood_b": {
+          "port": "mood_new",
+          "one": "M"
+        }
+      },
+      "display": "the music",
+      "line": "music: radio on MPD, your taste learned per time of day, paused while you talk to her",
+      "voice": "line"
+    },
+    {
+      "name": "habits",
+      "role": "specialist",
+      "bundle": "members/habits",
+      "bundle_key": "9450d0d16241",
+      "wire_key": "1a6bf50842e4fe1fc8f49feb38de7fdcdfbb6803ade3fabb843f30d90f874ed1",
+      "source_key": "0cb5751c77f51d433a0ca331893aa459c9e888b58ddd3f9aa7d719f2f3394f55",
+      "program": "habits.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_habits": "in"
+      },
+      "status": {},
+      "display": "the habits",
+      "line": "habits: again, and the usual at this time of day, in any domain",
+      "voice": "line"
+    },
+    {
+      "name": "glow",
+      "role": "specialist",
+      "bundle": "members/glow",
+      "bundle_key": "68a178a9da17",
+      "wire_key": "bc6d287a9edb29ef622fcc0e8788ef95569202ad7789c932037e4e2438dc5bd5",
+      "source_key": "cdf6a32b5edfa077cc640b4fcc3bf0ef34763f4ccab96570b69cc5871c8efdfc",
+      "program": "glow.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_glow": "in"
+      },
+      "status": {},
+      "levels": {
+        "home_mood": {
+          "from": {
+            "belief": "mood_new"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        }
+      },
+      "beliefs": {
+        "mood_b": {
+          "port": "mood_new",
+          "one": "M"
+        }
+      },
+      "display": "the bedroom light",
+      "line": "glow: the bedroom light's colour and brightness, by your taste and the home's character",
+      "voice": "line"
+    },
+    {
+      "name": "temperament",
+      "role": "specialist",
+      "bundle": "members/temperament",
+      "bundle_key": "77b49ca6854b",
+      "wire_key": "ba9ed370a22ac07667e8782d339e2cd9bb592e375a9721cfa185cebb9fdb4688",
+      "source_key": "42ac75b5cab81e3dab50abe0711e95123345da830e29a7dd220d838013ae2f42",
+      "program": "temperament.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_temperament": "in"
+      },
+      "status": {},
+      "display": "her temperament",
+      "line": "temperament: the moments that set Nina's temperament aside, and your wishes for her mood",
+      "voice": "line"
+    },
+    {
+      "name": "escalate",
+      "role": "specialist",
+      "bundle": "members/escalate",
+      "bundle_key": "8d7d61e90d13",
+      "wire_key": "6e9bf6909fe56d9d25f3ba85df3f1622e10e1bcc4c066c10d28c2a401886ea0d",
+      "source_key": "f4ed45dcc51b2a36e9d7bb40dac4c7c59f1b455f1d3fd202f0510d7526e63188",
+      "program": "escalate.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_escalate": "in"
+      },
+      "status": {},
+      "display": "the task runner",
+      "line": "escalate: hand an open-ended goal to Nina's task runner (several steps, checking things in order, or what was said before); the result comes later as a note. Not for a single command another card does by itself",
+      "voice": "line"
+    },
+    {
+      "name": "routines",
+      "role": "specialist",
+      "bundle": "members/routines",
+      "bundle_key": "f1dd44dad8b5",
+      "wire_key": "44190f62a500efd732569a7292e9ee2fbbeaed852c35ca7a843793807a08f78e",
+      "source_key": "8d67d8d08db0adda6dd07da5a9bb317e8a71977242ebfd88035d907f39d4c2ac",
+      "program": "routines.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_routines": "in"
+      },
+      "status": {},
+      "display": "the routines",
+      "line": "routines: what she does by herself when its moment comes (a time of day, a change in the home): make one from the person's words, turn one on or off, change it, forget it, run it now, say which there are and what one does",
+      "voice": "line"
+    },
+    {
+      "name": "told",
+      "role": "specialist",
+      "bundle": "members/told",
+      "bundle_key": "23a35ddf3ae5",
+      "wire_key": "608dbed8898721a2e69ccbc83539affd463307d24d175976ad0a5338778f6eab",
+      "source_key": "11e3634031331679528b9c1789c32ba9f38c3cb2f8c12ef1e391aad1d2f463b5",
+      "program": "told.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_told": "in"
+      },
+      "status": {},
+      "display": "what she was told",
+      "line": "told: what a person tells you about somebody: KEEP who somebody is (their name: \\\"I'm Ana\\\"), their part here (\\\"I am the administrator\\\"), or that they are away; KEEP device: the person may be known by their phone (\\\"you can recognise me by my phone\\\"), UNLINK ends that; FORGET takes a statement back. Not for other things to remember (the memory tool)",
+      "voice": "third"
+    },
+    {
+      "name": "situations",
+      "role": "specialist",
+      "bundle": "members/situations",
+      "bundle_key": "254162fa8e8f",
+      "wire_key": "cb460131082817c4232911fdc9973e8a40a0f29e0072b3b96f39be312de032d1",
+      "source_key": "8cc1aa76241f63b80771f669d9b61695a1282d0cd5b952b3186631dd26b86892",
+      "program": "situations.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "situations",
+      "line": "Book I situations",
+      "voice": "third"
+    },
+    {
+      "name": "commitments",
+      "role": "specialist",
+      "bundle": "members/commitments",
+      "bundle_key": "d28b312df62e",
+      "wire_key": "c6dae783703931ea210de21dc9c3884aefa22b3a0064c060491be36715c430cb",
+      "source_key": "a5a9da46f2817485fba7bdf6f2f5f0a60bfdb8ade30a4840759a82e6ab41cdfd",
+      "program": "commitments.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "reminder_offer": "out",
+        "uttered": "in"
+      },
+      "status": {},
+      "display": "commitments",
+      "line": "Book I commitments",
+      "voice": "third"
+    },
+    {
+      "name": "attention",
+      "role": "specialist",
+      "bundle": "members/attention",
+      "bundle_key": "e4c29781cd61",
+      "wire_key": "ac175504b7e1371f4aff3b718b816aa8f2deb1de1cdd8bfa881adf3777e9769b",
+      "source_key": "a217974f2eaea14e2a7e210936e6ff7560da32f15ee0699ca95f15bfc96a8876",
+      "program": "attention.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "reminder_offer": "in",
+        "topic_offer": "in",
+        "uttered": "out"
+      },
+      "status": {},
+      "display": "attention",
+      "line": "Book I attention",
+      "voice": "third"
+    },
+    {
+      "name": "social",
+      "role": "specialist",
+      "bundle": "members/social",
+      "bundle_key": "757340caf210",
+      "wire_key": "9c5a99afa5ad23f0f4b1b9be5005c8c95e18845e40053fcb56a988a703540610",
+      "source_key": "8fa9a24290abc2dd4f27213c064f1299f71eae305db59725da649bcc71efcb7b",
+      "program": "social.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "social",
+      "line": "Book I social",
+      "voice": "third"
+    },
+    {
+      "name": "curiosity",
+      "role": "specialist",
+      "bundle": "members/curiosity",
+      "bundle_key": "f56fd6c55a7b",
+      "wire_key": "9d2c9b74ccbf69c3fd2b49f7b482c16a4fce5465699424b24cb0a01bfb140608",
+      "source_key": "6f4f19e41fb3e3e34f9847448c6964972a2668b56cd7a32612375ed46c75e656",
+      "program": "curiosity.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "topic_offer": "out"
+      },
+      "status": {},
+      "display": "curiosity",
+      "line": "Book I curiosity",
+      "voice": "third"
+    },
+    {
+      "name": "self_model",
+      "role": "specialist",
+      "bundle": "members/self_model",
+      "bundle_key": "ca6cbaac4890",
+      "wire_key": "daa276ca72862753d3a606d3bf5ed4af313cd7c0eb5e0655baca3289abfad160",
+      "source_key": "e29a5f034d60be1015bd375d879303be52e31ed771d809ed8c0f43eda3a784a4",
+      "program": "self_model.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "self_model",
+      "line": "Book I self_model",
+      "voice": "third"
+    },
+    {
+      "name": "persona",
+      "role": "specialist",
+      "bundle": "members/persona",
+      "bundle_key": "bf37ef2a6f73",
+      "wire_key": "38a74673b5ad21aa8485d9d97dcf2d2e59fe7d922f05f7aa8fab0bf812fd9eb7",
+      "source_key": "c930be2dfdedd7ad2fca3eb4af19d130f34e3c38192844d2f7e3ac888670f698",
+      "program": "persona.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "persona",
+      "line": "Book I persona",
+      "voice": "third"
+    }
+  ],
+  "ports": [
+    {
+      "pred": "ask_agenda",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["agenda"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_air",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["air"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_comfort",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["comfort"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_devices",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["devices"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_escalate",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["escalate"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_glow",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["glow"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_habits",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["habits"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_music",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["music"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_routines",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["routines"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_scenes",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["scenes"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_temperament",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["temperament"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_timers",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["timers"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_told",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["told"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "reminder_offer",
+      "nature": "state",
+      "producers": ["commitments"],
+      "consumers": ["attention"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "topic_offer",
+      "nature": "state",
+      "producers": ["curiosity"],
+      "consumers": ["attention"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "uttered",
+      "nature": "state",
+      "producers": ["attention"],
+      "consumers": ["commitments"],
+      "holders": [],
+      "private": []
+    }
+  ],
+  "world": {
+    "out": ["ask_devices", "ask_air", "ask_comfort", "ask_scenes", "ask_timers", "ask_agenda", "ask_music", "ask_habits", "ask_glow", "ask_temperament", "ask_escalate", "ask_routines", "ask_told"],
+    "in": []
+  },
+  "response": 2,
+  "priority": []
+}

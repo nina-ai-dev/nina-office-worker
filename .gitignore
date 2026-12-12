@@ -4,4 +4,4 @@
 # compiler, and the marketplace installs this repository as it is (pero, 2026-12-10). Other builds are not.
 domains/build/*
 !domains/build/office.build
-!domains/build/office.image.v-78fbf5a3b56d/
+!domains/build/office.image.v-c87060a7152b/

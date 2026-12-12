@@ -23,6 +23,11 @@ these domains by metisc at metis-lang adc3080, its lock's build paths made neutr
 repository, and a machine with no compiler could run no newer office (its home controls were disabled). A change
 of the rules: rebuild, replace the folder and its name in .gitignore, with image.golden.
 
+0.4.3 re-syncs every unit SOURCES.md lists after the home's step 7 (HOME-MODEL.md §10): her member devices in
+place of the lights card, office_director routing ask_devices to it. It ships domains/build/office.image.v-c87060a7152b
+(built by metisc at metis-lang 1728d03; its lock's build paths made neutral as in 0.4.2: /build/office-worker/domains,
+/build/metis-lang/iface).
+
 ## On top of the home (0.4.0)
 
 Office Worker sits on top of Home (the maintainer, 2026-12-09): the two are orthogonal. Sensing and building

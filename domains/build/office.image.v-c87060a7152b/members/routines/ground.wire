@@ -1,0 +1,181 @@
+# metis ground-wire artifact — catalog routines v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 propose ; c cmd_propose 1 ; o done(routines) 1 ; p sound 1
+E 0 -1 1 propose_unsound ; c cmd_propose 1 ; o refused(routines) 1 ; p unsound 1
+E 0 -1 1 arm ; c cmd_arm 1 ; o done(routines) 1 ; p known 1
+E 0 -1 1 arm_unknown ; c cmd_arm 1 ; o refused(routines) 1 ; p unknown 1
+E 0 -1 1 disarm ; c cmd_disarm 1 ; o done(routines) 1 ; p known 1
+E 0 -1 1 disarm_unknown ; c cmd_disarm 1 ; o refused(routines) 1 ; p unknown 1
+E 0 -1 1 revise ; c cmd_revise 1 ; o done(routines) 1 ; p known 1 sound 1
+E 0 -1 1 revise_unsound ; c cmd_revise 1 ; o refused(routines) 1 ; p known 1 unsound 1
+E 0 -1 1 revise_unknown ; c cmd_revise 1 ; o refused(routines) 1 ; p unknown 1
+E 0 -1 1 retire ; c cmd_retire 1 ; o done(routines) 1 ; p known 1
+E 0 -1 1 retire_unknown ; c cmd_retire 1 ; o refused(routines) 1 ; p unknown 1
+E 0 -1 1 list ; c cmd_list 1 ; o said(routines) 1
+E 0 -1 1 show ; c cmd_show 1 ; o said(routines) 1 ; p known 1
+E 0 -1 1 show_unknown ; c cmd_show 1 ; o refused(routines) 1 ; p unknown 1
+E 0 -1 1 run_now[R=r1] ; c cmd_run 1 free(r1) 1 ; o done(routines) 1 started(r1) 1 under_way(r1) 1 ; p known 1
+E 0 -1 1 run_now[R=r2] ; c cmd_run 1 free(r2) 1 ; o done(routines) 1 started(r2) 1 under_way(r2) 1 ; p known 1
+E 0 -1 1 run_now[R=r3] ; c cmd_run 1 free(r3) 1 ; o done(routines) 1 started(r3) 1 under_way(r3) 1 ; p known 1
+E 0 -1 1 run_now[R=r4] ; c cmd_run 1 free(r4) 1 ; o done(routines) 1 started(r4) 1 under_way(r4) 1 ; p known 1
+E 0 -1 1 run_now[R=r5] ; c cmd_run 1 free(r5) 1 ; o done(routines) 1 started(r5) 1 under_way(r5) 1 ; p known 1
+E 0 -1 1 run_now[R=r6] ; c cmd_run 1 free(r6) 1 ; o done(routines) 1 started(r6) 1 under_way(r6) 1 ; p known 1
+E 0 -1 1 run_now[R=r7] ; c cmd_run 1 free(r7) 1 ; o done(routines) 1 started(r7) 1 under_way(r7) 1 ; p known 1
+E 0 -1 1 run_now[R=r8] ; c cmd_run 1 free(r8) 1 ; o done(routines) 1 started(r8) 1 under_way(r8) 1 ; p known 1
+E 0 -1 1 run_full ; c cmd_run 1 ; o refused(routines) 1 ; p full 1 known 1
+E 0 -1 1 run_unknown ; c cmd_run 1 ; o refused(routines) 1 ; p unknown 1
+E 0 -1 1 start[R=r1] ; c free(r1) 1 moment 1 ; o started(r1) 1 under_way(r1) 1
+E 0 -1 1 start[R=r2] ; c free(r2) 1 moment 1 ; o started(r2) 1 under_way(r2) 1
+E 0 -1 1 start[R=r3] ; c free(r3) 1 moment 1 ; o started(r3) 1 under_way(r3) 1
+E 0 -1 1 start[R=r4] ; c free(r4) 1 moment 1 ; o started(r4) 1 under_way(r4) 1
+E 0 -1 1 start[R=r5] ; c free(r5) 1 moment 1 ; o started(r5) 1 under_way(r5) 1
+E 0 -1 1 start[R=r6] ; c free(r6) 1 moment 1 ; o started(r6) 1 under_way(r6) 1
+E 0 -1 1 start[R=r7] ; c free(r7) 1 moment 1 ; o started(r7) 1 under_way(r7) 1
+E 0 -1 1 start[R=r8] ; c free(r8) 1 moment 1 ; o started(r8) 1 under_way(r8) 1
+E 0 -1 1 start_full ; c moment 1 ; o missed 1 ; p full 1
+E 0 -1 1 test_unmet[R=r1] ; c under_way(r1) 1 unmet(r1) 1 ; o free(r1) 1 skipped(r1) 1
+E 0 -1 1 test_unmet[R=r2] ; c under_way(r2) 1 unmet(r2) 1 ; o free(r2) 1 skipped(r2) 1
+E 0 -1 1 test_unmet[R=r3] ; c under_way(r3) 1 unmet(r3) 1 ; o free(r3) 1 skipped(r3) 1
+E 0 -1 1 test_unmet[R=r4] ; c under_way(r4) 1 unmet(r4) 1 ; o free(r4) 1 skipped(r4) 1
+E 0 -1 1 test_unmet[R=r5] ; c under_way(r5) 1 unmet(r5) 1 ; o free(r5) 1 skipped(r5) 1
+E 0 -1 1 test_unmet[R=r6] ; c under_way(r6) 1 unmet(r6) 1 ; o free(r6) 1 skipped(r6) 1
+E 0 -1 1 test_unmet[R=r7] ; c under_way(r7) 1 unmet(r7) 1 ; o free(r7) 1 skipped(r7) 1
+E 0 -1 1 test_unmet[R=r8] ; c under_way(r8) 1 unmet(r8) 1 ; o free(r8) 1 skipped(r8) 1
+E 0 -1 1 step[R=r1] ; c step_ok(r1) 1 ; o did(r1) 1 ; p under_way(r1) 1
+E 0 -1 1 step[R=r2] ; c step_ok(r2) 1 ; o did(r2) 1 ; p under_way(r2) 1
+E 0 -1 1 step[R=r3] ; c step_ok(r3) 1 ; o did(r3) 1 ; p under_way(r3) 1
+E 0 -1 1 step[R=r4] ; c step_ok(r4) 1 ; o did(r4) 1 ; p under_way(r4) 1
+E 0 -1 1 step[R=r5] ; c step_ok(r5) 1 ; o did(r5) 1 ; p under_way(r5) 1
+E 0 -1 1 step[R=r6] ; c step_ok(r6) 1 ; o did(r6) 1 ; p under_way(r6) 1
+E 0 -1 1 step[R=r7] ; c step_ok(r7) 1 ; o did(r7) 1 ; p under_way(r7) 1
+E 0 -1 1 step[R=r8] ; c step_ok(r8) 1 ; o did(r8) 1 ; p under_way(r8) 1
+E 0 -1 1 step_refused[R=r1] ; c step_no(r1) 1 ; o declined(r1) 1 ; p under_way(r1) 1
+E 0 -1 1 step_refused[R=r2] ; c step_no(r2) 1 ; o declined(r2) 1 ; p under_way(r2) 1
+E 0 -1 1 step_refused[R=r3] ; c step_no(r3) 1 ; o declined(r3) 1 ; p under_way(r3) 1
+E 0 -1 1 step_refused[R=r4] ; c step_no(r4) 1 ; o declined(r4) 1 ; p under_way(r4) 1
+E 0 -1 1 step_refused[R=r5] ; c step_no(r5) 1 ; o declined(r5) 1 ; p under_way(r5) 1
+E 0 -1 1 step_refused[R=r6] ; c step_no(r6) 1 ; o declined(r6) 1 ; p under_way(r6) 1
+E 0 -1 1 step_refused[R=r7] ; c step_no(r7) 1 ; o declined(r7) 1 ; p under_way(r7) 1
+E 0 -1 1 step_refused[R=r8] ; c step_no(r8) 1 ; o declined(r8) 1 ; p under_way(r8) 1
+E 0 -1 1 step_yielded[R=r1] ; c step_hand(r1) 1 ; o yielded(r1) 1 ; p under_way(r1) 1
+E 0 -1 1 step_yielded[R=r2] ; c step_hand(r2) 1 ; o yielded(r2) 1 ; p under_way(r2) 1
+E 0 -1 1 step_yielded[R=r3] ; c step_hand(r3) 1 ; o yielded(r3) 1 ; p under_way(r3) 1
+E 0 -1 1 step_yielded[R=r4] ; c step_hand(r4) 1 ; o yielded(r4) 1 ; p under_way(r4) 1
+E 0 -1 1 step_yielded[R=r5] ; c step_hand(r5) 1 ; o yielded(r5) 1 ; p under_way(r5) 1
+E 0 -1 1 step_yielded[R=r6] ; c step_hand(r6) 1 ; o yielded(r6) 1 ; p under_way(r6) 1
+E 0 -1 1 step_yielded[R=r7] ; c step_hand(r7) 1 ; o yielded(r7) 1 ; p under_way(r7) 1
+E 0 -1 1 step_yielded[R=r8] ; c step_hand(r8) 1 ; o yielded(r8) 1 ; p under_way(r8) 1
+E 0 -1 1 step_unseen[R=r1] ; c step_lost(r1) 1 ; o unseen(r1) 1 ; p under_way(r1) 1
+E 0 -1 1 step_unseen[R=r2] ; c step_lost(r2) 1 ; o unseen(r2) 1 ; p under_way(r2) 1
+E 0 -1 1 step_unseen[R=r3] ; c step_lost(r3) 1 ; o unseen(r3) 1 ; p under_way(r3) 1
+E 0 -1 1 step_unseen[R=r4] ; c step_lost(r4) 1 ; o unseen(r4) 1 ; p under_way(r4) 1
+E 0 -1 1 step_unseen[R=r5] ; c step_lost(r5) 1 ; o unseen(r5) 1 ; p under_way(r5) 1
+E 0 -1 1 step_unseen[R=r6] ; c step_lost(r6) 1 ; o unseen(r6) 1 ; p under_way(r6) 1
+E 0 -1 1 step_unseen[R=r7] ; c step_lost(r7) 1 ; o unseen(r7) 1 ; p under_way(r7) 1
+E 0 -1 1 step_unseen[R=r8] ; c step_lost(r8) 1 ; o unseen(r8) 1 ; p under_way(r8) 1
+E 0 -1 1 wait[R=r1] ; c pause(r1) 1 under_way(r1) 1 ; o waited(r1) 1 waiting(r1) 1
+E 0 -1 1 wait[R=r2] ; c pause(r2) 1 under_way(r2) 1 ; o waited(r2) 1 waiting(r2) 1
+E 0 -1 1 wait[R=r3] ; c pause(r3) 1 under_way(r3) 1 ; o waited(r3) 1 waiting(r3) 1
+E 0 -1 1 wait[R=r4] ; c pause(r4) 1 under_way(r4) 1 ; o waited(r4) 1 waiting(r4) 1
+E 0 -1 1 wait[R=r5] ; c pause(r5) 1 under_way(r5) 1 ; o waited(r5) 1 waiting(r5) 1
+E 0 -1 1 wait[R=r6] ; c pause(r6) 1 under_way(r6) 1 ; o waited(r6) 1 waiting(r6) 1
+E 0 -1 1 wait[R=r7] ; c pause(r7) 1 under_way(r7) 1 ; o waited(r7) 1 waiting(r7) 1
+E 0 -1 1 wait[R=r8] ; c pause(r8) 1 under_way(r8) 1 ; o waited(r8) 1 waiting(r8) 1
+E 0 -1 1 resume[R=r1] ; c waiting(r1) 1 wake(r1) 1 ; o resumed(r1) 1 under_way(r1) 1
+E 0 -1 1 resume[R=r2] ; c waiting(r2) 1 wake(r2) 1 ; o resumed(r2) 1 under_way(r2) 1
+E 0 -1 1 resume[R=r3] ; c waiting(r3) 1 wake(r3) 1 ; o resumed(r3) 1 under_way(r3) 1
+E 0 -1 1 resume[R=r4] ; c waiting(r4) 1 wake(r4) 1 ; o resumed(r4) 1 under_way(r4) 1
+E 0 -1 1 resume[R=r5] ; c waiting(r5) 1 wake(r5) 1 ; o resumed(r5) 1 under_way(r5) 1
+E 0 -1 1 resume[R=r6] ; c waiting(r6) 1 wake(r6) 1 ; o resumed(r6) 1 under_way(r6) 1
+E 0 -1 1 resume[R=r7] ; c waiting(r7) 1 wake(r7) 1 ; o resumed(r7) 1 under_way(r7) 1
+E 0 -1 1 resume[R=r8] ; c waiting(r8) 1 wake(r8) 1 ; o resumed(r8) 1 under_way(r8) 1
+E 0 -1 1 finish[R=r1] ; c finish(r1) 1 under_way(r1) 1 ; o finished(r1) 1 free(r1) 1
+E 0 -1 1 finish[R=r2] ; c finish(r2) 1 under_way(r2) 1 ; o finished(r2) 1 free(r2) 1
+E 0 -1 1 finish[R=r3] ; c finish(r3) 1 under_way(r3) 1 ; o finished(r3) 1 free(r3) 1
+E 0 -1 1 finish[R=r4] ; c finish(r4) 1 under_way(r4) 1 ; o finished(r4) 1 free(r4) 1
+E 0 -1 1 finish[R=r5] ; c finish(r5) 1 under_way(r5) 1 ; o finished(r5) 1 free(r5) 1
+E 0 -1 1 finish[R=r6] ; c finish(r6) 1 under_way(r6) 1 ; o finished(r6) 1 free(r6) 1
+E 0 -1 1 finish[R=r7] ; c finish(r7) 1 under_way(r7) 1 ; o finished(r7) 1 free(r7) 1
+E 0 -1 1 finish[R=r8] ; c finish(r8) 1 under_way(r8) 1 ; o finished(r8) 1 free(r8) 1
+E 0 -1 1 stop_running[R=r1] ; c stop(r1) 1 under_way(r1) 1 ; o free(r1) 1 halted(r1) 1
+E 0 -1 1 stop_running[R=r2] ; c stop(r2) 1 under_way(r2) 1 ; o free(r2) 1 halted(r2) 1
+E 0 -1 1 stop_running[R=r3] ; c stop(r3) 1 under_way(r3) 1 ; o free(r3) 1 halted(r3) 1
+E 0 -1 1 stop_running[R=r4] ; c stop(r4) 1 under_way(r4) 1 ; o free(r4) 1 halted(r4) 1
+E 0 -1 1 stop_running[R=r5] ; c stop(r5) 1 under_way(r5) 1 ; o free(r5) 1 halted(r5) 1
+E 0 -1 1 stop_running[R=r6] ; c stop(r6) 1 under_way(r6) 1 ; o free(r6) 1 halted(r6) 1
+E 0 -1 1 stop_running[R=r7] ; c stop(r7) 1 under_way(r7) 1 ; o free(r7) 1 halted(r7) 1
+E 0 -1 1 stop_running[R=r8] ; c stop(r8) 1 under_way(r8) 1 ; o free(r8) 1 halted(r8) 1
+E 0 -1 1 stop_waiting[R=r1] ; c stop(r1) 1 waiting(r1) 1 ; o free(r1) 1 halted(r1) 1
+E 0 -1 1 stop_waiting[R=r2] ; c stop(r2) 1 waiting(r2) 1 ; o free(r2) 1 halted(r2) 1
+E 0 -1 1 stop_waiting[R=r3] ; c stop(r3) 1 waiting(r3) 1 ; o free(r3) 1 halted(r3) 1
+E 0 -1 1 stop_waiting[R=r4] ; c stop(r4) 1 waiting(r4) 1 ; o free(r4) 1 halted(r4) 1
+E 0 -1 1 stop_waiting[R=r5] ; c stop(r5) 1 waiting(r5) 1 ; o free(r5) 1 halted(r5) 1
+E 0 -1 1 stop_waiting[R=r6] ; c stop(r6) 1 waiting(r6) 1 ; o free(r6) 1 halted(r6) 1
+E 0 -1 1 stop_waiting[R=r7] ; c stop(r7) 1 waiting(r7) 1 ; o free(r7) 1 halted(r7) 1
+E 0 -1 1 stop_waiting[R=r8] ; c stop(r8) 1 waiting(r8) 1 ; o free(r8) 1 halted(r8) 1
+E 0 -1 1 restore[R=r1] ; c free(r1) 1 held(r1) 1 ; o kept(r1) 1 waiting(r1) 1
+E 0 -1 1 restore[R=r2] ; c free(r2) 1 held(r2) 1 ; o kept(r2) 1 waiting(r2) 1
+E 0 -1 1 restore[R=r3] ; c free(r3) 1 held(r3) 1 ; o kept(r3) 1 waiting(r3) 1
+E 0 -1 1 restore[R=r4] ; c free(r4) 1 held(r4) 1 ; o kept(r4) 1 waiting(r4) 1
+E 0 -1 1 restore[R=r5] ; c free(r5) 1 held(r5) 1 ; o kept(r5) 1 waiting(r5) 1
+E 0 -1 1 restore[R=r6] ; c free(r6) 1 held(r6) 1 ; o kept(r6) 1 waiting(r6) 1
+E 0 -1 1 restore[R=r7] ; c free(r7) 1 held(r7) 1 ; o kept(r7) 1 waiting(r7) 1
+E 0 -1 1 restore[R=r8] ; c free(r8) 1 held(r8) 1 ; o kept(r8) 1 waiting(r8) 1
+E 0 -1 1 resume_gone[R=r1] ; c wake(r1) 1 ; p free(r1) 1
+E 0 -1 1 resume_gone[R=r2] ; c wake(r2) 1 ; p free(r2) 1
+E 0 -1 1 resume_gone[R=r3] ; c wake(r3) 1 ; p free(r3) 1
+E 0 -1 1 resume_gone[R=r4] ; c wake(r4) 1 ; p free(r4) 1
+E 0 -1 1 resume_gone[R=r5] ; c wake(r5) 1 ; p free(r5) 1
+E 0 -1 1 resume_gone[R=r6] ; c wake(r6) 1 ; p free(r6) 1
+E 0 -1 1 resume_gone[R=r7] ; c wake(r7) 1 ; p free(r7) 1
+E 0 -1 1 resume_gone[R=r8] ; c wake(r8) 1 ; p free(r8) 1
+E 0 -1 1 stop_waiting_gone[R=r1] ; c stop(r1) 1 ; p free(r1) 1
+E 0 -1 1 stop_waiting_gone[R=r2] ; c stop(r2) 1 ; p free(r2) 1
+E 0 -1 1 stop_waiting_gone[R=r3] ; c stop(r3) 1 ; p free(r3) 1
+E 0 -1 1 stop_waiting_gone[R=r4] ; c stop(r4) 1 ; p free(r4) 1
+E 0 -1 1 stop_waiting_gone[R=r5] ; c stop(r5) 1 ; p free(r5) 1
+E 0 -1 1 stop_waiting_gone[R=r6] ; c stop(r6) 1 ; p free(r6) 1
+E 0 -1 1 stop_waiting_gone[R=r7] ; c stop(r7) 1 ; p free(r7) 1
+E 0 -1 1 stop_waiting_gone[R=r8] ; c stop(r8) 1 ; p free(r8) 1
+E 0 -1 1 step_gone[R=r1] ; c step_ok(r1) 1 ; p free(r1) 1
+E 0 -1 1 step_gone[R=r2] ; c step_ok(r2) 1 ; p free(r2) 1
+E 0 -1 1 step_gone[R=r3] ; c step_ok(r3) 1 ; p free(r3) 1
+E 0 -1 1 step_gone[R=r4] ; c step_ok(r4) 1 ; p free(r4) 1
+E 0 -1 1 step_gone[R=r5] ; c step_ok(r5) 1 ; p free(r5) 1
+E 0 -1 1 step_gone[R=r6] ; c step_ok(r6) 1 ; p free(r6) 1
+E 0 -1 1 step_gone[R=r7] ; c step_ok(r7) 1 ; p free(r7) 1
+E 0 -1 1 step_gone[R=r8] ; c step_ok(r8) 1 ; p free(r8) 1
+E 0 -1 1 step_no_gone[R=r1] ; c step_no(r1) 1 ; p free(r1) 1
+E 0 -1 1 step_no_gone[R=r2] ; c step_no(r2) 1 ; p free(r2) 1
+E 0 -1 1 step_no_gone[R=r3] ; c step_no(r3) 1 ; p free(r3) 1
+E 0 -1 1 step_no_gone[R=r4] ; c step_no(r4) 1 ; p free(r4) 1
+E 0 -1 1 step_no_gone[R=r5] ; c step_no(r5) 1 ; p free(r5) 1
+E 0 -1 1 step_no_gone[R=r6] ; c step_no(r6) 1 ; p free(r6) 1
+E 0 -1 1 step_no_gone[R=r7] ; c step_no(r7) 1 ; p free(r7) 1
+E 0 -1 1 step_no_gone[R=r8] ; c step_no(r8) 1 ; p free(r8) 1
+E 0 -1 1 step_hand_gone[R=r1] ; c step_hand(r1) 1 ; p free(r1) 1
+E 0 -1 1 step_hand_gone[R=r2] ; c step_hand(r2) 1 ; p free(r2) 1
+E 0 -1 1 step_hand_gone[R=r3] ; c step_hand(r3) 1 ; p free(r3) 1
+E 0 -1 1 step_hand_gone[R=r4] ; c step_hand(r4) 1 ; p free(r4) 1
+E 0 -1 1 step_hand_gone[R=r5] ; c step_hand(r5) 1 ; p free(r5) 1
+E 0 -1 1 step_hand_gone[R=r6] ; c step_hand(r6) 1 ; p free(r6) 1
+E 0 -1 1 step_hand_gone[R=r7] ; c step_hand(r7) 1 ; p free(r7) 1
+E 0 -1 1 step_hand_gone[R=r8] ; c step_hand(r8) 1 ; p free(r8) 1
+E 0 -1 1 step_lost_gone[R=r1] ; c step_lost(r1) 1 ; p free(r1) 1
+E 0 -1 1 step_lost_gone[R=r2] ; c step_lost(r2) 1 ; p free(r2) 1
+E 0 -1 1 step_lost_gone[R=r3] ; c step_lost(r3) 1 ; p free(r3) 1
+E 0 -1 1 step_lost_gone[R=r4] ; c step_lost(r4) 1 ; p free(r4) 1
+E 0 -1 1 step_lost_gone[R=r5] ; c step_lost(r5) 1 ; p free(r5) 1
+E 0 -1 1 step_lost_gone[R=r6] ; c step_lost(r6) 1 ; p free(r6) 1
+E 0 -1 1 step_lost_gone[R=r7] ; c step_lost(r7) 1 ; p free(r7) 1
+E 0 -1 1 step_lost_gone[R=r8] ; c step_lost(r8) 1 ; p free(r8) 1
+E 0 -1 1 finish_gone[R=r1] ; c finish(r1) 1 ; p free(r1) 1
+E 0 -1 1 finish_gone[R=r2] ; c finish(r2) 1 ; p free(r2) 1
+E 0 -1 1 finish_gone[R=r3] ; c finish(r3) 1 ; p free(r3) 1
+E 0 -1 1 finish_gone[R=r4] ; c finish(r4) 1 ; p free(r4) 1
+E 0 -1 1 finish_gone[R=r5] ; c finish(r5) 1 ; p free(r5) 1
+E 0 -1 1 finish_gone[R=r6] ; c finish(r6) 1 ; p free(r6) 1
+E 0 -1 1 finish_gone[R=r7] ; c finish(r7) 1 ; p free(r7) 1
+E 0 -1 1 finish_gone[R=r8] ; c finish(r8) 1 ; p free(r8) 1
+I free(r1) 1 free(r2) 1 free(r3) 1 free(r4) 1 free(r5) 1 free(r6) 1 free(r7) 1 free(r8) 1
+S 0
