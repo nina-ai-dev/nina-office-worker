@@ -1,6 +1,7 @@
 name: office-worker
 version: 0.4.2
 kind: knowledge
+category: skills/office
 line: "The studio's communication assistant"
 binds:
   premises: office
