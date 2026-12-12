@@ -23,6 +23,11 @@ theirs=$(cd "$NINA_NARRATIVES/ontology" && find . -name '*.llp' -not -path '*/si
 for unit in $mine; do
   cmp -s "domains/ontology/$unit" "$NINA_NARRATIVES/ontology/$unit" || { echo "certify: domains/ontology/$unit differs from nina-narratives' ontology/$unit: copy it again" >&2; exit 1; }
 done
+# The image ships (README 0.4.2) and this repository is public: its lock without this machine's paths
+# (scripts/build_paths.py; nina-controller, 2026-12-13: the fix in the tool, not in care). Each build writes them, the
+# SITL's runs below rebuild it too: made neutral whenever this ends, a failure's end included, and checked at the end.
+runs=""
+trap 'rm -rf "$runs"; python3 scripts/build_paths.py neutral domains >/dev/null 2>&1 || true' EXIT
 step="$NINA_NARRATIVES/sitl/semworld-step"
 [ -x "$step/semworld-step" ] || (cd "$step" && go build -o semworld-step .)   # the world fold the SITL runs
 report=$(cd domains && METIS_HOME="$PWD" "$METISC" build .)
@@ -33,7 +38,6 @@ for fixture in "${fixtures[@]}"; do
   "$NINA_NARRATIVES/sitl/run.sh" "$PWD/$fixture"
 done
 runs=$(mktemp -d)
-trap 'rm -rf "$runs"' EXIT
 for scenario in scenarios/premises/*.yaml; do
   "$NINA_NARRATIVES/sitl/run.sh" "$PWD/$scenario" --out "$runs"
   "${METIS_PY:-python3}" - "$scenario" "$runs" <<'EOF'
@@ -70,3 +74,4 @@ if sc.get('arisings'):
     print('%s: %d occasions as her rules say' % (sc['scenario'], sum(1 for w in sc['arisings'] if not w.get('observed'))))
 EOF
 done
+python3 scripts/build_paths.py neutral domains   # the last build's lock: neutral, or certify fails

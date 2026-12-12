@@ -21,7 +21,9 @@ that (below).
 0.4.2 ships its built composition again (domains/build/office.image.v-78fbf5a3b56d, image.golden's; built from
 these domains by metisc at metis-lang adc3080, its lock's build paths made neutral): after 0.1.0 it had left the
 repository, and a machine with no compiler could run no newer office (its home controls were disabled). A change
-of the rules: rebuild, replace the folder and its name in .gitignore, with image.golden.
+of the rules: rebuild, replace the folder and its name in .gitignore, with image.golden. certify.sh makes the
+lock's paths neutral itself whenever it ends (scripts/build_paths.py), and CI fails on a home path (/home/, /Users/)
+in any tracked file under domains/build.
 
 0.4.3 re-syncs every unit SOURCES.md lists after the home's step 7 (HOME-MODEL.md §10): her member devices in
 place of the lights card, office_director routing ask_devices to it. It ships domains/build/office.image.v-c87060a7152b

@@ -72,9 +72,17 @@ jobs:
           for p in metispy metis-catalog metis-loop/sdk metis-worlds/libs/semantic-world metis-agent/py; do
             venv/bin/pip install -q --no-deps -e "perotheia-packages/$p"
           done
+      - name: no machine's paths in the shipped build (scripts/build_paths.py and its test)
+        working-directory: nina-office-worker
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          git ls-files -z domains/build | xargs -0 python3 scripts/build_paths.py check
       - name: certify the Office Worker (its image, Volume II's twelve chapters)
         env:
           METISC: ${{ github.workspace }}/perotheia-packages/metis-lang/src/metisc
           METIS_PY: ${{ github.workspace }}/venv/bin/python
           NINA_NARRATIVES: ${{ github.workspace }}/nina-narratives
         run: bash nina-office-worker/certify.sh
+      - name: the build certify made is neutral too (its lock rebuilt here, under /home/runner)
+        working-directory: nina-office-worker
+        run: git ls-files -z domains/build | xargs -0 python3 scripts/build_paths.py check
