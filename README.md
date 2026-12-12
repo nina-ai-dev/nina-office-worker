@@ -28,6 +28,10 @@ place of the lights card, office_director routing ask_devices to it. It ships do
 (built by metisc at metis-lang 1728d03; its lock's build paths made neutral as in 0.4.2: /build/office-worker/domains,
 /build/metis-lang/iface).
 
+0.4.4 re-syncs the agenda unit from nina-google-plugin e360b5e: a write that did not reach the calendar or list is
+said without naming Home Assistant ("It did not reach {C}, so it is not done."). It ships
+domains/build/office.image.v-f204ed9fc1db, built and made neutral as 0.4.3's.
+
 ## On top of the home (0.4.0)
 
 Office Worker sits on top of Home (the maintainer, 2026-12-09): the two are orthogonal. Sensing and building

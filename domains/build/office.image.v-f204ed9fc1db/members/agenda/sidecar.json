@@ -340,7 +340,7 @@
    "rule": "write_failed",
    "kind": "clause",
    "stage": "serve",
-   "line": "It did not reach {C}: Home Assistant refused it."
+   "line": "It did not reach {C}, so it is not done."
   },
   {
    "i": 37,
@@ -349,7 +349,7 @@
    "rule": "write_failed",
    "kind": "clause",
    "stage": "serve",
-   "line": "It did not reach {C}: Home Assistant refused it."
+   "line": "It did not reach {C}, so it is not done."
   },
   {
    "i": 38,
@@ -358,7 +358,7 @@
    "rule": "write_failed",
    "kind": "clause",
    "stage": "serve",
-   "line": "It did not reach {C}: Home Assistant refused it."
+   "line": "It did not reach {C}, so it is not done."
   },
   {
    "i": 39,
@@ -367,7 +367,7 @@
    "rule": "write_failed",
    "kind": "clause",
    "stage": "serve",
-   "line": "It did not reach {C}: Home Assistant refused it."
+   "line": "It did not reach {C}, so it is not done."
   },
   {
    "i": 40,
@@ -376,7 +376,7 @@
    "rule": "write_failed",
    "kind": "clause",
    "stage": "serve",
-   "line": "It did not reach {C}: Home Assistant refused it."
+   "line": "It did not reach {C}, so it is not done."
   },
   {
    "i": 41,
@@ -385,7 +385,7 @@
    "rule": "write_failed",
    "kind": "clause",
    "stage": "serve",
-   "line": "It did not reach {C}: Home Assistant refused it."
+   "line": "It did not reach {C}, so it is not done."
   }
  ],
  "cards": [
@@ -683,7 +683,7 @@
     {
      "name": "write_failed",
      "stage": "serve",
-     "doc": "It did not reach {C}: Home Assistant refused it.",
+     "doc": "It did not reach {C}, so it is not done.",
      "premises": [
       {
        "atom": "failed(C)",

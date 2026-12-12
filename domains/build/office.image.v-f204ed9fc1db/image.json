@@ -1,7 +1,7 @@
 {
   "format": "metis-image/1",
   "name": "office",
-  "composition_key": "f4a71260b2beb246facfa85c0a4195defbfae126e76b57a0d2f4a5a12072e3c2",
+  "composition_key": "167c8dec59a001f34fa7094d5ecc0018db8af04c3be5ea29d648e3afd90c0cf0",
   "toolchain": {
     "metisc": "metisc",
     "spec": [15, 16, 17]
@@ -351,9 +351,9 @@
       "name": "agenda",
       "role": "specialist",
       "bundle": "members/agenda",
-      "bundle_key": "e86a7d2b29bb",
+      "bundle_key": "bae5c190d55c",
       "wire_key": "87c47bfb5c91819014b81b4f80bedec8343ad2f670ab55031cc508fb60f8d372",
-      "source_key": "a233a554a6279e04bd3e81913f7f874f2caac9ccdff603e298899aff1dbac9cf",
+      "source_key": "1c7863dc13b91666473a245680ea7705cb8522ba7d1f867bfe6b4630c85ef8d9",
       "program": "agenda.llp",
       "host": null,
       "clock": {
@@ -366,7 +366,7 @@
       },
       "status": {},
       "display": "the agenda",
-      "line": "agenda: Nina's events on her own calendar and her to-dos on your task list, through Home Assistant",
+      "line": "agenda: Nina's events on her own calendar and her to-dos on your task list",
       "voice": "line"
     },
     {

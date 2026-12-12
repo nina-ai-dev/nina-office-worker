@@ -325,8 +325,8 @@
       ]
     },
     "agenda": {
-      "bundle": "e86a7d2b29bb",
-      "source": "a233a554a6279e04bd3e81913f7f874f2caac9ccdff603e298899aff1dbac9cf",
+      "bundle": "bae5c190d55c",
+      "source": "1c7863dc13b91666473a245680ea7705cb8522ba7d1f867bfe6b4630c85ef8d9",
       "host": "manifest",
       "dir": {
         "place": "dir",
@@ -1041,5 +1041,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "c87060a7152b13088096a80ee340196acb74f1c3ae3a1787649866515803cc44"
+  "image": "f204ed9fc1db6fcc3767dd6751ca285932ee6ca08d37dd71d9843edef849bff5"
 }

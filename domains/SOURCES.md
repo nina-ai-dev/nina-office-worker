@@ -8,7 +8,7 @@ changed here; a difference is a re-sync. certify.sh checks nina-narratives' own 
 |---|---|---|
 | devices, timers, music, habits, temperament, escalate, routines, told, shared/again.llp, shared/offers.llp, taste_domain.llp | nina-narratives devices/ | 36ddc0d |
 | air, comfort, scenes, glow | nina-ha-plugin domains/ | f89b852 |
-| agenda | nina-google-plugin domains/ | 7fbdb00 |
+| agenda | nina-google-plugin domains/ | e360b5e |
 | iface/home.llp, iface/home.yaml, shared/home_world.llp, shared/live_map.llp, shared/home_map.llp | nina-household-plugin domains/ | 4ca0bca |
 | ontology/ (its .llp files: her ontology, the security protocol and the pursuit with it; testdata/lights, the retired card kept for its tests) | nina-narratives ontology/ | 36ddc0d |
 
