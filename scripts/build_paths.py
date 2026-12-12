@@ -8,25 +8,43 @@ covers the lock (its members' hashes are of their own files), so the image stays
 
     python3 scripts/build_paths.py neutral domains     every image.lock under domains/build with neutral paths;
                                                        exit 1 when a home path is left in one
-    python3 scripts/build_paths.py check FILE...       exit 1 when a file carries an absolute home path (CI: the
-                                                       tracked files under domains/build)
+    python3 scripts/build_paths.py check [FILE...]     exit 1 when a file carries an absolute home path; no FILE:
+                                                       every tracked file under domains/build (git ls-files), and
+                                                       exit 2 when there is none to check, never a silent pass
 """
+import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
 DOMAINS = "/build/office-worker/domains"     # 0.4.2's neutral names
 IFACE = "/build/metis-lang/iface"
 HOME = re.compile(r"/home/|/Users/")
-_IFACE = re.compile(r'"[^"]*/metis-lang/iface(?=[/"])')
+REPO = Path(__file__).resolve().parent.parent
+
+
+def _prefix(text, old, new):
+    """Every path that is old or under it (a JSON string's start, then the end or a /) named new instead."""
+    return re.sub(r'"' + re.escape(old) + r'(?=[/"])', lambda _: '"' + new, text)
 
 
 def neutral_text(text, domains):
-    """The lock's text with the domains folder (absolute: as reached, and resolved) and metis-lang's iface named
-    neutrally."""
-    for d in sorted({str(Path(domains).absolute()), str(Path(domains).resolve())}, key=len, reverse=True):
-        text = text.replace(d, DOMAINS)
-    return _IFACE.sub('"' + IFACE, text)
+    """The lock's text with its places named neutrally, by what the lock itself says it read (its "places": root and
+    home, the domains; std, the iface it was built with, whatever its folder is called: nina-controller's
+    metis-lang-abi4), and every path under each; the domains folder as reached and resolved too."""
+    try:
+        places = json.loads(text).get("places") or {}
+    except (ValueError, AttributeError):
+        places = {}
+    olds = {str(Path(domains).absolute()): DOMAINS, str(Path(domains).resolve()): DOMAINS}
+    for place, new in (("root", DOMAINS), ("home", DOMAINS), ("std", IFACE)):
+        old = places.get(place) if isinstance(places, dict) else None
+        if isinstance(old, str) and old.rstrip("/") not in ("", new):
+            olds[old.rstrip("/")] = new
+    for old in sorted(olds, key=len, reverse=True):   # the longest first: a place inside another keeps its own name
+        text = _prefix(text, old, olds[old])
+    return text
 
 
 def neutral(domains):
@@ -41,6 +59,12 @@ def neutral(domains):
         if HOME.search(new):
             left.append(lock)
     return left
+
+
+def tracked(repo=REPO):
+    """The tracked files under domains/build (git ls-files), as paths."""
+    out = subprocess.run(["git", "-C", str(repo), "ls-files", "-z", "domains/build"], capture_output=True, check=True).stdout
+    return [Path(repo) / f for f in out.decode().split("\0") if f]
 
 
 def carrying(files):
@@ -65,7 +89,13 @@ def main(argv):
             print("build_paths: %s still carries a home path after it was made neutral" % lock, file=sys.stderr)
         return 1 if left else 0
     if argv and argv[0] == "check":
-        bad = carrying(argv[1:])
+        files = argv[1:]
+        if not files:
+            files = tracked()
+            if not files:
+                print("build_paths: check: no tracked file under domains/build to check (name the files)", file=sys.stderr)
+                return 2
+        bad = carrying(files)
         for b in bad:
             print("build_paths: an absolute home path in a shipped build file: " + b, file=sys.stderr)
         return 1 if bad else 0
