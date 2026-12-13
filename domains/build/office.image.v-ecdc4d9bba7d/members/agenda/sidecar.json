@@ -1,7 +1,7 @@
 {
  "format": "metis-sidecar/1",
  "catalog": "agenda",
- "key": "87c47bfb5c91819014b81b4f80bedec8343ad2f670ab55031cc508fb60f8d372",
+ "key": "8f06af5bf308281779ae67210dac7e5551b9827773a74948a6c9174204ab266e",
  "extensions": [],
  "init": {},
  "steps": 0,
@@ -173,7 +173,7 @@
   },
   {
    "i": 18,
-   "canon": 31,
+   "canon": 43,
    "name": "left_theirs[C=nina_cal]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -182,7 +182,7 @@
   },
   {
    "i": 19,
-   "canon": 32,
+   "canon": 44,
    "name": "left_theirs[C=nina_local]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -191,7 +191,7 @@
   },
   {
    "i": 20,
-   "canon": 34,
+   "canon": 46,
    "name": "left_theirs[C=person_cal]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -200,7 +200,7 @@
   },
   {
    "i": 21,
-   "canon": 30,
+   "canon": 42,
    "name": "left_theirs[C=my_tasks]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -209,7 +209,7 @@
   },
   {
    "i": 22,
-   "canon": 33,
+   "canon": 45,
    "name": "left_theirs[C=nina_todo]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -218,7 +218,7 @@
   },
   {
    "i": 23,
-   "canon": 35,
+   "canon": 47,
    "name": "left_theirs[C=shopping]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -227,7 +227,7 @@
   },
   {
    "i": 24,
-   "canon": 25,
+   "canon": 37,
    "name": "left_shared[C=nina_cal]",
    "rule": "left_shared",
    "kind": "clause",
@@ -236,7 +236,7 @@
   },
   {
    "i": 25,
-   "canon": 26,
+   "canon": 38,
    "name": "left_shared[C=nina_local]",
    "rule": "left_shared",
    "kind": "clause",
@@ -245,7 +245,7 @@
   },
   {
    "i": 26,
-   "canon": 28,
+   "canon": 40,
    "name": "left_shared[C=person_cal]",
    "rule": "left_shared",
    "kind": "clause",
@@ -254,7 +254,7 @@
   },
   {
    "i": 27,
-   "canon": 24,
+   "canon": 36,
    "name": "left_shared[C=my_tasks]",
    "rule": "left_shared",
    "kind": "clause",
@@ -263,7 +263,7 @@
   },
   {
    "i": 28,
-   "canon": 27,
+   "canon": 39,
    "name": "left_shared[C=nina_todo]",
    "rule": "left_shared",
    "kind": "clause",
@@ -272,7 +272,7 @@
   },
   {
    "i": 29,
-   "canon": 29,
+   "canon": 41,
    "name": "left_shared[C=shopping]",
    "rule": "left_shared",
    "kind": "clause",
@@ -281,7 +281,7 @@
   },
   {
    "i": 30,
-   "canon": 37,
+   "canon": 49,
    "name": "left_unclear[C=nina_cal]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -290,7 +290,7 @@
   },
   {
    "i": 31,
-   "canon": 38,
+   "canon": 50,
    "name": "left_unclear[C=nina_local]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -299,7 +299,7 @@
   },
   {
    "i": 32,
-   "canon": 40,
+   "canon": 52,
    "name": "left_unclear[C=person_cal]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -308,7 +308,7 @@
   },
   {
    "i": 33,
-   "canon": 36,
+   "canon": 48,
    "name": "left_unclear[C=my_tasks]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -317,7 +317,7 @@
   },
   {
    "i": 34,
-   "canon": 39,
+   "canon": 51,
    "name": "left_unclear[C=nina_todo]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -326,7 +326,7 @@
   },
   {
    "i": 35,
-   "canon": 41,
+   "canon": 53,
    "name": "left_unclear[C=shopping]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -335,6 +335,114 @@
   },
   {
    "i": 36,
+   "canon": 31,
+   "name": "left_repeating[C=nina_cal]",
+   "rule": "left_repeating",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That event on {C} repeats. Just this one, or all of them?"
+  },
+  {
+   "i": 37,
+   "canon": 32,
+   "name": "left_repeating[C=nina_local]",
+   "rule": "left_repeating",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That event on {C} repeats. Just this one, or all of them?"
+  },
+  {
+   "i": 38,
+   "canon": 34,
+   "name": "left_repeating[C=person_cal]",
+   "rule": "left_repeating",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That event on {C} repeats. Just this one, or all of them?"
+  },
+  {
+   "i": 39,
+   "canon": 30,
+   "name": "left_repeating[C=my_tasks]",
+   "rule": "left_repeating",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That event on {C} repeats. Just this one, or all of them?"
+  },
+  {
+   "i": 40,
+   "canon": 33,
+   "name": "left_repeating[C=nina_todo]",
+   "rule": "left_repeating",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That event on {C} repeats. Just this one, or all of them?"
+  },
+  {
+   "i": 41,
+   "canon": 35,
+   "name": "left_repeating[C=shopping]",
+   "rule": "left_repeating",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That event on {C} repeats. Just this one, or all of them?"
+  },
+  {
+   "i": 42,
+   "canon": 25,
+   "name": "left_readonly[C=nina_cal]",
+   "rule": "left_readonly",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That calendar is read-only for me, so I can't take it off."
+  },
+  {
+   "i": 43,
+   "canon": 26,
+   "name": "left_readonly[C=nina_local]",
+   "rule": "left_readonly",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That calendar is read-only for me, so I can't take it off."
+  },
+  {
+   "i": 44,
+   "canon": 28,
+   "name": "left_readonly[C=person_cal]",
+   "rule": "left_readonly",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That calendar is read-only for me, so I can't take it off."
+  },
+  {
+   "i": 45,
+   "canon": 24,
+   "name": "left_readonly[C=my_tasks]",
+   "rule": "left_readonly",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That calendar is read-only for me, so I can't take it off."
+  },
+  {
+   "i": 46,
+   "canon": 27,
+   "name": "left_readonly[C=nina_todo]",
+   "rule": "left_readonly",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That calendar is read-only for me, so I can't take it off."
+  },
+  {
+   "i": 47,
+   "canon": 29,
+   "name": "left_readonly[C=shopping]",
+   "rule": "left_readonly",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That calendar is read-only for me, so I can't take it off."
+  },
+  {
+   "i": 48,
    "canon": 19,
    "name": "write_failed[C=nina_cal]",
    "rule": "write_failed",
@@ -343,7 +451,7 @@
    "line": "It did not reach {C}, so it is not done."
   },
   {
-   "i": 37,
+   "i": 49,
    "canon": 20,
    "name": "write_failed[C=nina_local]",
    "rule": "write_failed",
@@ -352,7 +460,7 @@
    "line": "It did not reach {C}, so it is not done."
   },
   {
-   "i": 38,
+   "i": 50,
    "canon": 22,
    "name": "write_failed[C=person_cal]",
    "rule": "write_failed",
@@ -361,7 +469,7 @@
    "line": "It did not reach {C}, so it is not done."
   },
   {
-   "i": 39,
+   "i": 51,
    "canon": 18,
    "name": "write_failed[C=my_tasks]",
    "rule": "write_failed",
@@ -370,7 +478,7 @@
    "line": "It did not reach {C}, so it is not done."
   },
   {
-   "i": 40,
+   "i": 52,
    "canon": 21,
    "name": "write_failed[C=nina_todo]",
    "rule": "write_failed",
@@ -379,7 +487,7 @@
    "line": "It did not reach {C}, so it is not done."
   },
   {
-   "i": 41,
+   "i": 53,
    "canon": 23,
    "name": "write_failed[C=shopping]",
    "rule": "write_failed",
@@ -681,6 +789,34 @@
      "target": null
     },
     {
+     "name": "left_repeating",
+     "stage": "serve",
+     "doc": "That event on {C} repeats. Just this one, or all of them?",
+     "premises": [
+      {
+       "atom": "repeating(C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
+     "name": "left_readonly",
+     "stage": "serve",
+     "doc": "That calendar is read-only for me, so I can't take it off.",
+     "premises": [
+      {
+       "atom": "readonly(C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
      "name": "write_failed",
      "stage": "serve",
      "doc": "It did not reach {C}, so it is not done.",
@@ -905,6 +1041,14 @@
      "doc": ""
     },
     {
+     "name": "repeating",
+     "doc": ""
+    },
+    {
+     "name": "readonly",
+     "doc": ""
+    },
+    {
      "name": "done",
      "doc": ""
     },
@@ -980,6 +1124,8 @@
      "theirs",
      "shared",
      "unclear",
+     "repeating",
+     "readonly",
      "done",
      "refused",
      "put",

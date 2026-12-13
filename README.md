@@ -34,6 +34,10 @@ place of the lights card, office_director routing ask_devices to it. It ships do
 said without naming Home Assistant ("It did not reach {C}, so it is not done."). It ships
 domains/build/office.image.v-f204ed9fc1db, built and made neutral as 0.4.3's.
 
+0.4.5 re-syncs the agenda unit from nina-google-plugin 85b4cbf (0.15.5): an event of hers that repeats is asked about
+("Just this one, or all of them?", the person's answer in the scope slot), and a calendar she may only read is said
+("That calendar is read-only for me, so I can't take it off."). It ships domains/build/office.image.v-ecdc4d9bba7d.
+
 ## On top of the home (0.4.0)
 
 Office Worker sits on top of Home (the maintainer, 2026-12-09): the two are orthogonal. Sensing and building
