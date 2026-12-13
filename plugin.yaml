@@ -1,8 +1,10 @@
 name: office-worker
-version: 0.4.6
+version: 0.4.7
 kind: knowledge
 category: skills/office
 line: "The studio's communication assistant"
+requires: [google-services]                 # her calendar, mail, documents and tasks: without them she cannot do the office's
+                                            # work (the user, 2026-12-13); an install of this is refused until it is installed
 binds:
   premises: office
   role: community-organizer
