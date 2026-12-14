@@ -38,6 +38,13 @@ domains/build/office.image.v-f204ed9fc1db, built and made neutral as 0.4.3's.
 ("Just this one, or all of them?", the person's answer in the scope slot), and a calendar she may only read is said
 ("That calendar is read-only for me, so I can't take it off."). It ships domains/build/office.image.v-ecdc4d9bba7d.
 
+0.4.7 re-syncs her ontology from nina-narratives 2c97de3 (one tree: her units in behavior/ and policy/, her class tree as
+the united vocabulary's sub_class), and carries what her host reads of it: ontology.llp and all it includes,
+provides.yaml and classes/above.tsv (0.4.6's copy had her rules only, so a class of the united vocabulary named by a
+plugin was not judged as one of hers here; scripts/sync_ontology.py copies it, certify.sh checks it). Built by
+metis-lang 12c19ce; needs nina-live with core/units.go and metis-runtime 4a0e51b or later (they find her units in
+their groups). It ships domains/build/office.image.v-cf01f4802ca9.
+
 ## On top of the home (0.4.0)
 
 Office Worker sits on top of Home (the maintainer, 2026-12-09): the two are orthogonal. Sensing and building

@@ -16,13 +16,9 @@ for unit in timers/timers.llp music/music.llp music/intent.yaml music/bridge.yam
   cmp -s "domains/$unit" "$home/$unit" || { echo "certify: domains/$unit differs from the home's ($home/$unit): copy it again" >&2; exit 1; }
 done
 # Her ontology, the same: one ontology and one security protocol for every premises (the user, 2026-12-12: the office
-# has no consent mechanism of its own). Each of its rule files is a copy of nina-narratives' ontology/, none added.
-mine=$(cd domains/ontology && find . -name '*.llp' | sort)
-theirs=$(cd "$NINA_NARRATIVES/ontology" && find . -name '*.llp' -not -path '*/sim/*' | sort)
-[ "$mine" = "$theirs" ] || { echo "certify: domains/ontology's rule files are not nina-narratives' ontology/'s: copy it again" >&2; diff <(echo "$mine") <(echo "$theirs") >&2; exit 1; }
-for unit in $mine; do
-  cmp -s "domains/ontology/$unit" "$NINA_NARRATIVES/ontology/$unit" || { echo "certify: domains/ontology/$unit differs from nina-narratives' ontology/$unit: copy it again" >&2; exit 1; }
-done
+# has no consent mechanism of its own). domains/ontology is a copy of what her host reads of nina-narratives'
+# ontology/ (ontology.llp and all it includes, provides.yaml, classes/above.tsv), none added: scripts/sync_ontology.py.
+python3 scripts/sync_ontology.py "$NINA_NARRATIVES" --check || { echo "certify: domains/ontology is not nina-narratives' ontology: copy it again" >&2; exit 1; }
 # The image ships (README 0.4.2) and this repository is public: its lock without this machine's paths
 # (scripts/build_paths.py; nina-controller, 2026-12-13: the fix in the tool, not in care). Each build writes them, the
 # SITL's runs below rebuild it too: made neutral whenever this ends, a failure's end included, and checked at the end.
