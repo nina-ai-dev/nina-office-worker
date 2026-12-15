@@ -1679,18 +1679,18 @@ E 0 -1 1 foresee_far[D=storm,S=outside,Q=noise,C=meeting,L=high] ; c ahead(storm
 E 0 -1 1 foresee_far[D=storm,S=outside,Q=noise,C=rest,L=high] ; c ahead(storm,outside) 1 ; o foreseen(rest,storm,noise,high) 1 ; p at(rest,here) 1
 E 0 -1 1 foresee_far[D=storm,S=outside,Q=noise,C=sleep,L=high] ; c ahead(storm,outside) 1 ; o foreseen(sleep,storm,noise,high) 1 ; p at(sleep,here) 1
 E 0 -1 1 foresee_far[D=storm,S=outside,Q=noise,C=work,L=high] ; c ahead(storm,outside) 1 ; o foreseen(work,storm,noise,high) 1 ; p at(work,here) 1
-E 0 -1 1 spoil[D=disruption,S=here,C=journey] ; c ahead(disruption,here) 1 ; o threatened(journey,disruption) 1 ; p coming(journey) 1
-E 0 -1 1 spoil[D=disruption,S=here,C=leg] ; c ahead(disruption,here) 1 ; o threatened(leg,disruption) 1 ; p coming(leg) 1
-E 0 -1 1 spoil[D=disruption,S=beside,C=journey] ; c ahead(disruption,beside) 1 ; o threatened(journey,disruption) 1 ; p coming(journey) 1
-E 0 -1 1 spoil[D=disruption,S=beside,C=leg] ; c ahead(disruption,beside) 1 ; o threatened(leg,disruption) 1 ; p coming(leg) 1
-E 0 -1 1 spoil[D=disruption,S=outside,C=journey] ; c ahead(disruption,outside) 1 ; o threatened(journey,disruption) 1 ; p coming(journey) 1
-E 0 -1 1 spoil[D=disruption,S=outside,C=leg] ; c ahead(disruption,outside) 1 ; o threatened(leg,disruption) 1 ; p coming(leg) 1
-E 0 -1 1 spoil_now[D=disruption,S=here,C=journey] ; c ahead(disruption,here) 1 ; o threatened(journey,disruption) 1 ; p going(journey) 1
-E 0 -1 1 spoil_now[D=disruption,S=here,C=leg] ; c ahead(disruption,here) 1 ; o threatened(leg,disruption) 1 ; p going(leg) 1
-E 0 -1 1 spoil_now[D=disruption,S=beside,C=journey] ; c ahead(disruption,beside) 1 ; o threatened(journey,disruption) 1 ; p going(journey) 1
-E 0 -1 1 spoil_now[D=disruption,S=beside,C=leg] ; c ahead(disruption,beside) 1 ; o threatened(leg,disruption) 1 ; p going(leg) 1
-E 0 -1 1 spoil_now[D=disruption,S=outside,C=journey] ; c ahead(disruption,outside) 1 ; o threatened(journey,disruption) 1 ; p going(journey) 1
-E 0 -1 1 spoil_now[D=disruption,S=outside,C=leg] ; c ahead(disruption,outside) 1 ; o threatened(leg,disruption) 1 ; p going(leg) 1
+E 0 -1 1 spoil[D=disruption,S=here,C=journey] ; c ahead(disruption,here) 1 ; o threatened(journey,disruption) 1 warned(journey) 1 ; p coming(journey) 1
+E 0 -1 1 spoil[D=disruption,S=here,C=leg] ; c ahead(disruption,here) 1 ; o threatened(leg,disruption) 1 warned(leg) 1 ; p coming(leg) 1
+E 0 -1 1 spoil[D=disruption,S=beside,C=journey] ; c ahead(disruption,beside) 1 ; o threatened(journey,disruption) 1 warned(journey) 1 ; p coming(journey) 1
+E 0 -1 1 spoil[D=disruption,S=beside,C=leg] ; c ahead(disruption,beside) 1 ; o threatened(leg,disruption) 1 warned(leg) 1 ; p coming(leg) 1
+E 0 -1 1 spoil[D=disruption,S=outside,C=journey] ; c ahead(disruption,outside) 1 ; o threatened(journey,disruption) 1 warned(journey) 1 ; p coming(journey) 1
+E 0 -1 1 spoil[D=disruption,S=outside,C=leg] ; c ahead(disruption,outside) 1 ; o threatened(leg,disruption) 1 warned(leg) 1 ; p coming(leg) 1
+E 0 -1 1 spoil_now[D=disruption,S=here,C=journey] ; c ahead(disruption,here) 1 ; o threatened(journey,disruption) 1 warned(journey) 1 ; p going(journey) 1
+E 0 -1 1 spoil_now[D=disruption,S=here,C=leg] ; c ahead(disruption,here) 1 ; o threatened(leg,disruption) 1 warned(leg) 1 ; p going(leg) 1
+E 0 -1 1 spoil_now[D=disruption,S=beside,C=journey] ; c ahead(disruption,beside) 1 ; o threatened(journey,disruption) 1 warned(journey) 1 ; p going(journey) 1
+E 0 -1 1 spoil_now[D=disruption,S=beside,C=leg] ; c ahead(disruption,beside) 1 ; o threatened(leg,disruption) 1 warned(leg) 1 ; p going(leg) 1
+E 0 -1 1 spoil_now[D=disruption,S=outside,C=journey] ; c ahead(disruption,outside) 1 ; o threatened(journey,disruption) 1 warned(journey) 1 ; p going(journey) 1
+E 0 -1 1 spoil_now[D=disruption,S=outside,C=leg] ; c ahead(disruption,outside) 1 ; o threatened(leg,disruption) 1 warned(leg) 1 ; p going(leg) 1
 E 0 -1 1 harmed[K=hazard,S=here,J=hazard] ; c arose(hazard,here) 1 ; o at(hazard,here) 1 harm(hazard,here) 1
 E 0 -1 1 harmed[K=hazard,S=beside,J=hazard] ; c arose(hazard,beside) 1 ; o at(hazard,beside) 1 harm(hazard,beside) 1
 E 0 -1 1 harmed[K=hazard,S=outside,J=hazard] ; c arose(hazard,outside) 1 ; o at(hazard,outside) 1 harm(hazard,outside) 1
@@ -5633,6 +5633,89 @@ E 0 -1 1 tell_harm[K=unnamed_b,S=outside] ; c harm(unnamed_b,outside) 1 ; o tell
 E 0 -1 1 tell_harm[K=unnamed_c,S=here] ; c harm(unnamed_c,here) 1 ; o telling(urgent,unnamed_c) 1
 E 0 -1 1 tell_harm[K=unnamed_c,S=beside] ; c harm(unnamed_c,beside) 1 ; o telling(urgent,unnamed_c) 1
 E 0 -1 1 tell_harm[K=unnamed_c,S=outside] ; c harm(unnamed_c,outside) 1 ; o telling(urgent,unnamed_c) 1
+E 0 -1 1 tell_warned[K=thing] ; c warned(thing) 1 ; o telling(urgent,thing) 1
+E 0 -1 1 tell_warned[K=agent] ; c warned(agent) 1 ; o telling(urgent,agent) 1
+E 0 -1 1 tell_warned[K=person] ; c warned(person) 1 ; o telling(urgent,person) 1
+E 0 -1 1 tell_warned[K=group] ; c warned(group) 1 ; o telling(urgent,group) 1
+E 0 -1 1 tell_warned[K=service_agent] ; c warned(service_agent) 1 ; o telling(urgent,service_agent) 1
+E 0 -1 1 tell_warned[K=place] ; c warned(place) 1 ; o telling(urgent,place) 1
+E 0 -1 1 tell_warned[K=device] ; c warned(device) 1 ; o telling(urgent,device) 1
+E 0 -1 1 tell_warned[K=opening] ; c warned(opening) 1 ; o telling(urgent,opening) 1
+E 0 -1 1 tell_warned[K=window] ; c warned(window) 1 ; o telling(urgent,window) 1
+E 0 -1 1 tell_warned[K=door] ; c warned(door) 1 ; o telling(urgent,door) 1
+E 0 -1 1 tell_warned[K=lock] ; c warned(lock) 1 ; o telling(urgent,lock) 1
+E 0 -1 1 tell_warned[K=supply] ; c warned(supply) 1 ; o telling(urgent,supply) 1
+E 0 -1 1 tell_warned[K=food] ; c warned(food) 1 ; o telling(urgent,food) 1
+E 0 -1 1 tell_warned[K=cleaner] ; c warned(cleaner) 1 ; o telling(urgent,cleaner) 1
+E 0 -1 1 tell_warned[K=tool] ; c warned(tool) 1 ; o telling(urgent,tool) 1
+E 0 -1 1 tell_warned[K=record] ; c warned(record) 1 ; o telling(urgent,record) 1
+E 0 -1 1 tell_warned[K=plan] ; c warned(plan) 1 ; o telling(urgent,plan) 1
+E 0 -1 1 tell_warned[K=appointment] ; c warned(appointment) 1 ; o telling(urgent,appointment) 1
+E 0 -1 1 tell_warned[K=entry] ; c warned(entry) 1 ; o telling(urgent,entry) 1
+E 0 -1 1 tell_warned[K=automation_definition] ; c warned(automation_definition) 1 ; o telling(urgent,automation_definition) 1
+E 0 -1 1 tell_warned[K=statement] ; c warned(statement) 1 ; o telling(urgent,statement) 1
+E 0 -1 1 tell_warned[K=occurrence] ; c warned(occurrence) 1 ; o telling(urgent,occurrence) 1
+E 0 -1 1 tell_warned[K=activity] ; c warned(activity) 1 ; o telling(urgent,activity) 1
+E 0 -1 1 tell_warned[K=function] ; c warned(function) 1 ; o telling(urgent,function) 1
+E 0 -1 1 tell_warned[K=phenomenon] ; c warned(phenomenon) 1 ; o telling(urgent,phenomenon) 1
+E 0 -1 1 tell_warned[K=procedure] ; c warned(procedure) 1 ; o telling(urgent,procedure) 1
+E 0 -1 1 tell_warned[K=cooking] ; c warned(cooking) 1 ; o telling(urgent,cooking) 1
+E 0 -1 1 tell_warned[K=washing] ; c warned(washing) 1 ; o telling(urgent,washing) 1
+E 0 -1 1 tell_warned[K=cleaning] ; c warned(cleaning) 1 ; o telling(urgent,cleaning) 1
+E 0 -1 1 tell_warned[K=gathering] ; c warned(gathering) 1 ; o telling(urgent,gathering) 1
+E 0 -1 1 tell_warned[K=meeting] ; c warned(meeting) 1 ; o telling(urgent,meeting) 1
+E 0 -1 1 tell_warned[K=meal] ; c warned(meal) 1 ; o telling(urgent,meal) 1
+E 0 -1 1 tell_warned[K=rest] ; c warned(rest) 1 ; o telling(urgent,rest) 1
+E 0 -1 1 tell_warned[K=sleep] ; c warned(sleep) 1 ; o telling(urgent,sleep) 1
+E 0 -1 1 tell_warned[K=play] ; c warned(play) 1 ; o telling(urgent,play) 1
+E 0 -1 1 tell_warned[K=music] ; c warned(music) 1 ; o telling(urgent,music) 1
+E 0 -1 1 tell_warned[K=viewing] ; c warned(viewing) 1 ; o telling(urgent,viewing) 1
+E 0 -1 1 tell_warned[K=bathing] ; c warned(bathing) 1 ; o telling(urgent,bathing) 1
+E 0 -1 1 tell_warned[K=task] ; c warned(task) 1 ; o telling(urgent,task) 1
+E 0 -1 1 tell_warned[K=airing] ; c warned(airing) 1 ; o telling(urgent,airing) 1
+E 0 -1 1 tell_warned[K=heating] ; c warned(heating) 1 ; o telling(urgent,heating) 1
+E 0 -1 1 tell_warned[K=cooling] ; c warned(cooling) 1 ; o telling(urgent,cooling) 1
+E 0 -1 1 tell_warned[K=dehumidifying] ; c warned(dehumidifying) 1 ; o telling(urgent,dehumidifying) 1
+E 0 -1 1 tell_warned[K=lighting] ; c warned(lighting) 1 ; o telling(urgent,lighting) 1
+E 0 -1 1 tell_warned[K=shading] ; c warned(shading) 1 ; o telling(urgent,shading) 1
+E 0 -1 1 tell_warned[K=timer] ; c warned(timer) 1 ; o telling(urgent,timer) 1
+E 0 -1 1 tell_warned[K=scene] ; c warned(scene) 1 ; o telling(urgent,scene) 1
+E 0 -1 1 tell_warned[K=mood] ; c warned(mood) 1 ; o telling(urgent,mood) 1
+E 0 -1 1 tell_warned[K=climate] ; c warned(climate) 1 ; o telling(urgent,climate) 1
+E 0 -1 1 tell_warned[K=weather] ; c warned(weather) 1 ; o telling(urgent,weather) 1
+E 0 -1 1 tell_warned[K=rain] ; c warned(rain) 1 ; o telling(urgent,rain) 1
+E 0 -1 1 tell_warned[K=sunshine] ; c warned(sunshine) 1 ; o telling(urgent,sunshine) 1
+E 0 -1 1 tell_warned[K=frost] ; c warned(frost) 1 ; o telling(urgent,frost) 1
+E 0 -1 1 tell_warned[K=heatwave] ; c warned(heatwave) 1 ; o telling(urgent,heatwave) 1
+E 0 -1 1 tell_warned[K=storm] ; c warned(storm) 1 ; o telling(urgent,storm) 1
+E 0 -1 1 tell_warned[K=hazard] ; c warned(hazard) 1 ; o telling(urgent,hazard) 1
+E 0 -1 1 tell_warned[K=smoke] ; c warned(smoke) 1 ; o telling(urgent,smoke) 1
+E 0 -1 1 tell_warned[K=leak] ; c warned(leak) 1 ; o telling(urgent,leak) 1
+E 0 -1 1 tell_warned[K=gas_hazard] ; c warned(gas_hazard) 1 ; o telling(urgent,gas_hazard) 1
+E 0 -1 1 tell_warned[K=overheating] ; c warned(overheating) 1 ; o telling(urgent,overheating) 1
+E 0 -1 1 tell_warned[K=arrival] ; c warned(arrival) 1 ; o telling(urgent,arrival) 1
+E 0 -1 1 tell_warned[K=lingering] ; c warned(lingering) 1 ; o telling(urgent,lingering) 1
+E 0 -1 1 tell_warned[K=coming_back] ; c warned(coming_back) 1 ; o telling(urgent,coming_back) 1
+E 0 -1 1 tell_warned[K=work] ; c warned(work) 1 ; o telling(urgent,work) 1
+E 0 -1 1 tell_warned[K=journey] ; c warned(journey) 1 ; o telling(urgent,journey) 1
+E 0 -1 1 tell_warned[K=leg] ; c warned(leg) 1 ; o telling(urgent,leg) 1
+E 0 -1 1 tell_warned[K=stop] ; c warned(stop) 1 ; o telling(urgent,stop) 1
+E 0 -1 1 tell_warned[K=departure] ; c warned(departure) 1 ; o telling(urgent,departure) 1
+E 0 -1 1 tell_warned[K=disruption] ; c warned(disruption) 1 ; o telling(urgent,disruption) 1
+E 0 -1 1 tell_warned[K=ticket] ; c warned(ticket) 1 ; o telling(urgent,ticket) 1
+E 0 -1 1 tell_warned[K=order] ; c warned(order) 1 ; o telling(urgent,order) 1
+E 0 -1 1 tell_warned[K=parcel] ; c warned(parcel) 1 ; o telling(urgent,parcel) 1
+E 0 -1 1 tell_warned[K=delivery] ; c warned(delivery) 1 ; o telling(urgent,delivery) 1
+E 0 -1 1 tell_warned[K=recipe] ; c warned(recipe) 1 ; o telling(urgent,recipe) 1
+E 0 -1 1 tell_warned[K=calendar] ; c warned(calendar) 1 ; o telling(urgent,calendar) 1
+E 0 -1 1 tell_warned[K=document] ; c warned(document) 1 ; o telling(urgent,document) 1
+E 0 -1 1 tell_warned[K=document_collection] ; c warned(document_collection) 1 ; o telling(urgent,document_collection) 1
+E 0 -1 1 tell_warned[K=feed] ; c warned(feed) 1 ; o telling(urgent,feed) 1
+E 0 -1 1 tell_warned[K=physical_object] ; c warned(physical_object) 1 ; o telling(urgent,physical_object) 1
+E 0 -1 1 tell_warned[K=information] ; c warned(information) 1 ; o telling(urgent,information) 1
+E 0 -1 1 tell_warned[K=unnamed_a] ; c warned(unnamed_a) 1 ; o telling(urgent,unnamed_a) 1
+E 0 -1 1 tell_warned[K=unnamed_b] ; c warned(unnamed_b) 1 ; o telling(urgent,unnamed_b) 1
+E 0 -1 1 tell_warned[K=unnamed_c] ; c warned(unnamed_c) 1 ; o telling(urgent,unnamed_c) 1
 E 0 -1 1 tell_came[K=thing,S=here] ; c came(thing,here) 1 ; o telling(plain,thing) 1
 E 0 -1 1 tell_came[K=thing,S=beside] ; c came(thing,beside) 1 ; o telling(plain,thing) 1
 E 0 -1 1 tell_came[K=thing,S=outside] ; c came(thing,outside) 1 ; o telling(plain,thing) 1

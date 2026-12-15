@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "277768bb21e6",
-      "source": "2a09f5ccd5bf92b99ea44369c9a23d47e7c0d7dc6ac26f3a4011e408ff6b0dc4",
+      "bundle": "b63a49806971",
+      "source": "83d8d48c6ec1fcb9b8f7b0d80d589d0f8cabd6baf6349ab6596ebe1e04c732c6",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "6923ec92547c1f068e2e4c8c2d5011284b76fe252cc75600b8c5a94b997c010d",
+      "program": "51c1bd876fb6647e91be8bfe0cc91955b82d7ac68b544576f13dc8d11cb4b308",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -86,7 +86,7 @@
           "name": "behavior/influence/influence.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/influence/influence.llp",
-          "key": "20f537a26e175e674f0b72417e8f5500ce5f558e567c41fa0e0dbad755dafccf"
+          "key": "c49c6618f7e92121e5ab06ba0c7098c689df3644c0a132b010e5a8e675a5758a"
         },
         {
           "name": "behavior/influence/facts.llp",
@@ -116,7 +116,7 @@
           "name": "behavior/agency/agency.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/agency/agency.llp",
-          "key": "66b9815cd2b2d11e83c3f5b5c004403340391a0bbfa4886c7be5f3c54f3ccad4"
+          "key": "0db7f264650304807ee8f55f6d553c7bfb85b36ba00f8f7a31462ee219e21237"
         },
         {
           "name": "behavior/agency/facts.llp",
@@ -1059,5 +1059,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "18a9e4b908df14bcc7c5ff3af11dc244d33609006c69b4e4678df7ad2683dcb2"
+  "image": "7b918609524d741d549ceff8150d395361464dc0cd3ac6e0d94c912e6322afb9"
 }
