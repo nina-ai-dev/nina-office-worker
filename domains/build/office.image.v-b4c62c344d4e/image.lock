@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "e420edd2a630",
-      "source": "1b5a0c159139eaf24e92b402209ea3925df4daa88485807eb879649fe4697d45",
+      "bundle": "be4b7ad90b97",
+      "source": "c4a8a6cc768d597cc62ab585de6537199092e20c3aa1f007f6dfaacd3e5f0c98",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "dc8cf57998850db7268b9ab71aeb3470feedde6b940d4222ddba026cf2c3daca",
+      "program": "e9117a695f81851a9acaa9321ef722bc3dc7385e5226c4064d399dcbbe0e4aac",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -152,13 +152,13 @@
           "name": "behavior/pursuit/pursuit.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/pursuit/pursuit.llp",
-          "key": "35838e1b2a016adde2b1fe7a716173b2b0b4c1c5219a6c82a107c64b811e731c"
+          "key": "8e0e4c132ba202aede038a0b2b51c581c9607180a152b60f2003bda5e90cb7d8"
         },
         {
           "name": "behavior/pursuit/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/pursuit/facts.llp",
-          "key": "fe1656d91f4496f048897077e562d5659ae473c90d453a149e82b5e4c0a8038d"
+          "key": "5c726a53d56d38d35ff8d28550171bf01cc1d9fb7a913fe3d006aaaa3ba5934d"
         },
         {
           "name": "behavior/pursuit/answer.llp",
@@ -1071,5 +1071,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "03be422edbfa38f491502d0a6dcc454a951a868b697a8b6c2fb1391df3ece02f"
+  "image": "b4c62c344d4e945e7d9903410d0c6cd9b66e065d61e22e69e2108b9c72f8567f"
 }
