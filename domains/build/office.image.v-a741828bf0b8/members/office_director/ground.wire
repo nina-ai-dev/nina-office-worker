@@ -1036,6 +1036,258 @@ E 0 -1 1 why_fair[Q=presence,M=high] ; c asked_why(presence,high) 1 ; o reads_fa
 E 0 -1 1 why_fair[Q=consumption,M=low] ; c asked_why(consumption,low) 1 ; o reads_fair(consumption) 1 ; p level_is(consumption,here,fair) 1
 E 0 -1 1 why_fair[Q=consumption,M=fair] ; c asked_why(consumption,fair) 1 ; o reads_fair(consumption) 1 ; p level_is(consumption,here,fair) 1
 E 0 -1 1 why_fair[Q=consumption,M=high] ; c asked_why(consumption,high) 1 ; o reads_fair(consumption) 1 ; p level_is(consumption,here,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=here,L=low,M=low] ; c level_said(temperature,here,low) 1 level_word(temperature,here,low) 1 ; o level_said(temperature,here,low) 1
+E 0 -1 1 newer_word[Q=temperature,S=here,L=low,M=fair] ; c level_said(temperature,here,low) 1 level_word(temperature,here,fair) 1 ; o level_said(temperature,here,low) 1
+E 0 -1 1 newer_word[Q=temperature,S=here,L=low,M=high] ; c level_said(temperature,here,low) 1 level_word(temperature,here,high) 1 ; o level_said(temperature,here,low) 1
+E 0 -1 1 newer_word[Q=temperature,S=here,L=fair,M=low] ; c level_said(temperature,here,fair) 1 level_word(temperature,here,low) 1 ; o level_said(temperature,here,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=here,L=fair,M=fair] ; c level_said(temperature,here,fair) 1 level_word(temperature,here,fair) 1 ; o level_said(temperature,here,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=here,L=fair,M=high] ; c level_said(temperature,here,fair) 1 level_word(temperature,here,high) 1 ; o level_said(temperature,here,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=here,L=high,M=low] ; c level_said(temperature,here,high) 1 level_word(temperature,here,low) 1 ; o level_said(temperature,here,high) 1
+E 0 -1 1 newer_word[Q=temperature,S=here,L=high,M=fair] ; c level_said(temperature,here,high) 1 level_word(temperature,here,fair) 1 ; o level_said(temperature,here,high) 1
+E 0 -1 1 newer_word[Q=temperature,S=here,L=high,M=high] ; c level_said(temperature,here,high) 1 level_word(temperature,here,high) 1 ; o level_said(temperature,here,high) 1
+E 0 -1 1 newer_word[Q=temperature,S=beside,L=low,M=low] ; c level_said(temperature,beside,low) 1 level_word(temperature,beside,low) 1 ; o level_said(temperature,beside,low) 1
+E 0 -1 1 newer_word[Q=temperature,S=beside,L=low,M=fair] ; c level_said(temperature,beside,low) 1 level_word(temperature,beside,fair) 1 ; o level_said(temperature,beside,low) 1
+E 0 -1 1 newer_word[Q=temperature,S=beside,L=low,M=high] ; c level_said(temperature,beside,low) 1 level_word(temperature,beside,high) 1 ; o level_said(temperature,beside,low) 1
+E 0 -1 1 newer_word[Q=temperature,S=beside,L=fair,M=low] ; c level_said(temperature,beside,fair) 1 level_word(temperature,beside,low) 1 ; o level_said(temperature,beside,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=beside,L=fair,M=fair] ; c level_said(temperature,beside,fair) 1 level_word(temperature,beside,fair) 1 ; o level_said(temperature,beside,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=beside,L=fair,M=high] ; c level_said(temperature,beside,fair) 1 level_word(temperature,beside,high) 1 ; o level_said(temperature,beside,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=beside,L=high,M=low] ; c level_said(temperature,beside,high) 1 level_word(temperature,beside,low) 1 ; o level_said(temperature,beside,high) 1
+E 0 -1 1 newer_word[Q=temperature,S=beside,L=high,M=fair] ; c level_said(temperature,beside,high) 1 level_word(temperature,beside,fair) 1 ; o level_said(temperature,beside,high) 1
+E 0 -1 1 newer_word[Q=temperature,S=beside,L=high,M=high] ; c level_said(temperature,beside,high) 1 level_word(temperature,beside,high) 1 ; o level_said(temperature,beside,high) 1
+E 0 -1 1 newer_word[Q=temperature,S=outside,L=low,M=low] ; c level_said(temperature,outside,low) 1 level_word(temperature,outside,low) 1 ; o level_said(temperature,outside,low) 1
+E 0 -1 1 newer_word[Q=temperature,S=outside,L=low,M=fair] ; c level_said(temperature,outside,low) 1 level_word(temperature,outside,fair) 1 ; o level_said(temperature,outside,low) 1
+E 0 -1 1 newer_word[Q=temperature,S=outside,L=low,M=high] ; c level_said(temperature,outside,low) 1 level_word(temperature,outside,high) 1 ; o level_said(temperature,outside,low) 1
+E 0 -1 1 newer_word[Q=temperature,S=outside,L=fair,M=low] ; c level_said(temperature,outside,fair) 1 level_word(temperature,outside,low) 1 ; o level_said(temperature,outside,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=outside,L=fair,M=fair] ; c level_said(temperature,outside,fair) 1 level_word(temperature,outside,fair) 1 ; o level_said(temperature,outside,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=outside,L=fair,M=high] ; c level_said(temperature,outside,fair) 1 level_word(temperature,outside,high) 1 ; o level_said(temperature,outside,fair) 1
+E 0 -1 1 newer_word[Q=temperature,S=outside,L=high,M=low] ; c level_said(temperature,outside,high) 1 level_word(temperature,outside,low) 1 ; o level_said(temperature,outside,high) 1
+E 0 -1 1 newer_word[Q=temperature,S=outside,L=high,M=fair] ; c level_said(temperature,outside,high) 1 level_word(temperature,outside,fair) 1 ; o level_said(temperature,outside,high) 1
+E 0 -1 1 newer_word[Q=temperature,S=outside,L=high,M=high] ; c level_said(temperature,outside,high) 1 level_word(temperature,outside,high) 1 ; o level_said(temperature,outside,high) 1
+E 0 -1 1 newer_word[Q=humidity,S=here,L=low,M=low] ; c level_said(humidity,here,low) 1 level_word(humidity,here,low) 1 ; o level_said(humidity,here,low) 1
+E 0 -1 1 newer_word[Q=humidity,S=here,L=low,M=fair] ; c level_said(humidity,here,low) 1 level_word(humidity,here,fair) 1 ; o level_said(humidity,here,low) 1
+E 0 -1 1 newer_word[Q=humidity,S=here,L=low,M=high] ; c level_said(humidity,here,low) 1 level_word(humidity,here,high) 1 ; o level_said(humidity,here,low) 1
+E 0 -1 1 newer_word[Q=humidity,S=here,L=fair,M=low] ; c level_said(humidity,here,fair) 1 level_word(humidity,here,low) 1 ; o level_said(humidity,here,fair) 1
+E 0 -1 1 newer_word[Q=humidity,S=here,L=fair,M=fair] ; c level_said(humidity,here,fair) 1 level_word(humidity,here,fair) 1 ; o level_said(humidity,here,fair) 1
+E 0 -1 1 newer_word[Q=humidity,S=here,L=fair,M=high] ; c level_said(humidity,here,fair) 1 level_word(humidity,here,high) 1 ; o level_said(humidity,here,fair) 1
+E 0 -1 1 newer_word[Q=humidity,S=here,L=high,M=low] ; c level_said(humidity,here,high) 1 level_word(humidity,here,low) 1 ; o level_said(humidity,here,high) 1
+E 0 -1 1 newer_word[Q=humidity,S=here,L=high,M=fair] ; c level_said(humidity,here,high) 1 level_word(humidity,here,fair) 1 ; o level_said(humidity,here,high) 1
+E 0 -1 1 newer_word[Q=humidity,S=here,L=high,M=high] ; c level_said(humidity,here,high) 1 level_word(humidity,here,high) 1 ; o level_said(humidity,here,high) 1
+E 0 -1 1 newer_word[Q=humidity,S=beside,L=low,M=low] ; c level_said(humidity,beside,low) 1 level_word(humidity,beside,low) 1 ; o level_said(humidity,beside,low) 1
+E 0 -1 1 newer_word[Q=humidity,S=beside,L=low,M=fair] ; c level_said(humidity,beside,low) 1 level_word(humidity,beside,fair) 1 ; o level_said(humidity,beside,low) 1
+E 0 -1 1 newer_word[Q=humidity,S=beside,L=low,M=high] ; c level_said(humidity,beside,low) 1 level_word(humidity,beside,high) 1 ; o level_said(humidity,beside,low) 1
+E 0 -1 1 newer_word[Q=humidity,S=beside,L=fair,M=low] ; c level_said(humidity,beside,fair) 1 level_word(humidity,beside,low) 1 ; o level_said(humidity,beside,fair) 1
+E 0 -1 1 newer_word[Q=humidity,S=beside,L=fair,M=fair] ; c level_said(humidity,beside,fair) 1 level_word(humidity,beside,fair) 1 ; o level_said(humidity,beside,fair) 1
+E 0 -1 1 newer_word[Q=humidity,S=beside,L=fair,M=high] ; c level_said(humidity,beside,fair) 1 level_word(humidity,beside,high) 1 ; o level_said(humidity,beside,fair) 1
+E 0 -1 1 newer_word[Q=humidity,S=beside,L=high,M=low] ; c level_said(humidity,beside,high) 1 level_word(humidity,beside,low) 1 ; o level_said(humidity,beside,high) 1
+E 0 -1 1 newer_word[Q=humidity,S=beside,L=high,M=fair] ; c level_said(humidity,beside,high) 1 level_word(humidity,beside,fair) 1 ; o level_said(humidity,beside,high) 1
+E 0 -1 1 newer_word[Q=humidity,S=beside,L=high,M=high] ; c level_said(humidity,beside,high) 1 level_word(humidity,beside,high) 1 ; o level_said(humidity,beside,high) 1
+E 0 -1 1 newer_word[Q=humidity,S=outside,L=low,M=low] ; c level_said(humidity,outside,low) 1 level_word(humidity,outside,low) 1 ; o level_said(humidity,outside,low) 1
+E 0 -1 1 newer_word[Q=humidity,S=outside,L=low,M=fair] ; c level_said(humidity,outside,low) 1 level_word(humidity,outside,fair) 1 ; o level_said(humidity,outside,low) 1
+E 0 -1 1 newer_word[Q=humidity,S=outside,L=low,M=high] ; c level_said(humidity,outside,low) 1 level_word(humidity,outside,high) 1 ; o level_said(humidity,outside,low) 1
+E 0 -1 1 newer_word[Q=humidity,S=outside,L=fair,M=low] ; c level_said(humidity,outside,fair) 1 level_word(humidity,outside,low) 1 ; o level_said(humidity,outside,fair) 1
+E 0 -1 1 newer_word[Q=humidity,S=outside,L=fair,M=fair] ; c level_said(humidity,outside,fair) 1 level_word(humidity,outside,fair) 1 ; o level_said(humidity,outside,fair) 1
+E 0 -1 1 newer_word[Q=humidity,S=outside,L=fair,M=high] ; c level_said(humidity,outside,fair) 1 level_word(humidity,outside,high) 1 ; o level_said(humidity,outside,fair) 1
+E 0 -1 1 newer_word[Q=humidity,S=outside,L=high,M=low] ; c level_said(humidity,outside,high) 1 level_word(humidity,outside,low) 1 ; o level_said(humidity,outside,high) 1
+E 0 -1 1 newer_word[Q=humidity,S=outside,L=high,M=fair] ; c level_said(humidity,outside,high) 1 level_word(humidity,outside,fair) 1 ; o level_said(humidity,outside,high) 1
+E 0 -1 1 newer_word[Q=humidity,S=outside,L=high,M=high] ; c level_said(humidity,outside,high) 1 level_word(humidity,outside,high) 1 ; o level_said(humidity,outside,high) 1
+E 0 -1 1 newer_word[Q=light,S=here,L=low,M=low] ; c level_said(light,here,low) 1 level_word(light,here,low) 1 ; o level_said(light,here,low) 1
+E 0 -1 1 newer_word[Q=light,S=here,L=low,M=fair] ; c level_said(light,here,low) 1 level_word(light,here,fair) 1 ; o level_said(light,here,low) 1
+E 0 -1 1 newer_word[Q=light,S=here,L=low,M=high] ; c level_said(light,here,low) 1 level_word(light,here,high) 1 ; o level_said(light,here,low) 1
+E 0 -1 1 newer_word[Q=light,S=here,L=fair,M=low] ; c level_said(light,here,fair) 1 level_word(light,here,low) 1 ; o level_said(light,here,fair) 1
+E 0 -1 1 newer_word[Q=light,S=here,L=fair,M=fair] ; c level_said(light,here,fair) 1 level_word(light,here,fair) 1 ; o level_said(light,here,fair) 1
+E 0 -1 1 newer_word[Q=light,S=here,L=fair,M=high] ; c level_said(light,here,fair) 1 level_word(light,here,high) 1 ; o level_said(light,here,fair) 1
+E 0 -1 1 newer_word[Q=light,S=here,L=high,M=low] ; c level_said(light,here,high) 1 level_word(light,here,low) 1 ; o level_said(light,here,high) 1
+E 0 -1 1 newer_word[Q=light,S=here,L=high,M=fair] ; c level_said(light,here,high) 1 level_word(light,here,fair) 1 ; o level_said(light,here,high) 1
+E 0 -1 1 newer_word[Q=light,S=here,L=high,M=high] ; c level_said(light,here,high) 1 level_word(light,here,high) 1 ; o level_said(light,here,high) 1
+E 0 -1 1 newer_word[Q=light,S=beside,L=low,M=low] ; c level_said(light,beside,low) 1 level_word(light,beside,low) 1 ; o level_said(light,beside,low) 1
+E 0 -1 1 newer_word[Q=light,S=beside,L=low,M=fair] ; c level_said(light,beside,low) 1 level_word(light,beside,fair) 1 ; o level_said(light,beside,low) 1
+E 0 -1 1 newer_word[Q=light,S=beside,L=low,M=high] ; c level_said(light,beside,low) 1 level_word(light,beside,high) 1 ; o level_said(light,beside,low) 1
+E 0 -1 1 newer_word[Q=light,S=beside,L=fair,M=low] ; c level_said(light,beside,fair) 1 level_word(light,beside,low) 1 ; o level_said(light,beside,fair) 1
+E 0 -1 1 newer_word[Q=light,S=beside,L=fair,M=fair] ; c level_said(light,beside,fair) 1 level_word(light,beside,fair) 1 ; o level_said(light,beside,fair) 1
+E 0 -1 1 newer_word[Q=light,S=beside,L=fair,M=high] ; c level_said(light,beside,fair) 1 level_word(light,beside,high) 1 ; o level_said(light,beside,fair) 1
+E 0 -1 1 newer_word[Q=light,S=beside,L=high,M=low] ; c level_said(light,beside,high) 1 level_word(light,beside,low) 1 ; o level_said(light,beside,high) 1
+E 0 -1 1 newer_word[Q=light,S=beside,L=high,M=fair] ; c level_said(light,beside,high) 1 level_word(light,beside,fair) 1 ; o level_said(light,beside,high) 1
+E 0 -1 1 newer_word[Q=light,S=beside,L=high,M=high] ; c level_said(light,beside,high) 1 level_word(light,beside,high) 1 ; o level_said(light,beside,high) 1
+E 0 -1 1 newer_word[Q=light,S=outside,L=low,M=low] ; c level_said(light,outside,low) 1 level_word(light,outside,low) 1 ; o level_said(light,outside,low) 1
+E 0 -1 1 newer_word[Q=light,S=outside,L=low,M=fair] ; c level_said(light,outside,low) 1 level_word(light,outside,fair) 1 ; o level_said(light,outside,low) 1
+E 0 -1 1 newer_word[Q=light,S=outside,L=low,M=high] ; c level_said(light,outside,low) 1 level_word(light,outside,high) 1 ; o level_said(light,outside,low) 1
+E 0 -1 1 newer_word[Q=light,S=outside,L=fair,M=low] ; c level_said(light,outside,fair) 1 level_word(light,outside,low) 1 ; o level_said(light,outside,fair) 1
+E 0 -1 1 newer_word[Q=light,S=outside,L=fair,M=fair] ; c level_said(light,outside,fair) 1 level_word(light,outside,fair) 1 ; o level_said(light,outside,fair) 1
+E 0 -1 1 newer_word[Q=light,S=outside,L=fair,M=high] ; c level_said(light,outside,fair) 1 level_word(light,outside,high) 1 ; o level_said(light,outside,fair) 1
+E 0 -1 1 newer_word[Q=light,S=outside,L=high,M=low] ; c level_said(light,outside,high) 1 level_word(light,outside,low) 1 ; o level_said(light,outside,high) 1
+E 0 -1 1 newer_word[Q=light,S=outside,L=high,M=fair] ; c level_said(light,outside,high) 1 level_word(light,outside,fair) 1 ; o level_said(light,outside,high) 1
+E 0 -1 1 newer_word[Q=light,S=outside,L=high,M=high] ; c level_said(light,outside,high) 1 level_word(light,outside,high) 1 ; o level_said(light,outside,high) 1
+E 0 -1 1 newer_word[Q=noise,S=here,L=low,M=low] ; c level_said(noise,here,low) 1 level_word(noise,here,low) 1 ; o level_said(noise,here,low) 1
+E 0 -1 1 newer_word[Q=noise,S=here,L=low,M=fair] ; c level_said(noise,here,low) 1 level_word(noise,here,fair) 1 ; o level_said(noise,here,low) 1
+E 0 -1 1 newer_word[Q=noise,S=here,L=low,M=high] ; c level_said(noise,here,low) 1 level_word(noise,here,high) 1 ; o level_said(noise,here,low) 1
+E 0 -1 1 newer_word[Q=noise,S=here,L=fair,M=low] ; c level_said(noise,here,fair) 1 level_word(noise,here,low) 1 ; o level_said(noise,here,fair) 1
+E 0 -1 1 newer_word[Q=noise,S=here,L=fair,M=fair] ; c level_said(noise,here,fair) 1 level_word(noise,here,fair) 1 ; o level_said(noise,here,fair) 1
+E 0 -1 1 newer_word[Q=noise,S=here,L=fair,M=high] ; c level_said(noise,here,fair) 1 level_word(noise,here,high) 1 ; o level_said(noise,here,fair) 1
+E 0 -1 1 newer_word[Q=noise,S=here,L=high,M=low] ; c level_said(noise,here,high) 1 level_word(noise,here,low) 1 ; o level_said(noise,here,high) 1
+E 0 -1 1 newer_word[Q=noise,S=here,L=high,M=fair] ; c level_said(noise,here,high) 1 level_word(noise,here,fair) 1 ; o level_said(noise,here,high) 1
+E 0 -1 1 newer_word[Q=noise,S=here,L=high,M=high] ; c level_said(noise,here,high) 1 level_word(noise,here,high) 1 ; o level_said(noise,here,high) 1
+E 0 -1 1 newer_word[Q=noise,S=beside,L=low,M=low] ; c level_said(noise,beside,low) 1 level_word(noise,beside,low) 1 ; o level_said(noise,beside,low) 1
+E 0 -1 1 newer_word[Q=noise,S=beside,L=low,M=fair] ; c level_said(noise,beside,low) 1 level_word(noise,beside,fair) 1 ; o level_said(noise,beside,low) 1
+E 0 -1 1 newer_word[Q=noise,S=beside,L=low,M=high] ; c level_said(noise,beside,low) 1 level_word(noise,beside,high) 1 ; o level_said(noise,beside,low) 1
+E 0 -1 1 newer_word[Q=noise,S=beside,L=fair,M=low] ; c level_said(noise,beside,fair) 1 level_word(noise,beside,low) 1 ; o level_said(noise,beside,fair) 1
+E 0 -1 1 newer_word[Q=noise,S=beside,L=fair,M=fair] ; c level_said(noise,beside,fair) 1 level_word(noise,beside,fair) 1 ; o level_said(noise,beside,fair) 1
+E 0 -1 1 newer_word[Q=noise,S=beside,L=fair,M=high] ; c level_said(noise,beside,fair) 1 level_word(noise,beside,high) 1 ; o level_said(noise,beside,fair) 1
+E 0 -1 1 newer_word[Q=noise,S=beside,L=high,M=low] ; c level_said(noise,beside,high) 1 level_word(noise,beside,low) 1 ; o level_said(noise,beside,high) 1
+E 0 -1 1 newer_word[Q=noise,S=beside,L=high,M=fair] ; c level_said(noise,beside,high) 1 level_word(noise,beside,fair) 1 ; o level_said(noise,beside,high) 1
+E 0 -1 1 newer_word[Q=noise,S=beside,L=high,M=high] ; c level_said(noise,beside,high) 1 level_word(noise,beside,high) 1 ; o level_said(noise,beside,high) 1
+E 0 -1 1 newer_word[Q=noise,S=outside,L=low,M=low] ; c level_said(noise,outside,low) 1 level_word(noise,outside,low) 1 ; o level_said(noise,outside,low) 1
+E 0 -1 1 newer_word[Q=noise,S=outside,L=low,M=fair] ; c level_said(noise,outside,low) 1 level_word(noise,outside,fair) 1 ; o level_said(noise,outside,low) 1
+E 0 -1 1 newer_word[Q=noise,S=outside,L=low,M=high] ; c level_said(noise,outside,low) 1 level_word(noise,outside,high) 1 ; o level_said(noise,outside,low) 1
+E 0 -1 1 newer_word[Q=noise,S=outside,L=fair,M=low] ; c level_said(noise,outside,fair) 1 level_word(noise,outside,low) 1 ; o level_said(noise,outside,fair) 1
+E 0 -1 1 newer_word[Q=noise,S=outside,L=fair,M=fair] ; c level_said(noise,outside,fair) 1 level_word(noise,outside,fair) 1 ; o level_said(noise,outside,fair) 1
+E 0 -1 1 newer_word[Q=noise,S=outside,L=fair,M=high] ; c level_said(noise,outside,fair) 1 level_word(noise,outside,high) 1 ; o level_said(noise,outside,fair) 1
+E 0 -1 1 newer_word[Q=noise,S=outside,L=high,M=low] ; c level_said(noise,outside,high) 1 level_word(noise,outside,low) 1 ; o level_said(noise,outside,high) 1
+E 0 -1 1 newer_word[Q=noise,S=outside,L=high,M=fair] ; c level_said(noise,outside,high) 1 level_word(noise,outside,fair) 1 ; o level_said(noise,outside,high) 1
+E 0 -1 1 newer_word[Q=noise,S=outside,L=high,M=high] ; c level_said(noise,outside,high) 1 level_word(noise,outside,high) 1 ; o level_said(noise,outside,high) 1
+E 0 -1 1 newer_word[Q=freshness,S=here,L=low,M=low] ; c level_said(freshness,here,low) 1 level_word(freshness,here,low) 1 ; o level_said(freshness,here,low) 1
+E 0 -1 1 newer_word[Q=freshness,S=here,L=low,M=fair] ; c level_said(freshness,here,low) 1 level_word(freshness,here,fair) 1 ; o level_said(freshness,here,low) 1
+E 0 -1 1 newer_word[Q=freshness,S=here,L=low,M=high] ; c level_said(freshness,here,low) 1 level_word(freshness,here,high) 1 ; o level_said(freshness,here,low) 1
+E 0 -1 1 newer_word[Q=freshness,S=here,L=fair,M=low] ; c level_said(freshness,here,fair) 1 level_word(freshness,here,low) 1 ; o level_said(freshness,here,fair) 1
+E 0 -1 1 newer_word[Q=freshness,S=here,L=fair,M=fair] ; c level_said(freshness,here,fair) 1 level_word(freshness,here,fair) 1 ; o level_said(freshness,here,fair) 1
+E 0 -1 1 newer_word[Q=freshness,S=here,L=fair,M=high] ; c level_said(freshness,here,fair) 1 level_word(freshness,here,high) 1 ; o level_said(freshness,here,fair) 1
+E 0 -1 1 newer_word[Q=freshness,S=here,L=high,M=low] ; c level_said(freshness,here,high) 1 level_word(freshness,here,low) 1 ; o level_said(freshness,here,high) 1
+E 0 -1 1 newer_word[Q=freshness,S=here,L=high,M=fair] ; c level_said(freshness,here,high) 1 level_word(freshness,here,fair) 1 ; o level_said(freshness,here,high) 1
+E 0 -1 1 newer_word[Q=freshness,S=here,L=high,M=high] ; c level_said(freshness,here,high) 1 level_word(freshness,here,high) 1 ; o level_said(freshness,here,high) 1
+E 0 -1 1 newer_word[Q=freshness,S=beside,L=low,M=low] ; c level_said(freshness,beside,low) 1 level_word(freshness,beside,low) 1 ; o level_said(freshness,beside,low) 1
+E 0 -1 1 newer_word[Q=freshness,S=beside,L=low,M=fair] ; c level_said(freshness,beside,low) 1 level_word(freshness,beside,fair) 1 ; o level_said(freshness,beside,low) 1
+E 0 -1 1 newer_word[Q=freshness,S=beside,L=low,M=high] ; c level_said(freshness,beside,low) 1 level_word(freshness,beside,high) 1 ; o level_said(freshness,beside,low) 1
+E 0 -1 1 newer_word[Q=freshness,S=beside,L=fair,M=low] ; c level_said(freshness,beside,fair) 1 level_word(freshness,beside,low) 1 ; o level_said(freshness,beside,fair) 1
+E 0 -1 1 newer_word[Q=freshness,S=beside,L=fair,M=fair] ; c level_said(freshness,beside,fair) 1 level_word(freshness,beside,fair) 1 ; o level_said(freshness,beside,fair) 1
+E 0 -1 1 newer_word[Q=freshness,S=beside,L=fair,M=high] ; c level_said(freshness,beside,fair) 1 level_word(freshness,beside,high) 1 ; o level_said(freshness,beside,fair) 1
+E 0 -1 1 newer_word[Q=freshness,S=beside,L=high,M=low] ; c level_said(freshness,beside,high) 1 level_word(freshness,beside,low) 1 ; o level_said(freshness,beside,high) 1
+E 0 -1 1 newer_word[Q=freshness,S=beside,L=high,M=fair] ; c level_said(freshness,beside,high) 1 level_word(freshness,beside,fair) 1 ; o level_said(freshness,beside,high) 1
+E 0 -1 1 newer_word[Q=freshness,S=beside,L=high,M=high] ; c level_said(freshness,beside,high) 1 level_word(freshness,beside,high) 1 ; o level_said(freshness,beside,high) 1
+E 0 -1 1 newer_word[Q=freshness,S=outside,L=low,M=low] ; c level_said(freshness,outside,low) 1 level_word(freshness,outside,low) 1 ; o level_said(freshness,outside,low) 1
+E 0 -1 1 newer_word[Q=freshness,S=outside,L=low,M=fair] ; c level_said(freshness,outside,low) 1 level_word(freshness,outside,fair) 1 ; o level_said(freshness,outside,low) 1
+E 0 -1 1 newer_word[Q=freshness,S=outside,L=low,M=high] ; c level_said(freshness,outside,low) 1 level_word(freshness,outside,high) 1 ; o level_said(freshness,outside,low) 1
+E 0 -1 1 newer_word[Q=freshness,S=outside,L=fair,M=low] ; c level_said(freshness,outside,fair) 1 level_word(freshness,outside,low) 1 ; o level_said(freshness,outside,fair) 1
+E 0 -1 1 newer_word[Q=freshness,S=outside,L=fair,M=fair] ; c level_said(freshness,outside,fair) 1 level_word(freshness,outside,fair) 1 ; o level_said(freshness,outside,fair) 1
+E 0 -1 1 newer_word[Q=freshness,S=outside,L=fair,M=high] ; c level_said(freshness,outside,fair) 1 level_word(freshness,outside,high) 1 ; o level_said(freshness,outside,fair) 1
+E 0 -1 1 newer_word[Q=freshness,S=outside,L=high,M=low] ; c level_said(freshness,outside,high) 1 level_word(freshness,outside,low) 1 ; o level_said(freshness,outside,high) 1
+E 0 -1 1 newer_word[Q=freshness,S=outside,L=high,M=fair] ; c level_said(freshness,outside,high) 1 level_word(freshness,outside,fair) 1 ; o level_said(freshness,outside,high) 1
+E 0 -1 1 newer_word[Q=freshness,S=outside,L=high,M=high] ; c level_said(freshness,outside,high) 1 level_word(freshness,outside,high) 1 ; o level_said(freshness,outside,high) 1
+E 0 -1 1 newer_word[Q=presence,S=here,L=low,M=low] ; c level_said(presence,here,low) 1 level_word(presence,here,low) 1 ; o level_said(presence,here,low) 1
+E 0 -1 1 newer_word[Q=presence,S=here,L=low,M=fair] ; c level_said(presence,here,low) 1 level_word(presence,here,fair) 1 ; o level_said(presence,here,low) 1
+E 0 -1 1 newer_word[Q=presence,S=here,L=low,M=high] ; c level_said(presence,here,low) 1 level_word(presence,here,high) 1 ; o level_said(presence,here,low) 1
+E 0 -1 1 newer_word[Q=presence,S=here,L=fair,M=low] ; c level_said(presence,here,fair) 1 level_word(presence,here,low) 1 ; o level_said(presence,here,fair) 1
+E 0 -1 1 newer_word[Q=presence,S=here,L=fair,M=fair] ; c level_said(presence,here,fair) 1 level_word(presence,here,fair) 1 ; o level_said(presence,here,fair) 1
+E 0 -1 1 newer_word[Q=presence,S=here,L=fair,M=high] ; c level_said(presence,here,fair) 1 level_word(presence,here,high) 1 ; o level_said(presence,here,fair) 1
+E 0 -1 1 newer_word[Q=presence,S=here,L=high,M=low] ; c level_said(presence,here,high) 1 level_word(presence,here,low) 1 ; o level_said(presence,here,high) 1
+E 0 -1 1 newer_word[Q=presence,S=here,L=high,M=fair] ; c level_said(presence,here,high) 1 level_word(presence,here,fair) 1 ; o level_said(presence,here,high) 1
+E 0 -1 1 newer_word[Q=presence,S=here,L=high,M=high] ; c level_said(presence,here,high) 1 level_word(presence,here,high) 1 ; o level_said(presence,here,high) 1
+E 0 -1 1 newer_word[Q=presence,S=beside,L=low,M=low] ; c level_said(presence,beside,low) 1 level_word(presence,beside,low) 1 ; o level_said(presence,beside,low) 1
+E 0 -1 1 newer_word[Q=presence,S=beside,L=low,M=fair] ; c level_said(presence,beside,low) 1 level_word(presence,beside,fair) 1 ; o level_said(presence,beside,low) 1
+E 0 -1 1 newer_word[Q=presence,S=beside,L=low,M=high] ; c level_said(presence,beside,low) 1 level_word(presence,beside,high) 1 ; o level_said(presence,beside,low) 1
+E 0 -1 1 newer_word[Q=presence,S=beside,L=fair,M=low] ; c level_said(presence,beside,fair) 1 level_word(presence,beside,low) 1 ; o level_said(presence,beside,fair) 1
+E 0 -1 1 newer_word[Q=presence,S=beside,L=fair,M=fair] ; c level_said(presence,beside,fair) 1 level_word(presence,beside,fair) 1 ; o level_said(presence,beside,fair) 1
+E 0 -1 1 newer_word[Q=presence,S=beside,L=fair,M=high] ; c level_said(presence,beside,fair) 1 level_word(presence,beside,high) 1 ; o level_said(presence,beside,fair) 1
+E 0 -1 1 newer_word[Q=presence,S=beside,L=high,M=low] ; c level_said(presence,beside,high) 1 level_word(presence,beside,low) 1 ; o level_said(presence,beside,high) 1
+E 0 -1 1 newer_word[Q=presence,S=beside,L=high,M=fair] ; c level_said(presence,beside,high) 1 level_word(presence,beside,fair) 1 ; o level_said(presence,beside,high) 1
+E 0 -1 1 newer_word[Q=presence,S=beside,L=high,M=high] ; c level_said(presence,beside,high) 1 level_word(presence,beside,high) 1 ; o level_said(presence,beside,high) 1
+E 0 -1 1 newer_word[Q=presence,S=outside,L=low,M=low] ; c level_said(presence,outside,low) 1 level_word(presence,outside,low) 1 ; o level_said(presence,outside,low) 1
+E 0 -1 1 newer_word[Q=presence,S=outside,L=low,M=fair] ; c level_said(presence,outside,low) 1 level_word(presence,outside,fair) 1 ; o level_said(presence,outside,low) 1
+E 0 -1 1 newer_word[Q=presence,S=outside,L=low,M=high] ; c level_said(presence,outside,low) 1 level_word(presence,outside,high) 1 ; o level_said(presence,outside,low) 1
+E 0 -1 1 newer_word[Q=presence,S=outside,L=fair,M=low] ; c level_said(presence,outside,fair) 1 level_word(presence,outside,low) 1 ; o level_said(presence,outside,fair) 1
+E 0 -1 1 newer_word[Q=presence,S=outside,L=fair,M=fair] ; c level_said(presence,outside,fair) 1 level_word(presence,outside,fair) 1 ; o level_said(presence,outside,fair) 1
+E 0 -1 1 newer_word[Q=presence,S=outside,L=fair,M=high] ; c level_said(presence,outside,fair) 1 level_word(presence,outside,high) 1 ; o level_said(presence,outside,fair) 1
+E 0 -1 1 newer_word[Q=presence,S=outside,L=high,M=low] ; c level_said(presence,outside,high) 1 level_word(presence,outside,low) 1 ; o level_said(presence,outside,high) 1
+E 0 -1 1 newer_word[Q=presence,S=outside,L=high,M=fair] ; c level_said(presence,outside,high) 1 level_word(presence,outside,fair) 1 ; o level_said(presence,outside,high) 1
+E 0 -1 1 newer_word[Q=presence,S=outside,L=high,M=high] ; c level_said(presence,outside,high) 1 level_word(presence,outside,high) 1 ; o level_said(presence,outside,high) 1
+E 0 -1 1 newer_word[Q=consumption,S=here,L=low,M=low] ; c level_said(consumption,here,low) 1 level_word(consumption,here,low) 1 ; o level_said(consumption,here,low) 1
+E 0 -1 1 newer_word[Q=consumption,S=here,L=low,M=fair] ; c level_said(consumption,here,low) 1 level_word(consumption,here,fair) 1 ; o level_said(consumption,here,low) 1
+E 0 -1 1 newer_word[Q=consumption,S=here,L=low,M=high] ; c level_said(consumption,here,low) 1 level_word(consumption,here,high) 1 ; o level_said(consumption,here,low) 1
+E 0 -1 1 newer_word[Q=consumption,S=here,L=fair,M=low] ; c level_said(consumption,here,fair) 1 level_word(consumption,here,low) 1 ; o level_said(consumption,here,fair) 1
+E 0 -1 1 newer_word[Q=consumption,S=here,L=fair,M=fair] ; c level_said(consumption,here,fair) 1 level_word(consumption,here,fair) 1 ; o level_said(consumption,here,fair) 1
+E 0 -1 1 newer_word[Q=consumption,S=here,L=fair,M=high] ; c level_said(consumption,here,fair) 1 level_word(consumption,here,high) 1 ; o level_said(consumption,here,fair) 1
+E 0 -1 1 newer_word[Q=consumption,S=here,L=high,M=low] ; c level_said(consumption,here,high) 1 level_word(consumption,here,low) 1 ; o level_said(consumption,here,high) 1
+E 0 -1 1 newer_word[Q=consumption,S=here,L=high,M=fair] ; c level_said(consumption,here,high) 1 level_word(consumption,here,fair) 1 ; o level_said(consumption,here,high) 1
+E 0 -1 1 newer_word[Q=consumption,S=here,L=high,M=high] ; c level_said(consumption,here,high) 1 level_word(consumption,here,high) 1 ; o level_said(consumption,here,high) 1
+E 0 -1 1 newer_word[Q=consumption,S=beside,L=low,M=low] ; c level_said(consumption,beside,low) 1 level_word(consumption,beside,low) 1 ; o level_said(consumption,beside,low) 1
+E 0 -1 1 newer_word[Q=consumption,S=beside,L=low,M=fair] ; c level_said(consumption,beside,low) 1 level_word(consumption,beside,fair) 1 ; o level_said(consumption,beside,low) 1
+E 0 -1 1 newer_word[Q=consumption,S=beside,L=low,M=high] ; c level_said(consumption,beside,low) 1 level_word(consumption,beside,high) 1 ; o level_said(consumption,beside,low) 1
+E 0 -1 1 newer_word[Q=consumption,S=beside,L=fair,M=low] ; c level_said(consumption,beside,fair) 1 level_word(consumption,beside,low) 1 ; o level_said(consumption,beside,fair) 1
+E 0 -1 1 newer_word[Q=consumption,S=beside,L=fair,M=fair] ; c level_said(consumption,beside,fair) 1 level_word(consumption,beside,fair) 1 ; o level_said(consumption,beside,fair) 1
+E 0 -1 1 newer_word[Q=consumption,S=beside,L=fair,M=high] ; c level_said(consumption,beside,fair) 1 level_word(consumption,beside,high) 1 ; o level_said(consumption,beside,fair) 1
+E 0 -1 1 newer_word[Q=consumption,S=beside,L=high,M=low] ; c level_said(consumption,beside,high) 1 level_word(consumption,beside,low) 1 ; o level_said(consumption,beside,high) 1
+E 0 -1 1 newer_word[Q=consumption,S=beside,L=high,M=fair] ; c level_said(consumption,beside,high) 1 level_word(consumption,beside,fair) 1 ; o level_said(consumption,beside,high) 1
+E 0 -1 1 newer_word[Q=consumption,S=beside,L=high,M=high] ; c level_said(consumption,beside,high) 1 level_word(consumption,beside,high) 1 ; o level_said(consumption,beside,high) 1
+E 0 -1 1 newer_word[Q=consumption,S=outside,L=low,M=low] ; c level_said(consumption,outside,low) 1 level_word(consumption,outside,low) 1 ; o level_said(consumption,outside,low) 1
+E 0 -1 1 newer_word[Q=consumption,S=outside,L=low,M=fair] ; c level_said(consumption,outside,low) 1 level_word(consumption,outside,fair) 1 ; o level_said(consumption,outside,low) 1
+E 0 -1 1 newer_word[Q=consumption,S=outside,L=low,M=high] ; c level_said(consumption,outside,low) 1 level_word(consumption,outside,high) 1 ; o level_said(consumption,outside,low) 1
+E 0 -1 1 newer_word[Q=consumption,S=outside,L=fair,M=low] ; c level_said(consumption,outside,fair) 1 level_word(consumption,outside,low) 1 ; o level_said(consumption,outside,fair) 1
+E 0 -1 1 newer_word[Q=consumption,S=outside,L=fair,M=fair] ; c level_said(consumption,outside,fair) 1 level_word(consumption,outside,fair) 1 ; o level_said(consumption,outside,fair) 1
+E 0 -1 1 newer_word[Q=consumption,S=outside,L=fair,M=high] ; c level_said(consumption,outside,fair) 1 level_word(consumption,outside,high) 1 ; o level_said(consumption,outside,fair) 1
+E 0 -1 1 newer_word[Q=consumption,S=outside,L=high,M=low] ; c level_said(consumption,outside,high) 1 level_word(consumption,outside,low) 1 ; o level_said(consumption,outside,high) 1
+E 0 -1 1 newer_word[Q=consumption,S=outside,L=high,M=fair] ; c level_said(consumption,outside,high) 1 level_word(consumption,outside,fair) 1 ; o level_said(consumption,outside,high) 1
+E 0 -1 1 newer_word[Q=consumption,S=outside,L=high,M=high] ; c level_said(consumption,outside,high) 1 level_word(consumption,outside,high) 1 ; o level_said(consumption,outside,high) 1
+E 0 -1 1 newer_reading[Q=temperature,S=here,L=low] ; c level_word(temperature,here,low) 1 ; p read_anew(temperature,here) 1
+E 0 -1 1 newer_reading[Q=temperature,S=here,L=fair] ; c level_word(temperature,here,fair) 1 ; p read_anew(temperature,here) 1
+E 0 -1 1 newer_reading[Q=temperature,S=here,L=high] ; c level_word(temperature,here,high) 1 ; p read_anew(temperature,here) 1
+E 0 -1 1 newer_reading[Q=temperature,S=beside,L=low] ; c level_word(temperature,beside,low) 1 ; p read_anew(temperature,beside) 1
+E 0 -1 1 newer_reading[Q=temperature,S=beside,L=fair] ; c level_word(temperature,beside,fair) 1 ; p read_anew(temperature,beside) 1
+E 0 -1 1 newer_reading[Q=temperature,S=beside,L=high] ; c level_word(temperature,beside,high) 1 ; p read_anew(temperature,beside) 1
+E 0 -1 1 newer_reading[Q=temperature,S=outside,L=low] ; c level_word(temperature,outside,low) 1 ; p read_anew(temperature,outside) 1
+E 0 -1 1 newer_reading[Q=temperature,S=outside,L=fair] ; c level_word(temperature,outside,fair) 1 ; p read_anew(temperature,outside) 1
+E 0 -1 1 newer_reading[Q=temperature,S=outside,L=high] ; c level_word(temperature,outside,high) 1 ; p read_anew(temperature,outside) 1
+E 0 -1 1 newer_reading[Q=humidity,S=here,L=low] ; c level_word(humidity,here,low) 1 ; p read_anew(humidity,here) 1
+E 0 -1 1 newer_reading[Q=humidity,S=here,L=fair] ; c level_word(humidity,here,fair) 1 ; p read_anew(humidity,here) 1
+E 0 -1 1 newer_reading[Q=humidity,S=here,L=high] ; c level_word(humidity,here,high) 1 ; p read_anew(humidity,here) 1
+E 0 -1 1 newer_reading[Q=humidity,S=beside,L=low] ; c level_word(humidity,beside,low) 1 ; p read_anew(humidity,beside) 1
+E 0 -1 1 newer_reading[Q=humidity,S=beside,L=fair] ; c level_word(humidity,beside,fair) 1 ; p read_anew(humidity,beside) 1
+E 0 -1 1 newer_reading[Q=humidity,S=beside,L=high] ; c level_word(humidity,beside,high) 1 ; p read_anew(humidity,beside) 1
+E 0 -1 1 newer_reading[Q=humidity,S=outside,L=low] ; c level_word(humidity,outside,low) 1 ; p read_anew(humidity,outside) 1
+E 0 -1 1 newer_reading[Q=humidity,S=outside,L=fair] ; c level_word(humidity,outside,fair) 1 ; p read_anew(humidity,outside) 1
+E 0 -1 1 newer_reading[Q=humidity,S=outside,L=high] ; c level_word(humidity,outside,high) 1 ; p read_anew(humidity,outside) 1
+E 0 -1 1 newer_reading[Q=light,S=here,L=low] ; c level_word(light,here,low) 1 ; p read_anew(light,here) 1
+E 0 -1 1 newer_reading[Q=light,S=here,L=fair] ; c level_word(light,here,fair) 1 ; p read_anew(light,here) 1
+E 0 -1 1 newer_reading[Q=light,S=here,L=high] ; c level_word(light,here,high) 1 ; p read_anew(light,here) 1
+E 0 -1 1 newer_reading[Q=light,S=beside,L=low] ; c level_word(light,beside,low) 1 ; p read_anew(light,beside) 1
+E 0 -1 1 newer_reading[Q=light,S=beside,L=fair] ; c level_word(light,beside,fair) 1 ; p read_anew(light,beside) 1
+E 0 -1 1 newer_reading[Q=light,S=beside,L=high] ; c level_word(light,beside,high) 1 ; p read_anew(light,beside) 1
+E 0 -1 1 newer_reading[Q=light,S=outside,L=low] ; c level_word(light,outside,low) 1 ; p read_anew(light,outside) 1
+E 0 -1 1 newer_reading[Q=light,S=outside,L=fair] ; c level_word(light,outside,fair) 1 ; p read_anew(light,outside) 1
+E 0 -1 1 newer_reading[Q=light,S=outside,L=high] ; c level_word(light,outside,high) 1 ; p read_anew(light,outside) 1
+E 0 -1 1 newer_reading[Q=noise,S=here,L=low] ; c level_word(noise,here,low) 1 ; p read_anew(noise,here) 1
+E 0 -1 1 newer_reading[Q=noise,S=here,L=fair] ; c level_word(noise,here,fair) 1 ; p read_anew(noise,here) 1
+E 0 -1 1 newer_reading[Q=noise,S=here,L=high] ; c level_word(noise,here,high) 1 ; p read_anew(noise,here) 1
+E 0 -1 1 newer_reading[Q=noise,S=beside,L=low] ; c level_word(noise,beside,low) 1 ; p read_anew(noise,beside) 1
+E 0 -1 1 newer_reading[Q=noise,S=beside,L=fair] ; c level_word(noise,beside,fair) 1 ; p read_anew(noise,beside) 1
+E 0 -1 1 newer_reading[Q=noise,S=beside,L=high] ; c level_word(noise,beside,high) 1 ; p read_anew(noise,beside) 1
+E 0 -1 1 newer_reading[Q=noise,S=outside,L=low] ; c level_word(noise,outside,low) 1 ; p read_anew(noise,outside) 1
+E 0 -1 1 newer_reading[Q=noise,S=outside,L=fair] ; c level_word(noise,outside,fair) 1 ; p read_anew(noise,outside) 1
+E 0 -1 1 newer_reading[Q=noise,S=outside,L=high] ; c level_word(noise,outside,high) 1 ; p read_anew(noise,outside) 1
+E 0 -1 1 newer_reading[Q=freshness,S=here,L=low] ; c level_word(freshness,here,low) 1 ; p read_anew(freshness,here) 1
+E 0 -1 1 newer_reading[Q=freshness,S=here,L=fair] ; c level_word(freshness,here,fair) 1 ; p read_anew(freshness,here) 1
+E 0 -1 1 newer_reading[Q=freshness,S=here,L=high] ; c level_word(freshness,here,high) 1 ; p read_anew(freshness,here) 1
+E 0 -1 1 newer_reading[Q=freshness,S=beside,L=low] ; c level_word(freshness,beside,low) 1 ; p read_anew(freshness,beside) 1
+E 0 -1 1 newer_reading[Q=freshness,S=beside,L=fair] ; c level_word(freshness,beside,fair) 1 ; p read_anew(freshness,beside) 1
+E 0 -1 1 newer_reading[Q=freshness,S=beside,L=high] ; c level_word(freshness,beside,high) 1 ; p read_anew(freshness,beside) 1
+E 0 -1 1 newer_reading[Q=freshness,S=outside,L=low] ; c level_word(freshness,outside,low) 1 ; p read_anew(freshness,outside) 1
+E 0 -1 1 newer_reading[Q=freshness,S=outside,L=fair] ; c level_word(freshness,outside,fair) 1 ; p read_anew(freshness,outside) 1
+E 0 -1 1 newer_reading[Q=freshness,S=outside,L=high] ; c level_word(freshness,outside,high) 1 ; p read_anew(freshness,outside) 1
+E 0 -1 1 newer_reading[Q=presence,S=here,L=low] ; c level_word(presence,here,low) 1 ; p read_anew(presence,here) 1
+E 0 -1 1 newer_reading[Q=presence,S=here,L=fair] ; c level_word(presence,here,fair) 1 ; p read_anew(presence,here) 1
+E 0 -1 1 newer_reading[Q=presence,S=here,L=high] ; c level_word(presence,here,high) 1 ; p read_anew(presence,here) 1
+E 0 -1 1 newer_reading[Q=presence,S=beside,L=low] ; c level_word(presence,beside,low) 1 ; p read_anew(presence,beside) 1
+E 0 -1 1 newer_reading[Q=presence,S=beside,L=fair] ; c level_word(presence,beside,fair) 1 ; p read_anew(presence,beside) 1
+E 0 -1 1 newer_reading[Q=presence,S=beside,L=high] ; c level_word(presence,beside,high) 1 ; p read_anew(presence,beside) 1
+E 0 -1 1 newer_reading[Q=presence,S=outside,L=low] ; c level_word(presence,outside,low) 1 ; p read_anew(presence,outside) 1
+E 0 -1 1 newer_reading[Q=presence,S=outside,L=fair] ; c level_word(presence,outside,fair) 1 ; p read_anew(presence,outside) 1
+E 0 -1 1 newer_reading[Q=presence,S=outside,L=high] ; c level_word(presence,outside,high) 1 ; p read_anew(presence,outside) 1
+E 0 -1 1 newer_reading[Q=consumption,S=here,L=low] ; c level_word(consumption,here,low) 1 ; p read_anew(consumption,here) 1
+E 0 -1 1 newer_reading[Q=consumption,S=here,L=fair] ; c level_word(consumption,here,fair) 1 ; p read_anew(consumption,here) 1
+E 0 -1 1 newer_reading[Q=consumption,S=here,L=high] ; c level_word(consumption,here,high) 1 ; p read_anew(consumption,here) 1
+E 0 -1 1 newer_reading[Q=consumption,S=beside,L=low] ; c level_word(consumption,beside,low) 1 ; p read_anew(consumption,beside) 1
+E 0 -1 1 newer_reading[Q=consumption,S=beside,L=fair] ; c level_word(consumption,beside,fair) 1 ; p read_anew(consumption,beside) 1
+E 0 -1 1 newer_reading[Q=consumption,S=beside,L=high] ; c level_word(consumption,beside,high) 1 ; p read_anew(consumption,beside) 1
+E 0 -1 1 newer_reading[Q=consumption,S=outside,L=low] ; c level_word(consumption,outside,low) 1 ; p read_anew(consumption,outside) 1
+E 0 -1 1 newer_reading[Q=consumption,S=outside,L=fair] ; c level_word(consumption,outside,fair) 1 ; p read_anew(consumption,outside) 1
+E 0 -1 1 newer_reading[Q=consumption,S=outside,L=high] ; c level_word(consumption,outside,high) 1 ; p read_anew(consumption,outside) 1
 E 0 -1 1 overrule[A=sensed,B=reported] ; c differ(sensed,reported) 1 ; o overruled(reported) 1 stands(sensed) 1
 E 0 -1 1 overrule[A=sensed,B=forecast] ; c differ(sensed,forecast) 1 ; o overruled(forecast) 1 stands(sensed) 1
 E 0 -1 1 overrule[A=sensed,B=inferred] ; c differ(sensed,inferred) 1 ; o overruled(inferred) 1 stands(sensed) 1
@@ -79727,6 +79979,69 @@ E 0 0 1 why_unread[Q=presence,M=low] ; c asked_why(presence,low) 1 ; o looking(p
 E 0 0 1 why_unread[Q=presence,M=high] ; c asked_why(presence,high) 1 ; o looking(presence,high) 1 why(presence,high) 1
 E 0 0 1 why_unread[Q=consumption,M=low] ; c asked_why(consumption,low) 1 ; o looking(consumption,low) 1 why(consumption,low) 1
 E 0 0 1 why_unread[Q=consumption,M=high] ; c asked_why(consumption,high) 1 ; o looking(consumption,high) 1 why(consumption,high) 1
+E 0 0 1 word_stands[Q=temperature,S=here,L=low] ; c level_said(temperature,here,low) 1 ; o level_word(temperature,here,low) 1
+E 0 0 1 word_stands[Q=temperature,S=here,L=fair] ; c level_said(temperature,here,fair) 1 ; o level_word(temperature,here,fair) 1
+E 0 0 1 word_stands[Q=temperature,S=here,L=high] ; c level_said(temperature,here,high) 1 ; o level_word(temperature,here,high) 1
+E 0 0 1 word_stands[Q=temperature,S=beside,L=low] ; c level_said(temperature,beside,low) 1 ; o level_word(temperature,beside,low) 1
+E 0 0 1 word_stands[Q=temperature,S=beside,L=fair] ; c level_said(temperature,beside,fair) 1 ; o level_word(temperature,beside,fair) 1
+E 0 0 1 word_stands[Q=temperature,S=beside,L=high] ; c level_said(temperature,beside,high) 1 ; o level_word(temperature,beside,high) 1
+E 0 0 1 word_stands[Q=temperature,S=outside,L=low] ; c level_said(temperature,outside,low) 1 ; o level_word(temperature,outside,low) 1
+E 0 0 1 word_stands[Q=temperature,S=outside,L=fair] ; c level_said(temperature,outside,fair) 1 ; o level_word(temperature,outside,fair) 1
+E 0 0 1 word_stands[Q=temperature,S=outside,L=high] ; c level_said(temperature,outside,high) 1 ; o level_word(temperature,outside,high) 1
+E 0 0 1 word_stands[Q=humidity,S=here,L=low] ; c level_said(humidity,here,low) 1 ; o level_word(humidity,here,low) 1
+E 0 0 1 word_stands[Q=humidity,S=here,L=fair] ; c level_said(humidity,here,fair) 1 ; o level_word(humidity,here,fair) 1
+E 0 0 1 word_stands[Q=humidity,S=here,L=high] ; c level_said(humidity,here,high) 1 ; o level_word(humidity,here,high) 1
+E 0 0 1 word_stands[Q=humidity,S=beside,L=low] ; c level_said(humidity,beside,low) 1 ; o level_word(humidity,beside,low) 1
+E 0 0 1 word_stands[Q=humidity,S=beside,L=fair] ; c level_said(humidity,beside,fair) 1 ; o level_word(humidity,beside,fair) 1
+E 0 0 1 word_stands[Q=humidity,S=beside,L=high] ; c level_said(humidity,beside,high) 1 ; o level_word(humidity,beside,high) 1
+E 0 0 1 word_stands[Q=humidity,S=outside,L=low] ; c level_said(humidity,outside,low) 1 ; o level_word(humidity,outside,low) 1
+E 0 0 1 word_stands[Q=humidity,S=outside,L=fair] ; c level_said(humidity,outside,fair) 1 ; o level_word(humidity,outside,fair) 1
+E 0 0 1 word_stands[Q=humidity,S=outside,L=high] ; c level_said(humidity,outside,high) 1 ; o level_word(humidity,outside,high) 1
+E 0 0 1 word_stands[Q=light,S=here,L=low] ; c level_said(light,here,low) 1 ; o level_word(light,here,low) 1
+E 0 0 1 word_stands[Q=light,S=here,L=fair] ; c level_said(light,here,fair) 1 ; o level_word(light,here,fair) 1
+E 0 0 1 word_stands[Q=light,S=here,L=high] ; c level_said(light,here,high) 1 ; o level_word(light,here,high) 1
+E 0 0 1 word_stands[Q=light,S=beside,L=low] ; c level_said(light,beside,low) 1 ; o level_word(light,beside,low) 1
+E 0 0 1 word_stands[Q=light,S=beside,L=fair] ; c level_said(light,beside,fair) 1 ; o level_word(light,beside,fair) 1
+E 0 0 1 word_stands[Q=light,S=beside,L=high] ; c level_said(light,beside,high) 1 ; o level_word(light,beside,high) 1
+E 0 0 1 word_stands[Q=light,S=outside,L=low] ; c level_said(light,outside,low) 1 ; o level_word(light,outside,low) 1
+E 0 0 1 word_stands[Q=light,S=outside,L=fair] ; c level_said(light,outside,fair) 1 ; o level_word(light,outside,fair) 1
+E 0 0 1 word_stands[Q=light,S=outside,L=high] ; c level_said(light,outside,high) 1 ; o level_word(light,outside,high) 1
+E 0 0 1 word_stands[Q=noise,S=here,L=low] ; c level_said(noise,here,low) 1 ; o level_word(noise,here,low) 1
+E 0 0 1 word_stands[Q=noise,S=here,L=fair] ; c level_said(noise,here,fair) 1 ; o level_word(noise,here,fair) 1
+E 0 0 1 word_stands[Q=noise,S=here,L=high] ; c level_said(noise,here,high) 1 ; o level_word(noise,here,high) 1
+E 0 0 1 word_stands[Q=noise,S=beside,L=low] ; c level_said(noise,beside,low) 1 ; o level_word(noise,beside,low) 1
+E 0 0 1 word_stands[Q=noise,S=beside,L=fair] ; c level_said(noise,beside,fair) 1 ; o level_word(noise,beside,fair) 1
+E 0 0 1 word_stands[Q=noise,S=beside,L=high] ; c level_said(noise,beside,high) 1 ; o level_word(noise,beside,high) 1
+E 0 0 1 word_stands[Q=noise,S=outside,L=low] ; c level_said(noise,outside,low) 1 ; o level_word(noise,outside,low) 1
+E 0 0 1 word_stands[Q=noise,S=outside,L=fair] ; c level_said(noise,outside,fair) 1 ; o level_word(noise,outside,fair) 1
+E 0 0 1 word_stands[Q=noise,S=outside,L=high] ; c level_said(noise,outside,high) 1 ; o level_word(noise,outside,high) 1
+E 0 0 1 word_stands[Q=freshness,S=here,L=low] ; c level_said(freshness,here,low) 1 ; o level_word(freshness,here,low) 1
+E 0 0 1 word_stands[Q=freshness,S=here,L=fair] ; c level_said(freshness,here,fair) 1 ; o level_word(freshness,here,fair) 1
+E 0 0 1 word_stands[Q=freshness,S=here,L=high] ; c level_said(freshness,here,high) 1 ; o level_word(freshness,here,high) 1
+E 0 0 1 word_stands[Q=freshness,S=beside,L=low] ; c level_said(freshness,beside,low) 1 ; o level_word(freshness,beside,low) 1
+E 0 0 1 word_stands[Q=freshness,S=beside,L=fair] ; c level_said(freshness,beside,fair) 1 ; o level_word(freshness,beside,fair) 1
+E 0 0 1 word_stands[Q=freshness,S=beside,L=high] ; c level_said(freshness,beside,high) 1 ; o level_word(freshness,beside,high) 1
+E 0 0 1 word_stands[Q=freshness,S=outside,L=low] ; c level_said(freshness,outside,low) 1 ; o level_word(freshness,outside,low) 1
+E 0 0 1 word_stands[Q=freshness,S=outside,L=fair] ; c level_said(freshness,outside,fair) 1 ; o level_word(freshness,outside,fair) 1
+E 0 0 1 word_stands[Q=freshness,S=outside,L=high] ; c level_said(freshness,outside,high) 1 ; o level_word(freshness,outside,high) 1
+E 0 0 1 word_stands[Q=presence,S=here,L=low] ; c level_said(presence,here,low) 1 ; o level_word(presence,here,low) 1
+E 0 0 1 word_stands[Q=presence,S=here,L=fair] ; c level_said(presence,here,fair) 1 ; o level_word(presence,here,fair) 1
+E 0 0 1 word_stands[Q=presence,S=here,L=high] ; c level_said(presence,here,high) 1 ; o level_word(presence,here,high) 1
+E 0 0 1 word_stands[Q=presence,S=beside,L=low] ; c level_said(presence,beside,low) 1 ; o level_word(presence,beside,low) 1
+E 0 0 1 word_stands[Q=presence,S=beside,L=fair] ; c level_said(presence,beside,fair) 1 ; o level_word(presence,beside,fair) 1
+E 0 0 1 word_stands[Q=presence,S=beside,L=high] ; c level_said(presence,beside,high) 1 ; o level_word(presence,beside,high) 1
+E 0 0 1 word_stands[Q=presence,S=outside,L=low] ; c level_said(presence,outside,low) 1 ; o level_word(presence,outside,low) 1
+E 0 0 1 word_stands[Q=presence,S=outside,L=fair] ; c level_said(presence,outside,fair) 1 ; o level_word(presence,outside,fair) 1
+E 0 0 1 word_stands[Q=presence,S=outside,L=high] ; c level_said(presence,outside,high) 1 ; o level_word(presence,outside,high) 1
+E 0 0 1 word_stands[Q=consumption,S=here,L=low] ; c level_said(consumption,here,low) 1 ; o level_word(consumption,here,low) 1
+E 0 0 1 word_stands[Q=consumption,S=here,L=fair] ; c level_said(consumption,here,fair) 1 ; o level_word(consumption,here,fair) 1
+E 0 0 1 word_stands[Q=consumption,S=here,L=high] ; c level_said(consumption,here,high) 1 ; o level_word(consumption,here,high) 1
+E 0 0 1 word_stands[Q=consumption,S=beside,L=low] ; c level_said(consumption,beside,low) 1 ; o level_word(consumption,beside,low) 1
+E 0 0 1 word_stands[Q=consumption,S=beside,L=fair] ; c level_said(consumption,beside,fair) 1 ; o level_word(consumption,beside,fair) 1
+E 0 0 1 word_stands[Q=consumption,S=beside,L=high] ; c level_said(consumption,beside,high) 1 ; o level_word(consumption,beside,high) 1
+E 0 0 1 word_stands[Q=consumption,S=outside,L=low] ; c level_said(consumption,outside,low) 1 ; o level_word(consumption,outside,low) 1
+E 0 0 1 word_stands[Q=consumption,S=outside,L=fair] ; c level_said(consumption,outside,fair) 1 ; o level_word(consumption,outside,fair) 1
+E 0 0 1 word_stands[Q=consumption,S=outside,L=high] ; c level_said(consumption,outside,high) 1 ; o level_word(consumption,outside,high) 1
 E 0 0 1 placed_here[D=thing] ; c ahead_unsaid(thing) 1 ; o ahead(thing,here) 1 placed(thing,here) 1
 E 0 0 1 placed_here[D=agent] ; c ahead_unsaid(agent) 1 ; o ahead(agent,here) 1 placed(agent,here) 1
 E 0 0 1 placed_here[D=person] ; c ahead_unsaid(person) 1 ; o ahead(person,here) 1 placed(person,here) 1
