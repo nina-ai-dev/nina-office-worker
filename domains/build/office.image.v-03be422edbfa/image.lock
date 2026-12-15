@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "cfa3983439a2",
-      "source": "296db0787885523b396b3e3e204977f06a25f70937476de3b1b25237a7ced955",
+      "bundle": "e420edd2a630",
+      "source": "1b5a0c159139eaf24e92b402209ea3925df4daa88485807eb879649fe4697d45",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "3f7c8b376720d0822b6d572162ac607b5b5318d92cae90da196dd0aad6dd7a3e",
+      "program": "dc8cf57998850db7268b9ab71aeb3470feedde6b940d4222ddba026cf2c3daca",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -50,7 +50,7 @@
           "name": "behavior/qualities/qualities.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/qualities/qualities.llp",
-          "key": "dd02a3976075e402ea28d526234aad8bede3befc1f691b8c3c8403d99b544ef6"
+          "key": "e52c0bf0c7d121f9451cd2413a1385a6d424a164f068e4094badce01757d152c"
         },
         {
           "name": "behavior/qualities/facts.llp",
@@ -86,19 +86,19 @@
           "name": "behavior/influence/influence.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/influence/influence.llp",
-          "key": "879fc8b274d500ed0924a2321828ea0b6a515a6d9bcf81b0b09989313ae54548"
+          "key": "17f1491d7149787f13b184b7d2cfa6cdc523ced35bb0e11b9a60ca10e1fd0d65"
         },
         {
           "name": "behavior/influence/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/influence/facts.llp",
-          "key": "6dc176422372a7ffb744d7293bf4e18152daabdee3f9a8d116ef0ed2d978a541"
+          "key": "6d8736139a7bc76db96d45abfbe2e806f5e8261c6ca955ee101274d0bfad13a5"
         },
         {
           "name": "behavior/remedy/remedy.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/remedy/remedy.llp",
-          "key": "a54bbee3466d3ec7a5937e7d29de06a4fb420766547dda9848d24c5c9f03866c"
+          "key": "fcc9616300b5fe55e070a55dc535ffd1c96ac3c7923120eee89727d529d6ac47"
         },
         {
           "name": "behavior/remedy/facts.llp",
@@ -152,7 +152,7 @@
           "name": "behavior/pursuit/pursuit.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/pursuit/pursuit.llp",
-          "key": "2405f5dea44e51c4a7c1fa93bfc6f3ccf6497334fdac94e0282566e10f084839"
+          "key": "35838e1b2a016adde2b1fe7a716173b2b0b4c1c5219a6c82a107c64b811e731c"
         },
         {
           "name": "behavior/pursuit/facts.llp",
@@ -1071,5 +1071,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "32f4cefd78e1d56de68559ae4f8aafb6ad6b0265a2d55574e3163d1953fb9e14"
+  "image": "03be422edbfa38f491502d0a6dcc454a951a868b697a8b6c2fb1391df3ece02f"
 }
