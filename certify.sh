@@ -31,6 +31,11 @@ step="$NINA_NARRATIVES/sitl/semworld-step"
 report=$(cd domains && METIS_HOME="$PWD" "$METISC" build .)
 # image.golden: one line for each nina-core it is certified with ("<hash> nina-core …"); this build is one of them
 grep -Fx -f <(grep -v '^#' domains/image.golden | awk 'NF {print "image office v-" $1}') <<<"$report"
+# ...and it is the image this plugin ships (git-tracked under domains/build, the only one): where nina-core runs there is
+# no compiler, and a golden line for a build that is not shipped certifies nothing (08e9e9b: the line, not the image)
+built=$(grep -o 'image office v-[0-9a-f]*' <<<"$report" | sed 's/image office v-//')
+shipped=$(git ls-files domains/build | sed -n 's#^domains/build/office\.image\.v-\([0-9a-f]*\)/.*#\1#p' | sort -u)
+[ "$shipped" = "$built" ] || { echo "certify: built office.image.v-$built, but this plugin ships '${shipped:-none}': git add domains/build/office.image.v-$built (and its .gitignore line), git rm the other" >&2; exit 1; }
 fixtures=(scenarios/cognition/office-*.yaml)
 test "${#fixtures[@]}" -eq 12
 for fixture in "${fixtures[@]}"; do
