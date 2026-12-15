@@ -11,7 +11,7 @@ cd "$(dirname "$0")"
 # alone; never changed here: a difference is a re-sync. Checked here: nina-narratives' own (the providers' packages are
 # links to sibling checkouts there, absent in CI).
 home="$NINA_NARRATIVES/devices"
-for unit in timers/timers.llp music/music.llp music/intent.yaml music/bridge.yaml habits/habits.llp routines/routines.llp \
+for unit in timers/timers.llp music/music.llp music/intent.yaml music/port.llp music/port.rows habits/habits.llp routines/routines.llp \
             told/told.llp escalate/escalate.llp shared/again.llp shared/offers.llp taste_domain.llp; do
   cmp -s "domains/$unit" "$home/$unit" || { echo "certify: domains/$unit differs from the home's ($home/$unit): copy it again" >&2; exit 1; }
 done
