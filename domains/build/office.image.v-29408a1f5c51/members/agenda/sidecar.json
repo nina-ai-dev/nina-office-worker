@@ -1,7 +1,7 @@
 {
  "format": "metis-sidecar/1",
  "catalog": "agenda",
- "key": "8f06af5bf308281779ae67210dac7e5551b9827773a74948a6c9174204ab266e",
+ "key": "a436e9eb113f8acc4336ed45d2c84f445a70ae2a50782bc35a61e318cfe7b4d3",
  "extensions": [],
  "init": {},
  "steps": 0,
@@ -173,7 +173,7 @@
   },
   {
    "i": 18,
-   "canon": 43,
+   "canon": 37,
    "name": "left_theirs[C=nina_cal]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -182,7 +182,7 @@
   },
   {
    "i": 19,
-   "canon": 44,
+   "canon": 38,
    "name": "left_theirs[C=nina_local]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -191,7 +191,7 @@
   },
   {
    "i": 20,
-   "canon": 46,
+   "canon": 40,
    "name": "left_theirs[C=person_cal]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -200,7 +200,7 @@
   },
   {
    "i": 21,
-   "canon": 42,
+   "canon": 36,
    "name": "left_theirs[C=my_tasks]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -209,7 +209,7 @@
   },
   {
    "i": 22,
-   "canon": 45,
+   "canon": 39,
    "name": "left_theirs[C=nina_todo]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -218,7 +218,7 @@
   },
   {
    "i": 23,
-   "canon": 47,
+   "canon": 41,
    "name": "left_theirs[C=shopping]",
    "rule": "left_theirs",
    "kind": "clause",
@@ -227,7 +227,7 @@
   },
   {
    "i": 24,
-   "canon": 37,
+   "canon": 31,
    "name": "left_shared[C=nina_cal]",
    "rule": "left_shared",
    "kind": "clause",
@@ -236,7 +236,7 @@
   },
   {
    "i": 25,
-   "canon": 38,
+   "canon": 32,
    "name": "left_shared[C=nina_local]",
    "rule": "left_shared",
    "kind": "clause",
@@ -245,7 +245,7 @@
   },
   {
    "i": 26,
-   "canon": 40,
+   "canon": 34,
    "name": "left_shared[C=person_cal]",
    "rule": "left_shared",
    "kind": "clause",
@@ -254,7 +254,7 @@
   },
   {
    "i": 27,
-   "canon": 36,
+   "canon": 30,
    "name": "left_shared[C=my_tasks]",
    "rule": "left_shared",
    "kind": "clause",
@@ -263,7 +263,7 @@
   },
   {
    "i": 28,
-   "canon": 39,
+   "canon": 33,
    "name": "left_shared[C=nina_todo]",
    "rule": "left_shared",
    "kind": "clause",
@@ -272,7 +272,7 @@
   },
   {
    "i": 29,
-   "canon": 41,
+   "canon": 35,
    "name": "left_shared[C=shopping]",
    "rule": "left_shared",
    "kind": "clause",
@@ -281,7 +281,7 @@
   },
   {
    "i": 30,
-   "canon": 49,
+   "canon": 43,
    "name": "left_unclear[C=nina_cal]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -290,7 +290,7 @@
   },
   {
    "i": 31,
-   "canon": 50,
+   "canon": 44,
    "name": "left_unclear[C=nina_local]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -299,7 +299,7 @@
   },
   {
    "i": 32,
-   "canon": 52,
+   "canon": 46,
    "name": "left_unclear[C=person_cal]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -308,7 +308,7 @@
   },
   {
    "i": 33,
-   "canon": 48,
+   "canon": 42,
    "name": "left_unclear[C=my_tasks]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -317,7 +317,7 @@
   },
   {
    "i": 34,
-   "canon": 51,
+   "canon": 45,
    "name": "left_unclear[C=nina_todo]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -326,7 +326,7 @@
   },
   {
    "i": 35,
-   "canon": 53,
+   "canon": 47,
    "name": "left_unclear[C=shopping]",
    "rule": "left_unclear",
    "kind": "clause",
@@ -335,7 +335,7 @@
   },
   {
    "i": 36,
-   "canon": 31,
+   "canon": 25,
    "name": "left_repeating[C=nina_cal]",
    "rule": "left_repeating",
    "kind": "clause",
@@ -344,7 +344,7 @@
   },
   {
    "i": 37,
-   "canon": 32,
+   "canon": 26,
    "name": "left_repeating[C=nina_local]",
    "rule": "left_repeating",
    "kind": "clause",
@@ -353,7 +353,7 @@
   },
   {
    "i": 38,
-   "canon": 34,
+   "canon": 28,
    "name": "left_repeating[C=person_cal]",
    "rule": "left_repeating",
    "kind": "clause",
@@ -362,7 +362,7 @@
   },
   {
    "i": 39,
-   "canon": 30,
+   "canon": 24,
    "name": "left_repeating[C=my_tasks]",
    "rule": "left_repeating",
    "kind": "clause",
@@ -371,7 +371,7 @@
   },
   {
    "i": 40,
-   "canon": 33,
+   "canon": 27,
    "name": "left_repeating[C=nina_todo]",
    "rule": "left_repeating",
    "kind": "clause",
@@ -380,7 +380,7 @@
   },
   {
    "i": 41,
-   "canon": 35,
+   "canon": 29,
    "name": "left_repeating[C=shopping]",
    "rule": "left_repeating",
    "kind": "clause",
@@ -389,7 +389,7 @@
   },
   {
    "i": 42,
-   "canon": 25,
+   "canon": 19,
    "name": "left_readonly[C=nina_cal]",
    "rule": "left_readonly",
    "kind": "clause",
@@ -398,7 +398,7 @@
   },
   {
    "i": 43,
-   "canon": 26,
+   "canon": 20,
    "name": "left_readonly[C=nina_local]",
    "rule": "left_readonly",
    "kind": "clause",
@@ -407,7 +407,7 @@
   },
   {
    "i": 44,
-   "canon": 28,
+   "canon": 22,
    "name": "left_readonly[C=person_cal]",
    "rule": "left_readonly",
    "kind": "clause",
@@ -416,7 +416,7 @@
   },
   {
    "i": 45,
-   "canon": 24,
+   "canon": 18,
    "name": "left_readonly[C=my_tasks]",
    "rule": "left_readonly",
    "kind": "clause",
@@ -425,7 +425,7 @@
   },
   {
    "i": 46,
-   "canon": 27,
+   "canon": 21,
    "name": "left_readonly[C=nina_todo]",
    "rule": "left_readonly",
    "kind": "clause",
@@ -434,7 +434,7 @@
   },
   {
    "i": 47,
-   "canon": 29,
+   "canon": 23,
    "name": "left_readonly[C=shopping]",
    "rule": "left_readonly",
    "kind": "clause",
@@ -443,7 +443,7 @@
   },
   {
    "i": 48,
-   "canon": 19,
+   "canon": 49,
    "name": "write_failed[C=nina_cal]",
    "rule": "write_failed",
    "kind": "clause",
@@ -452,7 +452,7 @@
   },
   {
    "i": 49,
-   "canon": 20,
+   "canon": 50,
    "name": "write_failed[C=nina_local]",
    "rule": "write_failed",
    "kind": "clause",
@@ -461,7 +461,7 @@
   },
   {
    "i": 50,
-   "canon": 22,
+   "canon": 52,
    "name": "write_failed[C=person_cal]",
    "rule": "write_failed",
    "kind": "clause",
@@ -470,7 +470,7 @@
   },
   {
    "i": 51,
-   "canon": 18,
+   "canon": 48,
    "name": "write_failed[C=my_tasks]",
    "rule": "write_failed",
    "kind": "clause",
@@ -479,7 +479,7 @@
   },
   {
    "i": 52,
-   "canon": 21,
+   "canon": 51,
    "name": "write_failed[C=nina_todo]",
    "rule": "write_failed",
    "kind": "clause",
@@ -488,7 +488,7 @@
   },
   {
    "i": 53,
-   "canon": 23,
+   "canon": 53,
    "name": "write_failed[C=shopping]",
    "rule": "write_failed",
    "kind": "clause",
@@ -757,7 +757,13 @@
        "kept": false
       }
      ],
-     "effects": [],
+     "effects": [
+      {
+       "atom": "refused(agenda)",
+       "n": 1,
+       "kept": false
+      }
+     ],
      "target": null
     },
     {
@@ -771,7 +777,13 @@
        "kept": false
       }
      ],
-     "effects": [],
+     "effects": [
+      {
+       "atom": "refused(agenda)",
+       "n": 1,
+       "kept": false
+      }
+     ],
      "target": null
     },
     {
@@ -785,7 +797,13 @@
        "kept": false
       }
      ],
-     "effects": [],
+     "effects": [
+      {
+       "atom": "refused(agenda)",
+       "n": 1,
+       "kept": false
+      }
+     ],
      "target": null
     },
     {
@@ -799,7 +817,13 @@
        "kept": false
       }
      ],
-     "effects": [],
+     "effects": [
+      {
+       "atom": "refused(agenda)",
+       "n": 1,
+       "kept": false
+      }
+     ],
      "target": null
     },
     {
@@ -813,7 +837,13 @@
        "kept": false
       }
      ],
-     "effects": [],
+     "effects": [
+      {
+       "atom": "refused(agenda)",
+       "n": 1,
+       "kept": false
+      }
+     ],
      "target": null
     },
     {
@@ -822,251 +852,405 @@
      "doc": "It did not reach {C}, so it is not done.",
      "premises": [
       {
-       "atom": "failed(C)",
+       "atom": "unwritten(C)",
        "n": 1,
        "kept": false
       }
      ],
-     "effects": [],
+     "effects": [
+      {
+       "atom": "failed(agenda)",
+       "n": 1,
+       "kept": false
+      }
+     ],
      "target": null
     }
    ],
    "atoms": [
     {
      "name": "light_in",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "light",
+      "room"
+     ]
     },
     {
      "name": "unit_in",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "ventilator",
+      "room"
+     ]
     },
     {
      "name": "tv_in",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "tv",
+      "room"
+     ]
     },
     {
      "name": "has_unit",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "room"
+     ]
     },
     {
      "name": "no_unit",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "room"
+     ]
     },
     {
      "name": "home_mode",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "sure",
+      "scene"
+     ]
     },
     {
      "name": "home_mood",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "sure",
+      "mood"
+     ]
     },
     {
      "name": "mode_b",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "scene"
+     ]
     },
     {
      "name": "mood_b",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "mood"
+     ]
     },
     {
      "name": "swept",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "scene"
+     ]
     },
     {
      "name": "moodseen",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "mood"
+     ]
     },
     {
      "name": "occupied",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "room"
+     ]
     },
     {
      "name": "empty",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "room"
+     ]
     },
     {
      "name": "vacant",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "room"
+     ]
     },
     {
      "name": "unsensed",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "room"
+     ]
     },
     {
      "name": "someone_home",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "nobody_home",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "home_unsensed",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "day",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "night",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "running",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "ventilator"
+     ]
     },
     {
      "name": "stopped",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "ventilator"
+     ]
     },
     {
      "name": "heater_on",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "ventilator"
+     ]
     },
     {
      "name": "heater_off",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "ventilator"
+     ]
     },
     {
      "name": "unit_ok",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "ventilator"
+     ]
     },
     {
      "name": "unit_missing",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "ventilator"
+     ]
     },
     {
      "name": "on_b",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "ventilator"
+     ]
     },
     {
      "name": "power",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "power_level",
+      "ventilator"
+     ]
     },
     {
      "name": "entered",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "room"
+     ]
     },
     {
      "name": "left_home",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "came_home",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "dawn",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_devices",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_air",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_comfort",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_scenes",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_timers",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_agenda",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_music",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_habits",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_glow",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_temperament",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_escalate",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_routines",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "ask_told",
-     "doc": ""
+     "doc": "",
+     "args": []
     },
     {
      "name": "cmd_event",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "cmd_todo",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "cmd_remove",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
-     "name": "failed",
-     "doc": ""
+     "name": "unwritten",
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "theirs",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "shared",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "unclear",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "repeating",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "readonly",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "done",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "agenda_act"
+     ]
     },
     {
      "name": "refused",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "agenda_act"
+     ]
+    },
+    {
+     "name": "failed",
+     "doc": "",
+     "args": [
+      "agenda_act"
+     ]
     },
     {
      "name": "put",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "added",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     },
     {
      "name": "removed",
-     "doc": ""
+     "doc": "",
+     "args": [
+      "target"
+     ]
     }
    ],
    "missing": {
@@ -1120,7 +1304,7 @@
      "cmd_event",
      "cmd_todo",
      "cmd_remove",
-     "failed",
+     "unwritten",
      "theirs",
      "shared",
      "unclear",
@@ -1128,6 +1312,7 @@
      "readonly",
      "done",
      "refused",
+     "failed",
      "put",
      "added",
      "removed"

@@ -1,7 +1,7 @@
 {
   "format": "metis-image/1",
   "name": "office",
-  "composition_key": "0b4dbc994a0d059bb809fb81b688496636464c60085ff579d0de96c88ace7f22",
+  "composition_key": "62d7e475386793ef331e3bb7225f1a56e88decc4eb399ab04a8f14f50288fbf2",
   "toolchain": {
     "metisc": "metisc",
     "spec": [15, 16, 17]
@@ -351,9 +351,9 @@
       "name": "agenda",
       "role": "specialist",
       "bundle": "members/agenda",
-      "bundle_key": "d788f52ece38",
-      "wire_key": "8f06af5bf308281779ae67210dac7e5551b9827773a74948a6c9174204ab266e",
-      "source_key": "097d0fc94bdb3133aca11b80042575502ef57afa2940e63a45b60563694dff84",
+      "bundle_key": "cd831c13271c",
+      "wire_key": "a436e9eb113f8acc4336ed45d2c84f445a70ae2a50782bc35a61e318cfe7b4d3",
+      "source_key": "dfa1ae1a1760b7fabe3ac73d62576f4b226381783dbd364a5d41ae93ca70cc53",
       "program": "agenda.llp",
       "host": null,
       "clock": {
