@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "6506559ba47b",
-      "source": "0fc6e80f58b1a66af786cfad2efa5b961d1ec152b83f3aae359e4597549c8f19",
+      "bundle": "267617cba583",
+      "source": "fdcf4039d055dcf7ac447f422244cf2a4ab97f4dfbad38e67446997846a64d3a",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "60df326c1c160d75ca1933866c5d8e988f4a5eb679791e6748944e284c57f2c1",
+      "program": "a5a7bb20f01b5cf9e5dc2e63d7b9548091ae8d19fcf7b9a8b2dcefcb2373cb19",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -44,7 +44,7 @@
           "name": "classes/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/classes/facts.llp",
-          "key": "c0ee163eacc387bac0de49c1a388d43165c3531e2787f0b039634da67583d43d"
+          "key": "38f41ebe04e37b9dd8b002b4da3d354d6887d7a169cbd82c05632f0ceb3ae3bc"
         },
         {
           "name": "behavior/qualities/qualities.llp",
@@ -92,7 +92,7 @@
           "name": "behavior/influence/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/influence/facts.llp",
-          "key": "6d8736139a7bc76db96d45abfbe2e806f5e8261c6ca955ee101274d0bfad13a5"
+          "key": "aecbeef3e600d7d0c70944a5e1046dd2a495369f88d25057a697dad65d341643"
         },
         {
           "name": "behavior/remedy/remedy.llp",
@@ -158,7 +158,7 @@
           "name": "behavior/pursuit/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/pursuit/facts.llp",
-          "key": "fe1656d91f4496f048897077e562d5659ae473c90d453a149e82b5e4c0a8038d"
+          "key": "22ffc77019d1a8cbe3f2921a6af7776f622600f9db2461729279e0aad24098e0"
         },
         {
           "name": "behavior/pursuit/answer.llp",
@@ -1071,5 +1071,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "3572452d0229ff4843cfac761a0b64212eabb28e2957350c2cbff3ae7576a255"
+  "image": "e5aa039e68b8d18cfe06e0b97ebb893b97effc7a0764403745dc8bafbe08dbd0"
 }
