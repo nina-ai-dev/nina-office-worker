@@ -556,7 +556,7 @@
    "rule": "mode_dark",
    "kind": "clause",
    "stage": "serve",
-   "line": "The home is set for {E}, and no light is on."
+   "line": "The home is set for {E}; the lights it darkens are off already."
   },
   {
    "i": 61,
@@ -565,7 +565,7 @@
    "rule": "mode_dark",
    "kind": "clause",
    "stage": "serve",
-   "line": "The home is set for {E}, and no light is on."
+   "line": "The home is set for {E}; the lights it darkens are off already."
   },
   {
    "i": 62,
@@ -990,7 +990,7 @@
     {
      "name": "mode_dark",
      "stage": "serve",
-     "doc": "The home is set for {E}, and no light is on.",
+     "doc": "The home is set for {E}; the lights it darkens are off already.",
      "premises": [
       {
        "atom": "occurred(E)",

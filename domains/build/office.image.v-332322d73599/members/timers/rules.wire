@@ -1,0 +1,131 @@
+# metis rule-wire artifact — catalog timers v1; GENERATED, do not edit.
+M 1
+N 1 0
+G serve
+B weight mode
+T room - open rx
+T domain - closed devices air comfort scenes timers agenda music habits glow temperament escalate routines told situations commitments attention social curiosity self_model persona
+T light - open lx la
+T unit - closed ux ua
+T ventilator unit open
+T tv - open tx
+T irdev - open irx
+T rooms_of - closed lights_rooms units_rooms
+T scene - closed home night away
+T sure - closed no yes
+T mood - closed calm cozy focus lively sleep wake none
+T power_level - closed off unconfirmed on
+T timer - open
+T timers_act - closed timers
+P light_in light room
+P unit_in ventilator room
+P tv_in tv room
+P has_unit room
+P no_unit room
+P home_mode sure scene
+P home_mood sure mood
+P mode_b scene
+P mood_b mood
+P swept scene
+P moodseen mood
+P occupied room
+P empty room
+P vacant room
+P unsensed room
+P someone_home
+P nobody_home
+P home_unsensed
+P day
+P night
+P running ventilator
+P stopped ventilator
+P heater_on ventilator
+P heater_off ventilator
+P unit_ok ventilator
+P unit_missing ventilator
+P on_b ventilator
+P power power_level ventilator
+P entered room
+P left_home
+P came_home
+P dawn
+P ask_devices
+P ask_air
+P ask_comfort
+P ask_scenes
+P ask_timers
+P ask_agenda
+P ask_music
+P ask_habits
+P ask_glow
+P ask_temperament
+P ask_escalate
+P ask_routines
+P ask_told
+P free timer
+P counting timer
+P repeating timer
+P waiting timer scene
+P ready timer scene
+P due timer
+P held timer
+P held_for timer scene
+P held_every timer
+P cmd_timer
+P cmd_every
+P cmd_remind scene
+P cmd_timers_off
+P cmd_cancel timer
+P cmd_cancel_which
+P one_set timer
+P several_set
+P none_set
+P cmd_timers_query
+P clearing
+P done timers_act
+P refused timers_act
+P said timers_act
+P started timer
+P armed timer scene
+P rang timer
+P cancelled timer
+P kept timer
+H other
+h away home
+h away night
+h home away
+h home night
+h night away
+h night home
+R 0 -1 1 set ; v T timer ; c cmd_timer free(T) ; o counting(T) started(T) done(timers)
+R 0 -1 1 every_set ; v T timer ; c cmd_every free(T) ; o repeating(T) started(T) done(timers)
+R 0 -1 1 remind_set ; v S scene T timer ; c cmd_remind(S) free(T) ; o waiting(T,S) armed(T,S) done(timers)
+R 0 -1 1 ring ; v T timer ; c due(T) counting(T) ; o free(T) rang(T)
+R 0 -1 1 ring_every ; v T timer ; c due(T) ; o rang(T) ; p repeating(T)
+R 0 -1 1 arm ; v X scene T timer S scene ; c waiting(T,S) ; o ready(T,S) ; p home_mode(yes,X) ; g other(X,S)
+R 0 -1 1 remind ; v S scene T timer ; c ready(T,S) ; o free(T) rang(T) ; p home_mode(yes,S)
+R 0 -1 1 cancel_one ; v T timer ; c cmd_cancel(T) counting(T) ; o free(T) cancelled(T) done(timers)
+R 0 -1 1 cancel_one_every ; v T timer ; c cmd_cancel(T) repeating(T) ; o free(T) cancelled(T) done(timers)
+R 0 -1 1 cancel_one_reminder ; v T timer S scene ; c cmd_cancel(T) waiting(T,S) ; o free(T) cancelled(T) done(timers)
+R 0 -1 1 cancel_one_ready ; v T timer S scene ; c cmd_cancel(T) ready(T,S) ; o free(T) cancelled(T) done(timers)
+R 0 -1 1 cancel_only ; v T timer ; c cmd_cancel_which counting(T) ; o free(T) cancelled(T) done(timers) ; p one_set(T)
+R 0 -1 1 cancel_only_every ; v T timer ; c cmd_cancel_which repeating(T) ; o free(T) cancelled(T) done(timers) ; p one_set(T)
+R 0 -1 1 cancel_only_reminder ; v T timer S scene ; c cmd_cancel_which waiting(T,S) ; o free(T) cancelled(T) done(timers) ; p one_set(T)
+R 0 -1 1 cancel_only_ready ; v T timer S scene ; c cmd_cancel_which ready(T,S) ; o free(T) cancelled(T) done(timers) ; p one_set(T)
+R 0 -1 1 cancel_which ; c cmd_cancel_which ; o refused(timers) ; p several_set
+R 0 -1 1 cancel_nothing ; c cmd_cancel_which ; o refused(timers) ; p none_set
+R 0 -1 1 cancel_all ; c cmd_timers_off ; o clearing done(timers)
+R 0 -1 1 cancel ; v T timer ; c counting(T) ; o free(T) cancelled(T) ; p clearing
+R 0 -1 1 cancel_every ; v T timer ; c repeating(T) ; o free(T) cancelled(T) ; p clearing
+R 0 -1 1 cancel_reminder ; v T timer S scene ; c waiting(T,S) ; o free(T) cancelled(T) ; p clearing
+R 0 -1 1 cancel_ready ; v T timer S scene ; c ready(T,S) ; o free(T) cancelled(T) ; p clearing
+R 0 -1 1 query ; c cmd_timers_query ; o said(timers)
+R 0 -1 1 cancel_unset ; v T timer ; c cmd_cancel(T) ; o refused(timers) ; p free(T)
+R 0 -1 1 cancel_only_gone ; v T timer ; c cmd_cancel_which ; o refused(timers) ; p one_set(T) free(T)
+R 0 -1 1 due_gone ; v T timer ; c due(T) ; p free(T)
+R 0 -1 1 restore ; v T timer ; c held(T) free(T) ; o counting(T) kept(T)
+R 0 -1 1 restore_reminder ; v T timer S scene ; c held_for(T,S) free(T) ; o waiting(T,S) kept(T)
+R 0 -1 1 restore_every ; v T timer ; c held_every(T) free(T) ; o repeating(T) kept(T)
+A free(T) 1
+I none_set 1
+S 0

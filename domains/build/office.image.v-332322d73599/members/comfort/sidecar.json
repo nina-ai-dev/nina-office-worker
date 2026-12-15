@@ -1,0 +1,1555 @@
+{
+ "format": "metis-sidecar/1",
+ "catalog": "comfort",
+ "key": "5f345fc0a293b86d288d1b6a15800cd512d3c0f3fd06ef9c4ee7af98d0d55c9f",
+ "extensions": [],
+ "init": {},
+ "steps": 4,
+ "stages": [
+  "serve"
+ ],
+ "events": [],
+ "rules": [
+  {
+   "name": "ask_comfy",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is comfortable."
+  },
+  {
+   "name": "ask_humid",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is humid; its temperature is comfortable."
+  },
+  {
+   "name": "ask_maybe_humid",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} may be humid: its reading is borderline or old, so I am not sure. Its temperature is comfortable."
+  },
+  {
+   "name": "ask_no_humidity",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "The temperature in {R} is comfortable; I can't tell its humidity."
+  },
+  {
+   "name": "ask_cold",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is cold."
+  },
+  {
+   "name": "ask_maybe_cold",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} may be cold: its thermometer's reading is borderline or old, so I am not sure."
+  },
+  {
+   "name": "ask_warm",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is warm."
+  },
+  {
+   "name": "ask_maybe_warm",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} may be warm: its thermometer's reading is borderline or old, so I am not sure."
+  },
+  {
+   "name": "ask_untracked",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't tell: {R} has no thermometer, or its last reading is too old."
+  },
+  {
+   "name": "ask_unknown",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't tell: there is no such room in this home."
+  },
+  {
+   "name": "aim",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I keep {R} to that, and tell you when it gets under or over it."
+  },
+  {
+   "name": "aim_untracked",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't keep {R} to a goal: it has no thermometer, or its last reading is too old."
+  },
+  {
+   "name": "aim_unknown",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't tell which room: there is no such room in this home."
+  },
+  {
+   "name": "unaim",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I no longer keep {R} to a goal."
+  },
+  {
+   "name": "unaim_untracked",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} had no goal I could keep."
+  },
+  {
+   "name": "unaim_unknown",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't tell which room: there is no such room in this home."
+  },
+  {
+   "name": "warm_start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting warm and its ventilation is stopped: shall I start it?"
+  },
+  {
+   "name": "warm_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting warm; its ventilation is already running."
+  },
+  {
+   "name": "warm_unconfirmed",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting warm; its ventilation has not confirmed its last switch, so I advise nothing yet."
+  },
+  {
+   "name": "warm_no_unit",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting warm and has no ventilation unit: opening a window would help."
+  },
+  {
+   "name": "warm_unsure",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} may be getting warm; the reading is borderline, so I advise nothing yet."
+  },
+  {
+   "name": "cold_heat",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting cold and its ventilation runs without the heater: shall I turn the heater on?"
+  },
+  {
+   "name": "cold_heating",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting cold; the heater is already on."
+  },
+  {
+   "name": "cold_stopped",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting cold; its ventilation is stopped."
+  },
+  {
+   "name": "cold_unconfirmed",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting cold; its ventilation has not confirmed its last switch, so I advise nothing yet."
+  },
+  {
+   "name": "cold_no_unit",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting cold and has no ventilation unit."
+  },
+  {
+   "name": "cold_unsure",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} may be getting cold; the reading is borderline, so I advise nothing yet."
+  },
+  {
+   "name": "humid_start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting humid and its ventilation is stopped: shall I start it?"
+  },
+  {
+   "name": "humid_running",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting humid; its ventilation is already running."
+  },
+  {
+   "name": "humid_unconfirmed",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting humid; its ventilation has not confirmed its last switch, so I advise nothing yet."
+  },
+  {
+   "name": "humid_no_unit",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} is getting humid and has no ventilation unit: opening a window would help."
+  },
+  {
+   "name": "humid_unsure",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "{R} may be getting humid; the reading is borderline, so I advise nothing yet."
+  }
+ ],
+ "cards": [
+  {
+   "name": "comfort",
+   "text": "comfort: a room turning cold, warm or humid, and what would help, from the thermometers and the ventilation units' state",
+   "relation": "served",
+   "moves": [],
+   "effects": [],
+   "slots": [
+    "comfort_act",
+    "presence_level",
+    "chill_level",
+    "heat_level",
+    "damp_level"
+   ]
+  }
+ ],
+ "queries": [],
+ "script": [
+  {
+   "name": "comfort",
+   "relation": "served",
+   "text": "comfort: a room turning cold, warm or humid, and what would help, from the thermometers and the ventilation units' state",
+   "clauses": [
+    {
+     "name": "ask_comfy",
+     "stage": "serve",
+     "doc": "{R} is comfortable.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(not_cold,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "heat(not_warm,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "damp(dry,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "ask_humid",
+     "stage": "serve",
+     "doc": "{R} is humid; its temperature is comfortable.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(not_cold,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "heat(not_warm,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "damp(humid,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "ask_maybe_humid",
+     "stage": "serve",
+     "doc": "{R} may be humid: its reading is borderline or old, so I am not sure. Its temperature is comfortable.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(not_cold,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "heat(not_warm,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "damp(maybe_humid,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "ask_no_humidity",
+     "stage": "serve",
+     "doc": "The temperature in {R} is comfortable; I can't tell its humidity.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(not_cold,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "heat(not_warm,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "humidity_unknown(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "ask_cold",
+     "stage": "serve",
+     "doc": "{R} is cold.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(cold,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "ask_maybe_cold",
+     "stage": "serve",
+     "doc": "{R} may be cold: its thermometer's reading is borderline or old, so I am not sure.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(maybe_cold,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "ask_warm",
+     "stage": "serve",
+     "doc": "{R} is warm.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "heat(warm,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "ask_maybe_warm",
+     "stage": "serve",
+     "doc": "{R} may be warm: its thermometer's reading is borderline or old, so I am not sure.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "heat(maybe_warm,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "ask_untracked",
+     "stage": "serve",
+     "doc": "I can't tell: {R} has no thermometer, or its last reading is too old.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "untracked(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "ask_unknown",
+     "stage": "serve",
+     "doc": "I can't tell: there is no such room in this home.",
+     "premises": [
+      {
+       "atom": "cmd_comfort(rx)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(comfort)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "aim",
+     "stage": "serve",
+     "doc": "I keep {R} to that, and tell you when it gets under or over it.",
+     "premises": [
+      {
+       "atom": "cmd_aim(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(C,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(aim)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "aim_untracked",
+     "stage": "serve",
+     "doc": "I can't keep {R} to a goal: it has no thermometer, or its last reading is too old.",
+     "premises": [
+      {
+       "atom": "cmd_aim(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "untracked(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(aim)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "aim_unknown",
+     "stage": "serve",
+     "doc": "I can't tell which room: there is no such room in this home.",
+     "premises": [
+      {
+       "atom": "cmd_aim(rx)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(aim)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "unaim",
+     "stage": "serve",
+     "doc": "I no longer keep {R} to a goal.",
+     "premises": [
+      {
+       "atom": "cmd_unaim(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(C,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "said(aim)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "unaim_untracked",
+     "stage": "serve",
+     "doc": "{R} had no goal I could keep.",
+     "premises": [
+      {
+       "atom": "cmd_unaim(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "untracked(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(aim)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "unaim_unknown",
+     "stage": "serve",
+     "doc": "I can't tell which room: there is no such room in this home.",
+     "premises": [
+      {
+       "atom": "cmd_unaim(rx)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(aim)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "warm_start",
+     "stage": "serve",
+     "doc": "{R} is getting warm and its ventilation is stopped: shall I start it?",
+     "premises": [
+      {
+       "atom": "got_warm(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "heat(warm,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power(off,U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "advise_air(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "warm_running",
+     "stage": "serve",
+     "doc": "{R} is getting warm; its ventilation is already running.",
+     "premises": [
+      {
+       "atom": "got_warm(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "heat(warm,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power(on,U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "warm_unconfirmed",
+     "stage": "serve",
+     "doc": "{R} is getting warm; its ventilation has not confirmed its last switch, so I advise nothing yet.",
+     "premises": [
+      {
+       "atom": "got_warm(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "heat(warm,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power(unconfirmed,U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "warm_no_unit",
+     "stage": "serve",
+     "doc": "{R} is getting warm and has no ventilation unit: opening a window would help.",
+     "premises": [
+      {
+       "atom": "got_warm(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "heat(warm,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "no_unit(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "advise_open(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "warm_unsure",
+     "stage": "serve",
+     "doc": "{R} may be getting warm; the reading is borderline, so I advise nothing yet.",
+     "premises": [
+      {
+       "atom": "got_warm(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "heat(maybe_warm,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "cold_heat",
+     "stage": "serve",
+     "doc": "{R} is getting cold and its ventilation runs without the heater: shall I turn the heater on?",
+     "premises": [
+      {
+       "atom": "got_cold(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(cold,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power(on,U)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "heater_off(U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "advise_heater(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "cold_heating",
+     "stage": "serve",
+     "doc": "{R} is getting cold; the heater is already on.",
+     "premises": [
+      {
+       "atom": "got_cold(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(cold,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "heater_on(U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "cold_stopped",
+     "stage": "serve",
+     "doc": "{R} is getting cold; its ventilation is stopped.",
+     "premises": [
+      {
+       "atom": "got_cold(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(cold,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power(off,U)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "heater_off(U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "cold_unconfirmed",
+     "stage": "serve",
+     "doc": "{R} is getting cold; its ventilation has not confirmed its last switch, so I advise nothing yet.",
+     "premises": [
+      {
+       "atom": "got_cold(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(cold,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power(unconfirmed,U)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "heater_off(U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "cold_no_unit",
+     "stage": "serve",
+     "doc": "{R} is getting cold and has no ventilation unit.",
+     "premises": [
+      {
+       "atom": "got_cold(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(cold,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "no_unit(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "cold_unsure",
+     "stage": "serve",
+     "doc": "{R} may be getting cold; the reading is borderline, so I advise nothing yet.",
+     "premises": [
+      {
+       "atom": "got_cold(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "chill(maybe_cold,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "humid_start",
+     "stage": "serve",
+     "doc": "{R} is getting humid and its ventilation is stopped: shall I start it?",
+     "premises": [
+      {
+       "atom": "got_humid(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "damp(humid,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power(off,U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "advise_air(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "humid_running",
+     "stage": "serve",
+     "doc": "{R} is getting humid; its ventilation is already running.",
+     "premises": [
+      {
+       "atom": "got_humid(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "damp(humid,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power(on,U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "humid_unconfirmed",
+     "stage": "serve",
+     "doc": "{R} is getting humid; its ventilation has not confirmed its last switch, so I advise nothing yet.",
+     "premises": [
+      {
+       "atom": "got_humid(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "damp(humid,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "unit_in(U,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "power(unconfirmed,U)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "humid_no_unit",
+     "stage": "serve",
+     "doc": "{R} is getting humid and has no ventilation unit: opening a window would help.",
+     "premises": [
+      {
+       "atom": "got_humid(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "damp(humid,R)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "no_unit(R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "advise_open(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "humid_unsure",
+     "stage": "serve",
+     "doc": "{R} may be getting humid; the reading is borderline, so I advise nothing yet.",
+     "premises": [
+      {
+       "atom": "got_humid(R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "damp(maybe_humid,R)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "noted(R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    }
+   ],
+   "atoms": [
+    {
+     "name": "light_in",
+     "doc": ""
+    },
+    {
+     "name": "unit_in",
+     "doc": ""
+    },
+    {
+     "name": "tv_in",
+     "doc": ""
+    },
+    {
+     "name": "has_unit",
+     "doc": ""
+    },
+    {
+     "name": "no_unit",
+     "doc": ""
+    },
+    {
+     "name": "home_mode",
+     "doc": ""
+    },
+    {
+     "name": "home_mood",
+     "doc": ""
+    },
+    {
+     "name": "mode_b",
+     "doc": ""
+    },
+    {
+     "name": "mood_b",
+     "doc": ""
+    },
+    {
+     "name": "swept",
+     "doc": ""
+    },
+    {
+     "name": "moodseen",
+     "doc": ""
+    },
+    {
+     "name": "occupied",
+     "doc": ""
+    },
+    {
+     "name": "empty",
+     "doc": ""
+    },
+    {
+     "name": "vacant",
+     "doc": ""
+    },
+    {
+     "name": "unsensed",
+     "doc": ""
+    },
+    {
+     "name": "someone_home",
+     "doc": ""
+    },
+    {
+     "name": "nobody_home",
+     "doc": ""
+    },
+    {
+     "name": "home_unsensed",
+     "doc": ""
+    },
+    {
+     "name": "day",
+     "doc": ""
+    },
+    {
+     "name": "night",
+     "doc": ""
+    },
+    {
+     "name": "running",
+     "doc": ""
+    },
+    {
+     "name": "stopped",
+     "doc": ""
+    },
+    {
+     "name": "heater_on",
+     "doc": ""
+    },
+    {
+     "name": "heater_off",
+     "doc": ""
+    },
+    {
+     "name": "unit_ok",
+     "doc": ""
+    },
+    {
+     "name": "unit_missing",
+     "doc": ""
+    },
+    {
+     "name": "on_b",
+     "doc": ""
+    },
+    {
+     "name": "power",
+     "doc": ""
+    },
+    {
+     "name": "entered",
+     "doc": ""
+    },
+    {
+     "name": "left_home",
+     "doc": ""
+    },
+    {
+     "name": "came_home",
+     "doc": ""
+    },
+    {
+     "name": "dawn",
+     "doc": ""
+    },
+    {
+     "name": "ask_devices",
+     "doc": ""
+    },
+    {
+     "name": "ask_air",
+     "doc": ""
+    },
+    {
+     "name": "ask_comfort",
+     "doc": ""
+    },
+    {
+     "name": "ask_scenes",
+     "doc": ""
+    },
+    {
+     "name": "ask_timers",
+     "doc": ""
+    },
+    {
+     "name": "ask_agenda",
+     "doc": ""
+    },
+    {
+     "name": "ask_music",
+     "doc": ""
+    },
+    {
+     "name": "ask_habits",
+     "doc": ""
+    },
+    {
+     "name": "ask_glow",
+     "doc": ""
+    },
+    {
+     "name": "ask_temperament",
+     "doc": ""
+    },
+    {
+     "name": "ask_escalate",
+     "doc": ""
+    },
+    {
+     "name": "ask_routines",
+     "doc": ""
+    },
+    {
+     "name": "ask_told",
+     "doc": ""
+    },
+    {
+     "name": "cold_room",
+     "doc": ""
+    },
+    {
+     "name": "comfy_room",
+     "doc": ""
+    },
+    {
+     "name": "warm_room",
+     "doc": ""
+    },
+    {
+     "name": "untracked",
+     "doc": ""
+    },
+    {
+     "name": "humid_room",
+     "doc": ""
+    },
+    {
+     "name": "fresh_room",
+     "doc": ""
+    },
+    {
+     "name": "humidity_unknown",
+     "doc": ""
+    },
+    {
+     "name": "got_cold",
+     "doc": ""
+    },
+    {
+     "name": "got_warm",
+     "doc": ""
+    },
+    {
+     "name": "got_humid",
+     "doc": ""
+    },
+    {
+     "name": "cmd_comfort",
+     "doc": ""
+    },
+    {
+     "name": "cmd_aim",
+     "doc": ""
+    },
+    {
+     "name": "cmd_unaim",
+     "doc": ""
+    },
+    {
+     "name": "said",
+     "doc": ""
+    },
+    {
+     "name": "refused",
+     "doc": ""
+    },
+    {
+     "name": "advise_air",
+     "doc": ""
+    },
+    {
+     "name": "advise_heater",
+     "doc": ""
+    },
+    {
+     "name": "advise_open",
+     "doc": ""
+    },
+    {
+     "name": "noted",
+     "doc": ""
+    },
+    {
+     "name": "cold_b",
+     "doc": ""
+    },
+    {
+     "name": "warm_b",
+     "doc": ""
+    },
+    {
+     "name": "humid_b",
+     "doc": ""
+    },
+    {
+     "name": "present_b",
+     "doc": ""
+    },
+    {
+     "name": "presence",
+     "doc": ""
+    },
+    {
+     "name": "chill",
+     "doc": ""
+    },
+    {
+     "name": "heat",
+     "doc": ""
+    },
+    {
+     "name": "damp",
+     "doc": ""
+    }
+   ],
+   "missing": {
+    "clause_doc": [],
+    "atom_doc": [
+     "light_in",
+     "unit_in",
+     "tv_in",
+     "has_unit",
+     "no_unit",
+     "home_mode",
+     "home_mood",
+     "mode_b",
+     "mood_b",
+     "swept",
+     "moodseen",
+     "occupied",
+     "empty",
+     "vacant",
+     "unsensed",
+     "someone_home",
+     "nobody_home",
+     "home_unsensed",
+     "day",
+     "night",
+     "running",
+     "stopped",
+     "heater_on",
+     "heater_off",
+     "unit_ok",
+     "unit_missing",
+     "on_b",
+     "power",
+     "entered",
+     "left_home",
+     "came_home",
+     "dawn",
+     "ask_devices",
+     "ask_air",
+     "ask_comfort",
+     "ask_scenes",
+     "ask_timers",
+     "ask_agenda",
+     "ask_music",
+     "ask_habits",
+     "ask_glow",
+     "ask_temperament",
+     "ask_escalate",
+     "ask_routines",
+     "ask_told",
+     "cold_room",
+     "comfy_room",
+     "warm_room",
+     "untracked",
+     "humid_room",
+     "fresh_room",
+     "humidity_unknown",
+     "got_cold",
+     "got_warm",
+     "got_humid",
+     "cmd_comfort",
+     "cmd_aim",
+     "cmd_unaim",
+     "said",
+     "refused",
+     "advise_air",
+     "advise_heater",
+     "advise_open",
+     "noted",
+     "cold_b",
+     "warm_b",
+     "humid_b",
+     "present_b",
+     "presence",
+     "chill",
+     "heat",
+     "damp"
+    ]
+   }
+  }
+ ],
+ "ir": null
+}

@@ -1,21 +1,21 @@
-% The home's role slots: fixed, so one image serves every home (the user, 2026-11-29: discover the apartment, its
-% topology and its devices, from Home Assistant, as a MiniHack level's cells are a fixed pool its perception fills).
-% A five-room apartment's worth of each kind (eight rooms: five, the kitchen, the bathroom, the hall). The home's map
-% (world/home.map.json: written by hand, or by the discovery) binds the slots it uses to rooms, words and Home
-% Assistant entities; where each device is comes from the host as readings (home_world.llp: light_in, unit_in,
-% tv_in, has_unit, no_unit). A slot the map leaves unbound has no readings, no handle and no words: no rule about it
-% fires, and nobody can name it.
-catalog home_map 2.
-type room {r1 .. r8 rx}.
+% The home's things by their types: open (metis-lang spec/21 §3), so one image serves every home, of any size (the user,
+% 2026-11-29: discover the apartment, its topology and its devices, from Home Assistant; 2026-12-15: no fixed slots).
+% The home's map (world/home.map.json: written by hand, or by the discovery) names its rooms and devices (r1, l7, u2),
+% with their words and their Home Assistant entities; the host declares each as a member before the first beat. Where
+% each device is comes from the host as readings (home_world.llp: light_in, unit_in, tv_in, has_unit, no_unit).
+% What the map does not name is no member: no atom can speak of it.
+catalog home_map 3.
+type room {rx} open.
 % the composition's members (its capacity: the director routes a scene's wishes between them)
 type domain {devices air comfort scenes timers agenda music habits glow temperament escalate routines told situations commitments attention social curiosity self_model persona}.
-% each device type ends with its standing handle (lx, ux, tx, irx): a device the person named that the home does not
+% each device type declares its standing handle (lx, ux, tx, irx): a device the person named that the home does not
 % have (the rules refuse it, the host never actuates it), and for lights and units the unnamed handle (la, ua): the
 % device named without its room where the home has more than one (refused: which room?)
-type light {l1 .. l16 lx la}.
-type unit {u1 .. u8 ux ua}.
-type tv {t1 .. t4 tx}.
-type irdev {ir1 .. ir4 irx}.
+type light {lx la} open.
+type unit {ux ua}.
+type ventilator < unit open.          % a unit the home has: it alone has a state, a room, a latch
+type tv {tx} open.
+type irdev {irx} open.
 
 % the rooms that have a device of a kind, as a refusal says them ("there is one in {W}"): the host names them from
 % the map ("the bedroom and the living room")

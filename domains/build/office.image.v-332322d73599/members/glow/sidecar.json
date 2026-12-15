@@ -1,7 +1,7 @@
 {
  "format": "metis-sidecar/1",
  "catalog": "glow",
- "key": "bc6d287a9edb29ef622fcc0e8788ef95569202ad7789c932037e4e2438dc5bd5",
+ "key": "63f2e3a752aba7d27b92c8e5cb5b8c094929d2508e95c21f86289a213bfc9bdb",
  "extensions": [],
  "init": {
   "idle": 1,
@@ -176,7 +176,7 @@
   },
   {
    "i": 18,
-   "canon": 212,
+   "canon": 211,
    "name": "something_new[O=jazz]",
    "rule": "something_new",
    "kind": "clause",
@@ -185,7 +185,7 @@
   },
   {
    "i": 19,
-   "canon": 191,
+   "canon": 190,
    "name": "something_new[O=classical]",
    "rule": "something_new",
    "kind": "clause",
@@ -194,7 +194,7 @@
   },
   {
    "i": 20,
-   "canon": 188,
+   "canon": 187,
    "name": "something_new[O=ambient]",
    "rule": "something_new",
    "kind": "clause",
@@ -203,7 +203,7 @@
   },
   {
    "i": 21,
-   "canon": 215,
+   "canon": 214,
    "name": "something_new[O=lofi]",
    "rule": "something_new",
    "kind": "clause",
@@ -212,7 +212,7 @@
   },
   {
    "i": 22,
-   "canon": 224,
+   "canon": 223,
    "name": "something_new[O=rock]",
    "rule": "something_new",
    "kind": "clause",
@@ -221,7 +221,7 @@
   },
   {
    "i": 23,
-   "canon": 221,
+   "canon": 220,
    "name": "something_new[O=pop]",
    "rule": "something_new",
    "kind": "clause",
@@ -230,7 +230,7 @@
   },
   {
    "i": 24,
-   "canon": 200,
+   "canon": 199,
    "name": "something_new[O=electronic]",
    "rule": "something_new",
    "kind": "clause",
@@ -239,7 +239,7 @@
   },
   {
    "i": 25,
-   "canon": 218,
+   "canon": 217,
    "name": "something_new[O=news]",
    "rule": "something_new",
    "kind": "clause",
@@ -248,7 +248,7 @@
   },
   {
    "i": 26,
-   "canon": 236,
+   "canon": 235,
    "name": "something_new[O=world]",
    "rule": "something_new",
    "kind": "clause",
@@ -257,7 +257,7 @@
   },
   {
    "i": 27,
-   "canon": 206,
+   "canon": 205,
    "name": "something_new[O=gx]",
    "rule": "something_new",
    "kind": "clause",
@@ -266,7 +266,7 @@
   },
   {
    "i": 28,
-   "canon": 230,
+   "canon": 229,
    "name": "something_new[O=warm]",
    "rule": "something_new",
    "kind": "clause",
@@ -275,7 +275,7 @@
   },
   {
    "i": 29,
-   "canon": 185,
+   "canon": 184,
    "name": "something_new[O=amber]",
    "rule": "something_new",
    "kind": "clause",
@@ -284,7 +284,7 @@
   },
   {
    "i": 30,
-   "canon": 227,
+   "canon": 226,
    "name": "something_new[O=sunset]",
    "rule": "something_new",
    "kind": "clause",
@@ -293,7 +293,7 @@
   },
   {
    "i": 31,
-   "canon": 203,
+   "canon": 202,
    "name": "something_new[O=ember]",
    "rule": "something_new",
    "kind": "clause",
@@ -302,7 +302,7 @@
   },
   {
    "i": 32,
-   "canon": 233,
+   "canon": 232,
    "name": "something_new[O=white]",
    "rule": "something_new",
    "kind": "clause",
@@ -311,7 +311,7 @@
   },
   {
    "i": 33,
-   "canon": 197,
+   "canon": 196,
    "name": "something_new[O=daylight]",
    "rule": "something_new",
    "kind": "clause",
@@ -320,7 +320,7 @@
   },
   {
    "i": 34,
-   "canon": 194,
+   "canon": 193,
    "name": "something_new[O=cool]",
    "rule": "something_new",
    "kind": "clause",
@@ -329,7 +329,7 @@
   },
   {
    "i": 35,
-   "canon": 209,
+   "canon": 208,
    "name": "something_new[O=gx_colour]",
    "rule": "something_new",
    "kind": "clause",
@@ -338,7 +338,7 @@
   },
   {
    "i": 36,
-   "canon": 211,
+   "canon": 212,
    "name": "something_first[O=jazz]",
    "rule": "something_first",
    "kind": "clause",
@@ -347,7 +347,7 @@
   },
   {
    "i": 37,
-   "canon": 190,
+   "canon": 191,
    "name": "something_first[O=classical]",
    "rule": "something_first",
    "kind": "clause",
@@ -356,7 +356,7 @@
   },
   {
    "i": 38,
-   "canon": 187,
+   "canon": 188,
    "name": "something_first[O=ambient]",
    "rule": "something_first",
    "kind": "clause",
@@ -365,7 +365,7 @@
   },
   {
    "i": 39,
-   "canon": 214,
+   "canon": 215,
    "name": "something_first[O=lofi]",
    "rule": "something_first",
    "kind": "clause",
@@ -374,7 +374,7 @@
   },
   {
    "i": 40,
-   "canon": 223,
+   "canon": 224,
    "name": "something_first[O=rock]",
    "rule": "something_first",
    "kind": "clause",
@@ -383,7 +383,7 @@
   },
   {
    "i": 41,
-   "canon": 220,
+   "canon": 221,
    "name": "something_first[O=pop]",
    "rule": "something_first",
    "kind": "clause",
@@ -392,7 +392,7 @@
   },
   {
    "i": 42,
-   "canon": 199,
+   "canon": 200,
    "name": "something_first[O=electronic]",
    "rule": "something_first",
    "kind": "clause",
@@ -401,7 +401,7 @@
   },
   {
    "i": 43,
-   "canon": 217,
+   "canon": 218,
    "name": "something_first[O=news]",
    "rule": "something_first",
    "kind": "clause",
@@ -410,7 +410,7 @@
   },
   {
    "i": 44,
-   "canon": 235,
+   "canon": 236,
    "name": "something_first[O=world]",
    "rule": "something_first",
    "kind": "clause",
@@ -419,7 +419,7 @@
   },
   {
    "i": 45,
-   "canon": 205,
+   "canon": 206,
    "name": "something_first[O=gx]",
    "rule": "something_first",
    "kind": "clause",
@@ -428,7 +428,7 @@
   },
   {
    "i": 46,
-   "canon": 229,
+   "canon": 230,
    "name": "something_first[O=warm]",
    "rule": "something_first",
    "kind": "clause",
@@ -437,7 +437,7 @@
   },
   {
    "i": 47,
-   "canon": 184,
+   "canon": 185,
    "name": "something_first[O=amber]",
    "rule": "something_first",
    "kind": "clause",
@@ -446,7 +446,7 @@
   },
   {
    "i": 48,
-   "canon": 226,
+   "canon": 227,
    "name": "something_first[O=sunset]",
    "rule": "something_first",
    "kind": "clause",
@@ -455,7 +455,7 @@
   },
   {
    "i": 49,
-   "canon": 202,
+   "canon": 203,
    "name": "something_first[O=ember]",
    "rule": "something_first",
    "kind": "clause",
@@ -464,7 +464,7 @@
   },
   {
    "i": 50,
-   "canon": 232,
+   "canon": 233,
    "name": "something_first[O=white]",
    "rule": "something_first",
    "kind": "clause",
@@ -473,7 +473,7 @@
   },
   {
    "i": 51,
-   "canon": 196,
+   "canon": 197,
    "name": "something_first[O=daylight]",
    "rule": "something_first",
    "kind": "clause",
@@ -482,7 +482,7 @@
   },
   {
    "i": 52,
-   "canon": 193,
+   "canon": 194,
    "name": "something_first[O=cool]",
    "rule": "something_first",
    "kind": "clause",
@@ -491,7 +491,7 @@
   },
   {
    "i": 53,
-   "canon": 208,
+   "canon": 209,
    "name": "something_first[O=gx_colour]",
    "rule": "something_first",
    "kind": "clause",
@@ -824,7 +824,7 @@
   },
   {
    "i": 90,
-   "canon": 91,
+   "canon": 90,
    "name": "again[O=jazz]",
    "rule": "again",
    "kind": "clause",
@@ -833,7 +833,7 @@
   },
   {
    "i": 91,
-   "canon": 77,
+   "canon": 76,
    "name": "again[O=classical]",
    "rule": "again",
    "kind": "clause",
@@ -842,7 +842,7 @@
   },
   {
    "i": 92,
-   "canon": 75,
+   "canon": 74,
    "name": "again[O=ambient]",
    "rule": "again",
    "kind": "clause",
@@ -851,7 +851,7 @@
   },
   {
    "i": 93,
-   "canon": 93,
+   "canon": 92,
    "name": "again[O=lofi]",
    "rule": "again",
    "kind": "clause",
@@ -860,7 +860,7 @@
   },
   {
    "i": 94,
-   "canon": 99,
+   "canon": 98,
    "name": "again[O=rock]",
    "rule": "again",
    "kind": "clause",
@@ -869,7 +869,7 @@
   },
   {
    "i": 95,
-   "canon": 97,
+   "canon": 96,
    "name": "again[O=pop]",
    "rule": "again",
    "kind": "clause",
@@ -878,7 +878,7 @@
   },
   {
    "i": 96,
-   "canon": 83,
+   "canon": 82,
    "name": "again[O=electronic]",
    "rule": "again",
    "kind": "clause",
@@ -887,7 +887,7 @@
   },
   {
    "i": 97,
-   "canon": 95,
+   "canon": 94,
    "name": "again[O=news]",
    "rule": "again",
    "kind": "clause",
@@ -896,7 +896,7 @@
   },
   {
    "i": 98,
-   "canon": 107,
+   "canon": 106,
    "name": "again[O=world]",
    "rule": "again",
    "kind": "clause",
@@ -905,7 +905,7 @@
   },
   {
    "i": 99,
-   "canon": 87,
+   "canon": 86,
    "name": "again[O=gx]",
    "rule": "again",
    "kind": "clause",
@@ -914,7 +914,7 @@
   },
   {
    "i": 100,
-   "canon": 103,
+   "canon": 102,
    "name": "again[O=warm]",
    "rule": "again",
    "kind": "clause",
@@ -923,7 +923,7 @@
   },
   {
    "i": 101,
-   "canon": 73,
+   "canon": 72,
    "name": "again[O=amber]",
    "rule": "again",
    "kind": "clause",
@@ -932,7 +932,7 @@
   },
   {
    "i": 102,
-   "canon": 101,
+   "canon": 100,
    "name": "again[O=sunset]",
    "rule": "again",
    "kind": "clause",
@@ -941,7 +941,7 @@
   },
   {
    "i": 103,
-   "canon": 85,
+   "canon": 84,
    "name": "again[O=ember]",
    "rule": "again",
    "kind": "clause",
@@ -950,7 +950,7 @@
   },
   {
    "i": 104,
-   "canon": 105,
+   "canon": 104,
    "name": "again[O=white]",
    "rule": "again",
    "kind": "clause",
@@ -959,7 +959,7 @@
   },
   {
    "i": 105,
-   "canon": 81,
+   "canon": 80,
    "name": "again[O=daylight]",
    "rule": "again",
    "kind": "clause",
@@ -968,7 +968,7 @@
   },
   {
    "i": 106,
-   "canon": 79,
+   "canon": 78,
    "name": "again[O=cool]",
    "rule": "again",
    "kind": "clause",
@@ -977,7 +977,7 @@
   },
   {
    "i": 107,
-   "canon": 89,
+   "canon": 88,
    "name": "again[O=gx_colour]",
    "rule": "again",
    "kind": "clause",
@@ -986,7 +986,7 @@
   },
   {
    "i": 108,
-   "canon": 90,
+   "canon": 91,
    "name": "again_first[O=jazz]",
    "rule": "again_first",
    "kind": "clause",
@@ -995,7 +995,7 @@
   },
   {
    "i": 109,
-   "canon": 76,
+   "canon": 77,
    "name": "again_first[O=classical]",
    "rule": "again_first",
    "kind": "clause",
@@ -1004,7 +1004,7 @@
   },
   {
    "i": 110,
-   "canon": 74,
+   "canon": 75,
    "name": "again_first[O=ambient]",
    "rule": "again_first",
    "kind": "clause",
@@ -1013,7 +1013,7 @@
   },
   {
    "i": 111,
-   "canon": 92,
+   "canon": 93,
    "name": "again_first[O=lofi]",
    "rule": "again_first",
    "kind": "clause",
@@ -1022,7 +1022,7 @@
   },
   {
    "i": 112,
-   "canon": 98,
+   "canon": 99,
    "name": "again_first[O=rock]",
    "rule": "again_first",
    "kind": "clause",
@@ -1031,7 +1031,7 @@
   },
   {
    "i": 113,
-   "canon": 96,
+   "canon": 97,
    "name": "again_first[O=pop]",
    "rule": "again_first",
    "kind": "clause",
@@ -1040,7 +1040,7 @@
   },
   {
    "i": 114,
-   "canon": 82,
+   "canon": 83,
    "name": "again_first[O=electronic]",
    "rule": "again_first",
    "kind": "clause",
@@ -1049,7 +1049,7 @@
   },
   {
    "i": 115,
-   "canon": 94,
+   "canon": 95,
    "name": "again_first[O=news]",
    "rule": "again_first",
    "kind": "clause",
@@ -1058,7 +1058,7 @@
   },
   {
    "i": 116,
-   "canon": 106,
+   "canon": 107,
    "name": "again_first[O=world]",
    "rule": "again_first",
    "kind": "clause",
@@ -1067,7 +1067,7 @@
   },
   {
    "i": 117,
-   "canon": 86,
+   "canon": 87,
    "name": "again_first[O=gx]",
    "rule": "again_first",
    "kind": "clause",
@@ -1076,7 +1076,7 @@
   },
   {
    "i": 118,
-   "canon": 102,
+   "canon": 103,
    "name": "again_first[O=warm]",
    "rule": "again_first",
    "kind": "clause",
@@ -1085,7 +1085,7 @@
   },
   {
    "i": 119,
-   "canon": 72,
+   "canon": 73,
    "name": "again_first[O=amber]",
    "rule": "again_first",
    "kind": "clause",
@@ -1094,7 +1094,7 @@
   },
   {
    "i": 120,
-   "canon": 100,
+   "canon": 101,
    "name": "again_first[O=sunset]",
    "rule": "again_first",
    "kind": "clause",
@@ -1103,7 +1103,7 @@
   },
   {
    "i": 121,
-   "canon": 84,
+   "canon": 85,
    "name": "again_first[O=ember]",
    "rule": "again_first",
    "kind": "clause",
@@ -1112,7 +1112,7 @@
   },
   {
    "i": 122,
-   "canon": 104,
+   "canon": 105,
    "name": "again_first[O=white]",
    "rule": "again_first",
    "kind": "clause",
@@ -1121,7 +1121,7 @@
   },
   {
    "i": 123,
-   "canon": 80,
+   "canon": 81,
    "name": "again_first[O=daylight]",
    "rule": "again_first",
    "kind": "clause",
@@ -1130,7 +1130,7 @@
   },
   {
    "i": 124,
-   "canon": 78,
+   "canon": 79,
    "name": "again_first[O=cool]",
    "rule": "again_first",
    "kind": "clause",
@@ -1139,7 +1139,7 @@
   },
   {
    "i": 125,
-   "canon": 88,
+   "canon": 89,
    "name": "again_first[O=gx_colour]",
    "rule": "again_first",
    "kind": "clause",
@@ -17001,7 +17001,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,favoured)",
        "n": 1,
        "kept": false
       },
@@ -17051,7 +17051,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,last_time)",
        "n": 1,
        "kept": false
       },
@@ -17101,7 +17101,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,to_begin)",
        "n": 1,
        "kept": false
       },
@@ -17146,7 +17146,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,another)",
        "n": 1,
        "kept": false
       },
@@ -17191,7 +17191,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,another)",
        "n": 1,
        "kept": false
       },
@@ -17236,7 +17236,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,last_time)",
        "n": 1,
        "kept": false
       },
@@ -17281,7 +17281,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,to_begin)",
        "n": 1,
        "kept": false
       },
@@ -17540,7 +17540,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,asked)",
        "n": 1,
        "kept": false
       },
@@ -17580,7 +17580,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,asked)",
        "n": 1,
        "kept": false
       },
@@ -17640,7 +17640,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,of_mood)",
        "n": 1,
        "kept": false
       },
@@ -17700,7 +17700,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,of_mood)",
        "n": 1,
        "kept": false
       },
@@ -17750,7 +17750,7 @@
        "kept": false
       },
       {
-       "atom": "engage(O)",
+       "atom": "engage(O,of_mood)",
        "n": 1,
        "kept": false
       },
