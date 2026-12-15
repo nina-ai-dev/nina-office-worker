@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "e420edd2a630",
-      "source": "1b5a0c159139eaf24e92b402209ea3925df4daa88485807eb879649fe4697d45",
+      "bundle": "65816050fd14",
+      "source": "4ad153208343856ff6964d965fdc48e139e73a7b957ae3ea4a41832fdb071fe9",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "dc8cf57998850db7268b9ab71aeb3470feedde6b940d4222ddba026cf2c3daca",
+      "program": "78497efa4f26e8d4910dea92dcf07f048164adde9af9421a03e7db15872836c9",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -116,7 +116,7 @@
           "name": "behavior/agency/agency.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/agency/agency.llp",
-          "key": "0db7f264650304807ee8f55f6d553c7bfb85b36ba00f8f7a31462ee219e21237"
+          "key": "f3f1b490593c176a717f61569e6a89f300b33bbf6676726f05a975b800e17032"
         },
         {
           "name": "behavior/agency/facts.llp",
@@ -152,7 +152,7 @@
           "name": "behavior/pursuit/pursuit.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/pursuit/pursuit.llp",
-          "key": "35838e1b2a016adde2b1fe7a716173b2b0b4c1c5219a6c82a107c64b811e731c"
+          "key": "996afe374d7304f22086cbbdf9b9ed4ee64e9adcca4615023ca6e4df213a271e"
         },
         {
           "name": "behavior/pursuit/facts.llp",
@@ -182,7 +182,7 @@
           "name": "behavior/again/again.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/again/again.llp",
-          "key": "60bf74fb62e4f077d5cd9662214ca887d899a823df2f3b0dc7a7807e62bb4b59"
+          "key": "384bc8a584f0e9824fbfe286f5607769dd6b175fe520b5cb6e5b8c3beacfcef2"
         },
         {
           "name": "behavior/again/facts.llp",
@@ -1071,5 +1071,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "03be422edbfa38f491502d0a6dcc454a951a868b697a8b6c2fb1391df3ece02f"
+  "image": "09b7ccc31497506e0de3c1a9c2e7e5c049dfb33e930f271b1cd647adc2ecf80e"
 }
