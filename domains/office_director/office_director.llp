@@ -2,7 +2,7 @@ catalog office_director 1.
 stages (act settle remedies price_remedies).
 include "iface/director_domain.llp".
 include "../capacity.llp".
-include "../ontology/ontology.llp".
+include "ontology/ontology.llp".   % hers, never a copy: domains/ontology links nina-narratives' (beside this checkout); nina-live builds with METIS_HOME at her own (the user, 2026-12-15)
 #init office_consent 1
 type kind {ask_devices ask_air ask_comfort ask_scenes ask_timers ask_agenda ask_music ask_habits ask_glow ask_temperament ask_escalate ask_routines ask_told reminder_offer uttered topic_offer}.
 planner(attention).

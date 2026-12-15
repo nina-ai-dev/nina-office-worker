@@ -10,7 +10,7 @@ changed here; a difference is a re-sync. certify.sh checks nina-narratives' own 
 | air, comfort, scenes, glow | nina-ha-plugin domains/ | f89b852 |
 | agenda | nina-google-plugin domains/ | 85b4cbf |
 | iface/home.llp, iface/home.yaml, shared/home_world.llp, shared/live_map.llp, shared/home_map.llp | nina-household-plugin domains/ | 4ca0bca |
-| ontology/ (what her host reads: ontology.llp and all it includes, provides.yaml, classes/above.tsv; scripts/sync_ontology.py) | nina-narratives ontology/ | 2c97de3 |
+| ontology: **a link, never a copy** (the user, 2026-12-15) to nina-narratives' ontology/ beside this checkout; where nina-core runs, nina-live reads her own and checks this image's ontology units against hers | nina-narratives ontology/ | (linked) |
 
 comfort/intent.yaml differs from nina-ha-plugin's below its `# --- handles` mark only: the studio's room words, from
 world/office.map.json (nina-live catalog/world/gen_map.py's handles_block on that map).

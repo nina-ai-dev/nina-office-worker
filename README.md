@@ -45,6 +45,16 @@ plugin was not judged as one of hers here; scripts/sync_ontology.py copies it, c
 metis-lang 12c19ce; needs nina-live with core/units.go and metis-runtime 4a0e51b or later (they find her units in
 their groups). It ships domains/build/office.image.v-cf01f4802ca9.
 
+Unreleased: **no copy of her ontology** (the user, 2026-12-15: "office's ontology copy - eliminated, treated as bug";
+0.4.8's copy lacked her agency's newest rules, and every yes in the office was refused). domains/ontology is a link to
+nina-narratives' ontology/ beside this checkout (as nina-live's catalog/domains links its devices/), and the director
+includes ontology/ontology.llp. Where nina-core runs there is no compiler, so the image still ships built; nina-live
+reads her own ontology, never the plugin's, and refuses an office image whose ontology units are not hers
+(nina-live fix/office-ontology-hers). image.golden holds one line for each nina-core it is certified with
+("<hash> nina-core …"): pin per nina-core, so a nina-core whose ontology changed refuses the office loudly until a
+release of this plugin certifies it. Needs nina-live with that change. It ships domains/build/office.image.v-18a9e4b908df
+(nina-narratives a426a60).
+
 ## On top of the home (0.4.0)
 
 Office Worker sits on top of Home (the maintainer, 2026-12-09): the two are orthogonal. Sensing and building

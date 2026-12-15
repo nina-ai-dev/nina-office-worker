@@ -15,10 +15,12 @@ for unit in timers/timers.llp music/music.llp music/intent.yaml music/bridge.yam
             told/told.llp escalate/escalate.llp shared/again.llp shared/offers.llp taste_domain.llp; do
   cmp -s "domains/$unit" "$home/$unit" || { echo "certify: domains/$unit differs from the home's ($home/$unit): copy it again" >&2; exit 1; }
 done
-# Her ontology, the same: one ontology and one security protocol for every premises (the user, 2026-12-12: the office
-# has no consent mechanism of its own). domains/ontology is a copy of what her host reads of nina-narratives'
-# ontology/ (ontology.llp and all it includes, provides.yaml, classes/above.tsv), none added: scripts/sync_ontology.py.
-python3 scripts/sync_ontology.py "$NINA_NARRATIVES" --check || { echo "certify: domains/ontology is not nina-narratives' ontology: copy it again" >&2; exit 1; }
+# Her ontology: one ontology and one security protocol for every premises (the user, 2026-12-12: the office has no
+# consent mechanism of its own), and no copy of it here (the user, 2026-12-15: "office's ontology copy - eliminated,
+# treated as bug"). domains/ontology is a link to nina-narratives' ontology/ beside this checkout, as nina-live's
+# catalog/domains links its devices/; where nina-core runs, nina-live reads her own and checks this image against it.
+[ -L domains/ontology ] || { echo "certify: domains/ontology is not a link: her ontology is never copied here" >&2; exit 1; }
+[ "$(realpath domains/ontology)" = "$(realpath "$NINA_NARRATIVES/ontology")" ] || { echo "certify: domains/ontology is not \$NINA_NARRATIVES/ontology (check out nina-narratives beside this one)" >&2; exit 1; }
 # The image ships (README 0.4.2) and this repository is public: its lock without this machine's paths
 # (scripts/build_paths.py; nina-controller, 2026-12-13: the fix in the tool, not in care). Each build writes them, the
 # SITL's runs below rebuild it too: made neutral whenever this ends, a failure's end included, and checked at the end.
@@ -27,7 +29,8 @@ trap 'rm -rf "$runs"; python3 scripts/build_paths.py neutral domains >/dev/null 
 step="$NINA_NARRATIVES/sitl/semworld-step"
 [ -x "$step/semworld-step" ] || (cd "$step" && go build -o semworld-step .)   # the world fold the SITL runs
 report=$(cd domains && METIS_HOME="$PWD" "$METISC" build .)
-grep -Fx "image office v-$(cat domains/image.golden)" <<<"$report"
+# image.golden: one line for each nina-core it is certified with ("<hash> nina-core …"); this build is one of them
+grep -Fx -f <(grep -v '^#' domains/image.golden | awk 'NF {print "image office v-" $1}') <<<"$report"
 fixtures=(scenarios/cognition/office-*.yaml)
 test "${#fixtures[@]}" -eq 12
 for fixture in "${fixtures[@]}"; do

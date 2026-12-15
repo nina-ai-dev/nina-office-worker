@@ -1,1 +1,3 @@
-cf01f4802ca9
+# the office's image, one line for each nina-core it is certified with (its ontology: nina-live checks the image's
+# ontology units against her own, binding.go sameOntology; the user, 2026-12-15: pin per nina-core)
+18a9e4b908df nina-core with nina-narratives a426a60
