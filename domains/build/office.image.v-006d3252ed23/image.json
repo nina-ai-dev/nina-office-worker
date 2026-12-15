@@ -1,7 +1,7 @@
 {
   "format": "metis-image/1",
   "name": "office",
-  "composition_key": "d9644a77706bc262a6701b659ac546442ae23ca51d842308b77a073b67c88e7b",
+  "composition_key": "57ab7e46f09449cdd46f68b951e863776928bfc4619ba629de59a1b49ff1f8aa",
   "toolchain": {
     "metisc": "metisc",
     "spec": [15, 16, 17]
@@ -32,9 +32,9 @@
       "name": "office_director",
       "role": "direct",
       "bundle": "members/office_director",
-      "bundle_key": "267617cba583",
-      "wire_key": "a5a7bb20f01b5cf9e5dc2e63d7b9548091ae8d19fcf7b9a8b2dcefcb2373cb19",
-      "source_key": "fdcf4039d055dcf7ac447f422244cf2a4ab97f4dfbad38e67446997846a64d3a",
+      "bundle_key": "b80b3d0a76fa",
+      "wire_key": "7a7c57964555d32ebc5b6218195e9a37093861f2c6ce572e930310411ff200be",
+      "source_key": "74b172078442c779d46a572ce0b914d6931dd62ef21ae0e859caf4c994022d58",
       "program": "office_director.llp",
       "generated": false,
       "host": null,

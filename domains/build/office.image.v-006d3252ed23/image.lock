@@ -1,193 +1,193 @@
 {
   "members": {
     "office_director": {
-      "bundle": "267617cba583",
-      "source": "fdcf4039d055dcf7ac447f422244cf2a4ab97f4dfbad38e67446997846a64d3a",
+      "bundle": "b80b3d0a76fa",
+      "source": "74b172078442c779d46a572ce0b914d6931dd62ef21ae0e859caf4c994022d58",
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/office_director"
+        "path": "/build/office-worker/domains/office_director"
       },
-      "program": "a5a7bb20f01b5cf9e5dc2e63d7b9548091ae8d19fcf7b9a8b2dcefcb2373cb19",
+      "program": "7a7c57964555d32ebc5b6218195e9a37093861f2c6ce572e930310411ff200be",
       "includes": [
         {
           "name": "iface/director_domain.llp",
           "place": "std",
-          "path": "/home/axadmin/repo/r4t/s7/metis-lang/iface/director_domain.llp",
+          "path": "/build/metis-lang/iface/director_domain.llp",
           "key": "3facf5a830016a3bf4b2d48506035ef31b201b2a104ff83327130e98f1e08a0a"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/capacity.llp",
+          "path": "/build/office-worker/domains/capacity.llp",
           "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
         },
         {
           "name": "shared/home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "ontology/ontology.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/ontology.llp",
+          "path": "/build/office-worker/domains/ontology/ontology.llp",
           "key": "31039152c7c024e21296e09fd12ea7c9fc8ef762f541f026fc05301d73446a6d"
         },
         {
           "name": "classes/classes.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/classes/classes.llp",
+          "path": "/build/office-worker/domains/ontology/classes/classes.llp",
           "key": "c47ae6e64f7c8b9a23d09aa9dcef77eaa3f68554e7cdf8385d416ee3ff0c3ea1"
         },
         {
           "name": "classes/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/classes/facts.llp",
-          "key": "38f41ebe04e37b9dd8b002b4da3d354d6887d7a169cbd82c05632f0ceb3ae3bc"
+          "path": "/build/office-worker/domains/ontology/classes/facts.llp",
+          "key": "bc7e90e6537878260a9c28124fcc0c6df77ebd7421262a42a3e1b2b22c15b2ba"
         },
         {
           "name": "behavior/qualities/qualities.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/qualities/qualities.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/qualities/qualities.llp",
           "key": "e52c0bf0c7d121f9451cd2413a1385a6d424a164f068e4094badce01757d152c"
         },
         {
           "name": "behavior/qualities/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/qualities/facts.llp",
-          "key": "b6c39eb5c4f1c906fb8abb911262021e6aa1ee86d16ebd5161ca21ed288ecab9"
+          "path": "/build/office-worker/domains/ontology/behavior/qualities/facts.llp",
+          "key": "8fdce99b65bfd7e06504b6696253b2e9867e48916d126a4106749032c8177518"
         },
         {
           "name": "policy/evidence/evidence.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/policy/evidence/evidence.llp",
+          "path": "/build/office-worker/domains/ontology/policy/evidence/evidence.llp",
           "key": "48d8b5df716253c9a992adbc4e77723e7a49e5851a0c18047e7c640fb52dd8b8"
         },
         {
           "name": "policy/evidence/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/policy/evidence/facts.llp",
+          "path": "/build/office-worker/domains/ontology/policy/evidence/facts.llp",
           "key": "441f19d8f4f2fbbe7135cbeba2e8d77e91d5dbb8fa2ffe9a277aef218d7ddf1c"
         },
         {
           "name": "behavior/activity/activity.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/activity/activity.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/activity/activity.llp",
           "key": "302a21d328dc119b37ab4e224690421e1cabbdd5971ff8008a51b8473889279e"
         },
         {
           "name": "behavior/activity/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/activity/facts.llp",
-          "key": "2d44a8c65bdeb70e17271e01f9b5b58052640149f4578f5e3b8059845ebb8390"
+          "path": "/build/office-worker/domains/ontology/behavior/activity/facts.llp",
+          "key": "30191bee5aded7d0fb1d1c4fd1d42f73fbaa71ab6580f1d4d19ea344b30d7702"
         },
         {
           "name": "behavior/influence/influence.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/influence/influence.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/influence/influence.llp",
           "key": "17f1491d7149787f13b184b7d2cfa6cdc523ced35bb0e11b9a60ca10e1fd0d65"
         },
         {
           "name": "behavior/influence/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/influence/facts.llp",
-          "key": "aecbeef3e600d7d0c70944a5e1046dd2a495369f88d25057a697dad65d341643"
+          "path": "/build/office-worker/domains/ontology/behavior/influence/facts.llp",
+          "key": "6d6aaf88e6ebecc6aa5ea820f826ec08bef97496e90edac5b2329dbeeec9bdba"
         },
         {
           "name": "behavior/remedy/remedy.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/remedy/remedy.llp",
-          "key": "68e935b521b9025506dca0397f0115ce71ece466c501e33c2a2987cce546a076"
+          "path": "/build/office-worker/domains/ontology/behavior/remedy/remedy.llp",
+          "key": "f7f4872859ca17bc71a7bb56bb6163b4ff5215577ade0d7a0309d988b1923a72"
         },
         {
           "name": "behavior/remedy/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/remedy/facts.llp",
-          "key": "894b7981727da24f46e9f3abc73f6d977ab02acc0e5ded8e5c6a5214884d0d7a"
+          "path": "/build/office-worker/domains/ontology/behavior/remedy/facts.llp",
+          "key": "43ad714c3ce08a6847f24f6b25bc071454388e143530f2ad6c2a9d1cc011314b"
         },
         {
           "name": "behavior/remedy/offer.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/remedy/offer.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/remedy/offer.llp",
           "key": "95de65dafa3ded22371d5dddf51768cdf296c3d07fd35dd0c41289ee4e397e8b"
         },
         {
           "name": "behavior/agency/agency.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/agency/agency.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/agency/agency.llp",
           "key": "0db7f264650304807ee8f55f6d553c7bfb85b36ba00f8f7a31462ee219e21237"
         },
         {
           "name": "behavior/agency/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/agency/facts.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/agency/facts.llp",
           "key": "78818dadbd8afcda10f422cd81dad8a32237b786febb40c38e0488cea862c8cc"
         },
         {
           "name": "behavior/meaning/meaning.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/meaning/meaning.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/meaning/meaning.llp",
           "key": "135bd3c77980dcacd6f6f1cd0616c5d6def6727754b6763aac55bc347512bd53"
         },
         {
           "name": "behavior/meaning/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/meaning/facts.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/meaning/facts.llp",
           "key": "7ae44bc245ec2bf43f3f51456dabaf7f513f510a6f430f4d42ccc079afa7358f"
         },
         {
           "name": "policy/security/security.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/policy/security/security.llp",
+          "path": "/build/office-worker/domains/ontology/policy/security/security.llp",
           "key": "ec6ff1ca61be36072f296cf2bbf7b34d364d750685c3a0dfa6a6311f995a8cb4"
         },
         {
           "name": "policy/security/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/policy/security/facts.llp",
+          "path": "/build/office-worker/domains/ontology/policy/security/facts.llp",
           "key": "09b74519c2f87e9052c6537bedddd7db7e66c6956aaf3acd7bbc4118ad71c752"
         },
         {
           "name": "behavior/pursuit/pursuit.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/pursuit/pursuit.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/pursuit/pursuit.llp",
           "key": "35838e1b2a016adde2b1fe7a716173b2b0b4c1c5219a6c82a107c64b811e731c"
         },
         {
           "name": "behavior/pursuit/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/pursuit/facts.llp",
-          "key": "22ffc77019d1a8cbe3f2921a6af7776f622600f9db2461729279e0aad24098e0"
+          "path": "/build/office-worker/domains/ontology/behavior/pursuit/facts.llp",
+          "key": "0095326042cafd49b3860e9c1af9fe0f66f5c7f08127a87f2219c989552282b6"
         },
         {
           "name": "behavior/pursuit/answer.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/pursuit/answer.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/pursuit/answer.llp",
           "key": "eac59893330fdbb6d27bd9cb2201092dcf8e1ae98af6bbcd64ef044c60c31451"
         },
         {
           "name": "behavior/attention/attention.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/attention/attention.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/attention/attention.llp",
           "key": "ef8e2dd02f386b63d556cce24cd9e9e82afcbb731f32b012c9afc3fc33ec2326"
         },
         {
           "name": "behavior/attention/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/attention/facts.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/attention/facts.llp",
           "key": "70d76f0d1f6d4e8e772f9416b36362bde37812541ae0f36a7f69c4b60e93db2a"
         },
         {
           "name": "behavior/again/again.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/again/again.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/again/again.llp",
           "key": "60bf74fb62e4f077d5cd9662214ca887d899a823df2f3b0dc7a7807e62bb4b59"
         },
         {
           "name": "behavior/again/facts.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/ontology/behavior/again/facts.llp",
+          "path": "/build/office-worker/domains/ontology/behavior/again/facts.llp",
           "key": "1eee508df765ad8c65e5997228c8d07f9e3bd811f7a11b84cbd573d3cb913653"
         }
       ]
@@ -198,26 +198,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/devices"
+        "path": "/build/office-worker/domains/devices"
       },
       "program": "56533ece41cb327dcb0480bfcaffd26234a184beae1dfc623cc9e82b49f9afff",
       "includes": [
         {
           "name": "home_devices.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/devices/home_devices.llp",
+          "path": "/build/office-worker/domains/devices/home_devices.llp",
           "key": "c09d69d05b4cc1b48eec97db578cb676d4d2a2a7239cbee0f9510e6f4a6f6f8a"
         },
         {
           "name": "../shared/home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         }
       ]
@@ -228,38 +228,38 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/air"
+        "path": "/build/office-worker/domains/air"
       },
       "program": "68126ac4ab3947c1bed1ff8025c72feb1b6122f32d8f0b3b75d9a144ede90680",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         },
         {
           "name": "air_which.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/air/air_which.llp",
+          "path": "/build/office-worker/domains/air/air_which.llp",
           "key": "479f8e8b183c2d63f9c81d3d8ea9ea1b138b5b0561eb9e191ecb812cb52428d9"
         },
         {
           "name": "air_fan.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/air/air_fan.llp",
+          "path": "/build/office-worker/domains/air/air_fan.llp",
           "key": "2e62b270e194b33d9d5042d8d576ef2a6576bb8d5d0933f6aa1273dfc87e3f08"
         }
       ]
@@ -270,26 +270,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/comfort"
+        "path": "/build/office-worker/domains/comfort"
       },
       "program": "5f345fc0a293b86d288d1b6a15800cd512d3c0f3fd06ef9c4ee7af98d0d55c9f",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         }
       ]
@@ -300,26 +300,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/scenes"
+        "path": "/build/office-worker/domains/scenes"
       },
       "program": "a9d6ccebc96e1ca2dcdd932b6b41abb8355428e6fa9ac40013da9e89c1d9a10e",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         }
       ]
@@ -330,26 +330,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/timers"
+        "path": "/build/office-worker/domains/timers"
       },
       "program": "479716ae5ba1330d438810b6ec7d4c679a680f44924bab1e736a39d9c30c3320",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         }
       ]
@@ -360,26 +360,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/agenda"
+        "path": "/build/office-worker/domains/agenda"
       },
       "program": "a436e9eb113f8acc4336ed45d2c84f445a70ae2a50782bc35a61e318cfe7b4d3",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         }
       ]
@@ -390,38 +390,38 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/music"
+        "path": "/build/office-worker/domains/music"
       },
       "program": "725a6fff5970651bcc6a1bc05e0a9cbfd389480cbe6b6d235de67cecbdbcff39",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         },
         {
           "name": "../shared/offers.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/offers.llp",
+          "path": "/build/office-worker/domains/shared/offers.llp",
           "key": "a16180472a56e0dccd872e003d1a8d7d124f20dea12bbb1da54f0c12d27437cc"
         },
         {
           "name": "../taste_domain.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/taste_domain.llp",
+          "path": "/build/office-worker/domains/taste_domain.llp",
           "key": "b97d549b44856a26e453164da8230c9daea1edd36fbf779cd81e2141df158790"
         }
       ]
@@ -432,32 +432,32 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/habits"
+        "path": "/build/office-worker/domains/habits"
       },
       "program": "1a6bf50842e4fe1fc8f49feb38de7fdcdfbb6803ade3fabb843f30d90f874ed1",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         },
         {
           "name": "../shared/again.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/again.llp",
+          "path": "/build/office-worker/domains/shared/again.llp",
           "key": "588ab8f6d665c81fa977448d61c0107bb01f22e6e4d904c00f30bbf98e3825e1"
         }
       ]
@@ -468,38 +468,38 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/glow"
+        "path": "/build/office-worker/domains/glow"
       },
       "program": "63f2e3a752aba7d27b92c8e5cb5b8c094929d2508e95c21f86289a213bfc9bdb",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         },
         {
           "name": "../shared/offers.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/offers.llp",
+          "path": "/build/office-worker/domains/shared/offers.llp",
           "key": "a16180472a56e0dccd872e003d1a8d7d124f20dea12bbb1da54f0c12d27437cc"
         },
         {
           "name": "../taste_domain.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/taste_domain.llp",
+          "path": "/build/office-worker/domains/taste_domain.llp",
           "key": "b97d549b44856a26e453164da8230c9daea1edd36fbf779cd81e2141df158790"
         }
       ]
@@ -510,26 +510,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/temperament"
+        "path": "/build/office-worker/domains/temperament"
       },
       "program": "ba9ed370a22ac07667e8782d339e2cd9bb592e375a9721cfa185cebb9fdb4688",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         }
       ]
@@ -540,26 +540,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/escalate"
+        "path": "/build/office-worker/domains/escalate"
       },
       "program": "6e9bf6909fe56d9d25f3ba85df3f1622e10e1bcc4c066c10d28c2a401886ea0d",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         }
       ]
@@ -570,26 +570,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/routines"
+        "path": "/build/office-worker/domains/routines"
       },
       "program": "011ef2848577309ee2c01d83690e12e0afaf12aeb077b63cd024ae7bf0280c07",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         }
       ]
@@ -600,26 +600,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/told"
+        "path": "/build/office-worker/domains/told"
       },
       "program": "608dbed8898721a2e69ccbc83539affd463307d24d175976ad0a5338778f6eab",
       "includes": [
         {
           "name": "../shared/home_world.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_world.llp",
+          "path": "/build/office-worker/domains/shared/home_world.llp",
           "key": "97ee2079bfdb1a3c1fd87be57effdba5febcd8ae8e909854ab4d28cedca88fcd"
         },
         {
           "name": "home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "../iface/home.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/iface/home.llp",
+          "path": "/build/office-worker/domains/iface/home.llp",
           "key": "63e9a9f8b9b58537d75f23b7c5933298ece06e85d12c7a865dd0f490de61a096"
         }
       ]
@@ -630,62 +630,62 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/situations"
+        "path": "/build/office-worker/domains/situations"
       },
       "program": "cb460131082817c4232911fdc9973e8a40a0f29e0072b3b96f39be312de032d1",
       "includes": [
         {
           "name": "situations_domain.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/situations_domain.llp",
+          "path": "/build/office-worker/domains/situations_domain.llp",
           "key": "0bfdffc7873790de444739a65a562f63d46080feb366912d69ae4f72024d63f6"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/capacity.llp",
+          "path": "/build/office-worker/domains/capacity.llp",
           "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
         },
         {
           "name": "shared/home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "interfaces/world/evidence_context.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/evidence_context.llp",
+          "path": "/build/office-worker/domains/interfaces/world/evidence_context.llp",
           "key": "83a3889de25ccb8aaf80073b29e52b3bc6ba7acf0443a3b23e5c06156cd1216d"
         },
         {
           "name": "interfaces/world/attribute_reading_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/attribute_reading_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/world/attribute_reading_ports.llp",
           "key": "040ebff9cf98669bd603200856f5d2230fd0b5e229bc43838a3d4a8f71e0b949"
         },
         {
           "name": "interfaces/members/attribute_reading_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/attribute_reading_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/members/attribute_reading_ports.llp",
           "key": "57ccdd0f99373d8ccbedbba8eeb0288f3e79d72f40100e40df6678deb8cb4d15"
         },
         {
           "name": "interfaces/world/studio_chat.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/studio_chat.llp",
+          "path": "/build/office-worker/domains/interfaces/world/studio_chat.llp",
           "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
         },
         {
           "name": "interfaces/world/public_search.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/public_search.llp",
+          "path": "/build/office-worker/domains/interfaces/world/public_search.llp",
           "key": "842bb20fddee7ea7eef86d38ee7ddb087a928ee05d6eb648fa0509d5e7e42250"
         },
         {
           "name": "interfaces/world/community_media.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/community_media.llp",
+          "path": "/build/office-worker/domains/interfaces/world/community_media.llp",
           "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
         }
       ]
@@ -696,56 +696,56 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/commitments"
+        "path": "/build/office-worker/domains/commitments"
       },
       "program": "c6dae783703931ea210de21dc9c3884aefa22b3a0064c060491be36715c430cb",
       "includes": [
         {
           "name": "commitments_domain.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/commitments_domain.llp",
+          "path": "/build/office-worker/domains/commitments_domain.llp",
           "key": "3dffc80643a9fc22c4b3efcdc6c9dc211e41389eb6425f9b351bf48c19fdbf98"
         },
         {
           "name": "interfaces/members/reminders.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/reminders.llp",
+          "path": "/build/office-worker/domains/interfaces/members/reminders.llp",
           "key": "5f152755d55b3bfc150c5d2ae2f0667761e0eeeb033800e941cde8e58c96caaa"
         },
         {
           "name": "interfaces/world/conversation.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/conversation.llp",
+          "path": "/build/office-worker/domains/interfaces/world/conversation.llp",
           "key": "952dcffc334c01780efb3eba1278d9c35ba257dc66e2866cdf999c1737817576"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/capacity.llp",
+          "path": "/build/office-worker/domains/capacity.llp",
           "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
         },
         {
           "name": "shared/home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "interfaces/world/confirm_group_slot_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/confirm_group_slot_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/world/confirm_group_slot_ports.llp",
           "key": "52ca5f0ddd8b2696d81bac489c81bb6c6478705e2767bfbb12c7d4bf2f296e31"
         },
         {
           "name": "interfaces/members/confirm_group_slot_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/confirm_group_slot_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/members/confirm_group_slot_ports.llp",
           "key": "86782f0a214ed3259638e1186a2fd8289b9ac7ea53f498e7392f657e76e5d83e"
         },
         {
           "name": "interfaces/world/community_calendar.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/community_calendar.llp",
+          "path": "/build/office-worker/domains/interfaces/world/community_calendar.llp",
           "key": "b43dba022f17538768a2c09efa9976cdf5d7762b34191bdc9da9908c768a3c8c"
         }
       ]
@@ -756,74 +756,74 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/attention"
+        "path": "/build/office-worker/domains/attention"
       },
       "program": "ac175504b7e1371f4aff3b718b816aa8f2deb1de1cdd8bfa881adf3777e9769b",
       "includes": [
         {
           "name": "attention_domain.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/attention_domain.llp",
+          "path": "/build/office-worker/domains/attention_domain.llp",
           "key": "5531458ca8ab2a9ed1b7ad9a545a239f1f8628c6ed9d5f8a205fdadb79e3f2c9"
         },
         {
           "name": "interfaces/members/reminders.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/reminders.llp",
+          "path": "/build/office-worker/domains/interfaces/members/reminders.llp",
           "key": "5f152755d55b3bfc150c5d2ae2f0667761e0eeeb033800e941cde8e58c96caaa"
         },
         {
           "name": "interfaces/world/conversation.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/conversation.llp",
+          "path": "/build/office-worker/domains/interfaces/world/conversation.llp",
           "key": "952dcffc334c01780efb3eba1278d9c35ba257dc66e2866cdf999c1737817576"
         },
         {
           "name": "interfaces/members/research.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/research.llp",
+          "path": "/build/office-worker/domains/interfaces/members/research.llp",
           "key": "6ae8625d315433b57e65362cec0d2068ffc08e7b6c3f64a53748c28a752eabbd"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/capacity.llp",
+          "path": "/build/office-worker/domains/capacity.llp",
           "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
         },
         {
           "name": "shared/home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "interfaces/world/hold_for_listener_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/hold_for_listener_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/world/hold_for_listener_ports.llp",
           "key": "c070407d766ebe300f01ee031fffbf7243c75ea10b0dbb0a78c2359a40bc8da5"
         },
         {
           "name": "interfaces/members/hold_for_listener_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/hold_for_listener_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/members/hold_for_listener_ports.llp",
           "key": "b81c8074cca39a7f25a2b89d507b3e762849d5ab29dc5e96f20ee194e43e169f"
         },
         {
           "name": "interfaces/world/studio_chat.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/studio_chat.llp",
+          "path": "/build/office-worker/domains/interfaces/world/studio_chat.llp",
           "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
         },
         {
           "name": "interfaces/world/community_media.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/community_media.llp",
+          "path": "/build/office-worker/domains/interfaces/world/community_media.llp",
           "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
         },
         {
           "name": "community_display.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/attention/community_display.llp",
+          "path": "/build/office-worker/domains/attention/community_display.llp",
           "key": "a61cb4d8e839043ce9e2d2f9695b385ee7b8f5e0a29fe7c1d347c0fa473a7f3f"
         }
       ]
@@ -834,68 +834,68 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/social"
+        "path": "/build/office-worker/domains/social"
       },
       "program": "9c5a99afa5ad23f0f4b1b9be5005c8c95e18845e40053fcb56a988a703540610",
       "includes": [
         {
           "name": "social_domain.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/social_domain.llp",
+          "path": "/build/office-worker/domains/social_domain.llp",
           "key": "6b5746c226e85b988c984262072af5c2bcb817b5ab49e7b4f86620ad88586e88"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/capacity.llp",
+          "path": "/build/office-worker/domains/capacity.llp",
           "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
         },
         {
           "name": "shared/home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "interfaces/world/channel.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/channel.llp",
+          "path": "/build/office-worker/domains/interfaces/world/channel.llp",
           "key": "ec3d1f109818b901ca6cde4ae98029edab1ab4f06bf397a7958c4d380d982adf"
         },
         {
           "name": "interfaces/world/reply_in_confidence_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/reply_in_confidence_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/world/reply_in_confidence_ports.llp",
           "key": "7910e832f0a83b1af04fd34d75531a0b790e3f5a23c0fc7afb88ffbebd54d1cf"
         },
         {
           "name": "interfaces/members/reply_in_confidence_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/reply_in_confidence_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/members/reply_in_confidence_ports.llp",
           "key": "31dbd90a076905097e6918c81ccb14566e014f2e5fe1cd831874bd952469fa19"
         },
         {
           "name": "interfaces/world/take_addressed_turn_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/take_addressed_turn_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/world/take_addressed_turn_ports.llp",
           "key": "77f5908a59b6ee75f39c0149c85c10b70a004299f4a1087e9df236fe408bb64b"
         },
         {
           "name": "interfaces/members/take_addressed_turn_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/take_addressed_turn_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/members/take_addressed_turn_ports.llp",
           "key": "1c5079e8c4f0e7ce3ed0b3badbe2130b06d40f89986edcc2f1bcd892d1faa319"
         },
         {
           "name": "interfaces/world/studio_chat.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/studio_chat.llp",
+          "path": "/build/office-worker/domains/interfaces/world/studio_chat.llp",
           "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
         },
         {
           "name": "interfaces/world/community_media.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/community_media.llp",
+          "path": "/build/office-worker/domains/interfaces/world/community_media.llp",
           "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
         }
       ]
@@ -906,56 +906,56 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/curiosity"
+        "path": "/build/office-worker/domains/curiosity"
       },
       "program": "9d2c9b74ccbf69c3fd2b49f7b482c16a4fce5465699424b24cb0a01bfb140608",
       "includes": [
         {
           "name": "curiosity_domain.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/curiosity_domain.llp",
+          "path": "/build/office-worker/domains/curiosity_domain.llp",
           "key": "ab7bfe38a15b68c98b9a8d04d18d0ae907acc5978a453026a8eb6b0908776a9f"
         },
         {
           "name": "interfaces/members/research.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/research.llp",
+          "path": "/build/office-worker/domains/interfaces/members/research.llp",
           "key": "6ae8625d315433b57e65362cec0d2068ffc08e7b6c3f64a53748c28a752eabbd"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/capacity.llp",
+          "path": "/build/office-worker/domains/capacity.llp",
           "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
         },
         {
           "name": "shared/home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "interfaces/world/research_context.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/research_context.llp",
+          "path": "/build/office-worker/domains/interfaces/world/research_context.llp",
           "key": "16789adf70172c127f183cef6e759d6112eb105df0424dd99a97be4813113219"
         },
         {
           "name": "interfaces/world/retire_inquiry_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/retire_inquiry_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/world/retire_inquiry_ports.llp",
           "key": "4339ed1e31a446e7f5f0e5c7f0fa87449da18f5cf614fc227d81f51c4b1e06cc"
         },
         {
           "name": "interfaces/members/retire_inquiry_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/retire_inquiry_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/members/retire_inquiry_ports.llp",
           "key": "312f7e4b06d9617006714201b9d389283091f0ebe0d24d8d9d0b937b3f52580e"
         },
         {
           "name": "interfaces/world/public_search.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/public_search.llp",
+          "path": "/build/office-worker/domains/interfaces/world/public_search.llp",
           "key": "842bb20fddee7ea7eef86d38ee7ddb087a928ee05d6eb648fa0509d5e7e42250"
         }
       ]
@@ -966,44 +966,44 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/self_model"
+        "path": "/build/office-worker/domains/self_model"
       },
       "program": "daa276ca72862753d3a606d3bf5ed4af313cd7c0eb5e0655baca3289abfad160",
       "includes": [
         {
           "name": "self_model_domain.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/self_model_domain.llp",
+          "path": "/build/office-worker/domains/self_model_domain.llp",
           "key": "e3630a8eab04f5a05277393db7aa1350a52efdd54a559a53ed0d363d160d4e88"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/capacity.llp",
+          "path": "/build/office-worker/domains/capacity.llp",
           "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
         },
         {
           "name": "shared/home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "interfaces/world/continuity.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/continuity.llp",
+          "path": "/build/office-worker/domains/interfaces/world/continuity.llp",
           "key": "3881c4dd314b3f25091af9c4758d17ff0aed1ca4f4d1ec3b35809e9058e68c3a"
         },
         {
           "name": "interfaces/world/resume_after_gap_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/resume_after_gap_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/world/resume_after_gap_ports.llp",
           "key": "1c55bba6a55e1017a41dc1a34987c386368b97d0804af00c7d7d03c3bd66c248"
         },
         {
           "name": "interfaces/members/resume_after_gap_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/resume_after_gap_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/members/resume_after_gap_ports.llp",
           "key": "ddc965c45828a7c8ddecbb1574ae02c88a2fa710992542f3b20162293b9cdf59"
         }
       ]
@@ -1014,44 +1014,44 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/persona"
+        "path": "/build/office-worker/domains/persona"
       },
       "program": "38a74673b5ad21aa8485d9d97dcf2d2e59fe7d922f05f7aa8fab0bf812fd9eb7",
       "includes": [
         {
           "name": "persona_domain.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/persona_domain.llp",
+          "path": "/build/office-worker/domains/persona_domain.llp",
           "key": "c2d437cd663621e5632b9538397483f085d6fa810752a2f2f5c85a637c0761ff"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/capacity.llp",
+          "path": "/build/office-worker/domains/capacity.llp",
           "key": "4f7bc8f8cbc5eee4ad20c4dd3d43276c0385054c0e50bca2815a85cb427a182e"
         },
         {
           "name": "shared/home_map.llp",
           "place": "dir",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/shared/home_map.llp",
+          "path": "/build/office-worker/domains/shared/home_map.llp",
           "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
         },
         {
           "name": "interfaces/world/temperament.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/temperament.llp",
+          "path": "/build/office-worker/domains/interfaces/world/temperament.llp",
           "key": "d7cb0a8053fc48fe2d6e285646187c18c91fc40d9ecdca5400a0dc56d7406475"
         },
         {
           "name": "interfaces/world/keep_promised_notice_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/world/keep_promised_notice_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/world/keep_promised_notice_ports.llp",
           "key": "a1363e1e0653be368ad4d575e477fdb390580efa649500fc548cdacd94c9d50a"
         },
         {
           "name": "interfaces/members/keep_promised_notice_ports.llp",
           "place": "root",
-          "path": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains/interfaces/members/keep_promised_notice_ports.llp",
+          "path": "/build/office-worker/domains/interfaces/members/keep_promised_notice_ports.llp",
           "key": "7f2365d6df648732dc8855a146f5f8ec601b31e058cb0798d0efb8452a3f30c1"
         }
       ]
@@ -1067,9 +1067,9 @@
     "key": "bf9c721a88c0a0a69e8289cd2b4f605f951e5a9d3d3e44d33c8a4161d418fda8"
   },
   "places": {
-    "root": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains",
-    "std": "/home/axadmin/repo/r4t/s7/metis-lang/iface",
-    "home": "/home/axadmin/repo/r4t/s7/g3/nina-office-worker/domains"
+    "root": "/build/office-worker/domains",
+    "std": "/build/metis-lang/iface",
+    "home": "/build/office-worker/domains"
   },
-  "image": "e5aa039e68b8d18cfe06e0b97ebb893b97effc7a0764403745dc8bafbe08dbd0"
+  "image": "006d3252ed23a90d1987b8748336ff40e1314414b2c82f81f0d7fae315ac7157"
 }
