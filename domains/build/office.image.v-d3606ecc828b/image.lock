@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "e420edd2a630",
-      "source": "1b5a0c159139eaf24e92b402209ea3925df4daa88485807eb879649fe4697d45",
+      "bundle": "fec867206aab",
+      "source": "989394c31094fdb91652fa937112e34832f36deffa11ee913046358271ea0cea",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "dc8cf57998850db7268b9ab71aeb3470feedde6b940d4222ddba026cf2c3daca",
+      "program": "156cec33438ac4aca81051a831623eb2cab3d47a77c9f0b04d1758a405ebd812",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -44,7 +44,7 @@
           "name": "classes/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/classes/facts.llp",
-          "key": "b79df90b98b808fe6ef1083867f25785da0386e40a9a4ae37ebfe100ba017960"
+          "key": "34f677fbac3ab57cc4354085c5e8ba9b411f6c94ffa69592aa67d732a6ede978"
         },
         {
           "name": "behavior/qualities/qualities.llp",
@@ -80,7 +80,7 @@
           "name": "behavior/activity/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/activity/facts.llp",
-          "key": "f0032e0487e05318615f7278f86bdd599595b88ec062a536652d3c6780eea3eb"
+          "key": "8e2e034b71a384faa1f416c7c4201b7461a2d7de8da4466c4d8c42fe2a23e9d6"
         },
         {
           "name": "behavior/influence/influence.llp",
@@ -1071,5 +1071,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "29408a1f5c51874f86c32df07d2226fcadc23657d765bd3d2c5ee70255b298d4"
+  "image": "d3606ecc828be7f24a3404ce476e754357358bd6ca4264c028202491d34d7b87"
 }
