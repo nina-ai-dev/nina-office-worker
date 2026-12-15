@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "fec867206aab",
-      "source": "989394c31094fdb91652fa937112e34832f36deffa11ee913046358271ea0cea",
+      "bundle": "6506559ba47b",
+      "source": "0fc6e80f58b1a66af786cfad2efa5b961d1ec152b83f3aae359e4597549c8f19",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "156cec33438ac4aca81051a831623eb2cab3d47a77c9f0b04d1758a405ebd812",
+      "program": "60df326c1c160d75ca1933866c5d8e988f4a5eb679791e6748944e284c57f2c1",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -44,7 +44,7 @@
           "name": "classes/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/classes/facts.llp",
-          "key": "34f677fbac3ab57cc4354085c5e8ba9b411f6c94ffa69592aa67d732a6ede978"
+          "key": "c0ee163eacc387bac0de49c1a388d43165c3531e2787f0b039634da67583d43d"
         },
         {
           "name": "behavior/qualities/qualities.llp",
@@ -74,13 +74,13 @@
           "name": "behavior/activity/activity.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/activity/activity.llp",
-          "key": "7d0785ccc787c8bbaffa822eab7aa6f8b95c45975c638147bbf50b02cf409acc"
+          "key": "302a21d328dc119b37ab4e224690421e1cabbdd5971ff8008a51b8473889279e"
         },
         {
           "name": "behavior/activity/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/activity/facts.llp",
-          "key": "8e2e034b71a384faa1f416c7c4201b7461a2d7de8da4466c4d8c42fe2a23e9d6"
+          "key": "2d44a8c65bdeb70e17271e01f9b5b58052640149f4578f5e3b8059845ebb8390"
         },
         {
           "name": "behavior/influence/influence.llp",
@@ -98,7 +98,7 @@
           "name": "behavior/remedy/remedy.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/remedy/remedy.llp",
-          "key": "fcc9616300b5fe55e070a55dc535ffd1c96ac3c7923120eee89727d529d6ac47"
+          "key": "68e935b521b9025506dca0397f0115ce71ece466c501e33c2a2987cce546a076"
         },
         {
           "name": "behavior/remedy/facts.llp",
@@ -1071,5 +1071,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "d3606ecc828be7f24a3404ce476e754357358bd6ca4264c028202491d34d7b87"
+  "image": "3572452d0229ff4843cfac761a0b64212eabb28e2957350c2cbff3ae7576a255"
 }
