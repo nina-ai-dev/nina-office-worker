@@ -31,7 +31,7 @@ script:
   - {at: 20, kind: utterance, person: mara, text: "Stop the music.", expect: {domain: music, intent: STOP}}
 cards:    # what each utterance reached (certify.sh): its member and command atom, or no card at all (null)
   - {text: "Nina, play the radio.", member: music, atom: cmd_something}
-  - {text: "Put on some jazz.", member: music, atom: cmd_play(jazz)}
+  - {text: "Put on some jazz.", member: music, atom: cmd_take(jazz)}
   - {text: "Turn on the studio light.", member: devices, atom: cmd(turn_on)}   # her member devices (step 7): the device rides to the host by subject
   - {text: "How warm is it in here?", member: comfort, atom: cmd_comfort(r1)}     # the home's comfort card, the studio hall: a reading, no deed
   - {text: "Stop the music.", member: music, atom: cmd_off}
@@ -44,8 +44,8 @@ monitors:
   - id: radio-plays
     scene: office-radio
     member: music
-    words: "Asked for jazz, the radio plays it (the music's rule play)."
-    require: {rule: play, member: music, by: 15}
+    words: "Asked for jazz, the radio plays it (the lifted output unit's rule take: music over output_domain, nina-narratives a3fd71f)."
+    require: {rule: take, member: music, by: 15}
   - id: radio-stops
     scene: office-radio
     member: music
