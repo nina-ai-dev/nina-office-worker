@@ -964441,7 +964441,7 @@
        "kept": false
       },
       {
-       "atom": "kept(K)",
+       "atom": "device_kept(K)",
        "n": 1,
        "kept": false
       },
@@ -964501,7 +964501,7 @@
        "kept": false
       },
       {
-       "atom": "kept(K)",
+       "atom": "device_kept(K)",
        "n": 1,
        "kept": false
       },
@@ -964581,7 +964581,7 @@
        "kept": true
       },
       {
-       "atom": "kept(K)",
+       "atom": "device_kept(K)",
        "n": 1,
        "kept": false
       },
@@ -964656,7 +964656,7 @@
        "kept": true
       },
       {
-       "atom": "kept(K)",
+       "atom": "device_kept(K)",
        "n": 1,
        "kept": false
       },
@@ -966626,7 +966626,7 @@
        "kept": false
       },
       {
-       "atom": "kept(K)",
+       "atom": "device_kept(K)",
        "n": 1,
        "kept": false
       },
@@ -966751,7 +966751,7 @@
        "kept": false
       },
       {
-       "atom": "kept(K)",
+       "atom": "device_kept(K)",
        "n": 1,
        "kept": false
       },
@@ -968518,7 +968518,7 @@
        "kept": false
       },
       {
-       "atom": "kept(K)",
+       "atom": "device_kept(K)",
        "n": 1,
        "kept": false
       },
@@ -968578,7 +968578,7 @@
        "kept": false
       },
       {
-       "atom": "kept(K)",
+       "atom": "device_kept(K)",
        "n": 1,
        "kept": false
       },
