@@ -1,7 +1,7 @@
 {
  "format": "metis-sidecar/1",
  "catalog": "air",
- "key": "68126ac4ab3947c1bed1ff8025c72feb1b6122f32d8f0b3b75d9a144ede90680",
+ "key": "574ed2062d4ead8ed0615b182f70e07a845291105febd12320b4f36e53f4983e",
  "extensions": [],
  "init": {},
  "steps": 4,
@@ -11,61 +11,7 @@
  "events": [],
  "rules": [
   {
-   "name": "which_air_query",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
-  },
-  {
-   "name": "which_air_on",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
-  },
-  {
-   "name": "which_air_off",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
-  },
-  {
-   "name": "which_air_night",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
-  },
-  {
-   "name": "which_air_boost",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
-  },
-  {
-   "name": "which_air_normal",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
-  },
-  {
-   "name": "which_heater_on",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
-  },
-  {
-   "name": "which_heater_off",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
-  },
-  {
-   "name": "which_winter_on",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
-  },
-  {
-   "name": "which_winter_off",
+   "name": "which_air",
    "kind": "clause",
    "stage": "serve",
    "line": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?"
@@ -185,55 +131,7 @@
    "line": "I can't stop {U}: it does not answer."
   },
   {
-   "name": "on_unknown",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't: there is no such ventilation unit in this home."
-  },
-  {
-   "name": "off_unknown",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't: there is no such ventilation unit in this home."
-  },
-  {
-   "name": "other_unknown_n",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't: there is no such ventilation unit in this home."
-  },
-  {
-   "name": "other_unknown_b",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't: there is no such ventilation unit in this home."
-  },
-  {
-   "name": "other_unknown_m",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't: there is no such ventilation unit in this home."
-  },
-  {
-   "name": "heat_unknown_on",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't: there is no such ventilation unit in this home."
-  },
-  {
-   "name": "heat_unknown_off",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't: there is no such ventilation unit in this home."
-  },
-  {
-   "name": "winter_unknown_on",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't: there is no such ventilation unit in this home."
-  },
-  {
-   "name": "winter_unknown_off",
+   "name": "unknown",
    "kind": "clause",
    "stage": "serve",
    "line": "I can't: there is no such ventilation unit in this home."
@@ -305,25 +203,7 @@
    "line": "I can't boost: {U} is stopped. Start it first."
   },
   {
-   "name": "night_stopped_boost",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't set night mode: {U} is stopped. Start it first."
-  },
-  {
-   "name": "boost_stopped_night",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't boost: {U} is stopped. Start it first."
-  },
-  {
    "name": "night_unconfirmed",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't set night mode yet: {U} has not confirmed whether it runs. Ask me again in a moment."
-  },
-  {
-   "name": "night_unconfirmed_boost",
    "kind": "clause",
    "stage": "serve",
    "line": "I can't set night mode yet: {U} has not confirmed whether it runs. Ask me again in a moment."
@@ -335,31 +215,13 @@
    "line": "I can't boost yet: {U} has not confirmed whether it runs. Ask me again in a moment."
   },
   {
-   "name": "boost_unconfirmed_night",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't boost yet: {U} has not confirmed whether it runs. Ask me again in a moment."
-  },
-  {
    "name": "night_missing",
    "kind": "clause",
    "stage": "serve",
    "line": "I can't set night mode: {U} does not answer."
   },
   {
-   "name": "night_missing_boost",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't set night mode: {U} does not answer."
-  },
-  {
    "name": "boost_missing",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "I can't boost: {U} does not answer."
-  },
-  {
-   "name": "boost_missing_night",
    "kind": "clause",
    "stage": "serve",
    "line": "I can't boost: {U} does not answer."
@@ -554,7 +416,9 @@
    "effects": [],
    "slots": [
     "air_act",
-    "outside_level"
+    "air_mode",
+    "outside_level",
+    "air_cmd"
    ]
   }
  ],
@@ -568,12 +432,12 @@
    "text": "ventilation: the recuperators on, off, night or boost, the heater, winter mode; refusals naming the blocker; advice when the outside turns cold",
    "clauses": [
     {
-     "name": "which_air_query",
+     "name": "which_air",
      "stage": "serve",
      "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
      "premises": [
       {
-       "atom": "cmd_air_query(ua)",
+       "atom": "cmd_air(V,ua)",
        "n": 1,
        "kept": false
       },
@@ -581,236 +445,16 @@
        "atom": "of_units(W)",
        "n": 1,
        "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(query)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "which_air_on",
-     "stage": "serve",
-     "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
-     "premises": [
-      {
-       "atom": "cmd_air_on(ua)",
-       "n": 1,
-       "kept": false
       },
       {
-       "atom": "of_units(W)",
+       "atom": "act_of(V,A)",
        "n": 1,
        "kept": false
       }
      ],
      "effects": [
       {
-       "atom": "refused(on)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "which_air_off",
-     "stage": "serve",
-     "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
-     "premises": [
-      {
-       "atom": "cmd_air_off(ua)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "of_units(W)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(off)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "which_air_night",
-     "stage": "serve",
-     "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
-     "premises": [
-      {
-       "atom": "cmd_air_night(ua)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "of_units(W)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(night)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "which_air_boost",
-     "stage": "serve",
-     "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
-     "premises": [
-      {
-       "atom": "cmd_air_boost(ua)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "of_units(W)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(boost)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "which_air_normal",
-     "stage": "serve",
-     "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
-     "premises": [
-      {
-       "atom": "cmd_air_normal(ua)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "of_units(W)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(normal)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "which_heater_on",
-     "stage": "serve",
-     "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
-     "premises": [
-      {
-       "atom": "cmd_heater_on(ua)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "of_units(W)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(heat)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "which_heater_off",
-     "stage": "serve",
-     "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
-     "premises": [
-      {
-       "atom": "cmd_heater_off(ua)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "of_units(W)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(heat)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "which_winter_on",
-     "stage": "serve",
-     "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
-     "premises": [
-      {
-       "atom": "cmd_winter_on(ua)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "of_units(W)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(winter)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "which_winter_off",
-     "stage": "serve",
-     "doc": "I can't tell which ventilation unit you mean: there is one in {W}. Which room?",
-     "premises": [
-      {
-       "atom": "cmd_winter_off(ua)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "of_units(W)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(winter)",
+       "atom": "refused(A)",
        "n": 1,
        "kept": false
       }
@@ -938,7 +582,7 @@
      "doc": "{U} is stopped.",
      "premises": [
       {
-       "atom": "cmd_air_query(U)",
+       "atom": "cmd_air(query,U)",
        "n": 1,
        "kept": false
       },
@@ -968,7 +612,7 @@
      "doc": "{U} is running at normal speed.",
      "premises": [
       {
-       "atom": "cmd_air_query(U)",
+       "atom": "cmd_air(query,U)",
        "n": 1,
        "kept": false
       },
@@ -978,7 +622,7 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,normal)",
        "n": 1,
        "kept": true
       },
@@ -1003,7 +647,7 @@
      "doc": "{U} is running in night mode.",
      "premises": [
       {
-       "atom": "cmd_air_query(U)",
+       "atom": "cmd_air(query,U)",
        "n": 1,
        "kept": false
       },
@@ -1013,7 +657,7 @@
        "kept": true
       },
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": true
       },
@@ -1038,7 +682,7 @@
      "doc": "{U} is running in boost mode.",
      "premises": [
       {
-       "atom": "cmd_air_query(U)",
+       "atom": "cmd_air(query,U)",
        "n": 1,
        "kept": false
       },
@@ -1048,7 +692,7 @@
        "kept": true
       },
       {
-       "atom": "boost_mode(U)",
+       "atom": "mode(U,boost)",
        "n": 1,
        "kept": true
       },
@@ -1073,7 +717,7 @@
      "doc": "I can't confirm whether {U} is running yet.",
      "premises": [
       {
-       "atom": "cmd_air_query(U)",
+       "atom": "cmd_air(query,U)",
        "n": 1,
        "kept": false
       },
@@ -1103,7 +747,7 @@
      "doc": "I can't tell whether {U} is running: it does not answer.",
      "premises": [
       {
-       "atom": "cmd_air_query(U)",
+       "atom": "cmd_air(query,U)",
        "n": 1,
        "kept": false
       },
@@ -1128,7 +772,7 @@
      "doc": "There is no such ventilation unit in this home.",
      "premises": [
       {
-       "atom": "cmd_air_query(ux)",
+       "atom": "cmd_air(query,ux)",
        "n": 1,
        "kept": false
       }
@@ -1148,7 +792,7 @@
      "doc": "I start {U}.",
      "premises": [
       {
-       "atom": "cmd_air_on(U)",
+       "atom": "cmd_air(on,U)",
        "n": 1,
        "kept": false
       },
@@ -1178,7 +822,7 @@
      "doc": "{U} is already running.",
      "premises": [
       {
-       "atom": "cmd_air_on(U)",
+       "atom": "cmd_air(on,U)",
        "n": 1,
        "kept": false
       },
@@ -1208,7 +852,7 @@
      "doc": "Not yet: {U} has not confirmed its last switch. Ask me again in a moment.",
      "premises": [
       {
-       "atom": "cmd_air_on(U)",
+       "atom": "cmd_air(on,U)",
        "n": 1,
        "kept": false
       },
@@ -1238,7 +882,7 @@
      "doc": "I can't start {U}: it does not answer.",
      "premises": [
       {
-       "atom": "cmd_air_on(U)",
+       "atom": "cmd_air(on,U)",
        "n": 1,
        "kept": false
       },
@@ -1263,7 +907,7 @@
      "doc": "I stop {U}; its heater goes off with it.",
      "premises": [
       {
-       "atom": "cmd_air_off(U)",
+       "atom": "cmd_air(off,U)",
        "n": 1,
        "kept": false
       },
@@ -1303,7 +947,7 @@
      "doc": "I stop {U}.",
      "premises": [
       {
-       "atom": "cmd_air_off(U)",
+       "atom": "cmd_air(off,U)",
        "n": 1,
        "kept": false
       },
@@ -1338,7 +982,7 @@
      "doc": "{U} is already stopped.",
      "premises": [
       {
-       "atom": "cmd_air_off(U)",
+       "atom": "cmd_air(off,U)",
        "n": 1,
        "kept": false
       },
@@ -1368,7 +1012,7 @@
      "doc": "Not yet: {U} has not confirmed its last switch. Ask me again in a moment.",
      "premises": [
       {
-       "atom": "cmd_air_off(U)",
+       "atom": "cmd_air(off,U)",
        "n": 1,
        "kept": false
       },
@@ -1398,7 +1042,7 @@
      "doc": "I can't stop {U}: it does not answer.",
      "premises": [
       {
-       "atom": "cmd_air_off(U)",
+       "atom": "cmd_air(off,U)",
        "n": 1,
        "kept": false
       },
@@ -1418,179 +1062,29 @@
      "target": null
     },
     {
-     "name": "on_unknown",
+     "name": "unknown",
      "stage": "serve",
      "doc": "I can't: there is no such ventilation unit in this home.",
      "premises": [
       {
-       "atom": "cmd_air_on(ux)",
+       "atom": "cmd_air(V,ux)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "changes(V)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "act_of(V,A)",
        "n": 1,
        "kept": false
       }
      ],
      "effects": [
       {
-       "atom": "refused(on)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "off_unknown",
-     "stage": "serve",
-     "doc": "I can't: there is no such ventilation unit in this home.",
-     "premises": [
-      {
-       "atom": "cmd_air_off(ux)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(off)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "other_unknown_n",
-     "stage": "serve",
-     "doc": "I can't: there is no such ventilation unit in this home.",
-     "premises": [
-      {
-       "atom": "cmd_air_night(ux)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(night)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "other_unknown_b",
-     "stage": "serve",
-     "doc": "I can't: there is no such ventilation unit in this home.",
-     "premises": [
-      {
-       "atom": "cmd_air_boost(ux)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(boost)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "other_unknown_m",
-     "stage": "serve",
-     "doc": "I can't: there is no such ventilation unit in this home.",
-     "premises": [
-      {
-       "atom": "cmd_air_normal(ux)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(normal)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "heat_unknown_on",
-     "stage": "serve",
-     "doc": "I can't: there is no such ventilation unit in this home.",
-     "premises": [
-      {
-       "atom": "cmd_heater_on(ux)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(heat)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "heat_unknown_off",
-     "stage": "serve",
-     "doc": "I can't: there is no such ventilation unit in this home.",
-     "premises": [
-      {
-       "atom": "cmd_heater_off(ux)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(heat)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "winter_unknown_on",
-     "stage": "serve",
-     "doc": "I can't: there is no such ventilation unit in this home.",
-     "premises": [
-      {
-       "atom": "cmd_winter_on(ux)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(winter)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "winter_unknown_off",
-     "stage": "serve",
-     "doc": "I can't: there is no such ventilation unit in this home.",
-     "premises": [
-      {
-       "atom": "cmd_winter_off(ux)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(winter)",
+       "atom": "refused(A)",
        "n": 1,
        "kept": false
       }
@@ -1603,7 +1097,7 @@
      "doc": "I set {U} to night mode: quiet and slow.",
      "premises": [
       {
-       "atom": "cmd_air_night(U)",
+       "atom": "cmd_air(night,U)",
        "n": 1,
        "kept": false
       },
@@ -1613,7 +1107,7 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,normal)",
        "n": 1,
        "kept": false
       },
@@ -1625,7 +1119,7 @@
      ],
      "effects": [
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": false
       },
@@ -1643,7 +1137,7 @@
      "doc": "I set {U} from boost to night mode.",
      "premises": [
       {
-       "atom": "cmd_air_night(U)",
+       "atom": "cmd_air(night,U)",
        "n": 1,
        "kept": false
       },
@@ -1653,7 +1147,7 @@
        "kept": true
       },
       {
-       "atom": "boost_mode(U)",
+       "atom": "mode(U,boost)",
        "n": 1,
        "kept": false
       },
@@ -1665,7 +1159,7 @@
      ],
      "effects": [
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": false
       },
@@ -1683,12 +1177,12 @@
      "doc": "{U} is already in night mode.",
      "premises": [
       {
-       "atom": "cmd_air_night(U)",
+       "atom": "cmd_air(night,U)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": true
       }
@@ -1708,7 +1202,7 @@
      "doc": "I boost {U} for a while.",
      "premises": [
       {
-       "atom": "cmd_air_boost(U)",
+       "atom": "cmd_air(boost,U)",
        "n": 1,
        "kept": false
       },
@@ -1718,7 +1212,7 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,normal)",
        "n": 1,
        "kept": false
       },
@@ -1730,7 +1224,7 @@
      ],
      "effects": [
       {
-       "atom": "boost_mode(U)",
+       "atom": "mode(U,boost)",
        "n": 1,
        "kept": false
       },
@@ -1748,7 +1242,7 @@
      "doc": "I boost {U} out of night mode.",
      "premises": [
       {
-       "atom": "cmd_air_boost(U)",
+       "atom": "cmd_air(boost,U)",
        "n": 1,
        "kept": false
       },
@@ -1758,7 +1252,7 @@
        "kept": true
       },
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": false
       },
@@ -1770,7 +1264,7 @@
      ],
      "effects": [
       {
-       "atom": "boost_mode(U)",
+       "atom": "mode(U,boost)",
        "n": 1,
        "kept": false
       },
@@ -1788,12 +1282,12 @@
      "doc": "{U} is already on boost.",
      "premises": [
       {
-       "atom": "cmd_air_boost(U)",
+       "atom": "cmd_air(boost,U)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "boost_mode(U)",
+       "atom": "mode(U,boost)",
        "n": 1,
        "kept": true
       }
@@ -1813,12 +1307,12 @@
      "doc": "I take {U} out of night mode.",
      "premises": [
       {
-       "atom": "cmd_air_normal(U)",
+       "atom": "cmd_air(normal,U)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": false
       },
@@ -1830,7 +1324,7 @@
      ],
      "effects": [
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,normal)",
        "n": 1,
        "kept": false
       },
@@ -1848,12 +1342,12 @@
      "doc": "I take {U} off boost.",
      "premises": [
       {
-       "atom": "cmd_air_normal(U)",
+       "atom": "cmd_air(normal,U)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "boost_mode(U)",
+       "atom": "mode(U,boost)",
        "n": 1,
        "kept": false
       },
@@ -1865,7 +1359,7 @@
      ],
      "effects": [
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,normal)",
        "n": 1,
        "kept": false
       },
@@ -1883,12 +1377,12 @@
      "doc": "{U} is already at its normal speed.",
      "premises": [
       {
-       "atom": "cmd_air_normal(U)",
+       "atom": "cmd_air(normal,U)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,normal)",
        "n": 1,
        "kept": true
       }
@@ -1908,7 +1402,7 @@
      "doc": "I can't set night mode: {U} is stopped. Start it first.",
      "premises": [
       {
-       "atom": "cmd_air_night(U)",
+       "atom": "cmd_air(night,U)",
        "n": 1,
        "kept": false
       },
@@ -1923,9 +1417,14 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,M)",
        "n": 1,
        "kept": true
+      },
+      {
+       "atom": "other_mode(M,night)",
+       "n": 1,
+       "kept": false
       }
      ],
      "effects": [
@@ -1943,7 +1442,7 @@
      "doc": "I can't boost: {U} is stopped. Start it first.",
      "premises": [
       {
-       "atom": "cmd_air_boost(U)",
+       "atom": "cmd_air(boost,U)",
        "n": 1,
        "kept": false
       },
@@ -1958,79 +1457,14 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,M)",
        "n": 1,
        "kept": true
-      }
-     ],
-     "effects": [
+      },
       {
-       "atom": "refused(boost)",
+       "atom": "other_mode(M,boost)",
        "n": 1,
        "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "night_stopped_boost",
-     "stage": "serve",
-     "doc": "I can't set night mode: {U} is stopped. Start it first.",
-     "premises": [
-      {
-       "atom": "cmd_air_night(U)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "power(off,U)",
-       "n": 1,
-       "kept": true
-      },
-      {
-       "atom": "stopped(U)",
-       "n": 1,
-       "kept": true
-      },
-      {
-       "atom": "boost_mode(U)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(night)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "boost_stopped_night",
-     "stage": "serve",
-     "doc": "I can't boost: {U} is stopped. Start it first.",
-     "premises": [
-      {
-       "atom": "cmd_air_boost(U)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "power(off,U)",
-       "n": 1,
-       "kept": true
-      },
-      {
-       "atom": "stopped(U)",
-       "n": 1,
-       "kept": true
-      },
-      {
-       "atom": "night_mode(U)",
-       "n": 1,
-       "kept": true
       }
      ],
      "effects": [
@@ -2048,7 +1482,7 @@
      "doc": "I can't set night mode yet: {U} has not confirmed whether it runs. Ask me again in a moment.",
      "premises": [
       {
-       "atom": "cmd_air_night(U)",
+       "atom": "cmd_air(night,U)",
        "n": 1,
        "kept": false
       },
@@ -2058,39 +1492,14 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(night)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "night_unconfirmed_boost",
-     "stage": "serve",
-     "doc": "I can't set night mode yet: {U} has not confirmed whether it runs. Ask me again in a moment.",
-     "premises": [
-      {
-       "atom": "cmd_air_night(U)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "power(unconfirmed,U)",
+       "atom": "mode(U,M)",
        "n": 1,
        "kept": true
       },
       {
-       "atom": "boost_mode(U)",
+       "atom": "other_mode(M,night)",
        "n": 1,
-       "kept": true
+       "kept": false
       }
      ],
      "effects": [
@@ -2108,7 +1517,7 @@
      "doc": "I can't boost yet: {U} has not confirmed whether it runs. Ask me again in a moment.",
      "premises": [
       {
-       "atom": "cmd_air_boost(U)",
+       "atom": "cmd_air(boost,U)",
        "n": 1,
        "kept": false
       },
@@ -2118,39 +1527,14 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(boost)",
-       "n": 1,
-       "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "boost_unconfirmed_night",
-     "stage": "serve",
-     "doc": "I can't boost yet: {U} has not confirmed whether it runs. Ask me again in a moment.",
-     "premises": [
-      {
-       "atom": "cmd_air_boost(U)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "power(unconfirmed,U)",
+       "atom": "mode(U,M)",
        "n": 1,
        "kept": true
       },
       {
-       "atom": "night_mode(U)",
+       "atom": "other_mode(M,boost)",
        "n": 1,
-       "kept": true
+       "kept": false
       }
      ],
      "effects": [
@@ -2168,7 +1552,7 @@
      "doc": "I can't set night mode: {U} does not answer.",
      "premises": [
       {
-       "atom": "cmd_air_night(U)",
+       "atom": "cmd_air(night,U)",
        "n": 1,
        "kept": false
       },
@@ -2178,44 +1562,14 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,M)",
        "n": 1,
        "kept": true
       },
       {
-       "atom": "unit_missing(U)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(night)",
+       "atom": "other_mode(M,night)",
        "n": 1,
        "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "night_missing_boost",
-     "stage": "serve",
-     "doc": "I can't set night mode: {U} does not answer.",
-     "premises": [
-      {
-       "atom": "cmd_air_night(U)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "power(on,U)",
-       "n": 1,
-       "kept": true
-      },
-      {
-       "atom": "boost_mode(U)",
-       "n": 1,
-       "kept": true
       },
       {
        "atom": "unit_missing(U)",
@@ -2238,7 +1592,7 @@
      "doc": "I can't boost: {U} does not answer.",
      "premises": [
       {
-       "atom": "cmd_air_boost(U)",
+       "atom": "cmd_air(boost,U)",
        "n": 1,
        "kept": false
       },
@@ -2248,44 +1602,14 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,M)",
        "n": 1,
        "kept": true
       },
       {
-       "atom": "unit_missing(U)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [
-      {
-       "atom": "refused(boost)",
+       "atom": "other_mode(M,boost)",
        "n": 1,
        "kept": false
-      }
-     ],
-     "target": null
-    },
-    {
-     "name": "boost_missing_night",
-     "stage": "serve",
-     "doc": "I can't boost: {U} does not answer.",
-     "premises": [
-      {
-       "atom": "cmd_air_boost(U)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "power(on,U)",
-       "n": 1,
-       "kept": true
-      },
-      {
-       "atom": "night_mode(U)",
-       "n": 1,
-       "kept": true
       },
       {
        "atom": "unit_missing(U)",
@@ -2308,12 +1632,12 @@
      "doc": "I can't take {U} out of night mode: it does not answer.",
      "premises": [
       {
-       "atom": "cmd_air_normal(U)",
+       "atom": "cmd_air(normal,U)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": true
       },
@@ -2338,12 +1662,12 @@
      "doc": "I can't take {U} off boost: it does not answer.",
      "premises": [
       {
-       "atom": "cmd_air_normal(U)",
+       "atom": "cmd_air(normal,U)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "boost_mode(U)",
+       "atom": "mode(U,boost)",
        "n": 1,
        "kept": true
       },
@@ -2368,7 +1692,7 @@
      "doc": "I turn on the heater of {U}.",
      "premises": [
       {
-       "atom": "cmd_heater_on(U)",
+       "atom": "cmd_air(heat_on,U)",
        "n": 1,
        "kept": false
       },
@@ -2408,7 +1732,7 @@
      "doc": "The heater of {U} is already on.",
      "premises": [
       {
-       "atom": "cmd_heater_on(U)",
+       "atom": "cmd_air(heat_on,U)",
        "n": 1,
        "kept": false
       },
@@ -2433,7 +1757,7 @@
      "doc": "I can't heat with {U} stopped: the heater only runs with the fans. Start it first.",
      "premises": [
       {
-       "atom": "cmd_heater_on(U)",
+       "atom": "cmd_air(heat_on,U)",
        "n": 1,
        "kept": false
       },
@@ -2468,7 +1792,7 @@
      "doc": "I can't turn the heater on yet: {U} has not confirmed whether its fans run. Ask me again in a moment.",
      "premises": [
       {
-       "atom": "cmd_heater_on(U)",
+       "atom": "cmd_air(heat_on,U)",
        "n": 1,
        "kept": false
       },
@@ -2498,7 +1822,7 @@
      "doc": "I turn off the heater of {U}.",
      "premises": [
       {
-       "atom": "cmd_heater_off(U)",
+       "atom": "cmd_air(heat_off,U)",
        "n": 1,
        "kept": false
       },
@@ -2533,7 +1857,7 @@
      "doc": "The heater of {U} is already off.",
      "premises": [
       {
-       "atom": "cmd_heater_off(U)",
+       "atom": "cmd_air(heat_off,U)",
        "n": 1,
        "kept": false
       },
@@ -2558,7 +1882,7 @@
      "doc": "I can't turn on the heater of {U}: it does not answer.",
      "premises": [
       {
-       "atom": "cmd_heater_on(U)",
+       "atom": "cmd_air(heat_on,U)",
        "n": 1,
        "kept": false
       },
@@ -2593,7 +1917,7 @@
      "doc": "I can't turn off the heater of {U}: it does not answer.",
      "premises": [
       {
-       "atom": "cmd_heater_off(U)",
+       "atom": "cmd_air(heat_off,U)",
        "n": 1,
        "kept": false
       },
@@ -2623,7 +1947,7 @@
      "doc": "I put {U} in winter mode.",
      "premises": [
       {
-       "atom": "cmd_winter_on(U)",
+       "atom": "cmd_air(winter_on,U)",
        "n": 1,
        "kept": false
       },
@@ -2658,7 +1982,7 @@
      "doc": "{U} is already in winter mode.",
      "premises": [
       {
-       "atom": "cmd_winter_on(U)",
+       "atom": "cmd_air(winter_on,U)",
        "n": 1,
        "kept": false
       },
@@ -2683,7 +2007,7 @@
      "doc": "I take {U} out of winter mode.",
      "premises": [
       {
-       "atom": "cmd_winter_off(U)",
+       "atom": "cmd_air(winter_off,U)",
        "n": 1,
        "kept": false
       },
@@ -2718,7 +2042,7 @@
      "doc": "{U} is not in winter mode.",
      "premises": [
       {
-       "atom": "cmd_winter_off(U)",
+       "atom": "cmd_air(winter_off,U)",
        "n": 1,
        "kept": false
       },
@@ -2743,7 +2067,7 @@
      "doc": "I can't put {U} in winter mode: it does not answer.",
      "premises": [
       {
-       "atom": "cmd_winter_on(U)",
+       "atom": "cmd_air(winter_on,U)",
        "n": 1,
        "kept": false
       },
@@ -2773,7 +2097,7 @@
      "doc": "I can't take {U} out of winter mode: it does not answer.",
      "premises": [
       {
-       "atom": "cmd_winter_off(U)",
+       "atom": "cmd_air(winter_off,U)",
        "n": 1,
        "kept": false
       },
@@ -2968,7 +2292,7 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,normal)",
        "n": 1,
        "kept": false
       },
@@ -2980,7 +2304,7 @@
      ],
      "effects": [
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": false
       },
@@ -3008,7 +2332,7 @@
        "kept": true
       },
       {
-       "atom": "boost_mode(U)",
+       "atom": "mode(U,boost)",
        "n": 1,
        "kept": false
       },
@@ -3020,7 +2344,7 @@
      ],
      "effects": [
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": false
       },
@@ -3043,7 +2367,7 @@
        "kept": false
       },
       {
-       "atom": "night_mode(U)",
+       "atom": "mode(U,night)",
        "n": 1,
        "kept": true
       }
@@ -3073,7 +2397,7 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,normal)",
        "n": 1,
        "kept": true
       }
@@ -3103,7 +2427,7 @@
        "kept": true
       },
       {
-       "atom": "normal_mode(U)",
+       "atom": "mode(U,normal)",
        "n": 1,
        "kept": true
       }
@@ -3537,24 +2861,11 @@
      ]
     },
     {
-     "name": "normal_mode",
+     "name": "mode",
      "doc": "",
      "args": [
-      "ventilator"
-     ]
-    },
-    {
-     "name": "night_mode",
-     "doc": "",
-     "args": [
-      "ventilator"
-     ]
-    },
-    {
-     "name": "boost_mode",
-     "doc": "",
-     "args": [
-      "ventilator"
+      "ventilator",
+      "air_mode"
      ]
     },
     {
@@ -3615,72 +2926,10 @@
      ]
     },
     {
-     "name": "cmd_air_query",
+     "name": "cmd_air",
      "doc": "",
      "args": [
-      "unit"
-     ]
-    },
-    {
-     "name": "cmd_air_on",
-     "doc": "",
-     "args": [
-      "unit"
-     ]
-    },
-    {
-     "name": "cmd_air_off",
-     "doc": "",
-     "args": [
-      "unit"
-     ]
-    },
-    {
-     "name": "cmd_air_night",
-     "doc": "",
-     "args": [
-      "unit"
-     ]
-    },
-    {
-     "name": "cmd_air_boost",
-     "doc": "",
-     "args": [
-      "unit"
-     ]
-    },
-    {
-     "name": "cmd_air_normal",
-     "doc": "",
-     "args": [
-      "unit"
-     ]
-    },
-    {
-     "name": "cmd_heater_on",
-     "doc": "",
-     "args": [
-      "unit"
-     ]
-    },
-    {
-     "name": "cmd_heater_off",
-     "doc": "",
-     "args": [
-      "unit"
-     ]
-    },
-    {
-     "name": "cmd_winter_on",
-     "doc": "",
-     "args": [
-      "unit"
-     ]
-    },
-    {
-     "name": "cmd_winter_off",
-     "doc": "",
-     "args": [
+      "air_cmd",
       "unit"
      ]
     },
@@ -3797,9 +3046,7 @@
      "ask_routines",
      "ask_told",
      "unit_swept",
-     "normal_mode",
-     "night_mode",
-     "boost_mode",
+     "mode",
      "winter_on",
      "winter_off",
      "cold_out",
@@ -3808,16 +3055,7 @@
      "chilled",
      "out_cold_b",
      "outside",
-     "cmd_air_query",
-     "cmd_air_on",
-     "cmd_air_off",
-     "cmd_air_night",
-     "cmd_air_boost",
-     "cmd_air_normal",
-     "cmd_heater_on",
-     "cmd_heater_off",
-     "cmd_winter_on",
-     "cmd_winter_off",
+     "cmd_air",
      "sweep_air_off",
      "sweep_air_night",
      "done",

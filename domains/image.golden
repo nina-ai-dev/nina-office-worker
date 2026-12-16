@@ -13,3 +13,4 @@ e5aa039e68b8 nina-core with nina-narratives 6bf63d4 (HA alignment slice 3: humid
 006d3252ed23 nina-core with nina-narratives eb9f6a5 (HA alignment slices 4-6, end-the-cause)
 a741828bf0b8 nina-core with nina-narratives 296e44b (X9: newer evidence wins)
 6e977cf410a3 nina-core with nina-narratives f0f920e (rebuilt with metisc 6190a0d; a741828bf0b8 was a stale local compiler's)
+1950dbbb2de0 nina-core with nina-narratives 4489755 (the air lift: a unit's preset is mode(U, M))
