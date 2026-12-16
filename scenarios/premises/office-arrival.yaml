@@ -4,6 +4,9 @@
 # greeting kept is not said later: core/greet.go says only what is said now). The same occasions as the ontology's
 # sims 115-118 (agency), here through the office's own director. certify.sh checks `arisings:` against what the
 # director concluded on each beat (summary.json); a case marked observed is run and recorded, never failed.
+# (e) a meeting going on (methodology/OFFICE-SENSING.md 4.1-4.2; the ontology's sims 140-141): a greeting only to
+# somebody near her, nothing said across the room. Near is the radar's (kind near: someone false is nobody_near).
+# Everybody here is a member; nobody is the owner: an occasion's word does not depend on who.
 scenario: office-arrival
 cites: [office-worker 0.4.2]
 incarnation: office
@@ -15,7 +18,7 @@ world_map: ../../world/office.map.json
 ontology: true
 seed: 1
 beat_s: 5
-horizon_s: 50
+horizon_s: 60
 truth:
   people:
     mara: {role: member}
@@ -29,10 +32,16 @@ script:
   - {at: 25, kind: quiet, asked: false}                       # quiet is over
   - {at: 30, kind: arose, what: lingering}                  # (c) somebody lingers, nobody spoke, no quiet: a remark
   - {at: 35, kind: noted, deed: begin, what: meeting}       # a meeting begins in the studio (the calendar's)
-  - {at: 40, kind: arose, what: arrival}                    # (e) somebody comes in during the meeting: observed
+  - {at: 38, kind: near, someone: false}                    # nobody is near her (the radar)
+  - {at: 40, kind: arose, what: arrival}                    # (e) somebody comes in during the meeting: no word across the room
+  - {at: 45, kind: arose, what: lingering}                  # (e) and lingers, nobody near: no remark either
+  - {at: 48, kind: near, someone: true}                     # somebody comes near her
+  - {at: 50, kind: arose, what: arrival}                    # (e) CONTROL: an arrival near her in the meeting: a word, quietly
 arisings:   # what her rules concluded on each occasion (certify.sh): said now, or not
   - {at: 5, what: arrival, said: true}
   - {at: 15, what: arrival, said: false}
   - {at: 20, what: lingering, said: false}
   - {at: 30, what: lingering, said: true}
-  - {at: 40, what: arrival, observed: true}   # the rules have no occasion of their own for a gathering going on (yet)
+  - {at: 40, what: arrival, said: false}
+  - {at: 45, what: lingering, said: false}
+  - {at: 50, what: arrival, said: true}
