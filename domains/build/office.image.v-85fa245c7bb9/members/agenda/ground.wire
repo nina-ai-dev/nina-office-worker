@@ -1,0 +1,58 @@
+# metis ground-wire artifact — catalog agenda v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 event[C=nina_cal] ; c cmd_agenda(event,nina_cal) 1 ; o done(agenda) 1 wrote(event,nina_cal) 1
+E 0 -1 1 event[C=nina_local] ; c cmd_agenda(event,nina_local) 1 ; o done(agenda) 1 wrote(event,nina_local) 1
+E 0 -1 1 event_theirs ; c cmd_agenda(event,person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 event_list[C=my_tasks] ; c cmd_agenda(event,my_tasks) 1 ; o refused(agenda) 1
+E 0 -1 1 event_list[C=nina_todo] ; c cmd_agenda(event,nina_todo) 1 ; o refused(agenda) 1
+E 0 -1 1 event_list[C=shopping] ; c cmd_agenda(event,shopping) 1 ; o refused(agenda) 1
+E 0 -1 1 todo[L=my_tasks] ; c cmd_agenda(todo,my_tasks) 1 ; o done(agenda) 1 wrote(todo,my_tasks) 1
+E 0 -1 1 todo[L=nina_todo] ; c cmd_agenda(todo,nina_todo) 1 ; o done(agenda) 1 wrote(todo,nina_todo) 1
+E 0 -1 1 todo[L=shopping] ; c cmd_agenda(todo,shopping) 1 ; o done(agenda) 1 wrote(todo,shopping) 1
+E 0 -1 1 todo_cal[L=nina_cal] ; c cmd_agenda(todo,nina_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 todo_cal[L=nina_local] ; c cmd_agenda(todo,nina_local) 1 ; o refused(agenda) 1
+E 0 -1 1 todo_cal[L=person_cal] ; c cmd_agenda(todo,person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 remove[L=my_tasks] ; c cmd_agenda(remove,my_tasks) 1 ; o done(agenda) 1 wrote(remove,my_tasks) 1
+E 0 -1 1 remove[L=nina_todo] ; c cmd_agenda(remove,nina_todo) 1 ; o done(agenda) 1 wrote(remove,nina_todo) 1
+E 0 -1 1 remove[L=shopping] ; c cmd_agenda(remove,shopping) 1 ; o done(agenda) 1 wrote(remove,shopping) 1
+E 0 -1 1 remove_cal[L=nina_cal] ; c cmd_agenda(remove,nina_cal) 1 ; o done(agenda) 1 wrote(remove,nina_cal) 1
+E 0 -1 1 remove_cal[L=nina_local] ; c cmd_agenda(remove,nina_local) 1 ; o done(agenda) 1 wrote(remove,nina_local) 1
+E 0 -1 1 remove_theirs ; c cmd_agenda(remove,person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_theirs[C=nina_cal] ; c left_event(theirs,nina_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_theirs[C=nina_local] ; c left_event(theirs,nina_local) 1 ; o refused(agenda) 1
+E 0 -1 1 left_theirs[C=person_cal] ; c left_event(theirs,person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_theirs[C=my_tasks] ; c left_event(theirs,my_tasks) 1 ; o refused(agenda) 1
+E 0 -1 1 left_theirs[C=nina_todo] ; c left_event(theirs,nina_todo) 1 ; o refused(agenda) 1
+E 0 -1 1 left_theirs[C=shopping] ; c left_event(theirs,shopping) 1 ; o refused(agenda) 1
+E 0 -1 1 left_shared[C=nina_cal] ; c left_event(shared,nina_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_shared[C=nina_local] ; c left_event(shared,nina_local) 1 ; o refused(agenda) 1
+E 0 -1 1 left_shared[C=person_cal] ; c left_event(shared,person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_shared[C=my_tasks] ; c left_event(shared,my_tasks) 1 ; o refused(agenda) 1
+E 0 -1 1 left_shared[C=nina_todo] ; c left_event(shared,nina_todo) 1 ; o refused(agenda) 1
+E 0 -1 1 left_shared[C=shopping] ; c left_event(shared,shopping) 1 ; o refused(agenda) 1
+E 0 -1 1 left_unclear[C=nina_cal] ; c left_event(unclear,nina_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_unclear[C=nina_local] ; c left_event(unclear,nina_local) 1 ; o refused(agenda) 1
+E 0 -1 1 left_unclear[C=person_cal] ; c left_event(unclear,person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_unclear[C=my_tasks] ; c left_event(unclear,my_tasks) 1 ; o refused(agenda) 1
+E 0 -1 1 left_unclear[C=nina_todo] ; c left_event(unclear,nina_todo) 1 ; o refused(agenda) 1
+E 0 -1 1 left_unclear[C=shopping] ; c left_event(unclear,shopping) 1 ; o refused(agenda) 1
+E 0 -1 1 left_repeating[C=nina_cal] ; c left_event(repeating,nina_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_repeating[C=nina_local] ; c left_event(repeating,nina_local) 1 ; o refused(agenda) 1
+E 0 -1 1 left_repeating[C=person_cal] ; c left_event(repeating,person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_repeating[C=my_tasks] ; c left_event(repeating,my_tasks) 1 ; o refused(agenda) 1
+E 0 -1 1 left_repeating[C=nina_todo] ; c left_event(repeating,nina_todo) 1 ; o refused(agenda) 1
+E 0 -1 1 left_repeating[C=shopping] ; c left_event(repeating,shopping) 1 ; o refused(agenda) 1
+E 0 -1 1 left_readonly[C=nina_cal] ; c left_event(readonly,nina_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_readonly[C=nina_local] ; c left_event(readonly,nina_local) 1 ; o refused(agenda) 1
+E 0 -1 1 left_readonly[C=person_cal] ; c left_event(readonly,person_cal) 1 ; o refused(agenda) 1
+E 0 -1 1 left_readonly[C=my_tasks] ; c left_event(readonly,my_tasks) 1 ; o refused(agenda) 1
+E 0 -1 1 left_readonly[C=nina_todo] ; c left_event(readonly,nina_todo) 1 ; o refused(agenda) 1
+E 0 -1 1 left_readonly[C=shopping] ; c left_event(readonly,shopping) 1 ; o refused(agenda) 1
+E 0 -1 1 write_failed[C=nina_cal] ; c unwritten(nina_cal) 1 ; o failed(agenda) 1
+E 0 -1 1 write_failed[C=nina_local] ; c unwritten(nina_local) 1 ; o failed(agenda) 1
+E 0 -1 1 write_failed[C=person_cal] ; c unwritten(person_cal) 1 ; o failed(agenda) 1
+E 0 -1 1 write_failed[C=my_tasks] ; c unwritten(my_tasks) 1 ; o failed(agenda) 1
+E 0 -1 1 write_failed[C=nina_todo] ; c unwritten(nina_todo) 1 ; o failed(agenda) 1
+E 0 -1 1 write_failed[C=shopping] ; c unwritten(shopping) 1 ; o failed(agenda) 1
+I 
+S 0

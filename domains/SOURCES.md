@@ -8,7 +8,7 @@ changed here; a difference is a re-sync. certify.sh checks nina-narratives' own 
 |---|---|---|
 | devices, timers, music, habits, temperament, escalate, routines, told, shared/again.llp, shared/offers.llp, taste_domain.llp, output_domain.llp, output_mood.llp | nina-narratives devices/ | ac901fb; music, output_*: a3fd71f |
 | air, comfort, scenes, glow | nina-ha-plugin domains/ | 9453762; glow: 2d6b4ef (over the output units, identical to the home's) |
-| agenda | nina-google-plugin domains/ | d6101de |
+| agenda | nina-google-plugin domains/ | a0fd64c |
 | iface/home.llp, iface/home.yaml, shared/home_world.llp, shared/live_map.llp, shared/home_map.llp | nina-household-plugin domains/ | b4d8da9 |
 | ontology: **a link, never a copy** (the user, 2026-12-15) to nina-narratives' ontology/ beside this checkout; where nina-core runs, nina-live reads her own and checks this image's ontology units against hers | nina-narratives ontology/ | (linked) |
 

@@ -355,14 +355,14 @@
       ]
     },
     "agenda": {
-      "bundle": "cd831c13271c",
-      "source": "dfa1ae1a1760b7fabe3ac73d62576f4b226381783dbd364a5d41ae93ca70cc53",
+      "bundle": "b36b863889da",
+      "source": "cc2ed83f6fa8e397873a02e62863a5d22e52c1536baca8d1420770a0aee41048",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/agenda"
       },
-      "program": "a436e9eb113f8acc4336ed45d2c84f445a70ae2a50782bc35a61e318cfe7b4d3",
+      "program": "05577fef4b56dbe189d266c1bf43a49e2286ede3351eee48ce035232551fc00e",
       "includes": [
         {
           "name": "../shared/home_world.llp",
@@ -1095,5 +1095,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "7b849cdfba27ff8c9ed01661d44eac604c431bf6e2affb1ab0518eaf1bc93e1c"
+  "image": "85fa245c7bb98a9e52a3428a281d0d963769459a2531ed123e3bc979216fed03"
 }

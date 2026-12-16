@@ -1,7 +1,7 @@
 {
  "format": "metis-sidecar/1",
  "catalog": "agenda",
- "key": "a436e9eb113f8acc4336ed45d2c84f445a70ae2a50782bc35a61e318cfe7b4d3",
+ "key": "05577fef4b56dbe189d266c1bf43a49e2286ede3351eee48ce035232551fc00e",
  "extensions": [],
  "init": {},
  "steps": 0,
@@ -505,7 +505,10 @@
    "effects": [],
    "slots": [
     "target",
-    "agenda_act"
+    "agenda_act",
+    "agenda_cmd",
+    "left_why",
+    "store_kind"
    ]
   }
  ],
@@ -522,7 +525,7 @@
      "doc": "I put it on {C}.",
      "premises": [
       {
-       "atom": "cmd_event(C)",
+       "atom": "cmd_agenda(event,C)",
        "n": 1,
        "kept": false
       },
@@ -532,14 +535,14 @@
        "kept": true
       },
       {
-       "atom": "calendar(C)",
+       "atom": "store(C,calendar)",
        "n": 1,
        "kept": true
       }
      ],
      "effects": [
       {
-       "atom": "put(C)",
+       "atom": "wrote(event,C)",
        "n": 1,
        "kept": false
       },
@@ -557,7 +560,7 @@
      "doc": "That calendar is yours: I put my events on my own calendar, which your phone shows beside it.",
      "premises": [
       {
-       "atom": "cmd_event(person_cal)",
+       "atom": "cmd_agenda(event,person_cal)",
        "n": 1,
        "kept": false
       }
@@ -577,12 +580,12 @@
      "doc": "{C} is a task list, not a calendar.",
      "premises": [
       {
-       "atom": "cmd_event(C)",
+       "atom": "cmd_agenda(event,C)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "tasklist(C)",
+       "atom": "store(C,tasklist)",
        "n": 1,
        "kept": true
       }
@@ -602,7 +605,7 @@
      "doc": "I add it to {L}.",
      "premises": [
       {
-       "atom": "cmd_todo(L)",
+       "atom": "cmd_agenda(todo,L)",
        "n": 1,
        "kept": false
       },
@@ -612,14 +615,14 @@
        "kept": true
       },
       {
-       "atom": "tasklist(L)",
+       "atom": "store(L,tasklist)",
        "n": 1,
        "kept": true
       }
      ],
      "effects": [
       {
-       "atom": "added(L)",
+       "atom": "wrote(todo,L)",
        "n": 1,
        "kept": false
       },
@@ -637,12 +640,12 @@
      "doc": "{L} is a calendar, not a task list.",
      "premises": [
       {
-       "atom": "cmd_todo(L)",
+       "atom": "cmd_agenda(todo,L)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "calendar(L)",
+       "atom": "store(L,calendar)",
        "n": 1,
        "kept": true
       }
@@ -662,7 +665,7 @@
      "doc": "I take it off {L}.",
      "premises": [
       {
-       "atom": "cmd_remove(L)",
+       "atom": "cmd_agenda(remove,L)",
        "n": 1,
        "kept": false
       },
@@ -672,14 +675,14 @@
        "kept": true
       },
       {
-       "atom": "tasklist(L)",
+       "atom": "store(L,tasklist)",
        "n": 1,
        "kept": true
       }
      ],
      "effects": [
       {
-       "atom": "removed(L)",
+       "atom": "wrote(remove,L)",
        "n": 1,
        "kept": false
       },
@@ -697,7 +700,7 @@
      "doc": "I take it off {L}, if it is one I put there.",
      "premises": [
       {
-       "atom": "cmd_remove(L)",
+       "atom": "cmd_agenda(remove,L)",
        "n": 1,
        "kept": false
       },
@@ -707,14 +710,14 @@
        "kept": true
       },
       {
-       "atom": "calendar(L)",
+       "atom": "store(L,calendar)",
        "n": 1,
        "kept": true
       }
      ],
      "effects": [
       {
-       "atom": "removed(L)",
+       "atom": "wrote(remove,L)",
        "n": 1,
        "kept": false
       },
@@ -732,7 +735,7 @@
      "doc": "That calendar is yours: I take only my own events off a calendar. You remove yours.",
      "premises": [
       {
-       "atom": "cmd_remove(person_cal)",
+       "atom": "cmd_agenda(remove,person_cal)",
        "n": 1,
        "kept": false
       }
@@ -752,7 +755,7 @@
      "doc": "That event on {C} is yours, not one I put there: I left it. You remove it yourself.",
      "premises": [
       {
-       "atom": "theirs(C)",
+       "atom": "left_event(theirs,C)",
        "n": 1,
        "kept": false
       }
@@ -772,7 +775,7 @@
      "doc": "That event on {C} has people invited: cancelling it is yours. I left it.",
      "premises": [
       {
-       "atom": "shared(C)",
+       "atom": "left_event(shared,C)",
        "n": 1,
        "kept": false
       }
@@ -792,7 +795,7 @@
      "doc": "I did not find one event by that name on {C}: there is none, or there are several. Tell me its day.",
      "premises": [
       {
-       "atom": "unclear(C)",
+       "atom": "left_event(unclear,C)",
        "n": 1,
        "kept": false
       }
@@ -812,7 +815,7 @@
      "doc": "That event on {C} repeats. Just this one, or all of them?",
      "premises": [
       {
-       "atom": "repeating(C)",
+       "atom": "left_event(repeating,C)",
        "n": 1,
        "kept": false
       }
@@ -832,7 +835,7 @@
      "doc": "That calendar is read-only for me, so I can't take it off.",
      "premises": [
       {
-       "atom": "readonly(C)",
+       "atom": "left_event(readonly,C)",
        "n": 1,
        "kept": false
       }
@@ -1148,23 +1151,10 @@
      "args": []
     },
     {
-     "name": "cmd_event",
+     "name": "cmd_agenda",
      "doc": "",
      "args": [
-      "target"
-     ]
-    },
-    {
-     "name": "cmd_todo",
-     "doc": "",
-     "args": [
-      "target"
-     ]
-    },
-    {
-     "name": "cmd_remove",
-     "doc": "",
-     "args": [
+      "agenda_cmd",
       "target"
      ]
     },
@@ -1176,37 +1166,10 @@
      ]
     },
     {
-     "name": "theirs",
+     "name": "left_event",
      "doc": "",
      "args": [
-      "target"
-     ]
-    },
-    {
-     "name": "shared",
-     "doc": "",
-     "args": [
-      "target"
-     ]
-    },
-    {
-     "name": "unclear",
-     "doc": "",
-     "args": [
-      "target"
-     ]
-    },
-    {
-     "name": "repeating",
-     "doc": "",
-     "args": [
-      "target"
-     ]
-    },
-    {
-     "name": "readonly",
-     "doc": "",
-     "args": [
+      "left_why",
       "target"
      ]
     },
@@ -1232,23 +1195,10 @@
      ]
     },
     {
-     "name": "put",
+     "name": "wrote",
      "doc": "",
      "args": [
-      "target"
-     ]
-    },
-    {
-     "name": "added",
-     "doc": "",
-     "args": [
-      "target"
-     ]
-    },
-    {
-     "name": "removed",
-     "doc": "",
-     "args": [
+      "agenda_cmd",
       "target"
      ]
     }
@@ -1301,21 +1251,13 @@
      "ask_escalate",
      "ask_routines",
      "ask_told",
-     "cmd_event",
-     "cmd_todo",
-     "cmd_remove",
+     "cmd_agenda",
      "unwritten",
-     "theirs",
-     "shared",
-     "unclear",
-     "repeating",
-     "readonly",
+     "left_event",
      "done",
      "refused",
      "failed",
-     "put",
-     "added",
-     "removed"
+     "wrote"
     ]
    }
   }
