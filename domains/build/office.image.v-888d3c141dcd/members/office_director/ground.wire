@@ -54398,6 +54398,27 @@ E 0 -1 1 relative_beyond[Q=presence,B=more,L=high] ; c toward(presence,more) 1 ;
 E 0 -1 1 relative_beyond[Q=presence,B=less,L=low] ; c toward(presence,less) 1 ; o beyond(presence,low) 1 ; p level_is(presence,here,low) 1
 E 0 -1 1 relative_beyond[Q=consumption,B=more,L=high] ; c toward(consumption,more) 1 ; o beyond(consumption,high) 1 ; p level_is(consumption,here,high) 1
 E 0 -1 1 relative_beyond[Q=consumption,B=less,L=low] ; c toward(consumption,less) 1 ; o beyond(consumption,low) 1 ; p level_is(consumption,here,low) 1
+E 0 -1 1 beyond_unasked[Q=temperature,L=low] ; c pursuing(question,temperature,low) 1 ; o given_up(question,temperature,low,moot) 1 pursuit_over(question,temperature,low) 1 ; p beyond(temperature,low) 1
+E 0 -1 1 beyond_unasked[Q=temperature,L=fair] ; c pursuing(question,temperature,fair) 1 ; o given_up(question,temperature,fair,moot) 1 pursuit_over(question,temperature,fair) 1 ; p beyond(temperature,fair) 1
+E 0 -1 1 beyond_unasked[Q=temperature,L=high] ; c pursuing(question,temperature,high) 1 ; o given_up(question,temperature,high,moot) 1 pursuit_over(question,temperature,high) 1 ; p beyond(temperature,high) 1
+E 0 -1 1 beyond_unasked[Q=humidity,L=low] ; c pursuing(question,humidity,low) 1 ; o given_up(question,humidity,low,moot) 1 pursuit_over(question,humidity,low) 1 ; p beyond(humidity,low) 1
+E 0 -1 1 beyond_unasked[Q=humidity,L=fair] ; c pursuing(question,humidity,fair) 1 ; o given_up(question,humidity,fair,moot) 1 pursuit_over(question,humidity,fair) 1 ; p beyond(humidity,fair) 1
+E 0 -1 1 beyond_unasked[Q=humidity,L=high] ; c pursuing(question,humidity,high) 1 ; o given_up(question,humidity,high,moot) 1 pursuit_over(question,humidity,high) 1 ; p beyond(humidity,high) 1
+E 0 -1 1 beyond_unasked[Q=light,L=low] ; c pursuing(question,light,low) 1 ; o given_up(question,light,low,moot) 1 pursuit_over(question,light,low) 1 ; p beyond(light,low) 1
+E 0 -1 1 beyond_unasked[Q=light,L=fair] ; c pursuing(question,light,fair) 1 ; o given_up(question,light,fair,moot) 1 pursuit_over(question,light,fair) 1 ; p beyond(light,fair) 1
+E 0 -1 1 beyond_unasked[Q=light,L=high] ; c pursuing(question,light,high) 1 ; o given_up(question,light,high,moot) 1 pursuit_over(question,light,high) 1 ; p beyond(light,high) 1
+E 0 -1 1 beyond_unasked[Q=noise,L=low] ; c pursuing(question,noise,low) 1 ; o given_up(question,noise,low,moot) 1 pursuit_over(question,noise,low) 1 ; p beyond(noise,low) 1
+E 0 -1 1 beyond_unasked[Q=noise,L=fair] ; c pursuing(question,noise,fair) 1 ; o given_up(question,noise,fair,moot) 1 pursuit_over(question,noise,fair) 1 ; p beyond(noise,fair) 1
+E 0 -1 1 beyond_unasked[Q=noise,L=high] ; c pursuing(question,noise,high) 1 ; o given_up(question,noise,high,moot) 1 pursuit_over(question,noise,high) 1 ; p beyond(noise,high) 1
+E 0 -1 1 beyond_unasked[Q=freshness,L=low] ; c pursuing(question,freshness,low) 1 ; o given_up(question,freshness,low,moot) 1 pursuit_over(question,freshness,low) 1 ; p beyond(freshness,low) 1
+E 0 -1 1 beyond_unasked[Q=freshness,L=fair] ; c pursuing(question,freshness,fair) 1 ; o given_up(question,freshness,fair,moot) 1 pursuit_over(question,freshness,fair) 1 ; p beyond(freshness,fair) 1
+E 0 -1 1 beyond_unasked[Q=freshness,L=high] ; c pursuing(question,freshness,high) 1 ; o given_up(question,freshness,high,moot) 1 pursuit_over(question,freshness,high) 1 ; p beyond(freshness,high) 1
+E 0 -1 1 beyond_unasked[Q=presence,L=low] ; c pursuing(question,presence,low) 1 ; o given_up(question,presence,low,moot) 1 pursuit_over(question,presence,low) 1 ; p beyond(presence,low) 1
+E 0 -1 1 beyond_unasked[Q=presence,L=fair] ; c pursuing(question,presence,fair) 1 ; o given_up(question,presence,fair,moot) 1 pursuit_over(question,presence,fair) 1 ; p beyond(presence,fair) 1
+E 0 -1 1 beyond_unasked[Q=presence,L=high] ; c pursuing(question,presence,high) 1 ; o given_up(question,presence,high,moot) 1 pursuit_over(question,presence,high) 1 ; p beyond(presence,high) 1
+E 0 -1 1 beyond_unasked[Q=consumption,L=low] ; c pursuing(question,consumption,low) 1 ; o given_up(question,consumption,low,moot) 1 pursuit_over(question,consumption,low) 1 ; p beyond(consumption,low) 1
+E 0 -1 1 beyond_unasked[Q=consumption,L=fair] ; c pursuing(question,consumption,fair) 1 ; o given_up(question,consumption,fair,moot) 1 pursuit_over(question,consumption,fair) 1 ; p beyond(consumption,fair) 1
+E 0 -1 1 beyond_unasked[Q=consumption,L=high] ; c pursuing(question,consumption,high) 1 ; o given_up(question,consumption,high,moot) 1 pursuit_over(question,consumption,high) 1 ; p beyond(consumption,high) 1
 E 0 -1 1 enough[Q=temperature,L=low] ; c pursuing(wish,temperature,low) 1 toward(temperature,enough) 1 ; o felt(temperature,fair) 1 pursuit_over(wish,temperature,low) 1 satisfied(wish,temperature,low) 1
 E 0 -1 1 enough[Q=temperature,L=fair] ; c pursuing(wish,temperature,fair) 1 toward(temperature,enough) 1 ; o felt(temperature,fair) 1 pursuit_over(wish,temperature,fair) 1 satisfied(wish,temperature,fair) 1
 E 0 -1 1 enough[Q=temperature,L=high] ; c pursuing(wish,temperature,high) 1 toward(temperature,enough) 1 ; o felt(temperature,fair) 1 pursuit_over(wish,temperature,high) 1 satisfied(wish,temperature,high) 1
@@ -74065,6 +74086,321 @@ E 0 -1 1 wish_blind_done[Q=consumption,L=fair,M=high] ; c blind(consumption,fair
 E 0 -1 1 wish_blind_done[Q=consumption,L=high,M=low] ; c blind(consumption,high) 1 ; p satisfied(wish,consumption,low) 1
 E 0 -1 1 wish_blind_done[Q=consumption,L=high,M=fair] ; c blind(consumption,high) 1 ; p satisfied(wish,consumption,fair) 1
 E 0 -1 1 wish_blind_done[Q=consumption,L=high,M=high] ; c blind(consumption,high) 1 ; p satisfied(wish,consumption,high) 1
+E 0 -1 1 called_held[D=begin,K=automation_definition] ; c called(begin,automation_definition) 1 ; p doing(begin,automation_definition) 1
+E 0 -1 1 called_held[D=begin,K=activity] ; c called(begin,activity) 1 ; p doing(begin,activity) 1
+E 0 -1 1 called_held[D=begin,K=guarding] ; c called(begin,guarding) 1 ; p doing(begin,guarding) 1
+E 0 -1 1 called_held[D=begin,K=alarming] ; c called(begin,alarming) 1 ; p doing(begin,alarming) 1
+E 0 -1 1 called_held[D=begin,K=watching] ; c called(begin,watching) 1 ; p doing(begin,watching) 1
+E 0 -1 1 called_held[D=begin,K=function] ; c called(begin,function) 1 ; p doing(begin,function) 1
+E 0 -1 1 called_held[D=begin,K=procedure] ; c called(begin,procedure) 1 ; p doing(begin,procedure) 1
+E 0 -1 1 called_held[D=begin,K=mowing] ; c called(begin,mowing) 1 ; p doing(begin,mowing) 1
+E 0 -1 1 called_held[D=begin,K=cooking] ; c called(begin,cooking) 1 ; p doing(begin,cooking) 1
+E 0 -1 1 called_held[D=begin,K=washing] ; c called(begin,washing) 1 ; p doing(begin,washing) 1
+E 0 -1 1 called_held[D=begin,K=cleaning] ; c called(begin,cleaning) 1 ; p doing(begin,cleaning) 1
+E 0 -1 1 called_held[D=begin,K=gathering] ; c called(begin,gathering) 1 ; p doing(begin,gathering) 1
+E 0 -1 1 called_held[D=begin,K=meeting] ; c called(begin,meeting) 1 ; p doing(begin,meeting) 1
+E 0 -1 1 called_held[D=begin,K=meal] ; c called(begin,meal) 1 ; p doing(begin,meal) 1
+E 0 -1 1 called_held[D=begin,K=rest] ; c called(begin,rest) 1 ; p doing(begin,rest) 1
+E 0 -1 1 called_held[D=begin,K=sleep] ; c called(begin,sleep) 1 ; p doing(begin,sleep) 1
+E 0 -1 1 called_held[D=begin,K=play] ; c called(begin,play) 1 ; p doing(begin,play) 1
+E 0 -1 1 called_held[D=begin,K=music] ; c called(begin,music) 1 ; p doing(begin,music) 1
+E 0 -1 1 called_held[D=begin,K=viewing] ; c called(begin,viewing) 1 ; p doing(begin,viewing) 1
+E 0 -1 1 called_held[D=begin,K=bathing] ; c called(begin,bathing) 1 ; p doing(begin,bathing) 1
+E 0 -1 1 called_held[D=begin,K=task] ; c called(begin,task) 1 ; p doing(begin,task) 1
+E 0 -1 1 called_held[D=begin,K=airing] ; c called(begin,airing) 1 ; p doing(begin,airing) 1
+E 0 -1 1 called_held[D=begin,K=heating] ; c called(begin,heating) 1 ; p doing(begin,heating) 1
+E 0 -1 1 called_held[D=begin,K=cooling] ; c called(begin,cooling) 1 ; p doing(begin,cooling) 1
+E 0 -1 1 called_held[D=begin,K=dehumidifying] ; c called(begin,dehumidifying) 1 ; p doing(begin,dehumidifying) 1
+E 0 -1 1 called_held[D=begin,K=humidifying] ; c called(begin,humidifying) 1 ; p doing(begin,humidifying) 1
+E 0 -1 1 called_held[D=begin,K=water_heating] ; c called(begin,water_heating) 1 ; p doing(begin,water_heating) 1
+E 0 -1 1 called_held[D=begin,K=lighting] ; c called(begin,lighting) 1 ; p doing(begin,lighting) 1
+E 0 -1 1 called_held[D=begin,K=shading] ; c called(begin,shading) 1 ; p doing(begin,shading) 1
+E 0 -1 1 called_held[D=begin,K=timer] ; c called(begin,timer) 1 ; p doing(begin,timer) 1
+E 0 -1 1 called_held[D=begin,K=scene] ; c called(begin,scene) 1 ; p doing(begin,scene) 1
+E 0 -1 1 called_held[D=begin,K=mood] ; c called(begin,mood) 1 ; p doing(begin,mood) 1
+E 0 -1 1 called_held[D=begin,K=climate] ; c called(begin,climate) 1 ; p doing(begin,climate) 1
+E 0 -1 1 called_held[D=begin,K=arrival] ; c called(begin,arrival) 1 ; p doing(begin,arrival) 1
+E 0 -1 1 called_held[D=begin,K=lingering] ; c called(begin,lingering) 1 ; p doing(begin,lingering) 1
+E 0 -1 1 called_held[D=begin,K=coming_back] ; c called(begin,coming_back) 1 ; p doing(begin,coming_back) 1
+E 0 -1 1 called_held[D=begin,K=work] ; c called(begin,work) 1 ; p doing(begin,work) 1
+E 0 -1 1 called_held[D=begin,K=journey] ; c called(begin,journey) 1 ; p doing(begin,journey) 1
+E 0 -1 1 called_held[D=begin,K=leg] ; c called(begin,leg) 1 ; p doing(begin,leg) 1
+E 0 -1 1 called_held[D=end,K=statement] ; c called(end,statement) 1 ; p doing(end,statement) 1
+E 0 -1 1 called_held[D=end,K=activity] ; c called(end,activity) 1 ; p doing(end,activity) 1
+E 0 -1 1 called_held[D=end,K=guarding] ; c called(end,guarding) 1 ; p doing(end,guarding) 1
+E 0 -1 1 called_held[D=end,K=alarming] ; c called(end,alarming) 1 ; p doing(end,alarming) 1
+E 0 -1 1 called_held[D=end,K=watching] ; c called(end,watching) 1 ; p doing(end,watching) 1
+E 0 -1 1 called_held[D=end,K=function] ; c called(end,function) 1 ; p doing(end,function) 1
+E 0 -1 1 called_held[D=end,K=procedure] ; c called(end,procedure) 1 ; p doing(end,procedure) 1
+E 0 -1 1 called_held[D=end,K=mowing] ; c called(end,mowing) 1 ; p doing(end,mowing) 1
+E 0 -1 1 called_held[D=end,K=cooking] ; c called(end,cooking) 1 ; p doing(end,cooking) 1
+E 0 -1 1 called_held[D=end,K=washing] ; c called(end,washing) 1 ; p doing(end,washing) 1
+E 0 -1 1 called_held[D=end,K=cleaning] ; c called(end,cleaning) 1 ; p doing(end,cleaning) 1
+E 0 -1 1 called_held[D=end,K=gathering] ; c called(end,gathering) 1 ; p doing(end,gathering) 1
+E 0 -1 1 called_held[D=end,K=meeting] ; c called(end,meeting) 1 ; p doing(end,meeting) 1
+E 0 -1 1 called_held[D=end,K=meal] ; c called(end,meal) 1 ; p doing(end,meal) 1
+E 0 -1 1 called_held[D=end,K=rest] ; c called(end,rest) 1 ; p doing(end,rest) 1
+E 0 -1 1 called_held[D=end,K=sleep] ; c called(end,sleep) 1 ; p doing(end,sleep) 1
+E 0 -1 1 called_held[D=end,K=play] ; c called(end,play) 1 ; p doing(end,play) 1
+E 0 -1 1 called_held[D=end,K=music] ; c called(end,music) 1 ; p doing(end,music) 1
+E 0 -1 1 called_held[D=end,K=viewing] ; c called(end,viewing) 1 ; p doing(end,viewing) 1
+E 0 -1 1 called_held[D=end,K=bathing] ; c called(end,bathing) 1 ; p doing(end,bathing) 1
+E 0 -1 1 called_held[D=end,K=task] ; c called(end,task) 1 ; p doing(end,task) 1
+E 0 -1 1 called_held[D=end,K=airing] ; c called(end,airing) 1 ; p doing(end,airing) 1
+E 0 -1 1 called_held[D=end,K=heating] ; c called(end,heating) 1 ; p doing(end,heating) 1
+E 0 -1 1 called_held[D=end,K=cooling] ; c called(end,cooling) 1 ; p doing(end,cooling) 1
+E 0 -1 1 called_held[D=end,K=dehumidifying] ; c called(end,dehumidifying) 1 ; p doing(end,dehumidifying) 1
+E 0 -1 1 called_held[D=end,K=humidifying] ; c called(end,humidifying) 1 ; p doing(end,humidifying) 1
+E 0 -1 1 called_held[D=end,K=water_heating] ; c called(end,water_heating) 1 ; p doing(end,water_heating) 1
+E 0 -1 1 called_held[D=end,K=lighting] ; c called(end,lighting) 1 ; p doing(end,lighting) 1
+E 0 -1 1 called_held[D=end,K=shading] ; c called(end,shading) 1 ; p doing(end,shading) 1
+E 0 -1 1 called_held[D=end,K=timer] ; c called(end,timer) 1 ; p doing(end,timer) 1
+E 0 -1 1 called_held[D=end,K=scene] ; c called(end,scene) 1 ; p doing(end,scene) 1
+E 0 -1 1 called_held[D=end,K=mood] ; c called(end,mood) 1 ; p doing(end,mood) 1
+E 0 -1 1 called_held[D=end,K=climate] ; c called(end,climate) 1 ; p doing(end,climate) 1
+E 0 -1 1 called_held[D=end,K=arrival] ; c called(end,arrival) 1 ; p doing(end,arrival) 1
+E 0 -1 1 called_held[D=end,K=lingering] ; c called(end,lingering) 1 ; p doing(end,lingering) 1
+E 0 -1 1 called_held[D=end,K=coming_back] ; c called(end,coming_back) 1 ; p doing(end,coming_back) 1
+E 0 -1 1 called_held[D=end,K=work] ; c called(end,work) 1 ; p doing(end,work) 1
+E 0 -1 1 called_held[D=end,K=journey] ; c called(end,journey) 1 ; p doing(end,journey) 1
+E 0 -1 1 called_held[D=end,K=leg] ; c called(end,leg) 1 ; p doing(end,leg) 1
+E 0 -1 1 called_held[D=pause,K=procedure] ; c called(pause,procedure) 1 ; p doing(pause,procedure) 1
+E 0 -1 1 called_held[D=pause,K=mowing] ; c called(pause,mowing) 1 ; p doing(pause,mowing) 1
+E 0 -1 1 called_held[D=pause,K=cooking] ; c called(pause,cooking) 1 ; p doing(pause,cooking) 1
+E 0 -1 1 called_held[D=pause,K=washing] ; c called(pause,washing) 1 ; p doing(pause,washing) 1
+E 0 -1 1 called_held[D=pause,K=cleaning] ; c called(pause,cleaning) 1 ; p doing(pause,cleaning) 1
+E 0 -1 1 called_held[D=pause,K=play] ; c called(pause,play) 1 ; p doing(pause,play) 1
+E 0 -1 1 called_held[D=pause,K=music] ; c called(pause,music) 1 ; p doing(pause,music) 1
+E 0 -1 1 called_held[D=pause,K=viewing] ; c called(pause,viewing) 1 ; p doing(pause,viewing) 1
+E 0 -1 1 called_held[D=resume,K=procedure] ; c called(resume,procedure) 1 ; p doing(resume,procedure) 1
+E 0 -1 1 called_held[D=resume,K=mowing] ; c called(resume,mowing) 1 ; p doing(resume,mowing) 1
+E 0 -1 1 called_held[D=resume,K=cooking] ; c called(resume,cooking) 1 ; p doing(resume,cooking) 1
+E 0 -1 1 called_held[D=resume,K=washing] ; c called(resume,washing) 1 ; p doing(resume,washing) 1
+E 0 -1 1 called_held[D=resume,K=cleaning] ; c called(resume,cleaning) 1 ; p doing(resume,cleaning) 1
+E 0 -1 1 called_held[D=resume,K=play] ; c called(resume,play) 1 ; p doing(resume,play) 1
+E 0 -1 1 called_held[D=resume,K=music] ; c called(resume,music) 1 ; p doing(resume,music) 1
+E 0 -1 1 called_held[D=resume,K=viewing] ; c called(resume,viewing) 1 ; p doing(resume,viewing) 1
+E 0 -1 1 called_held[D=raise,K=function] ; c called(raise,function) 1 ; p doing(raise,function) 1
+E 0 -1 1 called_held[D=raise,K=play] ; c called(raise,play) 1 ; p doing(raise,play) 1
+E 0 -1 1 called_held[D=raise,K=music] ; c called(raise,music) 1 ; p doing(raise,music) 1
+E 0 -1 1 called_held[D=raise,K=viewing] ; c called(raise,viewing) 1 ; p doing(raise,viewing) 1
+E 0 -1 1 called_held[D=raise,K=airing] ; c called(raise,airing) 1 ; p doing(raise,airing) 1
+E 0 -1 1 called_held[D=raise,K=heating] ; c called(raise,heating) 1 ; p doing(raise,heating) 1
+E 0 -1 1 called_held[D=raise,K=cooling] ; c called(raise,cooling) 1 ; p doing(raise,cooling) 1
+E 0 -1 1 called_held[D=raise,K=dehumidifying] ; c called(raise,dehumidifying) 1 ; p doing(raise,dehumidifying) 1
+E 0 -1 1 called_held[D=raise,K=humidifying] ; c called(raise,humidifying) 1 ; p doing(raise,humidifying) 1
+E 0 -1 1 called_held[D=raise,K=water_heating] ; c called(raise,water_heating) 1 ; p doing(raise,water_heating) 1
+E 0 -1 1 called_held[D=raise,K=lighting] ; c called(raise,lighting) 1 ; p doing(raise,lighting) 1
+E 0 -1 1 called_held[D=raise,K=shading] ; c called(raise,shading) 1 ; p doing(raise,shading) 1
+E 0 -1 1 called_held[D=raise,K=timer] ; c called(raise,timer) 1 ; p doing(raise,timer) 1
+E 0 -1 1 called_held[D=raise,K=scene] ; c called(raise,scene) 1 ; p doing(raise,scene) 1
+E 0 -1 1 called_held[D=raise,K=mood] ; c called(raise,mood) 1 ; p doing(raise,mood) 1
+E 0 -1 1 called_held[D=raise,K=climate] ; c called(raise,climate) 1 ; p doing(raise,climate) 1
+E 0 -1 1 called_held[D=lower,K=function] ; c called(lower,function) 1 ; p doing(lower,function) 1
+E 0 -1 1 called_held[D=lower,K=play] ; c called(lower,play) 1 ; p doing(lower,play) 1
+E 0 -1 1 called_held[D=lower,K=music] ; c called(lower,music) 1 ; p doing(lower,music) 1
+E 0 -1 1 called_held[D=lower,K=viewing] ; c called(lower,viewing) 1 ; p doing(lower,viewing) 1
+E 0 -1 1 called_held[D=lower,K=airing] ; c called(lower,airing) 1 ; p doing(lower,airing) 1
+E 0 -1 1 called_held[D=lower,K=heating] ; c called(lower,heating) 1 ; p doing(lower,heating) 1
+E 0 -1 1 called_held[D=lower,K=cooling] ; c called(lower,cooling) 1 ; p doing(lower,cooling) 1
+E 0 -1 1 called_held[D=lower,K=dehumidifying] ; c called(lower,dehumidifying) 1 ; p doing(lower,dehumidifying) 1
+E 0 -1 1 called_held[D=lower,K=humidifying] ; c called(lower,humidifying) 1 ; p doing(lower,humidifying) 1
+E 0 -1 1 called_held[D=lower,K=water_heating] ; c called(lower,water_heating) 1 ; p doing(lower,water_heating) 1
+E 0 -1 1 called_held[D=lower,K=lighting] ; c called(lower,lighting) 1 ; p doing(lower,lighting) 1
+E 0 -1 1 called_held[D=lower,K=shading] ; c called(lower,shading) 1 ; p doing(lower,shading) 1
+E 0 -1 1 called_held[D=lower,K=timer] ; c called(lower,timer) 1 ; p doing(lower,timer) 1
+E 0 -1 1 called_held[D=lower,K=scene] ; c called(lower,scene) 1 ; p doing(lower,scene) 1
+E 0 -1 1 called_held[D=lower,K=mood] ; c called(lower,mood) 1 ; p doing(lower,mood) 1
+E 0 -1 1 called_held[D=lower,K=climate] ; c called(lower,climate) 1 ; p doing(lower,climate) 1
+E 0 -1 1 called_held[D=add,K=group] ; c called(add,group) 1 ; p doing(add,group) 1
+E 0 -1 1 called_held[D=add,K=supply] ; c called(add,supply) 1 ; p doing(add,supply) 1
+E 0 -1 1 called_held[D=add,K=food] ; c called(add,food) 1 ; p doing(add,food) 1
+E 0 -1 1 called_held[D=add,K=cleaner] ; c called(add,cleaner) 1 ; p doing(add,cleaner) 1
+E 0 -1 1 called_held[D=add,K=record] ; c called(add,record) 1 ; p doing(add,record) 1
+E 0 -1 1 called_held[D=add,K=plan] ; c called(add,plan) 1 ; p doing(add,plan) 1
+E 0 -1 1 called_held[D=add,K=appointment] ; c called(add,appointment) 1 ; p doing(add,appointment) 1
+E 0 -1 1 called_held[D=add,K=entry] ; c called(add,entry) 1 ; p doing(add,entry) 1
+E 0 -1 1 called_held[D=add,K=automation_definition] ; c called(add,automation_definition) 1 ; p doing(add,automation_definition) 1
+E 0 -1 1 called_held[D=add,K=statement] ; c called(add,statement) 1 ; p doing(add,statement) 1
+E 0 -1 1 called_held[D=add,K=ticket] ; c called(add,ticket) 1 ; p doing(add,ticket) 1
+E 0 -1 1 called_held[D=add,K=order] ; c called(add,order) 1 ; p doing(add,order) 1
+E 0 -1 1 called_held[D=add,K=recipe] ; c called(add,recipe) 1 ; p doing(add,recipe) 1
+E 0 -1 1 called_held[D=add,K=calendar] ; c called(add,calendar) 1 ; p doing(add,calendar) 1
+E 0 -1 1 called_held[D=add,K=document] ; c called(add,document) 1 ; p doing(add,document) 1
+E 0 -1 1 called_held[D=add,K=document_collection] ; c called(add,document_collection) 1 ; p doing(add,document_collection) 1
+E 0 -1 1 called_held[D=add,K=feed] ; c called(add,feed) 1 ; p doing(add,feed) 1
+E 0 -1 1 called_held[D=remove,K=supply] ; c called(remove,supply) 1 ; p doing(remove,supply) 1
+E 0 -1 1 called_held[D=remove,K=food] ; c called(remove,food) 1 ; p doing(remove,food) 1
+E 0 -1 1 called_held[D=remove,K=cleaner] ; c called(remove,cleaner) 1 ; p doing(remove,cleaner) 1
+E 0 -1 1 called_held[D=remove,K=record] ; c called(remove,record) 1 ; p doing(remove,record) 1
+E 0 -1 1 called_held[D=remove,K=plan] ; c called(remove,plan) 1 ; p doing(remove,plan) 1
+E 0 -1 1 called_held[D=remove,K=appointment] ; c called(remove,appointment) 1 ; p doing(remove,appointment) 1
+E 0 -1 1 called_held[D=remove,K=entry] ; c called(remove,entry) 1 ; p doing(remove,entry) 1
+E 0 -1 1 called_held[D=remove,K=automation_definition] ; c called(remove,automation_definition) 1 ; p doing(remove,automation_definition) 1
+E 0 -1 1 called_held[D=remove,K=statement] ; c called(remove,statement) 1 ; p doing(remove,statement) 1
+E 0 -1 1 called_held[D=remove,K=ticket] ; c called(remove,ticket) 1 ; p doing(remove,ticket) 1
+E 0 -1 1 called_held[D=remove,K=order] ; c called(remove,order) 1 ; p doing(remove,order) 1
+E 0 -1 1 called_held[D=remove,K=recipe] ; c called(remove,recipe) 1 ; p doing(remove,recipe) 1
+E 0 -1 1 called_held[D=remove,K=calendar] ; c called(remove,calendar) 1 ; p doing(remove,calendar) 1
+E 0 -1 1 called_held[D=remove,K=document] ; c called(remove,document) 1 ; p doing(remove,document) 1
+E 0 -1 1 called_held[D=remove,K=document_collection] ; c called(remove,document_collection) 1 ; p doing(remove,document_collection) 1
+E 0 -1 1 called_held[D=remove,K=feed] ; c called(remove,feed) 1 ; p doing(remove,feed) 1
+E 0 -1 1 called_held[D=set,K=plan] ; c called(set,plan) 1 ; p doing(set,plan) 1
+E 0 -1 1 called_held[D=set,K=appointment] ; c called(set,appointment) 1 ; p doing(set,appointment) 1
+E 0 -1 1 called_held[D=set,K=automation_definition] ; c called(set,automation_definition) 1 ; p doing(set,automation_definition) 1
+E 0 -1 1 called_held[D=set,K=function] ; c called(set,function) 1 ; p doing(set,function) 1
+E 0 -1 1 called_held[D=set,K=play] ; c called(set,play) 1 ; p doing(set,play) 1
+E 0 -1 1 called_held[D=set,K=music] ; c called(set,music) 1 ; p doing(set,music) 1
+E 0 -1 1 called_held[D=set,K=viewing] ; c called(set,viewing) 1 ; p doing(set,viewing) 1
+E 0 -1 1 called_held[D=set,K=airing] ; c called(set,airing) 1 ; p doing(set,airing) 1
+E 0 -1 1 called_held[D=set,K=heating] ; c called(set,heating) 1 ; p doing(set,heating) 1
+E 0 -1 1 called_held[D=set,K=cooling] ; c called(set,cooling) 1 ; p doing(set,cooling) 1
+E 0 -1 1 called_held[D=set,K=dehumidifying] ; c called(set,dehumidifying) 1 ; p doing(set,dehumidifying) 1
+E 0 -1 1 called_held[D=set,K=humidifying] ; c called(set,humidifying) 1 ; p doing(set,humidifying) 1
+E 0 -1 1 called_held[D=set,K=water_heating] ; c called(set,water_heating) 1 ; p doing(set,water_heating) 1
+E 0 -1 1 called_held[D=set,K=lighting] ; c called(set,lighting) 1 ; p doing(set,lighting) 1
+E 0 -1 1 called_held[D=set,K=shading] ; c called(set,shading) 1 ; p doing(set,shading) 1
+E 0 -1 1 called_held[D=set,K=timer] ; c called(set,timer) 1 ; p doing(set,timer) 1
+E 0 -1 1 called_held[D=set,K=scene] ; c called(set,scene) 1 ; p doing(set,scene) 1
+E 0 -1 1 called_held[D=set,K=mood] ; c called(set,mood) 1 ; p doing(set,mood) 1
+E 0 -1 1 called_held[D=set,K=climate] ; c called(set,climate) 1 ; p doing(set,climate) 1
+E 0 -1 1 called_held[D=set,K=document] ; c called(set,document) 1 ; p doing(set,document) 1
+E 0 -1 1 called_held[D=tune,K=mood] ; c called(tune,mood) 1 ; p doing(tune,mood) 1
+E 0 -1 1 called_held[D=open,K=opening] ; c called(open,opening) 1 ; p doing(open,opening) 1
+E 0 -1 1 called_held[D=open,K=window] ; c called(open,window) 1 ; p doing(open,window) 1
+E 0 -1 1 called_held[D=open,K=closure] ; c called(open,closure) 1 ; p doing(open,closure) 1
+E 0 -1 1 called_held[D=open,K=door] ; c called(open,door) 1 ; p doing(open,door) 1
+E 0 -1 1 called_held[D=open,K=lock] ; c called(open,lock) 1 ; p doing(open,lock) 1
+E 0 -1 1 called_held[D=shut,K=opening] ; c called(shut,opening) 1 ; p doing(shut,opening) 1
+E 0 -1 1 called_held[D=shut,K=window] ; c called(shut,window) 1 ; p doing(shut,window) 1
+E 0 -1 1 called_held[D=shut,K=closure] ; c called(shut,closure) 1 ; p doing(shut,closure) 1
+E 0 -1 1 called_held[D=shut,K=door] ; c called(shut,door) 1 ; p doing(shut,door) 1
+E 0 -1 1 called_held[D=shut,K=lock] ; c called(shut,lock) 1 ; p doing(shut,lock) 1
+E 0 -1 1 called_held[D=publish,K=record] ; c called(publish,record) 1 ; p doing(publish,record) 1
+E 0 -1 1 called_held[D=publish,K=plan] ; c called(publish,plan) 1 ; p doing(publish,plan) 1
+E 0 -1 1 called_held[D=publish,K=appointment] ; c called(publish,appointment) 1 ; p doing(publish,appointment) 1
+E 0 -1 1 called_held[D=publish,K=entry] ; c called(publish,entry) 1 ; p doing(publish,entry) 1
+E 0 -1 1 called_held[D=publish,K=automation_definition] ; c called(publish,automation_definition) 1 ; p doing(publish,automation_definition) 1
+E 0 -1 1 called_held[D=publish,K=statement] ; c called(publish,statement) 1 ; p doing(publish,statement) 1
+E 0 -1 1 called_held[D=publish,K=ticket] ; c called(publish,ticket) 1 ; p doing(publish,ticket) 1
+E 0 -1 1 called_held[D=publish,K=order] ; c called(publish,order) 1 ; p doing(publish,order) 1
+E 0 -1 1 called_held[D=publish,K=recipe] ; c called(publish,recipe) 1 ; p doing(publish,recipe) 1
+E 0 -1 1 called_held[D=publish,K=calendar] ; c called(publish,calendar) 1 ; p doing(publish,calendar) 1
+E 0 -1 1 called_held[D=publish,K=document] ; c called(publish,document) 1 ; p doing(publish,document) 1
+E 0 -1 1 called_held[D=publish,K=document_collection] ; c called(publish,document_collection) 1 ; p doing(publish,document_collection) 1
+E 0 -1 1 called_held[D=publish,K=feed] ; c called(publish,feed) 1 ; p doing(publish,feed) 1
+E 0 -1 1 called_held[D=invite,K=person] ; c called(invite,person) 1 ; p doing(invite,person) 1
+E 0 -1 1 called_held[D=tell,K=person] ; c called(tell,person) 1 ; p doing(tell,person) 1
+E 0 -1 1 called_held[D=tell,K=group] ; c called(tell,group) 1 ; p doing(tell,group) 1
+E 0 -1 1 called_held[D=note,K=statement] ; c called(note,statement) 1 ; p doing(note,statement) 1
+E 0 -1 1 called_held[D=install,K=automation_definition] ; c called(install,automation_definition) 1 ; p doing(install,automation_definition) 1
+E 0 -1 1 called_held[D=revise,K=automation_definition] ; c called(revise,automation_definition) 1 ; p doing(revise,automation_definition) 1
+E 0 -1 1 called_held[D=revise,K=document] ; c called(revise,document) 1 ; p doing(revise,document) 1
+E 0 -1 1 called_held[D=arm,K=automation_definition] ; c called(arm,automation_definition) 1 ; p doing(arm,automation_definition) 1
+E 0 -1 1 called_held[D=arm,K=guarding] ; c called(arm,guarding) 1 ; p doing(arm,guarding) 1
+E 0 -1 1 called_held[D=disarm,K=automation_definition] ; c called(disarm,automation_definition) 1 ; p doing(disarm,automation_definition) 1
+E 0 -1 1 called_held[D=disarm,K=guarding] ; c called(disarm,guarding) 1 ; p doing(disarm,guarding) 1
+E 0 -1 1 called_held[D=retire,K=automation_definition] ; c called(retire,automation_definition) 1 ; p doing(retire,automation_definition) 1
+E 0 -1 1 called_held[D=reserve,K=journey] ; c called(reserve,journey) 1 ; p doing(reserve,journey) 1
+E 0 -1 1 called_held[D=reserve,K=leg] ; c called(reserve,leg) 1 ; p doing(reserve,leg) 1
+E 0 -1 1 called_held[D=release,K=journey] ; c called(release,journey) 1 ; p doing(release,journey) 1
+E 0 -1 1 called_held[D=release,K=leg] ; c called(release,leg) 1 ; p doing(release,leg) 1
+E 0 -1 1 called_for_wish[D=begin,K=airing,Q=freshness,M=low,L=low] ; c wayless(freshness) 1 ; o waits_on(freshness,begin,airing) 1 ; p called(begin,airing) 1 level_is(freshness,here,low) 1 pursuing(wish,freshness,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=airing,Q=freshness,M=fair,L=low] ; c wayless(freshness) 1 ; o waits_on(freshness,begin,airing) 1 ; p called(begin,airing) 1 level_is(freshness,here,low) 1 pursuing(wish,freshness,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=airing,Q=freshness,M=high,L=low] ; c wayless(freshness) 1 ; o waits_on(freshness,begin,airing) 1 ; p called(begin,airing) 1 level_is(freshness,here,low) 1 pursuing(wish,freshness,high) 1
+E 0 -1 1 called_for_wish[D=begin,K=heating,Q=temperature,M=low,L=low] ; c wayless(temperature) 1 ; o waits_on(temperature,begin,heating) 1 ; p called(begin,heating) 1 level_is(temperature,here,low) 1 pursuing(wish,temperature,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=heating,Q=temperature,M=fair,L=low] ; c wayless(temperature) 1 ; o waits_on(temperature,begin,heating) 1 ; p called(begin,heating) 1 level_is(temperature,here,low) 1 pursuing(wish,temperature,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=heating,Q=temperature,M=high,L=low] ; c wayless(temperature) 1 ; o waits_on(temperature,begin,heating) 1 ; p called(begin,heating) 1 level_is(temperature,here,low) 1 pursuing(wish,temperature,high) 1
+E 0 -1 1 called_for_wish[D=begin,K=heating,Q=consumption,M=low,L=low] ; c wayless(consumption) 1 ; o waits_on(consumption,begin,heating) 1 ; p called(begin,heating) 1 level_is(consumption,here,low) 1 pursuing(wish,consumption,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=heating,Q=consumption,M=fair,L=low] ; c wayless(consumption) 1 ; o waits_on(consumption,begin,heating) 1 ; p called(begin,heating) 1 level_is(consumption,here,low) 1 pursuing(wish,consumption,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=heating,Q=consumption,M=high,L=low] ; c wayless(consumption) 1 ; o waits_on(consumption,begin,heating) 1 ; p called(begin,heating) 1 level_is(consumption,here,low) 1 pursuing(wish,consumption,high) 1
+E 0 -1 1 called_for_wish[D=begin,K=cooling,Q=temperature,M=low,L=high] ; c wayless(temperature) 1 ; o waits_on(temperature,begin,cooling) 1 ; p called(begin,cooling) 1 level_is(temperature,here,high) 1 pursuing(wish,temperature,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=cooling,Q=temperature,M=fair,L=high] ; c wayless(temperature) 1 ; o waits_on(temperature,begin,cooling) 1 ; p called(begin,cooling) 1 level_is(temperature,here,high) 1 pursuing(wish,temperature,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=cooling,Q=temperature,M=high,L=high] ; c wayless(temperature) 1 ; o waits_on(temperature,begin,cooling) 1 ; p called(begin,cooling) 1 level_is(temperature,here,high) 1 pursuing(wish,temperature,high) 1
+E 0 -1 1 called_for_wish[D=begin,K=cooling,Q=consumption,M=low,L=low] ; c wayless(consumption) 1 ; o waits_on(consumption,begin,cooling) 1 ; p called(begin,cooling) 1 level_is(consumption,here,low) 1 pursuing(wish,consumption,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=cooling,Q=consumption,M=fair,L=low] ; c wayless(consumption) 1 ; o waits_on(consumption,begin,cooling) 1 ; p called(begin,cooling) 1 level_is(consumption,here,low) 1 pursuing(wish,consumption,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=cooling,Q=consumption,M=high,L=low] ; c wayless(consumption) 1 ; o waits_on(consumption,begin,cooling) 1 ; p called(begin,cooling) 1 level_is(consumption,here,low) 1 pursuing(wish,consumption,high) 1
+E 0 -1 1 called_for_wish[D=begin,K=dehumidifying,Q=humidity,M=low,L=high] ; c wayless(humidity) 1 ; o waits_on(humidity,begin,dehumidifying) 1 ; p called(begin,dehumidifying) 1 level_is(humidity,here,high) 1 pursuing(wish,humidity,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=dehumidifying,Q=humidity,M=fair,L=high] ; c wayless(humidity) 1 ; o waits_on(humidity,begin,dehumidifying) 1 ; p called(begin,dehumidifying) 1 level_is(humidity,here,high) 1 pursuing(wish,humidity,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=dehumidifying,Q=humidity,M=high,L=high] ; c wayless(humidity) 1 ; o waits_on(humidity,begin,dehumidifying) 1 ; p called(begin,dehumidifying) 1 level_is(humidity,here,high) 1 pursuing(wish,humidity,high) 1
+E 0 -1 1 called_for_wish[D=begin,K=humidifying,Q=humidity,M=low,L=low] ; c wayless(humidity) 1 ; o waits_on(humidity,begin,humidifying) 1 ; p called(begin,humidifying) 1 level_is(humidity,here,low) 1 pursuing(wish,humidity,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=humidifying,Q=humidity,M=fair,L=low] ; c wayless(humidity) 1 ; o waits_on(humidity,begin,humidifying) 1 ; p called(begin,humidifying) 1 level_is(humidity,here,low) 1 pursuing(wish,humidity,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=humidifying,Q=humidity,M=high,L=low] ; c wayless(humidity) 1 ; o waits_on(humidity,begin,humidifying) 1 ; p called(begin,humidifying) 1 level_is(humidity,here,low) 1 pursuing(wish,humidity,high) 1
+E 0 -1 1 called_for_wish[D=begin,K=water_heating,Q=consumption,M=low,L=low] ; c wayless(consumption) 1 ; o waits_on(consumption,begin,water_heating) 1 ; p called(begin,water_heating) 1 level_is(consumption,here,low) 1 pursuing(wish,consumption,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=water_heating,Q=consumption,M=fair,L=low] ; c wayless(consumption) 1 ; o waits_on(consumption,begin,water_heating) 1 ; p called(begin,water_heating) 1 level_is(consumption,here,low) 1 pursuing(wish,consumption,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=water_heating,Q=consumption,M=high,L=low] ; c wayless(consumption) 1 ; o waits_on(consumption,begin,water_heating) 1 ; p called(begin,water_heating) 1 level_is(consumption,here,low) 1 pursuing(wish,consumption,high) 1
+E 0 -1 1 called_for_wish[D=begin,K=lighting,Q=light,M=low,L=low] ; c wayless(light) 1 ; o waits_on(light,begin,lighting) 1 ; p called(begin,lighting) 1 level_is(light,here,low) 1 pursuing(wish,light,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=lighting,Q=light,M=fair,L=low] ; c wayless(light) 1 ; o waits_on(light,begin,lighting) 1 ; p called(begin,lighting) 1 level_is(light,here,low) 1 pursuing(wish,light,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=lighting,Q=light,M=high,L=low] ; c wayless(light) 1 ; o waits_on(light,begin,lighting) 1 ; p called(begin,lighting) 1 level_is(light,here,low) 1 pursuing(wish,light,high) 1
+E 0 -1 1 called_for_wish[D=begin,K=shading,Q=light,M=low,L=high] ; c wayless(light) 1 ; o waits_on(light,begin,shading) 1 ; p called(begin,shading) 1 level_is(light,here,high) 1 pursuing(wish,light,low) 1
+E 0 -1 1 called_for_wish[D=begin,K=shading,Q=light,M=fair,L=high] ; c wayless(light) 1 ; o waits_on(light,begin,shading) 1 ; p called(begin,shading) 1 level_is(light,here,high) 1 pursuing(wish,light,fair) 1
+E 0 -1 1 called_for_wish[D=begin,K=shading,Q=light,M=high,L=high] ; c wayless(light) 1 ; o waits_on(light,begin,shading) 1 ; p called(begin,shading) 1 level_is(light,here,high) 1 pursuing(wish,light,high) 1
+E 0 -1 1 called_for_wish[D=end,K=airing,Q=freshness,M=low,L=high] ; c wayless(freshness) 1 ; o waits_on(freshness,end,airing) 1 ; p called(end,airing) 1 level_is(freshness,here,high) 1 pursuing(wish,freshness,low) 1
+E 0 -1 1 called_for_wish[D=end,K=airing,Q=freshness,M=fair,L=high] ; c wayless(freshness) 1 ; o waits_on(freshness,end,airing) 1 ; p called(end,airing) 1 level_is(freshness,here,high) 1 pursuing(wish,freshness,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=airing,Q=freshness,M=high,L=high] ; c wayless(freshness) 1 ; o waits_on(freshness,end,airing) 1 ; p called(end,airing) 1 level_is(freshness,here,high) 1 pursuing(wish,freshness,high) 1
+E 0 -1 1 called_for_wish[D=end,K=heating,Q=temperature,M=low,L=high] ; c wayless(temperature) 1 ; o waits_on(temperature,end,heating) 1 ; p called(end,heating) 1 level_is(temperature,here,high) 1 pursuing(wish,temperature,low) 1
+E 0 -1 1 called_for_wish[D=end,K=heating,Q=temperature,M=fair,L=high] ; c wayless(temperature) 1 ; o waits_on(temperature,end,heating) 1 ; p called(end,heating) 1 level_is(temperature,here,high) 1 pursuing(wish,temperature,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=heating,Q=temperature,M=high,L=high] ; c wayless(temperature) 1 ; o waits_on(temperature,end,heating) 1 ; p called(end,heating) 1 level_is(temperature,here,high) 1 pursuing(wish,temperature,high) 1
+E 0 -1 1 called_for_wish[D=end,K=heating,Q=consumption,M=low,L=high] ; c wayless(consumption) 1 ; o waits_on(consumption,end,heating) 1 ; p called(end,heating) 1 level_is(consumption,here,high) 1 pursuing(wish,consumption,low) 1
+E 0 -1 1 called_for_wish[D=end,K=heating,Q=consumption,M=fair,L=high] ; c wayless(consumption) 1 ; o waits_on(consumption,end,heating) 1 ; p called(end,heating) 1 level_is(consumption,here,high) 1 pursuing(wish,consumption,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=heating,Q=consumption,M=high,L=high] ; c wayless(consumption) 1 ; o waits_on(consumption,end,heating) 1 ; p called(end,heating) 1 level_is(consumption,here,high) 1 pursuing(wish,consumption,high) 1
+E 0 -1 1 called_for_wish[D=end,K=cooling,Q=temperature,M=low,L=low] ; c wayless(temperature) 1 ; o waits_on(temperature,end,cooling) 1 ; p called(end,cooling) 1 level_is(temperature,here,low) 1 pursuing(wish,temperature,low) 1
+E 0 -1 1 called_for_wish[D=end,K=cooling,Q=temperature,M=fair,L=low] ; c wayless(temperature) 1 ; o waits_on(temperature,end,cooling) 1 ; p called(end,cooling) 1 level_is(temperature,here,low) 1 pursuing(wish,temperature,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=cooling,Q=temperature,M=high,L=low] ; c wayless(temperature) 1 ; o waits_on(temperature,end,cooling) 1 ; p called(end,cooling) 1 level_is(temperature,here,low) 1 pursuing(wish,temperature,high) 1
+E 0 -1 1 called_for_wish[D=end,K=cooling,Q=consumption,M=low,L=high] ; c wayless(consumption) 1 ; o waits_on(consumption,end,cooling) 1 ; p called(end,cooling) 1 level_is(consumption,here,high) 1 pursuing(wish,consumption,low) 1
+E 0 -1 1 called_for_wish[D=end,K=cooling,Q=consumption,M=fair,L=high] ; c wayless(consumption) 1 ; o waits_on(consumption,end,cooling) 1 ; p called(end,cooling) 1 level_is(consumption,here,high) 1 pursuing(wish,consumption,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=cooling,Q=consumption,M=high,L=high] ; c wayless(consumption) 1 ; o waits_on(consumption,end,cooling) 1 ; p called(end,cooling) 1 level_is(consumption,here,high) 1 pursuing(wish,consumption,high) 1
+E 0 -1 1 called_for_wish[D=end,K=dehumidifying,Q=humidity,M=low,L=low] ; c wayless(humidity) 1 ; o waits_on(humidity,end,dehumidifying) 1 ; p called(end,dehumidifying) 1 level_is(humidity,here,low) 1 pursuing(wish,humidity,low) 1
+E 0 -1 1 called_for_wish[D=end,K=dehumidifying,Q=humidity,M=fair,L=low] ; c wayless(humidity) 1 ; o waits_on(humidity,end,dehumidifying) 1 ; p called(end,dehumidifying) 1 level_is(humidity,here,low) 1 pursuing(wish,humidity,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=dehumidifying,Q=humidity,M=high,L=low] ; c wayless(humidity) 1 ; o waits_on(humidity,end,dehumidifying) 1 ; p called(end,dehumidifying) 1 level_is(humidity,here,low) 1 pursuing(wish,humidity,high) 1
+E 0 -1 1 called_for_wish[D=end,K=humidifying,Q=humidity,M=low,L=high] ; c wayless(humidity) 1 ; o waits_on(humidity,end,humidifying) 1 ; p called(end,humidifying) 1 level_is(humidity,here,high) 1 pursuing(wish,humidity,low) 1
+E 0 -1 1 called_for_wish[D=end,K=humidifying,Q=humidity,M=fair,L=high] ; c wayless(humidity) 1 ; o waits_on(humidity,end,humidifying) 1 ; p called(end,humidifying) 1 level_is(humidity,here,high) 1 pursuing(wish,humidity,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=humidifying,Q=humidity,M=high,L=high] ; c wayless(humidity) 1 ; o waits_on(humidity,end,humidifying) 1 ; p called(end,humidifying) 1 level_is(humidity,here,high) 1 pursuing(wish,humidity,high) 1
+E 0 -1 1 called_for_wish[D=end,K=water_heating,Q=consumption,M=low,L=high] ; c wayless(consumption) 1 ; o waits_on(consumption,end,water_heating) 1 ; p called(end,water_heating) 1 level_is(consumption,here,high) 1 pursuing(wish,consumption,low) 1
+E 0 -1 1 called_for_wish[D=end,K=water_heating,Q=consumption,M=fair,L=high] ; c wayless(consumption) 1 ; o waits_on(consumption,end,water_heating) 1 ; p called(end,water_heating) 1 level_is(consumption,here,high) 1 pursuing(wish,consumption,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=water_heating,Q=consumption,M=high,L=high] ; c wayless(consumption) 1 ; o waits_on(consumption,end,water_heating) 1 ; p called(end,water_heating) 1 level_is(consumption,here,high) 1 pursuing(wish,consumption,high) 1
+E 0 -1 1 called_for_wish[D=end,K=lighting,Q=light,M=low,L=high] ; c wayless(light) 1 ; o waits_on(light,end,lighting) 1 ; p called(end,lighting) 1 level_is(light,here,high) 1 pursuing(wish,light,low) 1
+E 0 -1 1 called_for_wish[D=end,K=lighting,Q=light,M=fair,L=high] ; c wayless(light) 1 ; o waits_on(light,end,lighting) 1 ; p called(end,lighting) 1 level_is(light,here,high) 1 pursuing(wish,light,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=lighting,Q=light,M=high,L=high] ; c wayless(light) 1 ; o waits_on(light,end,lighting) 1 ; p called(end,lighting) 1 level_is(light,here,high) 1 pursuing(wish,light,high) 1
+E 0 -1 1 called_for_wish[D=end,K=shading,Q=light,M=low,L=low] ; c wayless(light) 1 ; o waits_on(light,end,shading) 1 ; p called(end,shading) 1 level_is(light,here,low) 1 pursuing(wish,light,low) 1
+E 0 -1 1 called_for_wish[D=end,K=shading,Q=light,M=fair,L=low] ; c wayless(light) 1 ; o waits_on(light,end,shading) 1 ; p called(end,shading) 1 level_is(light,here,low) 1 pursuing(wish,light,fair) 1
+E 0 -1 1 called_for_wish[D=end,K=shading,Q=light,M=high,L=low] ; c wayless(light) 1 ; o waits_on(light,end,shading) 1 ; p called(end,shading) 1 level_is(light,here,low) 1 pursuing(wish,light,high) 1
+E 0 -1 1 called_for_wish[D=pause,K=mowing,Q=noise,M=low,L=high] ; c wayless(noise) 1 ; o waits_on(noise,pause,mowing) 1 ; p called(pause,mowing) 1 level_is(noise,here,high) 1 pursuing(wish,noise,low) 1
+E 0 -1 1 called_for_wish[D=pause,K=mowing,Q=noise,M=fair,L=high] ; c wayless(noise) 1 ; o waits_on(noise,pause,mowing) 1 ; p called(pause,mowing) 1 level_is(noise,here,high) 1 pursuing(wish,noise,fair) 1
+E 0 -1 1 called_for_wish[D=pause,K=mowing,Q=noise,M=high,L=high] ; c wayless(noise) 1 ; o waits_on(noise,pause,mowing) 1 ; p called(pause,mowing) 1 level_is(noise,here,high) 1 pursuing(wish,noise,high) 1
+E 0 -1 1 called_for_wish[D=pause,K=washing,Q=noise,M=low,L=high] ; c wayless(noise) 1 ; o waits_on(noise,pause,washing) 1 ; p called(pause,washing) 1 level_is(noise,here,high) 1 pursuing(wish,noise,low) 1
+E 0 -1 1 called_for_wish[D=pause,K=washing,Q=noise,M=fair,L=high] ; c wayless(noise) 1 ; o waits_on(noise,pause,washing) 1 ; p called(pause,washing) 1 level_is(noise,here,high) 1 pursuing(wish,noise,fair) 1
+E 0 -1 1 called_for_wish[D=pause,K=washing,Q=noise,M=high,L=high] ; c wayless(noise) 1 ; o waits_on(noise,pause,washing) 1 ; p called(pause,washing) 1 level_is(noise,here,high) 1 pursuing(wish,noise,high) 1
+E 0 -1 1 called_for_wish[D=pause,K=cleaning,Q=noise,M=low,L=high] ; c wayless(noise) 1 ; o waits_on(noise,pause,cleaning) 1 ; p called(pause,cleaning) 1 level_is(noise,here,high) 1 pursuing(wish,noise,low) 1
+E 0 -1 1 called_for_wish[D=pause,K=cleaning,Q=noise,M=fair,L=high] ; c wayless(noise) 1 ; o waits_on(noise,pause,cleaning) 1 ; p called(pause,cleaning) 1 level_is(noise,here,high) 1 pursuing(wish,noise,fair) 1
+E 0 -1 1 called_for_wish[D=pause,K=cleaning,Q=noise,M=high,L=high] ; c wayless(noise) 1 ; o waits_on(noise,pause,cleaning) 1 ; p called(pause,cleaning) 1 level_is(noise,here,high) 1 pursuing(wish,noise,high) 1
+E 0 -1 1 called_for_wish[D=lower,K=play,Q=noise,M=low,L=high] ; c wayless(noise) 1 ; o waits_on(noise,lower,play) 1 ; p called(lower,play) 1 level_is(noise,here,high) 1 pursuing(wish,noise,low) 1
+E 0 -1 1 called_for_wish[D=lower,K=play,Q=noise,M=fair,L=high] ; c wayless(noise) 1 ; o waits_on(noise,lower,play) 1 ; p called(lower,play) 1 level_is(noise,here,high) 1 pursuing(wish,noise,fair) 1
+E 0 -1 1 called_for_wish[D=lower,K=play,Q=noise,M=high,L=high] ; c wayless(noise) 1 ; o waits_on(noise,lower,play) 1 ; p called(lower,play) 1 level_is(noise,here,high) 1 pursuing(wish,noise,high) 1
+E 0 -1 1 called_for_wish[D=lower,K=music,Q=noise,M=low,L=high] ; c wayless(noise) 1 ; o waits_on(noise,lower,music) 1 ; p called(lower,music) 1 level_is(noise,here,high) 1 pursuing(wish,noise,low) 1
+E 0 -1 1 called_for_wish[D=lower,K=music,Q=noise,M=fair,L=high] ; c wayless(noise) 1 ; o waits_on(noise,lower,music) 1 ; p called(lower,music) 1 level_is(noise,here,high) 1 pursuing(wish,noise,fair) 1
+E 0 -1 1 called_for_wish[D=lower,K=music,Q=noise,M=high,L=high] ; c wayless(noise) 1 ; o waits_on(noise,lower,music) 1 ; p called(lower,music) 1 level_is(noise,here,high) 1 pursuing(wish,noise,high) 1
+E 0 -1 1 called_for_wish[D=lower,K=viewing,Q=noise,M=low,L=high] ; c wayless(noise) 1 ; o waits_on(noise,lower,viewing) 1 ; p called(lower,viewing) 1 level_is(noise,here,high) 1 pursuing(wish,noise,low) 1
+E 0 -1 1 called_for_wish[D=lower,K=viewing,Q=noise,M=fair,L=high] ; c wayless(noise) 1 ; o waits_on(noise,lower,viewing) 1 ; p called(lower,viewing) 1 level_is(noise,here,high) 1 pursuing(wish,noise,fair) 1
+E 0 -1 1 called_for_wish[D=lower,K=viewing,Q=noise,M=high,L=high] ; c wayless(noise) 1 ; o waits_on(noise,lower,viewing) 1 ; p called(lower,viewing) 1 level_is(noise,here,high) 1 pursuing(wish,noise,high) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=temperature,M=low,L=low] ; c wayless(temperature) 1 ; o waits_on(temperature,shut,opening) 1 ; p called(shut,opening) 1 level_is(temperature,here,low) 1 pursuing(wish,temperature,low) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=temperature,M=low,L=fair] ; c wayless(temperature) 1 ; o waits_on(temperature,shut,opening) 1 ; p called(shut,opening) 1 level_is(temperature,here,fair) 1 pursuing(wish,temperature,low) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=temperature,M=low,L=high] ; c wayless(temperature) 1 ; o waits_on(temperature,shut,opening) 1 ; p called(shut,opening) 1 level_is(temperature,here,high) 1 pursuing(wish,temperature,low) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=temperature,M=fair,L=low] ; c wayless(temperature) 1 ; o waits_on(temperature,shut,opening) 1 ; p called(shut,opening) 1 level_is(temperature,here,low) 1 pursuing(wish,temperature,fair) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=temperature,M=fair,L=fair] ; c wayless(temperature) 1 ; o waits_on(temperature,shut,opening) 1 ; p called(shut,opening) 1 level_is(temperature,here,fair) 1 pursuing(wish,temperature,fair) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=temperature,M=fair,L=high] ; c wayless(temperature) 1 ; o waits_on(temperature,shut,opening) 1 ; p called(shut,opening) 1 level_is(temperature,here,high) 1 pursuing(wish,temperature,fair) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=temperature,M=high,L=low] ; c wayless(temperature) 1 ; o waits_on(temperature,shut,opening) 1 ; p called(shut,opening) 1 level_is(temperature,here,low) 1 pursuing(wish,temperature,high) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=temperature,M=high,L=fair] ; c wayless(temperature) 1 ; o waits_on(temperature,shut,opening) 1 ; p called(shut,opening) 1 level_is(temperature,here,fair) 1 pursuing(wish,temperature,high) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=temperature,M=high,L=high] ; c wayless(temperature) 1 ; o waits_on(temperature,shut,opening) 1 ; p called(shut,opening) 1 level_is(temperature,here,high) 1 pursuing(wish,temperature,high) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=noise,M=low,L=low] ; c wayless(noise) 1 ; o waits_on(noise,shut,opening) 1 ; p called(shut,opening) 1 level_is(noise,here,low) 1 pursuing(wish,noise,low) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=noise,M=low,L=fair] ; c wayless(noise) 1 ; o waits_on(noise,shut,opening) 1 ; p called(shut,opening) 1 level_is(noise,here,fair) 1 pursuing(wish,noise,low) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=noise,M=low,L=high] ; c wayless(noise) 1 ; o waits_on(noise,shut,opening) 1 ; p called(shut,opening) 1 level_is(noise,here,high) 1 pursuing(wish,noise,low) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=noise,M=fair,L=low] ; c wayless(noise) 1 ; o waits_on(noise,shut,opening) 1 ; p called(shut,opening) 1 level_is(noise,here,low) 1 pursuing(wish,noise,fair) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=noise,M=fair,L=fair] ; c wayless(noise) 1 ; o waits_on(noise,shut,opening) 1 ; p called(shut,opening) 1 level_is(noise,here,fair) 1 pursuing(wish,noise,fair) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=noise,M=fair,L=high] ; c wayless(noise) 1 ; o waits_on(noise,shut,opening) 1 ; p called(shut,opening) 1 level_is(noise,here,high) 1 pursuing(wish,noise,fair) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=noise,M=high,L=low] ; c wayless(noise) 1 ; o waits_on(noise,shut,opening) 1 ; p called(shut,opening) 1 level_is(noise,here,low) 1 pursuing(wish,noise,high) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=noise,M=high,L=fair] ; c wayless(noise) 1 ; o waits_on(noise,shut,opening) 1 ; p called(shut,opening) 1 level_is(noise,here,fair) 1 pursuing(wish,noise,high) 1
+E 0 -1 1 called_for_wish[D=shut,K=opening,Q=noise,M=high,L=high] ; c wayless(noise) 1 ; o waits_on(noise,shut,opening) 1 ; p called(shut,opening) 1 level_is(noise,here,high) 1 pursuing(wish,noise,high) 1
 E 0 -1 1 way_out_already[D=begin,K=automation_definition] ; c propose(begin,automation_definition) 1 ; p doing(begin,automation_definition) 1
 E 0 -1 1 way_out_already[D=begin,K=activity] ; c propose(begin,activity) 1 ; p doing(begin,activity) 1
 E 0 -1 1 way_out_already[D=begin,K=guarding] ; c propose(begin,guarding) 1 ; p doing(begin,guarding) 1
@@ -100161,6 +100497,225 @@ E 0 0 1 relative_unread[Q=presence,B=more,M=low] ; c toward(presence,more) 1 ; o
 E 0 0 1 relative_unread[Q=presence,B=less,M=high] ; c toward(presence,less) 1 ; o felt(presence,high) 1
 E 0 0 1 relative_unread[Q=consumption,B=more,M=low] ; c toward(consumption,more) 1 ; o felt(consumption,low) 1
 E 0 0 1 relative_unread[Q=consumption,B=less,M=high] ; c toward(consumption,less) 1 ; o felt(consumption,high) 1
+F 0 0 1 called_doing[D=begin,K=automation_definition] ; c called(begin,automation_definition) 1 ; o doing(begin,automation_definition) 1
+F 0 0 1 called_doing[D=begin,K=activity] ; c called(begin,activity) 1 ; o doing(begin,activity) 1
+F 0 0 1 called_doing[D=begin,K=guarding] ; c called(begin,guarding) 1 ; o doing(begin,guarding) 1
+F 0 0 1 called_doing[D=begin,K=alarming] ; c called(begin,alarming) 1 ; o doing(begin,alarming) 1
+F 0 0 1 called_doing[D=begin,K=watching] ; c called(begin,watching) 1 ; o doing(begin,watching) 1
+F 0 0 1 called_doing[D=begin,K=function] ; c called(begin,function) 1 ; o doing(begin,function) 1
+F 0 0 1 called_doing[D=begin,K=procedure] ; c called(begin,procedure) 1 ; o doing(begin,procedure) 1
+F 0 0 1 called_doing[D=begin,K=mowing] ; c called(begin,mowing) 1 ; o doing(begin,mowing) 1
+F 0 0 1 called_doing[D=begin,K=cooking] ; c called(begin,cooking) 1 ; o doing(begin,cooking) 1
+F 0 0 1 called_doing[D=begin,K=washing] ; c called(begin,washing) 1 ; o doing(begin,washing) 1
+F 0 0 1 called_doing[D=begin,K=cleaning] ; c called(begin,cleaning) 1 ; o doing(begin,cleaning) 1
+F 0 0 1 called_doing[D=begin,K=gathering] ; c called(begin,gathering) 1 ; o doing(begin,gathering) 1
+F 0 0 1 called_doing[D=begin,K=meeting] ; c called(begin,meeting) 1 ; o doing(begin,meeting) 1
+F 0 0 1 called_doing[D=begin,K=meal] ; c called(begin,meal) 1 ; o doing(begin,meal) 1
+F 0 0 1 called_doing[D=begin,K=rest] ; c called(begin,rest) 1 ; o doing(begin,rest) 1
+F 0 0 1 called_doing[D=begin,K=sleep] ; c called(begin,sleep) 1 ; o doing(begin,sleep) 1
+F 0 0 1 called_doing[D=begin,K=play] ; c called(begin,play) 1 ; o doing(begin,play) 1
+F 0 0 1 called_doing[D=begin,K=music] ; c called(begin,music) 1 ; o doing(begin,music) 1
+F 0 0 1 called_doing[D=begin,K=viewing] ; c called(begin,viewing) 1 ; o doing(begin,viewing) 1
+F 0 0 1 called_doing[D=begin,K=bathing] ; c called(begin,bathing) 1 ; o doing(begin,bathing) 1
+F 0 0 1 called_doing[D=begin,K=task] ; c called(begin,task) 1 ; o doing(begin,task) 1
+F 0 0 1 called_doing[D=begin,K=airing] ; c called(begin,airing) 1 ; o doing(begin,airing) 1
+F 0 0 1 called_doing[D=begin,K=heating] ; c called(begin,heating) 1 ; o doing(begin,heating) 1
+F 0 0 1 called_doing[D=begin,K=cooling] ; c called(begin,cooling) 1 ; o doing(begin,cooling) 1
+F 0 0 1 called_doing[D=begin,K=dehumidifying] ; c called(begin,dehumidifying) 1 ; o doing(begin,dehumidifying) 1
+F 0 0 1 called_doing[D=begin,K=humidifying] ; c called(begin,humidifying) 1 ; o doing(begin,humidifying) 1
+F 0 0 1 called_doing[D=begin,K=water_heating] ; c called(begin,water_heating) 1 ; o doing(begin,water_heating) 1
+F 0 0 1 called_doing[D=begin,K=lighting] ; c called(begin,lighting) 1 ; o doing(begin,lighting) 1
+F 0 0 1 called_doing[D=begin,K=shading] ; c called(begin,shading) 1 ; o doing(begin,shading) 1
+F 0 0 1 called_doing[D=begin,K=timer] ; c called(begin,timer) 1 ; o doing(begin,timer) 1
+F 0 0 1 called_doing[D=begin,K=scene] ; c called(begin,scene) 1 ; o doing(begin,scene) 1
+F 0 0 1 called_doing[D=begin,K=mood] ; c called(begin,mood) 1 ; o doing(begin,mood) 1
+F 0 0 1 called_doing[D=begin,K=climate] ; c called(begin,climate) 1 ; o doing(begin,climate) 1
+F 0 0 1 called_doing[D=begin,K=arrival] ; c called(begin,arrival) 1 ; o doing(begin,arrival) 1
+F 0 0 1 called_doing[D=begin,K=lingering] ; c called(begin,lingering) 1 ; o doing(begin,lingering) 1
+F 0 0 1 called_doing[D=begin,K=coming_back] ; c called(begin,coming_back) 1 ; o doing(begin,coming_back) 1
+F 0 0 1 called_doing[D=begin,K=work] ; c called(begin,work) 1 ; o doing(begin,work) 1
+F 0 0 1 called_doing[D=begin,K=journey] ; c called(begin,journey) 1 ; o doing(begin,journey) 1
+F 0 0 1 called_doing[D=begin,K=leg] ; c called(begin,leg) 1 ; o doing(begin,leg) 1
+F 0 0 1 called_doing[D=end,K=statement] ; c called(end,statement) 1 ; o doing(end,statement) 1
+F 0 0 1 called_doing[D=end,K=activity] ; c called(end,activity) 1 ; o doing(end,activity) 1
+F 0 0 1 called_doing[D=end,K=guarding] ; c called(end,guarding) 1 ; o doing(end,guarding) 1
+F 0 0 1 called_doing[D=end,K=alarming] ; c called(end,alarming) 1 ; o doing(end,alarming) 1
+F 0 0 1 called_doing[D=end,K=watching] ; c called(end,watching) 1 ; o doing(end,watching) 1
+F 0 0 1 called_doing[D=end,K=function] ; c called(end,function) 1 ; o doing(end,function) 1
+F 0 0 1 called_doing[D=end,K=procedure] ; c called(end,procedure) 1 ; o doing(end,procedure) 1
+F 0 0 1 called_doing[D=end,K=mowing] ; c called(end,mowing) 1 ; o doing(end,mowing) 1
+F 0 0 1 called_doing[D=end,K=cooking] ; c called(end,cooking) 1 ; o doing(end,cooking) 1
+F 0 0 1 called_doing[D=end,K=washing] ; c called(end,washing) 1 ; o doing(end,washing) 1
+F 0 0 1 called_doing[D=end,K=cleaning] ; c called(end,cleaning) 1 ; o doing(end,cleaning) 1
+F 0 0 1 called_doing[D=end,K=gathering] ; c called(end,gathering) 1 ; o doing(end,gathering) 1
+F 0 0 1 called_doing[D=end,K=meeting] ; c called(end,meeting) 1 ; o doing(end,meeting) 1
+F 0 0 1 called_doing[D=end,K=meal] ; c called(end,meal) 1 ; o doing(end,meal) 1
+F 0 0 1 called_doing[D=end,K=rest] ; c called(end,rest) 1 ; o doing(end,rest) 1
+F 0 0 1 called_doing[D=end,K=sleep] ; c called(end,sleep) 1 ; o doing(end,sleep) 1
+F 0 0 1 called_doing[D=end,K=play] ; c called(end,play) 1 ; o doing(end,play) 1
+F 0 0 1 called_doing[D=end,K=music] ; c called(end,music) 1 ; o doing(end,music) 1
+F 0 0 1 called_doing[D=end,K=viewing] ; c called(end,viewing) 1 ; o doing(end,viewing) 1
+F 0 0 1 called_doing[D=end,K=bathing] ; c called(end,bathing) 1 ; o doing(end,bathing) 1
+F 0 0 1 called_doing[D=end,K=task] ; c called(end,task) 1 ; o doing(end,task) 1
+F 0 0 1 called_doing[D=end,K=airing] ; c called(end,airing) 1 ; o doing(end,airing) 1
+F 0 0 1 called_doing[D=end,K=heating] ; c called(end,heating) 1 ; o doing(end,heating) 1
+F 0 0 1 called_doing[D=end,K=cooling] ; c called(end,cooling) 1 ; o doing(end,cooling) 1
+F 0 0 1 called_doing[D=end,K=dehumidifying] ; c called(end,dehumidifying) 1 ; o doing(end,dehumidifying) 1
+F 0 0 1 called_doing[D=end,K=humidifying] ; c called(end,humidifying) 1 ; o doing(end,humidifying) 1
+F 0 0 1 called_doing[D=end,K=water_heating] ; c called(end,water_heating) 1 ; o doing(end,water_heating) 1
+F 0 0 1 called_doing[D=end,K=lighting] ; c called(end,lighting) 1 ; o doing(end,lighting) 1
+F 0 0 1 called_doing[D=end,K=shading] ; c called(end,shading) 1 ; o doing(end,shading) 1
+F 0 0 1 called_doing[D=end,K=timer] ; c called(end,timer) 1 ; o doing(end,timer) 1
+F 0 0 1 called_doing[D=end,K=scene] ; c called(end,scene) 1 ; o doing(end,scene) 1
+F 0 0 1 called_doing[D=end,K=mood] ; c called(end,mood) 1 ; o doing(end,mood) 1
+F 0 0 1 called_doing[D=end,K=climate] ; c called(end,climate) 1 ; o doing(end,climate) 1
+F 0 0 1 called_doing[D=end,K=arrival] ; c called(end,arrival) 1 ; o doing(end,arrival) 1
+F 0 0 1 called_doing[D=end,K=lingering] ; c called(end,lingering) 1 ; o doing(end,lingering) 1
+F 0 0 1 called_doing[D=end,K=coming_back] ; c called(end,coming_back) 1 ; o doing(end,coming_back) 1
+F 0 0 1 called_doing[D=end,K=work] ; c called(end,work) 1 ; o doing(end,work) 1
+F 0 0 1 called_doing[D=end,K=journey] ; c called(end,journey) 1 ; o doing(end,journey) 1
+F 0 0 1 called_doing[D=end,K=leg] ; c called(end,leg) 1 ; o doing(end,leg) 1
+F 0 0 1 called_doing[D=pause,K=procedure] ; c called(pause,procedure) 1 ; o doing(pause,procedure) 1
+F 0 0 1 called_doing[D=pause,K=mowing] ; c called(pause,mowing) 1 ; o doing(pause,mowing) 1
+F 0 0 1 called_doing[D=pause,K=cooking] ; c called(pause,cooking) 1 ; o doing(pause,cooking) 1
+F 0 0 1 called_doing[D=pause,K=washing] ; c called(pause,washing) 1 ; o doing(pause,washing) 1
+F 0 0 1 called_doing[D=pause,K=cleaning] ; c called(pause,cleaning) 1 ; o doing(pause,cleaning) 1
+F 0 0 1 called_doing[D=pause,K=play] ; c called(pause,play) 1 ; o doing(pause,play) 1
+F 0 0 1 called_doing[D=pause,K=music] ; c called(pause,music) 1 ; o doing(pause,music) 1
+F 0 0 1 called_doing[D=pause,K=viewing] ; c called(pause,viewing) 1 ; o doing(pause,viewing) 1
+F 0 0 1 called_doing[D=resume,K=procedure] ; c called(resume,procedure) 1 ; o doing(resume,procedure) 1
+F 0 0 1 called_doing[D=resume,K=mowing] ; c called(resume,mowing) 1 ; o doing(resume,mowing) 1
+F 0 0 1 called_doing[D=resume,K=cooking] ; c called(resume,cooking) 1 ; o doing(resume,cooking) 1
+F 0 0 1 called_doing[D=resume,K=washing] ; c called(resume,washing) 1 ; o doing(resume,washing) 1
+F 0 0 1 called_doing[D=resume,K=cleaning] ; c called(resume,cleaning) 1 ; o doing(resume,cleaning) 1
+F 0 0 1 called_doing[D=resume,K=play] ; c called(resume,play) 1 ; o doing(resume,play) 1
+F 0 0 1 called_doing[D=resume,K=music] ; c called(resume,music) 1 ; o doing(resume,music) 1
+F 0 0 1 called_doing[D=resume,K=viewing] ; c called(resume,viewing) 1 ; o doing(resume,viewing) 1
+F 0 0 1 called_doing[D=raise,K=function] ; c called(raise,function) 1 ; o doing(raise,function) 1
+F 0 0 1 called_doing[D=raise,K=play] ; c called(raise,play) 1 ; o doing(raise,play) 1
+F 0 0 1 called_doing[D=raise,K=music] ; c called(raise,music) 1 ; o doing(raise,music) 1
+F 0 0 1 called_doing[D=raise,K=viewing] ; c called(raise,viewing) 1 ; o doing(raise,viewing) 1
+F 0 0 1 called_doing[D=raise,K=airing] ; c called(raise,airing) 1 ; o doing(raise,airing) 1
+F 0 0 1 called_doing[D=raise,K=heating] ; c called(raise,heating) 1 ; o doing(raise,heating) 1
+F 0 0 1 called_doing[D=raise,K=cooling] ; c called(raise,cooling) 1 ; o doing(raise,cooling) 1
+F 0 0 1 called_doing[D=raise,K=dehumidifying] ; c called(raise,dehumidifying) 1 ; o doing(raise,dehumidifying) 1
+F 0 0 1 called_doing[D=raise,K=humidifying] ; c called(raise,humidifying) 1 ; o doing(raise,humidifying) 1
+F 0 0 1 called_doing[D=raise,K=water_heating] ; c called(raise,water_heating) 1 ; o doing(raise,water_heating) 1
+F 0 0 1 called_doing[D=raise,K=lighting] ; c called(raise,lighting) 1 ; o doing(raise,lighting) 1
+F 0 0 1 called_doing[D=raise,K=shading] ; c called(raise,shading) 1 ; o doing(raise,shading) 1
+F 0 0 1 called_doing[D=raise,K=timer] ; c called(raise,timer) 1 ; o doing(raise,timer) 1
+F 0 0 1 called_doing[D=raise,K=scene] ; c called(raise,scene) 1 ; o doing(raise,scene) 1
+F 0 0 1 called_doing[D=raise,K=mood] ; c called(raise,mood) 1 ; o doing(raise,mood) 1
+F 0 0 1 called_doing[D=raise,K=climate] ; c called(raise,climate) 1 ; o doing(raise,climate) 1
+F 0 0 1 called_doing[D=lower,K=function] ; c called(lower,function) 1 ; o doing(lower,function) 1
+F 0 0 1 called_doing[D=lower,K=play] ; c called(lower,play) 1 ; o doing(lower,play) 1
+F 0 0 1 called_doing[D=lower,K=music] ; c called(lower,music) 1 ; o doing(lower,music) 1
+F 0 0 1 called_doing[D=lower,K=viewing] ; c called(lower,viewing) 1 ; o doing(lower,viewing) 1
+F 0 0 1 called_doing[D=lower,K=airing] ; c called(lower,airing) 1 ; o doing(lower,airing) 1
+F 0 0 1 called_doing[D=lower,K=heating] ; c called(lower,heating) 1 ; o doing(lower,heating) 1
+F 0 0 1 called_doing[D=lower,K=cooling] ; c called(lower,cooling) 1 ; o doing(lower,cooling) 1
+F 0 0 1 called_doing[D=lower,K=dehumidifying] ; c called(lower,dehumidifying) 1 ; o doing(lower,dehumidifying) 1
+F 0 0 1 called_doing[D=lower,K=humidifying] ; c called(lower,humidifying) 1 ; o doing(lower,humidifying) 1
+F 0 0 1 called_doing[D=lower,K=water_heating] ; c called(lower,water_heating) 1 ; o doing(lower,water_heating) 1
+F 0 0 1 called_doing[D=lower,K=lighting] ; c called(lower,lighting) 1 ; o doing(lower,lighting) 1
+F 0 0 1 called_doing[D=lower,K=shading] ; c called(lower,shading) 1 ; o doing(lower,shading) 1
+F 0 0 1 called_doing[D=lower,K=timer] ; c called(lower,timer) 1 ; o doing(lower,timer) 1
+F 0 0 1 called_doing[D=lower,K=scene] ; c called(lower,scene) 1 ; o doing(lower,scene) 1
+F 0 0 1 called_doing[D=lower,K=mood] ; c called(lower,mood) 1 ; o doing(lower,mood) 1
+F 0 0 1 called_doing[D=lower,K=climate] ; c called(lower,climate) 1 ; o doing(lower,climate) 1
+F 0 0 1 called_doing[D=add,K=group] ; c called(add,group) 1 ; o doing(add,group) 1
+F 0 0 1 called_doing[D=add,K=supply] ; c called(add,supply) 1 ; o doing(add,supply) 1
+F 0 0 1 called_doing[D=add,K=food] ; c called(add,food) 1 ; o doing(add,food) 1
+F 0 0 1 called_doing[D=add,K=cleaner] ; c called(add,cleaner) 1 ; o doing(add,cleaner) 1
+F 0 0 1 called_doing[D=add,K=record] ; c called(add,record) 1 ; o doing(add,record) 1
+F 0 0 1 called_doing[D=add,K=plan] ; c called(add,plan) 1 ; o doing(add,plan) 1
+F 0 0 1 called_doing[D=add,K=appointment] ; c called(add,appointment) 1 ; o doing(add,appointment) 1
+F 0 0 1 called_doing[D=add,K=entry] ; c called(add,entry) 1 ; o doing(add,entry) 1
+F 0 0 1 called_doing[D=add,K=automation_definition] ; c called(add,automation_definition) 1 ; o doing(add,automation_definition) 1
+F 0 0 1 called_doing[D=add,K=statement] ; c called(add,statement) 1 ; o doing(add,statement) 1
+F 0 0 1 called_doing[D=add,K=ticket] ; c called(add,ticket) 1 ; o doing(add,ticket) 1
+F 0 0 1 called_doing[D=add,K=order] ; c called(add,order) 1 ; o doing(add,order) 1
+F 0 0 1 called_doing[D=add,K=recipe] ; c called(add,recipe) 1 ; o doing(add,recipe) 1
+F 0 0 1 called_doing[D=add,K=calendar] ; c called(add,calendar) 1 ; o doing(add,calendar) 1
+F 0 0 1 called_doing[D=add,K=document] ; c called(add,document) 1 ; o doing(add,document) 1
+F 0 0 1 called_doing[D=add,K=document_collection] ; c called(add,document_collection) 1 ; o doing(add,document_collection) 1
+F 0 0 1 called_doing[D=add,K=feed] ; c called(add,feed) 1 ; o doing(add,feed) 1
+F 0 0 1 called_doing[D=remove,K=supply] ; c called(remove,supply) 1 ; o doing(remove,supply) 1
+F 0 0 1 called_doing[D=remove,K=food] ; c called(remove,food) 1 ; o doing(remove,food) 1
+F 0 0 1 called_doing[D=remove,K=cleaner] ; c called(remove,cleaner) 1 ; o doing(remove,cleaner) 1
+F 0 0 1 called_doing[D=remove,K=record] ; c called(remove,record) 1 ; o doing(remove,record) 1
+F 0 0 1 called_doing[D=remove,K=plan] ; c called(remove,plan) 1 ; o doing(remove,plan) 1
+F 0 0 1 called_doing[D=remove,K=appointment] ; c called(remove,appointment) 1 ; o doing(remove,appointment) 1
+F 0 0 1 called_doing[D=remove,K=entry] ; c called(remove,entry) 1 ; o doing(remove,entry) 1
+F 0 0 1 called_doing[D=remove,K=automation_definition] ; c called(remove,automation_definition) 1 ; o doing(remove,automation_definition) 1
+F 0 0 1 called_doing[D=remove,K=statement] ; c called(remove,statement) 1 ; o doing(remove,statement) 1
+F 0 0 1 called_doing[D=remove,K=ticket] ; c called(remove,ticket) 1 ; o doing(remove,ticket) 1
+F 0 0 1 called_doing[D=remove,K=order] ; c called(remove,order) 1 ; o doing(remove,order) 1
+F 0 0 1 called_doing[D=remove,K=recipe] ; c called(remove,recipe) 1 ; o doing(remove,recipe) 1
+F 0 0 1 called_doing[D=remove,K=calendar] ; c called(remove,calendar) 1 ; o doing(remove,calendar) 1
+F 0 0 1 called_doing[D=remove,K=document] ; c called(remove,document) 1 ; o doing(remove,document) 1
+F 0 0 1 called_doing[D=remove,K=document_collection] ; c called(remove,document_collection) 1 ; o doing(remove,document_collection) 1
+F 0 0 1 called_doing[D=remove,K=feed] ; c called(remove,feed) 1 ; o doing(remove,feed) 1
+F 0 0 1 called_doing[D=set,K=plan] ; c called(set,plan) 1 ; o doing(set,plan) 1
+F 0 0 1 called_doing[D=set,K=appointment] ; c called(set,appointment) 1 ; o doing(set,appointment) 1
+F 0 0 1 called_doing[D=set,K=automation_definition] ; c called(set,automation_definition) 1 ; o doing(set,automation_definition) 1
+F 0 0 1 called_doing[D=set,K=function] ; c called(set,function) 1 ; o doing(set,function) 1
+F 0 0 1 called_doing[D=set,K=play] ; c called(set,play) 1 ; o doing(set,play) 1
+F 0 0 1 called_doing[D=set,K=music] ; c called(set,music) 1 ; o doing(set,music) 1
+F 0 0 1 called_doing[D=set,K=viewing] ; c called(set,viewing) 1 ; o doing(set,viewing) 1
+F 0 0 1 called_doing[D=set,K=airing] ; c called(set,airing) 1 ; o doing(set,airing) 1
+F 0 0 1 called_doing[D=set,K=heating] ; c called(set,heating) 1 ; o doing(set,heating) 1
+F 0 0 1 called_doing[D=set,K=cooling] ; c called(set,cooling) 1 ; o doing(set,cooling) 1
+F 0 0 1 called_doing[D=set,K=dehumidifying] ; c called(set,dehumidifying) 1 ; o doing(set,dehumidifying) 1
+F 0 0 1 called_doing[D=set,K=humidifying] ; c called(set,humidifying) 1 ; o doing(set,humidifying) 1
+F 0 0 1 called_doing[D=set,K=water_heating] ; c called(set,water_heating) 1 ; o doing(set,water_heating) 1
+F 0 0 1 called_doing[D=set,K=lighting] ; c called(set,lighting) 1 ; o doing(set,lighting) 1
+F 0 0 1 called_doing[D=set,K=shading] ; c called(set,shading) 1 ; o doing(set,shading) 1
+F 0 0 1 called_doing[D=set,K=timer] ; c called(set,timer) 1 ; o doing(set,timer) 1
+F 0 0 1 called_doing[D=set,K=scene] ; c called(set,scene) 1 ; o doing(set,scene) 1
+F 0 0 1 called_doing[D=set,K=mood] ; c called(set,mood) 1 ; o doing(set,mood) 1
+F 0 0 1 called_doing[D=set,K=climate] ; c called(set,climate) 1 ; o doing(set,climate) 1
+F 0 0 1 called_doing[D=set,K=document] ; c called(set,document) 1 ; o doing(set,document) 1
+F 0 0 1 called_doing[D=tune,K=mood] ; c called(tune,mood) 1 ; o doing(tune,mood) 1
+F 0 0 1 called_doing[D=open,K=opening] ; c called(open,opening) 1 ; o doing(open,opening) 1
+F 0 0 1 called_doing[D=open,K=window] ; c called(open,window) 1 ; o doing(open,window) 1
+F 0 0 1 called_doing[D=open,K=closure] ; c called(open,closure) 1 ; o doing(open,closure) 1
+F 0 0 1 called_doing[D=open,K=door] ; c called(open,door) 1 ; o doing(open,door) 1
+F 0 0 1 called_doing[D=open,K=lock] ; c called(open,lock) 1 ; o doing(open,lock) 1
+F 0 0 1 called_doing[D=shut,K=opening] ; c called(shut,opening) 1 ; o doing(shut,opening) 1
+F 0 0 1 called_doing[D=shut,K=window] ; c called(shut,window) 1 ; o doing(shut,window) 1
+F 0 0 1 called_doing[D=shut,K=closure] ; c called(shut,closure) 1 ; o doing(shut,closure) 1
+F 0 0 1 called_doing[D=shut,K=door] ; c called(shut,door) 1 ; o doing(shut,door) 1
+F 0 0 1 called_doing[D=shut,K=lock] ; c called(shut,lock) 1 ; o doing(shut,lock) 1
+F 0 0 1 called_doing[D=publish,K=record] ; c called(publish,record) 1 ; o doing(publish,record) 1
+F 0 0 1 called_doing[D=publish,K=plan] ; c called(publish,plan) 1 ; o doing(publish,plan) 1
+F 0 0 1 called_doing[D=publish,K=appointment] ; c called(publish,appointment) 1 ; o doing(publish,appointment) 1
+F 0 0 1 called_doing[D=publish,K=entry] ; c called(publish,entry) 1 ; o doing(publish,entry) 1
+F 0 0 1 called_doing[D=publish,K=automation_definition] ; c called(publish,automation_definition) 1 ; o doing(publish,automation_definition) 1
+F 0 0 1 called_doing[D=publish,K=statement] ; c called(publish,statement) 1 ; o doing(publish,statement) 1
+F 0 0 1 called_doing[D=publish,K=ticket] ; c called(publish,ticket) 1 ; o doing(publish,ticket) 1
+F 0 0 1 called_doing[D=publish,K=order] ; c called(publish,order) 1 ; o doing(publish,order) 1
+F 0 0 1 called_doing[D=publish,K=recipe] ; c called(publish,recipe) 1 ; o doing(publish,recipe) 1
+F 0 0 1 called_doing[D=publish,K=calendar] ; c called(publish,calendar) 1 ; o doing(publish,calendar) 1
+F 0 0 1 called_doing[D=publish,K=document] ; c called(publish,document) 1 ; o doing(publish,document) 1
+F 0 0 1 called_doing[D=publish,K=document_collection] ; c called(publish,document_collection) 1 ; o doing(publish,document_collection) 1
+F 0 0 1 called_doing[D=publish,K=feed] ; c called(publish,feed) 1 ; o doing(publish,feed) 1
+F 0 0 1 called_doing[D=invite,K=person] ; c called(invite,person) 1 ; o doing(invite,person) 1
+F 0 0 1 called_doing[D=tell,K=person] ; c called(tell,person) 1 ; o doing(tell,person) 1
+F 0 0 1 called_doing[D=tell,K=group] ; c called(tell,group) 1 ; o doing(tell,group) 1
+F 0 0 1 called_doing[D=note,K=statement] ; c called(note,statement) 1 ; o doing(note,statement) 1
+F 0 0 1 called_doing[D=install,K=automation_definition] ; c called(install,automation_definition) 1 ; o doing(install,automation_definition) 1
+F 0 0 1 called_doing[D=revise,K=automation_definition] ; c called(revise,automation_definition) 1 ; o doing(revise,automation_definition) 1
+F 0 0 1 called_doing[D=revise,K=document] ; c called(revise,document) 1 ; o doing(revise,document) 1
+F 0 0 1 called_doing[D=arm,K=automation_definition] ; c called(arm,automation_definition) 1 ; o doing(arm,automation_definition) 1
+F 0 0 1 called_doing[D=arm,K=guarding] ; c called(arm,guarding) 1 ; o doing(arm,guarding) 1
+F 0 0 1 called_doing[D=disarm,K=automation_definition] ; c called(disarm,automation_definition) 1 ; o doing(disarm,automation_definition) 1
+F 0 0 1 called_doing[D=disarm,K=guarding] ; c called(disarm,guarding) 1 ; o doing(disarm,guarding) 1
+F 0 0 1 called_doing[D=retire,K=automation_definition] ; c called(retire,automation_definition) 1 ; o doing(retire,automation_definition) 1
+F 0 0 1 called_doing[D=reserve,K=journey] ; c called(reserve,journey) 1 ; o doing(reserve,journey) 1
+F 0 0 1 called_doing[D=reserve,K=leg] ; c called(reserve,leg) 1 ; o doing(reserve,leg) 1
+F 0 0 1 called_doing[D=release,K=journey] ; c called(release,journey) 1 ; o doing(release,journey) 1
+F 0 0 1 called_doing[D=release,K=leg] ; c called(release,leg) 1 ; o doing(release,leg) 1
 E 0 0 1 way_carry[D=begin,K=airing,Q=temperature] ; c propose(begin,airing) 1 untaken(temperature,begin,airing) 1 ; o doing(begin,airing) 1
 E 0 0 1 way_carry[D=begin,K=airing,Q=humidity] ; c propose(begin,airing) 1 untaken(humidity,begin,airing) 1 ; o doing(begin,airing) 1
 E 0 0 1 way_carry[D=begin,K=airing,Q=freshness] ; c propose(begin,airing) 1 untaken(freshness,begin,airing) 1 ; o doing(begin,airing) 1
