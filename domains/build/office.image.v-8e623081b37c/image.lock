@@ -193,20 +193,20 @@
       ]
     },
     "devices": {
-      "bundle": "b05b9c4f1e8a",
-      "source": "58bc0535837a5e043d87a7da05ee12ec05e1a746b82d6f8177a9c3d41d516e73",
+      "bundle": "b040659c8e4e",
+      "source": "e4890865cb1d6ec0b3685db94ebadffdd8a5de874293ccfe808c2411411a5190",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/devices"
       },
-      "program": "56533ece41cb327dcb0480bfcaffd26234a184beae1dfc623cc9e82b49f9afff",
+      "program": "4e9620d6d5800c2a78adb11cefbaa0b722516147f08340752f47f3d0e2d3bbaa",
       "includes": [
         {
           "name": "home_devices.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/devices/home_devices.llp",
-          "key": "c09d69d05b4cc1b48eec97db578cb676d4d2a2a7239cbee0f9510e6f4a6f6f8a"
+          "key": "20085880fc4901be7608752de35d8057d71b9c2e6211eb2b848f80e1cd2bebaa"
         },
         {
           "name": "../shared/home_map.llp",
@@ -265,14 +265,14 @@
       ]
     },
     "comfort": {
-      "bundle": "fb950a6dae47",
-      "source": "96a0b7f23fd15e421095e256e7f77e8fed07a7b019dd7febe0460b7e2187bbc6",
+      "bundle": "5edf8ee24cfc",
+      "source": "ca103a7b79750e71df8d12a46ddf1c9176bb3b239c369ff7763735c27aaee2cc",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/comfort"
       },
-      "program": "1c3c1955b017c717cd922f7e030dcaee73c54e0ee74d465950628de0529d89c1",
+      "program": "5d808627ba684f5598926a5d81f3491667c9293b1ad19e44f02d6809c2168246",
       "includes": [
         {
           "name": "../shared/home_world.llp",
@@ -1095,5 +1095,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "85fa245c7bb98a9e52a3428a281d0d963769459a2531ed123e3bc979216fed03"
+  "image": "8e623081b37ceb5107b57cca305c417c64089ca3613332f55eb395136f1c6d74"
 }

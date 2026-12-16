@@ -1,7 +1,7 @@
 {
  "format": "metis-sidecar/1",
  "catalog": "devices",
- "key": "56533ece41cb327dcb0480bfcaffd26234a184beae1dfc623cc9e82b49f9afff",
+ "key": "4e9620d6d5800c2a78adb11cefbaa0b722516147f08340752f47f3d0e2d3bbaa",
  "extensions": [],
  "init": {},
  "steps": 0,
@@ -11,7 +11,7 @@
  "events": [
   {
    "i": 0,
-   "canon": 45,
+   "canon": 69,
    "name": "no_such[A=turn_on]",
    "rule": "no_such",
    "kind": "clause",
@@ -20,7 +20,7 @@
   },
   {
    "i": 1,
-   "canon": 39,
+   "canon": 63,
    "name": "no_such[A=turn_off]",
    "rule": "no_such",
    "kind": "clause",
@@ -29,7 +29,7 @@
   },
   {
    "i": 2,
-   "canon": 3,
+   "canon": 15,
    "name": "no_such[A=open]",
    "rule": "no_such",
    "kind": "clause",
@@ -38,7 +38,7 @@
   },
   {
    "i": 3,
-   "canon": 27,
+   "canon": 39,
    "name": "no_such[A=shut]",
    "rule": "no_such",
    "kind": "clause",
@@ -47,7 +47,7 @@
   },
   {
    "i": 4,
-   "canon": 33,
+   "canon": 57,
    "name": "no_such[A=stop]",
    "rule": "no_such",
    "kind": "clause",
@@ -56,7 +56,7 @@
   },
   {
    "i": 5,
-   "canon": 15,
+   "canon": 27,
    "name": "no_such[A=play]",
    "rule": "no_such",
    "kind": "clause",
@@ -65,7 +65,7 @@
   },
   {
    "i": 6,
-   "canon": 9,
+   "canon": 21,
    "name": "no_such[A=pause]",
    "rule": "no_such",
    "kind": "clause",
@@ -74,7 +74,7 @@
   },
   {
    "i": 7,
-   "canon": 21,
+   "canon": 33,
    "name": "no_such[A=set]",
    "rule": "no_such",
    "kind": "clause",
@@ -83,7 +83,43 @@
   },
   {
    "i": 8,
-   "canon": 44,
+   "canon": 51,
+   "name": "no_such[A=sound]",
+   "rule": "no_such",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't: there is no such thing in this home."
+  },
+  {
+   "i": 9,
+   "canon": 45,
+   "name": "no_such[A=silence]",
+   "rule": "no_such",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't: there is no such thing in this home."
+  },
+  {
+   "i": 10,
+   "canon": 3,
+   "name": "no_such[A=arm]",
+   "rule": "no_such",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't: there is no such thing in this home."
+  },
+  {
+   "i": 11,
+   "canon": 9,
+   "name": "no_such[A=disarm]",
+   "rule": "no_such",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't: there is no such thing in this home."
+  },
+  {
+   "i": 12,
+   "canon": 68,
    "name": "cannot[A=turn_on]",
    "rule": "cannot",
    "kind": "clause",
@@ -91,8 +127,8 @@
    "line": "That is not something I can do there."
   },
   {
-   "i": 9,
-   "canon": 38,
+   "i": 13,
+   "canon": 62,
    "name": "cannot[A=turn_off]",
    "rule": "cannot",
    "kind": "clause",
@@ -100,8 +136,8 @@
    "line": "That is not something I can do there."
   },
   {
-   "i": 10,
-   "canon": 2,
+   "i": 14,
+   "canon": 14,
    "name": "cannot[A=open]",
    "rule": "cannot",
    "kind": "clause",
@@ -109,8 +145,8 @@
    "line": "That is not something I can do there."
   },
   {
-   "i": 11,
-   "canon": 26,
+   "i": 15,
+   "canon": 38,
    "name": "cannot[A=shut]",
    "rule": "cannot",
    "kind": "clause",
@@ -118,8 +154,8 @@
    "line": "That is not something I can do there."
   },
   {
-   "i": 12,
-   "canon": 32,
+   "i": 16,
+   "canon": 56,
    "name": "cannot[A=stop]",
    "rule": "cannot",
    "kind": "clause",
@@ -127,8 +163,8 @@
    "line": "That is not something I can do there."
   },
   {
-   "i": 13,
-   "canon": 14,
+   "i": 17,
+   "canon": 26,
    "name": "cannot[A=play]",
    "rule": "cannot",
    "kind": "clause",
@@ -136,8 +172,8 @@
    "line": "That is not something I can do there."
   },
   {
-   "i": 14,
-   "canon": 8,
+   "i": 18,
+   "canon": 20,
    "name": "cannot[A=pause]",
    "rule": "cannot",
    "kind": "clause",
@@ -145,8 +181,8 @@
    "line": "That is not something I can do there."
   },
   {
-   "i": 15,
-   "canon": 20,
+   "i": 19,
+   "canon": 32,
    "name": "cannot[A=set]",
    "rule": "cannot",
    "kind": "clause",
@@ -154,8 +190,44 @@
    "line": "That is not something I can do there."
   },
   {
-   "i": 16,
-   "canon": 47,
+   "i": 20,
+   "canon": 50,
+   "name": "cannot[A=sound]",
+   "rule": "cannot",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That is not something I can do there."
+  },
+  {
+   "i": 21,
+   "canon": 44,
+   "name": "cannot[A=silence]",
+   "rule": "cannot",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That is not something I can do there."
+  },
+  {
+   "i": 22,
+   "canon": 2,
+   "name": "cannot[A=arm]",
+   "rule": "cannot",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That is not something I can do there."
+  },
+  {
+   "i": 23,
+   "canon": 8,
+   "name": "cannot[A=disarm]",
+   "rule": "cannot",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That is not something I can do there."
+  },
+  {
+   "i": 24,
+   "canon": 71,
    "name": "deaf[A=turn_on]",
    "rule": "deaf",
    "kind": "clause",
@@ -163,8 +235,8 @@
    "line": "I can't: it does not answer."
   },
   {
-   "i": 17,
-   "canon": 41,
+   "i": 25,
+   "canon": 65,
    "name": "deaf[A=turn_off]",
    "rule": "deaf",
    "kind": "clause",
@@ -172,8 +244,8 @@
    "line": "I can't: it does not answer."
   },
   {
-   "i": 18,
-   "canon": 5,
+   "i": 26,
+   "canon": 17,
    "name": "deaf[A=open]",
    "rule": "deaf",
    "kind": "clause",
@@ -181,8 +253,8 @@
    "line": "I can't: it does not answer."
   },
   {
-   "i": 19,
-   "canon": 29,
+   "i": 27,
+   "canon": 41,
    "name": "deaf[A=shut]",
    "rule": "deaf",
    "kind": "clause",
@@ -190,8 +262,8 @@
    "line": "I can't: it does not answer."
   },
   {
-   "i": 20,
-   "canon": 35,
+   "i": 28,
+   "canon": 59,
    "name": "deaf[A=stop]",
    "rule": "deaf",
    "kind": "clause",
@@ -199,8 +271,8 @@
    "line": "I can't: it does not answer."
   },
   {
-   "i": 21,
-   "canon": 17,
+   "i": 29,
+   "canon": 29,
    "name": "deaf[A=play]",
    "rule": "deaf",
    "kind": "clause",
@@ -208,8 +280,8 @@
    "line": "I can't: it does not answer."
   },
   {
-   "i": 22,
-   "canon": 11,
+   "i": 30,
+   "canon": 23,
    "name": "deaf[A=pause]",
    "rule": "deaf",
    "kind": "clause",
@@ -217,8 +289,8 @@
    "line": "I can't: it does not answer."
   },
   {
-   "i": 23,
-   "canon": 23,
+   "i": 31,
+   "canon": 35,
    "name": "deaf[A=set]",
    "rule": "deaf",
    "kind": "clause",
@@ -226,8 +298,44 @@
    "line": "I can't: it does not answer."
   },
   {
-   "i": 24,
-   "canon": 46,
+   "i": 32,
+   "canon": 53,
+   "name": "deaf[A=sound]",
+   "rule": "deaf",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't: it does not answer."
+  },
+  {
+   "i": 33,
+   "canon": 47,
+   "name": "deaf[A=silence]",
+   "rule": "deaf",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't: it does not answer."
+  },
+  {
+   "i": 34,
+   "canon": 5,
+   "name": "deaf[A=arm]",
+   "rule": "deaf",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't: it does not answer."
+  },
+  {
+   "i": 35,
+   "canon": 11,
+   "name": "deaf[A=disarm]",
+   "rule": "deaf",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I can't: it does not answer."
+  },
+  {
+   "i": 36,
+   "canon": 70,
    "name": "unfit[A=turn_on]",
    "rule": "unfit",
    "kind": "clause",
@@ -235,8 +343,8 @@
    "line": "That is not a value it takes."
   },
   {
-   "i": 25,
-   "canon": 40,
+   "i": 37,
+   "canon": 64,
    "name": "unfit[A=turn_off]",
    "rule": "unfit",
    "kind": "clause",
@@ -244,8 +352,8 @@
    "line": "That is not a value it takes."
   },
   {
-   "i": 26,
-   "canon": 4,
+   "i": 38,
+   "canon": 16,
    "name": "unfit[A=open]",
    "rule": "unfit",
    "kind": "clause",
@@ -253,8 +361,8 @@
    "line": "That is not a value it takes."
   },
   {
-   "i": 27,
-   "canon": 28,
+   "i": 39,
+   "canon": 40,
    "name": "unfit[A=shut]",
    "rule": "unfit",
    "kind": "clause",
@@ -262,8 +370,8 @@
    "line": "That is not a value it takes."
   },
   {
-   "i": 28,
-   "canon": 34,
+   "i": 40,
+   "canon": 58,
    "name": "unfit[A=stop]",
    "rule": "unfit",
    "kind": "clause",
@@ -271,8 +379,8 @@
    "line": "That is not a value it takes."
   },
   {
-   "i": 29,
-   "canon": 16,
+   "i": 41,
+   "canon": 28,
    "name": "unfit[A=play]",
    "rule": "unfit",
    "kind": "clause",
@@ -280,8 +388,8 @@
    "line": "That is not a value it takes."
   },
   {
-   "i": 30,
-   "canon": 10,
+   "i": 42,
+   "canon": 22,
    "name": "unfit[A=pause]",
    "rule": "unfit",
    "kind": "clause",
@@ -289,8 +397,8 @@
    "line": "That is not a value it takes."
   },
   {
-   "i": 31,
-   "canon": 22,
+   "i": 43,
+   "canon": 34,
    "name": "unfit[A=set]",
    "rule": "unfit",
    "kind": "clause",
@@ -298,8 +406,44 @@
    "line": "That is not a value it takes."
   },
   {
-   "i": 32,
-   "canon": 43,
+   "i": 44,
+   "canon": 52,
+   "name": "unfit[A=sound]",
+   "rule": "unfit",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That is not a value it takes."
+  },
+  {
+   "i": 45,
+   "canon": 46,
+   "name": "unfit[A=silence]",
+   "rule": "unfit",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That is not a value it takes."
+  },
+  {
+   "i": 46,
+   "canon": 4,
+   "name": "unfit[A=arm]",
+   "rule": "unfit",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That is not a value it takes."
+  },
+  {
+   "i": 47,
+   "canon": 10,
+   "name": "unfit[A=disarm]",
+   "rule": "unfit",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "That is not a value it takes."
+  },
+  {
+   "i": 48,
+   "canon": 67,
    "name": "already[A=turn_on]",
    "rule": "already",
    "kind": "clause",
@@ -307,8 +451,8 @@
    "line": "It is already so."
   },
   {
-   "i": 33,
-   "canon": 37,
+   "i": 49,
+   "canon": 61,
    "name": "already[A=turn_off]",
    "rule": "already",
    "kind": "clause",
@@ -316,8 +460,8 @@
    "line": "It is already so."
   },
   {
-   "i": 34,
-   "canon": 1,
+   "i": 50,
+   "canon": 13,
    "name": "already[A=open]",
    "rule": "already",
    "kind": "clause",
@@ -325,8 +469,8 @@
    "line": "It is already so."
   },
   {
-   "i": 35,
-   "canon": 25,
+   "i": 51,
+   "canon": 37,
    "name": "already[A=shut]",
    "rule": "already",
    "kind": "clause",
@@ -334,8 +478,8 @@
    "line": "It is already so."
   },
   {
-   "i": 36,
-   "canon": 31,
+   "i": 52,
+   "canon": 55,
    "name": "already[A=stop]",
    "rule": "already",
    "kind": "clause",
@@ -343,8 +487,8 @@
    "line": "It is already so."
   },
   {
-   "i": 37,
-   "canon": 13,
+   "i": 53,
+   "canon": 25,
    "name": "already[A=play]",
    "rule": "already",
    "kind": "clause",
@@ -352,8 +496,8 @@
    "line": "It is already so."
   },
   {
-   "i": 38,
-   "canon": 7,
+   "i": 54,
+   "canon": 19,
    "name": "already[A=pause]",
    "rule": "already",
    "kind": "clause",
@@ -361,8 +505,8 @@
    "line": "It is already so."
   },
   {
-   "i": 39,
-   "canon": 19,
+   "i": 55,
+   "canon": 31,
    "name": "already[A=set]",
    "rule": "already",
    "kind": "clause",
@@ -370,8 +514,44 @@
    "line": "It is already so."
   },
   {
-   "i": 40,
-   "canon": 42,
+   "i": 56,
+   "canon": 49,
+   "name": "already[A=sound]",
+   "rule": "already",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "It is already so."
+  },
+  {
+   "i": 57,
+   "canon": 43,
+   "name": "already[A=silence]",
+   "rule": "already",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "It is already so."
+  },
+  {
+   "i": 58,
+   "canon": 1,
+   "name": "already[A=arm]",
+   "rule": "already",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "It is already so."
+  },
+  {
+   "i": 59,
+   "canon": 7,
+   "name": "already[A=disarm]",
+   "rule": "already",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "It is already so."
+  },
+  {
+   "i": 60,
+   "canon": 66,
    "name": "go[A=turn_on]",
    "rule": "go",
    "kind": "clause",
@@ -379,8 +559,8 @@
    "line": "I do it."
   },
   {
-   "i": 41,
-   "canon": 36,
+   "i": 61,
+   "canon": 60,
    "name": "go[A=turn_off]",
    "rule": "go",
    "kind": "clause",
@@ -388,8 +568,8 @@
    "line": "I do it."
   },
   {
-   "i": 42,
-   "canon": 0,
+   "i": 62,
+   "canon": 12,
    "name": "go[A=open]",
    "rule": "go",
    "kind": "clause",
@@ -397,8 +577,8 @@
    "line": "I do it."
   },
   {
-   "i": 43,
-   "canon": 24,
+   "i": 63,
+   "canon": 36,
    "name": "go[A=shut]",
    "rule": "go",
    "kind": "clause",
@@ -406,8 +586,8 @@
    "line": "I do it."
   },
   {
-   "i": 44,
-   "canon": 30,
+   "i": 64,
+   "canon": 54,
    "name": "go[A=stop]",
    "rule": "go",
    "kind": "clause",
@@ -415,8 +595,8 @@
    "line": "I do it."
   },
   {
-   "i": 45,
-   "canon": 12,
+   "i": 65,
+   "canon": 24,
    "name": "go[A=play]",
    "rule": "go",
    "kind": "clause",
@@ -424,8 +604,8 @@
    "line": "I do it."
   },
   {
-   "i": 46,
-   "canon": 6,
+   "i": 66,
+   "canon": 18,
    "name": "go[A=pause]",
    "rule": "go",
    "kind": "clause",
@@ -433,8 +613,8 @@
    "line": "I do it."
   },
   {
-   "i": 47,
-   "canon": 18,
+   "i": 67,
+   "canon": 30,
    "name": "go[A=set]",
    "rule": "go",
    "kind": "clause",
@@ -442,8 +622,44 @@
    "line": "I do it."
   },
   {
-   "i": 48,
-   "canon": 55,
+   "i": 68,
+   "canon": 48,
+   "name": "go[A=sound]",
+   "rule": "go",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I do it."
+  },
+  {
+   "i": 69,
+   "canon": 42,
+   "name": "go[A=silence]",
+   "rule": "go",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I do it."
+  },
+  {
+   "i": 70,
+   "canon": 0,
+   "name": "go[A=arm]",
+   "rule": "go",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I do it."
+  },
+  {
+   "i": 71,
+   "canon": 6,
+   "name": "go[A=disarm]",
+   "rule": "go",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I do it."
+  },
+  {
+   "i": 72,
+   "canon": 83,
    "name": "not_reached[A=turn_on]",
    "rule": "not_reached",
    "kind": "clause",
@@ -451,8 +667,8 @@
    "line": "It did not get through."
   },
   {
-   "i": 49,
-   "canon": 54,
+   "i": 73,
+   "canon": 82,
    "name": "not_reached[A=turn_off]",
    "rule": "not_reached",
    "kind": "clause",
@@ -460,8 +676,8 @@
    "line": "It did not get through."
   },
   {
-   "i": 50,
-   "canon": 48,
+   "i": 74,
+   "canon": 74,
    "name": "not_reached[A=open]",
    "rule": "not_reached",
    "kind": "clause",
@@ -469,8 +685,8 @@
    "line": "It did not get through."
   },
   {
-   "i": 51,
-   "canon": 52,
+   "i": 75,
+   "canon": 78,
    "name": "not_reached[A=shut]",
    "rule": "not_reached",
    "kind": "clause",
@@ -478,8 +694,8 @@
    "line": "It did not get through."
   },
   {
-   "i": 52,
-   "canon": 53,
+   "i": 76,
+   "canon": 81,
    "name": "not_reached[A=stop]",
    "rule": "not_reached",
    "kind": "clause",
@@ -487,8 +703,8 @@
    "line": "It did not get through."
   },
   {
-   "i": 53,
-   "canon": 50,
+   "i": 77,
+   "canon": 76,
    "name": "not_reached[A=play]",
    "rule": "not_reached",
    "kind": "clause",
@@ -496,8 +712,8 @@
    "line": "It did not get through."
   },
   {
-   "i": 54,
-   "canon": 49,
+   "i": 78,
+   "canon": 75,
    "name": "not_reached[A=pause]",
    "rule": "not_reached",
    "kind": "clause",
@@ -505,8 +721,8 @@
    "line": "It did not get through."
   },
   {
-   "i": 55,
-   "canon": 51,
+   "i": 79,
+   "canon": 77,
    "name": "not_reached[A=set]",
    "rule": "not_reached",
    "kind": "clause",
@@ -514,8 +730,44 @@
    "line": "It did not get through."
   },
   {
-   "i": 56,
+   "i": 80,
+   "canon": 80,
+   "name": "not_reached[A=sound]",
+   "rule": "not_reached",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "It did not get through."
+  },
+  {
+   "i": 81,
+   "canon": 79,
+   "name": "not_reached[A=silence]",
+   "rule": "not_reached",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "It did not get through."
+  },
+  {
+   "i": 82,
+   "canon": 72,
+   "name": "not_reached[A=arm]",
+   "rule": "not_reached",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "It did not get through."
+  },
+  {
+   "i": 83,
    "canon": 73,
+   "name": "not_reached[A=disarm]",
+   "rule": "not_reached",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "It did not get through."
+  },
+  {
+   "i": 84,
+   "canon": 101,
    "name": "vacant_off",
    "rule": "vacant_off",
    "kind": "clause",
@@ -523,8 +775,8 @@
    "line": "Nobody has been there for a while: I turn the lights off."
   },
   {
-   "i": 57,
-   "canon": 72,
+   "i": 85,
+   "canon": 100,
    "name": "vacant_dark",
    "rule": "vacant_dark",
    "kind": "clause",
@@ -532,8 +784,8 @@
    "line": "Nobody has been there for a while, and no light is on."
   },
   {
-   "i": 58,
-   "canon": 68,
+   "i": 86,
+   "canon": 96,
    "name": "mode_off[E=night]",
    "rule": "mode_off",
    "kind": "clause",
@@ -541,8 +793,8 @@
    "line": "The home is set for {E}: I turn the lights off."
   },
   {
-   "i": 59,
-   "canon": 56,
+   "i": 87,
+   "canon": 84,
    "name": "mode_off[E=away]",
    "rule": "mode_off",
    "kind": "clause",
@@ -550,8 +802,8 @@
    "line": "The home is set for {E}: I turn the lights off."
   },
   {
-   "i": 60,
-   "canon": 69,
+   "i": 88,
+   "canon": 97,
    "name": "mode_dark[E=night]",
    "rule": "mode_dark",
    "kind": "clause",
@@ -559,8 +811,8 @@
    "line": "The home is set for {E}; the lights it darkens are off already."
   },
   {
-   "i": 61,
-   "canon": 57,
+   "i": 89,
+   "canon": 85,
    "name": "mode_dark[E=away]",
    "rule": "mode_dark",
    "kind": "clause",
@@ -568,8 +820,8 @@
    "line": "The home is set for {E}; the lights it darkens are off already."
   },
   {
-   "i": 62,
-   "canon": 60,
+   "i": 90,
+   "canon": 88,
    "name": "welcome",
    "rule": "welcome",
    "kind": "clause",
@@ -577,8 +829,8 @@
    "line": "Someone is back: I turn on what I had turned off."
   },
   {
-   "i": 63,
-   "canon": 59,
+   "i": 91,
+   "canon": 87,
    "name": "entered_plain",
    "rule": "entered_plain",
    "kind": "clause",
@@ -586,8 +838,8 @@
    "line": "Someone is back, and I had turned nothing off."
   },
   {
-   "i": 64,
-   "canon": 71,
+   "i": 92,
+   "canon": 99,
    "name": "taken_back",
    "rule": "taken_back",
    "kind": "clause",
@@ -595,8 +847,8 @@
    "line": "Someone turned on what I had turned off: it is theirs again, and I leave it to them."
   },
   {
-   "i": 65,
-   "canon": 70,
+   "i": 93,
+   "canon": 98,
    "name": "turned_on_plain",
    "rule": "turned_on_plain",
    "kind": "clause",
@@ -604,8 +856,8 @@
    "line": "Someone turned it on."
   },
   {
-   "i": 66,
-   "canon": 62,
+   "i": 94,
+   "canon": 90,
    "name": "still[E=got_cold,C=cold]",
    "rule": "still",
    "kind": "clause",
@@ -613,8 +865,8 @@
    "line": "It has got {C} there."
   },
   {
-   "i": 67,
-   "canon": 66,
+   "i": 95,
+   "canon": 94,
    "name": "still[E=got_warm,C=warm]",
    "rule": "still",
    "kind": "clause",
@@ -622,8 +874,8 @@
    "line": "It has got {C} there."
   },
   {
-   "i": 68,
-   "canon": 64,
+   "i": 96,
+   "canon": 92,
    "name": "still[E=got_humid,C=humid]",
    "rule": "still",
    "kind": "clause",
@@ -631,8 +883,8 @@
    "line": "It has got {C} there."
   },
   {
-   "i": 69,
-   "canon": 61,
+   "i": 97,
+   "canon": 89,
    "name": "passed[E=got_cold,C=cold]",
    "rule": "passed",
    "kind": "clause",
@@ -640,8 +892,8 @@
    "line": "It was {C} there for a moment, and is no longer."
   },
   {
-   "i": 70,
-   "canon": 65,
+   "i": 98,
+   "canon": 93,
    "name": "passed[E=got_warm,C=warm]",
    "rule": "passed",
    "kind": "clause",
@@ -649,8 +901,8 @@
    "line": "It was {C} there for a moment, and is no longer."
   },
   {
-   "i": 71,
-   "canon": 63,
+   "i": 99,
+   "canon": 91,
    "name": "passed[E=got_humid,C=humid]",
    "rule": "passed",
    "kind": "clause",
@@ -658,8 +910,8 @@
    "line": "It was {C} there for a moment, and is no longer."
   },
   {
-   "i": 72,
-   "canon": 67,
+   "i": 100,
+   "canon": 95,
    "name": "answering[E=lost]",
    "rule": "answering",
    "kind": "clause",
@@ -667,8 +919,8 @@
    "line": "Something there does not answer, or answers again: {E}."
   },
   {
-   "i": 73,
-   "canon": 58,
+   "i": 101,
+   "canon": 86,
    "name": "answering[E=back]",
    "rule": "answering",
    "kind": "clause",

@@ -1,7 +1,7 @@
 {
   "format": "metis-image/1",
   "name": "office",
-  "composition_key": "ff29e9b70c47b9cf831b1bb872ea85e0b4bac0232844b400b4f18d85bae95712",
+  "composition_key": "e186e2fbb9374299740651d5c29c55846d5c6f205dd76949098686443b04cf6a",
   "toolchain": {
     "metisc": "metisc",
     "spec": [15, 16, 17]
@@ -52,9 +52,9 @@
       "name": "devices",
       "role": "specialist",
       "bundle": "members/devices",
-      "bundle_key": "b05b9c4f1e8a",
-      "wire_key": "56533ece41cb327dcb0480bfcaffd26234a184beae1dfc623cc9e82b49f9afff",
-      "source_key": "58bc0535837a5e043d87a7da05ee12ec05e1a746b82d6f8177a9c3d41d516e73",
+      "bundle_key": "b040659c8e4e",
+      "wire_key": "4e9620d6d5800c2a78adb11cefbaa0b722516147f08340752f47f3d0e2d3bbaa",
+      "source_key": "e4890865cb1d6ec0b3685db94ebadffdd8a5de874293ccfe808c2411411a5190",
       "program": "devices.llp",
       "host": null,
       "clock": {
@@ -216,9 +216,9 @@
       "name": "comfort",
       "role": "specialist",
       "bundle": "members/comfort",
-      "bundle_key": "fb950a6dae47",
-      "wire_key": "1c3c1955b017c717cd922f7e030dcaee73c54e0ee74d465950628de0529d89c1",
-      "source_key": "96a0b7f23fd15e421095e256e7f77e8fed07a7b019dd7febe0460b7e2187bbc6",
+      "bundle_key": "5edf8ee24cfc",
+      "wire_key": "5d808627ba684f5598926a5d81f3491667c9293b1ad19e44f02d6809c2168246",
+      "source_key": "ca103a7b79750e71df8d12a46ddf1c9176bb3b239c369ff7763735c27aaee2cc",
       "program": "comfort.llp",
       "host": null,
       "clock": {
