@@ -19648,6 +19648,7 @@ E 0 -1 1 own_start[D=begin,K=water_heating] ; c idea(begin,water_heating) 1 ; o 
 E 0 -1 1 own_start[D=begin,K=lighting] ; c idea(begin,lighting) 1 ; o propose(begin,lighting) 1 ; p still(lighting,here) 1
 E 0 -1 1 own_start[D=begin,K=shading] ; c idea(begin,shading) 1 ; o propose(begin,shading) 1 ; p still(shading,here) 1
 E 0 -1 1 own_start[D=begin,K=climate] ; c idea(begin,climate) 1 ; o propose(begin,climate) 1 ; p still(climate,here) 1
+E 0 -1 1 own_start_loose[D=begin,K=automation_definition] ; c idea(begin,automation_definition) 1 ; o propose(begin,automation_definition) 1
 E 0 -1 1 own_start_loose[D=begin,K=task] ; c idea(begin,task) 1 ; o propose(begin,task) 1
 E 0 -1 1 own_start_loose[D=begin,K=timer] ; c idea(begin,timer) 1 ; o propose(begin,timer) 1
 E 0 -1 1 own_start_loose[D=begin,K=scene] ; c idea(begin,scene) 1 ; o propose(begin,scene) 1
