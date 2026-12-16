@@ -1,7 +1,7 @@
 {
  "format": "metis-sidecar/1",
  "catalog": "routines",
- "key": "011ef2848577309ee2c01d83690e12e0afaf12aeb077b63cd024ae7bf0280c07",
+ "key": "ab2adb06e9e8a0d501efb6dbb987577d966f7d71b3f69381efe3d635274a9464",
  "extensions": [],
  "init": {},
  "steps": 0,
@@ -179,43 +179,7 @@
    "line": "Routine {R} carries on after a restart."
   },
   {
-   "name": "resume_gone",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "Routine {R} was over already."
-  },
-  {
-   "name": "stop_waiting_gone",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "Routine {R} was over already."
-  },
-  {
-   "name": "step_gone",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "Routine {R} was over already."
-  },
-  {
-   "name": "step_no_gone",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "Routine {R} was over already."
-  },
-  {
-   "name": "step_hand_gone",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "Routine {R} was over already."
-  },
-  {
-   "name": "step_lost_gone",
-   "kind": "clause",
-   "stage": "serve",
-   "line": "Routine {R} was over already."
-  },
-  {
-   "name": "finish_gone",
+   "name": "gone",
    "kind": "clause",
    "stage": "serve",
    "line": "Routine {R} was over already."
@@ -230,7 +194,9 @@
    "effects": [],
    "slots": [
     "run",
-    "routines_act"
+    "routines_act",
+    "run_report",
+    "routines_cmd"
    ]
   }
  ],
@@ -247,7 +213,7 @@
      "doc": "Here is the routine as I understood it. Say yes and I keep it.",
      "premises": [
       {
-       "atom": "cmd_propose",
+       "atom": "cmd_routine(propose)",
        "n": 1,
        "kept": false
       },
@@ -272,7 +238,7 @@
      "doc": "I can't make a routine of that: it names something that is not here.",
      "premises": [
       {
-       "atom": "cmd_propose",
+       "atom": "cmd_routine(propose)",
        "n": 1,
        "kept": false
       },
@@ -297,7 +263,7 @@
      "doc": "I keep the routine, and it is on.",
      "premises": [
       {
-       "atom": "cmd_arm",
+       "atom": "cmd_routine(arm)",
        "n": 1,
        "kept": false
       },
@@ -322,7 +288,7 @@
      "doc": "I have no such routine to turn on.",
      "premises": [
       {
-       "atom": "cmd_arm",
+       "atom": "cmd_routine(arm)",
        "n": 1,
        "kept": false
       },
@@ -347,7 +313,7 @@
      "doc": "The routine is off. I keep it.",
      "premises": [
       {
-       "atom": "cmd_disarm",
+       "atom": "cmd_routine(disarm)",
        "n": 1,
        "kept": false
       },
@@ -372,7 +338,7 @@
      "doc": "I have no such routine to turn off.",
      "premises": [
       {
-       "atom": "cmd_disarm",
+       "atom": "cmd_routine(disarm)",
        "n": 1,
        "kept": false
       },
@@ -397,7 +363,7 @@
      "doc": "Here is the routine as it would be now. Say yes and I change it.",
      "premises": [
       {
-       "atom": "cmd_revise",
+       "atom": "cmd_routine(revise)",
        "n": 1,
        "kept": false
       },
@@ -427,7 +393,7 @@
      "doc": "I can't change it to that: it names something that is not here.",
      "premises": [
       {
-       "atom": "cmd_revise",
+       "atom": "cmd_routine(revise)",
        "n": 1,
        "kept": false
       },
@@ -457,7 +423,7 @@
      "doc": "I have no such routine to change.",
      "premises": [
       {
-       "atom": "cmd_revise",
+       "atom": "cmd_routine(revise)",
        "n": 1,
        "kept": false
       },
@@ -482,7 +448,7 @@
      "doc": "I forget the routine.",
      "premises": [
       {
-       "atom": "cmd_retire",
+       "atom": "cmd_routine(retire)",
        "n": 1,
        "kept": false
       },
@@ -507,7 +473,7 @@
      "doc": "I have no such routine to forget.",
      "premises": [
       {
-       "atom": "cmd_retire",
+       "atom": "cmd_routine(retire)",
        "n": 1,
        "kept": false
       },
@@ -532,7 +498,7 @@
      "doc": "Here are the routines.",
      "premises": [
       {
-       "atom": "cmd_list",
+       "atom": "cmd_routine(list)",
        "n": 1,
        "kept": false
       }
@@ -552,7 +518,7 @@
      "doc": "Here is what the routine does.",
      "premises": [
       {
-       "atom": "cmd_show",
+       "atom": "cmd_routine(show)",
        "n": 1,
        "kept": false
       },
@@ -577,7 +543,7 @@
      "doc": "I have no such routine.",
      "premises": [
       {
-       "atom": "cmd_show",
+       "atom": "cmd_routine(show)",
        "n": 1,
        "kept": false
       },
@@ -602,7 +568,7 @@
      "doc": "I run the routine now: {R}.",
      "premises": [
       {
-       "atom": "cmd_run",
+       "atom": "cmd_routine(run)",
        "n": 1,
        "kept": false
       },
@@ -642,7 +608,7 @@
      "doc": "I have no such routine to run.",
      "premises": [
       {
-       "atom": "cmd_run",
+       "atom": "cmd_routine(run)",
        "n": 1,
        "kept": false
       },
@@ -697,7 +663,7 @@
      "doc": "Routine {R} did not go on: what it asks of the world did not hold.",
      "premises": [
       {
-       "atom": "unmet(R)",
+       "atom": "reported(unmet,R)",
        "n": 1,
        "kept": false
       },
@@ -727,7 +693,7 @@
      "doc": "Routine {R} did a step.",
      "premises": [
       {
-       "atom": "step_ok(R)",
+       "atom": "reported(step_ok,R)",
        "n": 1,
        "kept": false
       },
@@ -752,7 +718,7 @@
      "doc": "A step of routine {R} was refused. It goes on with the next.",
      "premises": [
       {
-       "atom": "step_no(R)",
+       "atom": "reported(step_no,R)",
        "n": 1,
        "kept": false
       },
@@ -777,7 +743,7 @@
      "doc": "Routine {R} left a step alone: a person had just set that by hand.",
      "premises": [
       {
-       "atom": "step_hand(R)",
+       "atom": "reported(step_hand,R)",
        "n": 1,
        "kept": false
       },
@@ -802,7 +768,7 @@
      "doc": "A step of routine {R} was done, and the world did not see it happen.",
      "premises": [
       {
-       "atom": "step_lost(R)",
+       "atom": "reported(step_lost,R)",
        "n": 1,
        "kept": false
       },
@@ -827,7 +793,7 @@
      "doc": "Routine {R} waits.",
      "premises": [
       {
-       "atom": "pause(R)",
+       "atom": "reported(pause,R)",
        "n": 1,
        "kept": false
       },
@@ -857,7 +823,7 @@
      "doc": "Routine {R} goes on.",
      "premises": [
       {
-       "atom": "wake(R)",
+       "atom": "reported(wake,R)",
        "n": 1,
        "kept": false
       },
@@ -887,7 +853,7 @@
      "doc": "Routine {R} is finished.",
      "premises": [
       {
-       "atom": "finish(R)",
+       "atom": "reported(finish,R)",
        "n": 1,
        "kept": false
       },
@@ -917,7 +883,7 @@
      "doc": "Routine {R} is stopped.",
      "premises": [
       {
-       "atom": "stop(R)",
+       "atom": "reported(stop,R)",
        "n": 1,
        "kept": false
       },
@@ -947,7 +913,7 @@
      "doc": "Routine {R} is stopped while it waited.",
      "premises": [
       {
-       "atom": "stop(R)",
+       "atom": "reported(stop,R)",
        "n": 1,
        "kept": false
       },
@@ -977,7 +943,7 @@
      "doc": "Routine {R} carries on after a restart.",
      "premises": [
       {
-       "atom": "held(R)",
+       "atom": "reported(held,R)",
        "n": 1,
        "kept": false
       },
@@ -1002,126 +968,17 @@
      "target": null
     },
     {
-     "name": "resume_gone",
+     "name": "gone",
      "stage": "serve",
      "doc": "Routine {R} was over already.",
      "premises": [
       {
-       "atom": "wake(R)",
+       "atom": "reported(E,R)",
        "n": 1,
        "kept": false
       },
       {
-       "atom": "free(R)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [],
-     "target": null
-    },
-    {
-     "name": "stop_waiting_gone",
-     "stage": "serve",
-     "doc": "Routine {R} was over already.",
-     "premises": [
-      {
-       "atom": "stop(R)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "free(R)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [],
-     "target": null
-    },
-    {
-     "name": "step_gone",
-     "stage": "serve",
-     "doc": "Routine {R} was over already.",
-     "premises": [
-      {
-       "atom": "step_ok(R)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "free(R)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [],
-     "target": null
-    },
-    {
-     "name": "step_no_gone",
-     "stage": "serve",
-     "doc": "Routine {R} was over already.",
-     "premises": [
-      {
-       "atom": "step_no(R)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "free(R)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [],
-     "target": null
-    },
-    {
-     "name": "step_hand_gone",
-     "stage": "serve",
-     "doc": "Routine {R} was over already.",
-     "premises": [
-      {
-       "atom": "step_hand(R)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "free(R)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [],
-     "target": null
-    },
-    {
-     "name": "step_lost_gone",
-     "stage": "serve",
-     "doc": "Routine {R} was over already.",
-     "premises": [
-      {
-       "atom": "step_lost(R)",
-       "n": 1,
-       "kept": false
-      },
-      {
-       "atom": "free(R)",
-       "n": 1,
-       "kept": true
-      }
-     ],
-     "effects": [],
-     "target": null
-    },
-    {
-     "name": "finish_gone",
-     "stage": "serve",
-     "doc": "Routine {R} was over already.",
-     "premises": [
-      {
-       "atom": "finish(R)",
+       "atom": "late(E)",
        "n": 1,
        "kept": false
       },
@@ -1442,114 +1299,19 @@
      "args": []
     },
     {
-     "name": "unmet",
+     "name": "reported",
      "doc": "",
      "args": [
+      "run_report",
       "run"
      ]
     },
     {
-     "name": "step_ok",
+     "name": "cmd_routine",
      "doc": "",
      "args": [
-      "run"
+      "routines_cmd"
      ]
-    },
-    {
-     "name": "step_no",
-     "doc": "",
-     "args": [
-      "run"
-     ]
-    },
-    {
-     "name": "step_hand",
-     "doc": "",
-     "args": [
-      "run"
-     ]
-    },
-    {
-     "name": "step_lost",
-     "doc": "",
-     "args": [
-      "run"
-     ]
-    },
-    {
-     "name": "pause",
-     "doc": "",
-     "args": [
-      "run"
-     ]
-    },
-    {
-     "name": "wake",
-     "doc": "",
-     "args": [
-      "run"
-     ]
-    },
-    {
-     "name": "finish",
-     "doc": "",
-     "args": [
-      "run"
-     ]
-    },
-    {
-     "name": "stop",
-     "doc": "",
-     "args": [
-      "run"
-     ]
-    },
-    {
-     "name": "held",
-     "doc": "",
-     "args": [
-      "run"
-     ]
-    },
-    {
-     "name": "cmd_propose",
-     "doc": "",
-     "args": []
-    },
-    {
-     "name": "cmd_arm",
-     "doc": "",
-     "args": []
-    },
-    {
-     "name": "cmd_disarm",
-     "doc": "",
-     "args": []
-    },
-    {
-     "name": "cmd_revise",
-     "doc": "",
-     "args": []
-    },
-    {
-     "name": "cmd_retire",
-     "doc": "",
-     "args": []
-    },
-    {
-     "name": "cmd_run",
-     "doc": "",
-     "args": []
-    },
-    {
-     "name": "cmd_list",
-     "doc": "",
-     "args": []
-    },
-    {
-     "name": "cmd_show",
-     "doc": "",
-     "args": []
     },
     {
      "name": "sound",
@@ -1722,24 +1484,8 @@
      "under_way",
      "waiting",
      "moment",
-     "unmet",
-     "step_ok",
-     "step_no",
-     "step_hand",
-     "step_lost",
-     "pause",
-     "wake",
-     "finish",
-     "stop",
-     "held",
-     "cmd_propose",
-     "cmd_arm",
-     "cmd_disarm",
-     "cmd_revise",
-     "cmd_retire",
-     "cmd_run",
-     "cmd_list",
-     "cmd_show",
+     "reported",
+     "cmd_routine",
      "sound",
      "unsound",
      "known",

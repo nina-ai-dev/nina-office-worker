@@ -565,14 +565,14 @@
       ]
     },
     "routines": {
-      "bundle": "5c382d602200",
-      "source": "5b5161dbaa6394046c7cacdb6e4fe704ccbb3435770d6c16a943cbcce6d29850",
+      "bundle": "fea8add3e8c9",
+      "source": "a6256691ea523dc2c836c5b070edb396a231db24089b6f3810162a0daaf2ec9d",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/routines"
       },
-      "program": "011ef2848577309ee2c01d83690e12e0afaf12aeb077b63cd024ae7bf0280c07",
+      "program": "ab2adb06e9e8a0d501efb6dbb987577d966f7d71b3f69381efe3d635274a9464",
       "includes": [
         {
           "name": "../shared/home_world.llp",
@@ -1071,5 +1071,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "eb18f641df27b6b5bb3e5f73742a60af7622cada316f82240b6985e903867d83"
+  "image": "f5b2674efceb4004f3bc6f9016de6993be0c5cf5b139a9972ec614ed0b787ffc"
 }
