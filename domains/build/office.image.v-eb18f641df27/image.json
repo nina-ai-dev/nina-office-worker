@@ -1,7 +1,7 @@
 {
   "format": "metis-image/1",
   "name": "office",
-  "composition_key": "54cf76589bae645bffa7040161e4e794e1b5f2cecba41443057faaf49e931f05",
+  "composition_key": "ed9e3c359c8b80060286853d95ca6bdd95cc32f87fab6474fb44c578005d0053",
   "toolchain": {
     "metisc": "metisc",
     "spec": [15, 16, 17]
@@ -546,9 +546,9 @@
       "name": "told",
       "role": "specialist",
       "bundle": "members/told",
-      "bundle_key": "0250ed63a32d",
-      "wire_key": "608dbed8898721a2e69ccbc83539affd463307d24d175976ad0a5338778f6eab",
-      "source_key": "f72f46add1874c1c6a9f5850d3029758a7582b6e3160d5a0f2e23cd86c0c3035",
+      "bundle_key": "11601d705237",
+      "wire_key": "a86ce48cd5f8bf9d5c7646870c19f7d1344ced7a8859eb923289edd84f43d4cb",
+      "source_key": "3717e887a2491a7007376ac0aa3f46c01513a16e23d32828082cfe29af258959",
       "program": "told.llp",
       "host": null,
       "clock": {

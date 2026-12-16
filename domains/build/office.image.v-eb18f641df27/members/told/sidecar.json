@@ -1,7 +1,7 @@
 {
  "format": "metis-sidecar/1",
  "catalog": "told",
- "key": "608dbed8898721a2e69ccbc83539affd463307d24d175976ad0a5338778f6eab",
+ "key": "a86ce48cd5f8bf9d5c7646870c19f7d1344ced7a8859eb923289edd84f43d4cb",
  "extensions": [],
  "init": {},
  "steps": 0,
@@ -118,7 +118,8 @@
    "effects": [],
    "slots": [
     "relation",
-    "told_act"
+    "told_act",
+    "told_cmd"
    ]
   }
  ],
@@ -135,7 +136,7 @@
      "doc": "Noted: I will know you by your phone; say so whenever you want me to stop.",
      "premises": [
       {
-       "atom": "cmd_keep(device)",
+       "atom": "cmd_told(keep,device)",
        "n": 1,
        "kept": false
       }
@@ -155,7 +156,7 @@
      "doc": "I can keep who somebody is, their part here, or that they are away. This is none of those: I keep it in mind for now only.",
      "premises": [
       {
-       "atom": "cmd_keep(other)",
+       "atom": "cmd_told(keep,other)",
        "n": 1,
        "kept": false
       }
@@ -175,7 +176,7 @@
      "doc": "Noted: who it is.",
      "premises": [
       {
-       "atom": "cmd_keep(named)",
+       "atom": "cmd_told(keep,named)",
        "n": 1,
        "kept": false
       }
@@ -195,7 +196,7 @@
      "doc": "Noted: their part here, while we talk.",
      "premises": [
       {
-       "atom": "cmd_keep(part)",
+       "atom": "cmd_told(keep,part)",
        "n": 1,
        "kept": false
       }
@@ -215,7 +216,7 @@
      "doc": "Noted: they are away.",
      "premises": [
       {
-       "atom": "cmd_keep(away)",
+       "atom": "cmd_told(keep,away)",
        "n": 1,
        "kept": false
       }
@@ -235,7 +236,7 @@
      "doc": "I was told nothing of that kind to forget.",
      "premises": [
       {
-       "atom": "cmd_forget(other)",
+       "atom": "cmd_told(forget,other)",
        "n": 1,
        "kept": false
       }
@@ -255,7 +256,7 @@
      "doc": "Forgotten: who it is.",
      "premises": [
       {
-       "atom": "cmd_forget(named)",
+       "atom": "cmd_told(forget,named)",
        "n": 1,
        "kept": false
       }
@@ -275,7 +276,7 @@
      "doc": "Forgotten: their part here.",
      "premises": [
       {
-       "atom": "cmd_forget(part)",
+       "atom": "cmd_told(forget,part)",
        "n": 1,
        "kept": false
       }
@@ -295,7 +296,7 @@
      "doc": "Forgotten: I no longer know them by a device.",
      "premises": [
       {
-       "atom": "cmd_forget(device)",
+       "atom": "cmd_told(forget,device)",
        "n": 1,
        "kept": false
       }
@@ -315,7 +316,7 @@
      "doc": "Done: I no longer know you by your phone.",
      "premises": [
       {
-       "atom": "cmd_unlink(device)",
+       "atom": "cmd_told(unlink,device)",
        "n": 1,
        "kept": false
       }
@@ -335,7 +336,7 @@
      "doc": "Forgotten: that they are away.",
      "premises": [
       {
-       "atom": "cmd_forget(away)",
+       "atom": "cmd_told(forget,away)",
        "n": 1,
        "kept": false
       }
@@ -631,23 +632,10 @@
      "args": []
     },
     {
-     "name": "cmd_keep",
+     "name": "cmd_told",
      "doc": "",
      "args": [
-      "relation"
-     ]
-    },
-    {
-     "name": "cmd_forget",
-     "doc": "",
-     "args": [
-      "relation"
-     ]
-    },
-    {
-     "name": "cmd_unlink",
-     "doc": "",
-     "args": [
+      "told_cmd",
       "relation"
      ]
     },
@@ -714,9 +702,7 @@
      "ask_escalate",
      "ask_routines",
      "ask_told",
-     "cmd_keep",
-     "cmd_forget",
-     "cmd_unlink",
+     "cmd_told",
      "said",
      "refused"
     ]
