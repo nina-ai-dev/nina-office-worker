@@ -385,14 +385,14 @@
       ]
     },
     "music": {
-      "bundle": "a5977022964b",
-      "source": "65cdd738b54c455524e6d8f3ffd8a6e84219d1a4626f4921a632c88001ec8de7",
+      "bundle": "491ac3490226",
+      "source": "eae7abd0aa63f47d4234ea0740994d81932f59a763d7126dc303b75f870a533a",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/music"
       },
-      "program": "725a6fff5970651bcc6a1bc05e0a9cbfd389480cbe6b6d235de67cecbdbcff39",
+      "program": "932c4515d555d612837559694f5d71cd2d4c489bb5b9414d13989871bd9e804b",
       "includes": [
         {
           "name": "../shared/home_world.llp",
@@ -423,6 +423,18 @@
           "place": "dir",
           "path": "/build/office-worker/domains/taste_domain.llp",
           "key": "b97d549b44856a26e453164da8230c9daea1edd36fbf779cd81e2141df158790"
+        },
+        {
+          "name": "../output_domain.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/output_domain.llp",
+          "key": "58753ccb999bf8f2728a08f7fd269bb74763b3c0c7448b94dbc2ab7529083b16"
+        },
+        {
+          "name": "../output_mood.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/output_mood.llp",
+          "key": "c60b46076df773889232b28000697f3070e5a8038091d7e1fa8b9f663fbb1731"
         }
       ]
     },
@@ -463,14 +475,14 @@
       ]
     },
     "glow": {
-      "bundle": "8bb1eafe3876",
-      "source": "43e8f2815c0652c1074e83f91434fe54e7544ebd58dcbbd07fd421e7ecd3740d",
+      "bundle": "862c7a53ca3c",
+      "source": "0ecfcf060679393eda33cfbabf46a1e56f52a3a8676064cf7d599a0242ff7e22",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/glow"
       },
-      "program": "63f2e3a752aba7d27b92c8e5cb5b8c094929d2508e95c21f86289a213bfc9bdb",
+      "program": "937f916ebd7d8ec12208c28085ecd89ce997dc5cf003beed1df05f1ff9d5b66f",
       "includes": [
         {
           "name": "../shared/home_world.llp",
@@ -501,6 +513,18 @@
           "place": "dir",
           "path": "/build/office-worker/domains/taste_domain.llp",
           "key": "b97d549b44856a26e453164da8230c9daea1edd36fbf779cd81e2141df158790"
+        },
+        {
+          "name": "../output_domain.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/output_domain.llp",
+          "key": "58753ccb999bf8f2728a08f7fd269bb74763b3c0c7448b94dbc2ab7529083b16"
+        },
+        {
+          "name": "../output_mood.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/output_mood.llp",
+          "key": "c60b46076df773889232b28000697f3070e5a8038091d7e1fa8b9f663fbb1731"
         }
       ]
     },
@@ -1071,5 +1095,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "f5b2674efceb4004f3bc6f9016de6993be0c5cf5b139a9972ec614ed0b787ffc"
+  "image": "e7fe0c17439d4dd2892c764fc52363e84a0c35d080c8a308e4eef68a886c523e"
 }
