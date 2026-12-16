@@ -27,9 +27,13 @@ steps:
     tell: ["became(humidity,here,high)", "at(cooking,here)", "at(rain,outside)", "level_is(humidity,outside,high)"]
     says: []
     going: {}
-  - say: "the control: stale air from the cooking is hers"
-    tell: ["became(freshness,here,low)", "at(cooking,here)"]
+  - say: "the control: stale air from the cooking is hers (the world: no airing goes on here)"
+    tell: ["became(freshness,here,low)", "at(cooking,here)", "still(airing,here)"]
     says: ["propose(begin,airing)"]
+    going: {}
+  - say: "stale air again, and the airing goes on here already: there is nothing to begin (R13)"
+    tell: ["became(freshness,here,low)", "at(cooking,here)", "going_on(airing,here)"]
+    says: []
     going: {}
   # A room turned cold is her ontology's (remedy's reading alone, nina-controller 2026-12-16): comfort's cold rules are
   # retired. Nothing known explains it, so what the room has that pushes it back is advised, for a person to decide.
@@ -43,5 +47,19 @@ steps:
     going: {}
   - say: "the control: cold, and the room has no heating: nothing advised (it stays the model's question)"
     tell: ["became(temperature,here,low)"]
+    says: []
+    going: {}
+  # A room turned warm is hers too (nina-controller, 2026-12-16: the ontology wins): comfort's warm rules are retired.
+  # Airing is advised for warmth only when the outside air is known to be cooler; with the outside unknown, nothing.
+  - say: "it turns warm, cooler outside, the room's unit stopped: she advises airing, a person decides"
+    tell: ["became(temperature,here,high)", "level_is(temperature,outside,low)", "still(airing,here)"]
+    says: ["suggest(begin,airing)"]
+    going: {}
+  - say: "the control: warm, and nothing is known of the outside: no airing advised (it stays the model's question)"
+    tell: ["became(temperature,here,high)", "still(airing,here)"]
+    says: []
+    going: {}
+  - say: "the control: warm, cooler outside, and the airing goes on already: nothing to begin"
+    tell: ["became(temperature,here,high)", "level_is(temperature,outside,low)", "going_on(airing,here)"]
     says: []
     going: {}
