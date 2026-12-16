@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "701f0b4a4c86",
-      "source": "8690d048be919090e0fc79fe9b4c9aaa499a05ce7643f11a62d92636a272ba44",
+      "bundle": "b46aa7d0bbcc",
+      "source": "d009a277a38e640131160890bf800b5ab04bf67c26cea2890b932ac4ed1f14fb",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "dab223f854d143fd99ec91711e34fbd4beb00edf55f26e3924c781ef3e9434c6",
+      "program": "e889221a82c039f10f1d4dd62d3c1d6f0584e9704351954b4ec7334b064fb3ad",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -50,7 +50,7 @@
           "name": "behavior/qualities/qualities.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/qualities/qualities.llp",
-          "key": "b8b9132cee8be91e4146078bfa1445096c582a27cab206ca3e81816fd39380c0"
+          "key": "5f0586e334f6146de977ef91e5f56d1d84d194d8714155876ada39822d36d2c2"
         },
         {
           "name": "behavior/qualities/facts.llp",
@@ -98,7 +98,7 @@
           "name": "behavior/remedy/remedy.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/remedy/remedy.llp",
-          "key": "ae5d16f882e2b2cd4dc41d41cc346a412d933f8221ff85cf2c4304b68b8b4c65"
+          "key": "0a7117f3787bff2d112904d6a711a92b00659a92e074f10bd0788c987acb9136"
         },
         {
           "name": "behavior/remedy/facts.llp",
@@ -1095,5 +1095,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "4d29dc6efdab96368a7afb099c68cf12fca75d2894bae2b04416bb08a9a5356c"
+  "image": "1732dd76df68efd893a2da4840ad75acf26b7ddf42a871f2c6fcb641656996a4"
 }

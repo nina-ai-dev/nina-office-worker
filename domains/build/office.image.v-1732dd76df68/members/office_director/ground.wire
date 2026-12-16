@@ -927,10 +927,10 @@ E 0 -1 1 idle_gone[D=social] ; c idle(social) 1 ; p inactive(social) 1
 E 0 -1 1 idle_gone[D=curiosity] ; c idle(curiosity) 1 ; p inactive(curiosity) 1
 E 0 -1 1 idle_gone[D=self_model] ; c idle(self_model) 1 ; p inactive(self_model) 1
 E 0 -1 1 idle_gone[D=persona] ; c idle(persona) 1 ; p inactive(persona) 1
-E 0 -1 1 notice[Q=temperature,L=low] ; c became(temperature,here,low) 1 ; o looking(temperature,low) 1 why(temperature,low) 1
-E 0 -1 1 notice[Q=temperature,L=high] ; c became(temperature,here,high) 1 ; o looking(temperature,high) 1 why(temperature,high) 1
-E 0 -1 1 notice[Q=freshness,L=low] ; c became(freshness,here,low) 1 ; o looking(freshness,low) 1 why(freshness,low) 1
-E 0 -1 1 notice[Q=consumption,L=high] ; c became(consumption,here,high) 1 ; o looking(consumption,high) 1 why(consumption,high) 1
+E 0 -1 1 notice[Q=temperature,L=low] ; c became(temperature,here,low) 1 ; o looking(temperature,low) 1 noticed(temperature,low) 1 why(temperature,low) 1
+E 0 -1 1 notice[Q=temperature,L=high] ; c became(temperature,here,high) 1 ; o looking(temperature,high) 1 noticed(temperature,high) 1 why(temperature,high) 1
+E 0 -1 1 notice[Q=freshness,L=low] ; c became(freshness,here,low) 1 ; o looking(freshness,low) 1 noticed(freshness,low) 1 why(freshness,low) 1
+E 0 -1 1 notice[Q=consumption,L=high] ; c became(consumption,here,high) 1 ; o looking(consumption,high) 1 noticed(consumption,high) 1 why(consumption,high) 1
 E 0 -1 1 miss[Q=temperature,L=low,M=high] ; c became(temperature,here,low) 1 ; o looking(temperature,low) 1 why(temperature,low) 1 ; p wanted(temperature,here,high) 1
 E 0 -1 1 miss[Q=temperature,L=high,M=low] ; c became(temperature,here,high) 1 ; o looking(temperature,high) 1 why(temperature,high) 1 ; p wanted(temperature,here,low) 1
 E 0 -1 1 miss[Q=humidity,L=low,M=high] ; c became(humidity,here,low) 1 ; o looking(humidity,low) 1 why(humidity,low) 1 ; p wanted(humidity,here,high) 1
@@ -91782,27 +91782,27 @@ E 0 0 1 cause_not_at[Q=consumption,L=high,J=washing] ; c cause_at(consumption,hi
 E 0 0 1 cause_not_at[Q=consumption,L=high,J=heating] ; c cause_at(consumption,high,heating) 1
 E 0 0 1 cause_not_at[Q=consumption,L=high,J=cooling] ; c cause_at(consumption,high,cooling) 1
 E 0 0 1 cause_not_at[Q=consumption,L=high,J=water_heating] ; c cause_at(consumption,high,water_heating) 1
-E 0 0 1 alone_start[Q=temperature,L=low,K=airing] ; c uncaused(temperature,low) 1 ; o alone_at(temperature,low,airing) 1 ; p why(temperature,low) 1
-E 0 0 1 alone_start[Q=temperature,L=fair,K=airing] ; c uncaused(temperature,fair) 1 ; o alone_at(temperature,fair,airing) 1 ; p why(temperature,fair) 1
-E 0 0 1 alone_start[Q=temperature,L=high,K=airing] ; c uncaused(temperature,high) 1 ; o alone_at(temperature,high,airing) 1 ; p why(temperature,high) 1
-E 0 0 1 alone_start[Q=humidity,L=low,K=airing] ; c uncaused(humidity,low) 1 ; o alone_at(humidity,low,airing) 1 ; p why(humidity,low) 1
-E 0 0 1 alone_start[Q=humidity,L=fair,K=airing] ; c uncaused(humidity,fair) 1 ; o alone_at(humidity,fair,airing) 1 ; p why(humidity,fair) 1
-E 0 0 1 alone_start[Q=humidity,L=high,K=airing] ; c uncaused(humidity,high) 1 ; o alone_at(humidity,high,airing) 1 ; p why(humidity,high) 1
-E 0 0 1 alone_start[Q=light,L=low,K=airing] ; c uncaused(light,low) 1 ; o alone_at(light,low,airing) 1 ; p why(light,low) 1
-E 0 0 1 alone_start[Q=light,L=fair,K=airing] ; c uncaused(light,fair) 1 ; o alone_at(light,fair,airing) 1 ; p why(light,fair) 1
-E 0 0 1 alone_start[Q=light,L=high,K=airing] ; c uncaused(light,high) 1 ; o alone_at(light,high,airing) 1 ; p why(light,high) 1
-E 0 0 1 alone_start[Q=noise,L=low,K=airing] ; c uncaused(noise,low) 1 ; o alone_at(noise,low,airing) 1 ; p why(noise,low) 1
-E 0 0 1 alone_start[Q=noise,L=fair,K=airing] ; c uncaused(noise,fair) 1 ; o alone_at(noise,fair,airing) 1 ; p why(noise,fair) 1
-E 0 0 1 alone_start[Q=noise,L=high,K=airing] ; c uncaused(noise,high) 1 ; o alone_at(noise,high,airing) 1 ; p why(noise,high) 1
-E 0 0 1 alone_start[Q=freshness,L=low,K=airing] ; c uncaused(freshness,low) 1 ; o alone_at(freshness,low,airing) 1 ; p why(freshness,low) 1
-E 0 0 1 alone_start[Q=freshness,L=fair,K=airing] ; c uncaused(freshness,fair) 1 ; o alone_at(freshness,fair,airing) 1 ; p why(freshness,fair) 1
-E 0 0 1 alone_start[Q=freshness,L=high,K=airing] ; c uncaused(freshness,high) 1 ; o alone_at(freshness,high,airing) 1 ; p why(freshness,high) 1
-E 0 0 1 alone_start[Q=presence,L=low,K=airing] ; c uncaused(presence,low) 1 ; o alone_at(presence,low,airing) 1 ; p why(presence,low) 1
-E 0 0 1 alone_start[Q=presence,L=fair,K=airing] ; c uncaused(presence,fair) 1 ; o alone_at(presence,fair,airing) 1 ; p why(presence,fair) 1
-E 0 0 1 alone_start[Q=presence,L=high,K=airing] ; c uncaused(presence,high) 1 ; o alone_at(presence,high,airing) 1 ; p why(presence,high) 1
-E 0 0 1 alone_start[Q=consumption,L=low,K=airing] ; c uncaused(consumption,low) 1 ; o alone_at(consumption,low,airing) 1 ; p why(consumption,low) 1
-E 0 0 1 alone_start[Q=consumption,L=fair,K=airing] ; c uncaused(consumption,fair) 1 ; o alone_at(consumption,fair,airing) 1 ; p why(consumption,fair) 1
-E 0 0 1 alone_start[Q=consumption,L=high,K=airing] ; c uncaused(consumption,high) 1 ; o alone_at(consumption,high,airing) 1 ; p why(consumption,high) 1
+F 0 0 1 alone_start[Q=temperature,L=low,K=airing] ; c noticed(temperature,low) 1 uncaused(temperature,low) 1 ; o alone_at(temperature,low,airing) 1 ; p why(temperature,low) 1
+F 0 0 1 alone_start[Q=temperature,L=fair,K=airing] ; c noticed(temperature,fair) 1 uncaused(temperature,fair) 1 ; o alone_at(temperature,fair,airing) 1 ; p why(temperature,fair) 1
+F 0 0 1 alone_start[Q=temperature,L=high,K=airing] ; c noticed(temperature,high) 1 uncaused(temperature,high) 1 ; o alone_at(temperature,high,airing) 1 ; p why(temperature,high) 1
+F 0 0 1 alone_start[Q=humidity,L=low,K=airing] ; c noticed(humidity,low) 1 uncaused(humidity,low) 1 ; o alone_at(humidity,low,airing) 1 ; p why(humidity,low) 1
+F 0 0 1 alone_start[Q=humidity,L=fair,K=airing] ; c noticed(humidity,fair) 1 uncaused(humidity,fair) 1 ; o alone_at(humidity,fair,airing) 1 ; p why(humidity,fair) 1
+F 0 0 1 alone_start[Q=humidity,L=high,K=airing] ; c noticed(humidity,high) 1 uncaused(humidity,high) 1 ; o alone_at(humidity,high,airing) 1 ; p why(humidity,high) 1
+F 0 0 1 alone_start[Q=light,L=low,K=airing] ; c noticed(light,low) 1 uncaused(light,low) 1 ; o alone_at(light,low,airing) 1 ; p why(light,low) 1
+F 0 0 1 alone_start[Q=light,L=fair,K=airing] ; c noticed(light,fair) 1 uncaused(light,fair) 1 ; o alone_at(light,fair,airing) 1 ; p why(light,fair) 1
+F 0 0 1 alone_start[Q=light,L=high,K=airing] ; c noticed(light,high) 1 uncaused(light,high) 1 ; o alone_at(light,high,airing) 1 ; p why(light,high) 1
+F 0 0 1 alone_start[Q=noise,L=low,K=airing] ; c noticed(noise,low) 1 uncaused(noise,low) 1 ; o alone_at(noise,low,airing) 1 ; p why(noise,low) 1
+F 0 0 1 alone_start[Q=noise,L=fair,K=airing] ; c noticed(noise,fair) 1 uncaused(noise,fair) 1 ; o alone_at(noise,fair,airing) 1 ; p why(noise,fair) 1
+F 0 0 1 alone_start[Q=noise,L=high,K=airing] ; c noticed(noise,high) 1 uncaused(noise,high) 1 ; o alone_at(noise,high,airing) 1 ; p why(noise,high) 1
+F 0 0 1 alone_start[Q=freshness,L=low,K=airing] ; c noticed(freshness,low) 1 uncaused(freshness,low) 1 ; o alone_at(freshness,low,airing) 1 ; p why(freshness,low) 1
+F 0 0 1 alone_start[Q=freshness,L=fair,K=airing] ; c noticed(freshness,fair) 1 uncaused(freshness,fair) 1 ; o alone_at(freshness,fair,airing) 1 ; p why(freshness,fair) 1
+F 0 0 1 alone_start[Q=freshness,L=high,K=airing] ; c noticed(freshness,high) 1 uncaused(freshness,high) 1 ; o alone_at(freshness,high,airing) 1 ; p why(freshness,high) 1
+F 0 0 1 alone_start[Q=presence,L=low,K=airing] ; c noticed(presence,low) 1 uncaused(presence,low) 1 ; o alone_at(presence,low,airing) 1 ; p why(presence,low) 1
+F 0 0 1 alone_start[Q=presence,L=fair,K=airing] ; c noticed(presence,fair) 1 uncaused(presence,fair) 1 ; o alone_at(presence,fair,airing) 1 ; p why(presence,fair) 1
+F 0 0 1 alone_start[Q=presence,L=high,K=airing] ; c noticed(presence,high) 1 uncaused(presence,high) 1 ; o alone_at(presence,high,airing) 1 ; p why(presence,high) 1
+F 0 0 1 alone_start[Q=consumption,L=low,K=airing] ; c noticed(consumption,low) 1 uncaused(consumption,low) 1 ; o alone_at(consumption,low,airing) 1 ; p why(consumption,low) 1
+F 0 0 1 alone_start[Q=consumption,L=fair,K=airing] ; c noticed(consumption,fair) 1 uncaused(consumption,fair) 1 ; o alone_at(consumption,fair,airing) 1 ; p why(consumption,fair) 1
+F 0 0 1 alone_start[Q=consumption,L=high,K=airing] ; c noticed(consumption,high) 1 uncaused(consumption,high) 1 ; o alone_at(consumption,high,airing) 1 ; p why(consumption,high) 1
 E 0 0 1 alone_on[Q=temperature,L=low,K=airing,N=heating] ; c alone_at(temperature,low,airing) 1 ; o alone_at(temperature,low,heating) 1
 E 0 0 1 alone_on[Q=temperature,L=low,K=heating,N=cooling] ; c alone_at(temperature,low,heating) 1 ; o alone_at(temperature,low,cooling) 1
 E 0 0 1 alone_on[Q=temperature,L=low,K=cooling,N=dehumidifying] ; c alone_at(temperature,low,cooling) 1 ; o alone_at(temperature,low,dehumidifying) 1
@@ -91992,27 +91992,27 @@ E 0 0 1 alone_draw_over[Q=presence,L=high,K=airing] ; c alone_drawing(presence,h
 E 0 0 1 alone_draw_over[Q=consumption,L=low,K=airing] ; c alone_drawing(consumption,low,airing) 1 ; o alone_over(consumption,low) 1
 E 0 0 1 alone_draw_over[Q=consumption,L=fair,K=airing] ; c alone_drawing(consumption,fair,airing) 1 ; o alone_over(consumption,fair) 1
 E 0 0 1 alone_draw_over[Q=consumption,L=high,K=airing] ; c alone_drawing(consumption,high,airing) 1 ; o alone_over(consumption,high) 1
-F 0 0 1 alone_answered[Q=temperature,L=low] ; c alone_found(temperature,low) 1 alone_over(temperature,low) 1 why(temperature,low) 1
-F 0 0 1 alone_answered[Q=temperature,L=fair] ; c alone_found(temperature,fair) 1 alone_over(temperature,fair) 1 why(temperature,fair) 1
-F 0 0 1 alone_answered[Q=temperature,L=high] ; c alone_found(temperature,high) 1 alone_over(temperature,high) 1 why(temperature,high) 1
-F 0 0 1 alone_answered[Q=humidity,L=low] ; c alone_found(humidity,low) 1 alone_over(humidity,low) 1 why(humidity,low) 1
-F 0 0 1 alone_answered[Q=humidity,L=fair] ; c alone_found(humidity,fair) 1 alone_over(humidity,fair) 1 why(humidity,fair) 1
-F 0 0 1 alone_answered[Q=humidity,L=high] ; c alone_found(humidity,high) 1 alone_over(humidity,high) 1 why(humidity,high) 1
-F 0 0 1 alone_answered[Q=light,L=low] ; c alone_found(light,low) 1 alone_over(light,low) 1 why(light,low) 1
-F 0 0 1 alone_answered[Q=light,L=fair] ; c alone_found(light,fair) 1 alone_over(light,fair) 1 why(light,fair) 1
-F 0 0 1 alone_answered[Q=light,L=high] ; c alone_found(light,high) 1 alone_over(light,high) 1 why(light,high) 1
-F 0 0 1 alone_answered[Q=noise,L=low] ; c alone_found(noise,low) 1 alone_over(noise,low) 1 why(noise,low) 1
-F 0 0 1 alone_answered[Q=noise,L=fair] ; c alone_found(noise,fair) 1 alone_over(noise,fair) 1 why(noise,fair) 1
-F 0 0 1 alone_answered[Q=noise,L=high] ; c alone_found(noise,high) 1 alone_over(noise,high) 1 why(noise,high) 1
-F 0 0 1 alone_answered[Q=freshness,L=low] ; c alone_found(freshness,low) 1 alone_over(freshness,low) 1 why(freshness,low) 1
-F 0 0 1 alone_answered[Q=freshness,L=fair] ; c alone_found(freshness,fair) 1 alone_over(freshness,fair) 1 why(freshness,fair) 1
-F 0 0 1 alone_answered[Q=freshness,L=high] ; c alone_found(freshness,high) 1 alone_over(freshness,high) 1 why(freshness,high) 1
-F 0 0 1 alone_answered[Q=presence,L=low] ; c alone_found(presence,low) 1 alone_over(presence,low) 1 why(presence,low) 1
-F 0 0 1 alone_answered[Q=presence,L=fair] ; c alone_found(presence,fair) 1 alone_over(presence,fair) 1 why(presence,fair) 1
-F 0 0 1 alone_answered[Q=presence,L=high] ; c alone_found(presence,high) 1 alone_over(presence,high) 1 why(presence,high) 1
-F 0 0 1 alone_answered[Q=consumption,L=low] ; c alone_found(consumption,low) 1 alone_over(consumption,low) 1 why(consumption,low) 1
-F 0 0 1 alone_answered[Q=consumption,L=fair] ; c alone_found(consumption,fair) 1 alone_over(consumption,fair) 1 why(consumption,fair) 1
-F 0 0 1 alone_answered[Q=consumption,L=high] ; c alone_found(consumption,high) 1 alone_over(consumption,high) 1 why(consumption,high) 1
+F 0 0 1 alone_advised[Q=temperature,L=low] ; c alone_found(temperature,low) 1 alone_over(temperature,low) 1
+F 0 0 1 alone_advised[Q=temperature,L=fair] ; c alone_found(temperature,fair) 1 alone_over(temperature,fair) 1
+F 0 0 1 alone_advised[Q=temperature,L=high] ; c alone_found(temperature,high) 1 alone_over(temperature,high) 1
+F 0 0 1 alone_advised[Q=humidity,L=low] ; c alone_found(humidity,low) 1 alone_over(humidity,low) 1
+F 0 0 1 alone_advised[Q=humidity,L=fair] ; c alone_found(humidity,fair) 1 alone_over(humidity,fair) 1
+F 0 0 1 alone_advised[Q=humidity,L=high] ; c alone_found(humidity,high) 1 alone_over(humidity,high) 1
+F 0 0 1 alone_advised[Q=light,L=low] ; c alone_found(light,low) 1 alone_over(light,low) 1
+F 0 0 1 alone_advised[Q=light,L=fair] ; c alone_found(light,fair) 1 alone_over(light,fair) 1
+F 0 0 1 alone_advised[Q=light,L=high] ; c alone_found(light,high) 1 alone_over(light,high) 1
+F 0 0 1 alone_advised[Q=noise,L=low] ; c alone_found(noise,low) 1 alone_over(noise,low) 1
+F 0 0 1 alone_advised[Q=noise,L=fair] ; c alone_found(noise,fair) 1 alone_over(noise,fair) 1
+F 0 0 1 alone_advised[Q=noise,L=high] ; c alone_found(noise,high) 1 alone_over(noise,high) 1
+F 0 0 1 alone_advised[Q=freshness,L=low] ; c alone_found(freshness,low) 1 alone_over(freshness,low) 1
+F 0 0 1 alone_advised[Q=freshness,L=fair] ; c alone_found(freshness,fair) 1 alone_over(freshness,fair) 1
+F 0 0 1 alone_advised[Q=freshness,L=high] ; c alone_found(freshness,high) 1 alone_over(freshness,high) 1
+F 0 0 1 alone_advised[Q=presence,L=low] ; c alone_found(presence,low) 1 alone_over(presence,low) 1
+F 0 0 1 alone_advised[Q=presence,L=fair] ; c alone_found(presence,fair) 1 alone_over(presence,fair) 1
+F 0 0 1 alone_advised[Q=presence,L=high] ; c alone_found(presence,high) 1 alone_over(presence,high) 1
+F 0 0 1 alone_advised[Q=consumption,L=low] ; c alone_found(consumption,low) 1 alone_over(consumption,low) 1
+F 0 0 1 alone_advised[Q=consumption,L=fair] ; c alone_found(consumption,fair) 1 alone_over(consumption,fair) 1
+F 0 0 1 alone_advised[Q=consumption,L=high] ; c alone_found(consumption,high) 1 alone_over(consumption,high) 1
 E 0 0 1 alone_none[Q=temperature,L=low] ; c alone_over(temperature,low) 1
 E 0 0 1 alone_none[Q=temperature,L=fair] ; c alone_over(temperature,fair) 1
 E 0 0 1 alone_none[Q=temperature,L=high] ; c alone_over(temperature,high) 1
@@ -92034,6 +92034,48 @@ E 0 0 1 alone_none[Q=presence,L=high] ; c alone_over(presence,high) 1
 E 0 0 1 alone_none[Q=consumption,L=low] ; c alone_over(consumption,low) 1
 E 0 0 1 alone_none[Q=consumption,L=fair] ; c alone_over(consumption,fair) 1
 E 0 0 1 alone_none[Q=consumption,L=high] ; c alone_over(consumption,high) 1
+E 0 0 1 noticed_over[Q=temperature,L=low] ; c noticed(temperature,low) 1 ; p walked(temperature,low) 1
+E 0 0 1 noticed_over[Q=temperature,L=fair] ; c noticed(temperature,fair) 1 ; p walked(temperature,fair) 1
+E 0 0 1 noticed_over[Q=temperature,L=high] ; c noticed(temperature,high) 1 ; p walked(temperature,high) 1
+E 0 0 1 noticed_over[Q=humidity,L=low] ; c noticed(humidity,low) 1 ; p walked(humidity,low) 1
+E 0 0 1 noticed_over[Q=humidity,L=fair] ; c noticed(humidity,fair) 1 ; p walked(humidity,fair) 1
+E 0 0 1 noticed_over[Q=humidity,L=high] ; c noticed(humidity,high) 1 ; p walked(humidity,high) 1
+E 0 0 1 noticed_over[Q=light,L=low] ; c noticed(light,low) 1 ; p walked(light,low) 1
+E 0 0 1 noticed_over[Q=light,L=fair] ; c noticed(light,fair) 1 ; p walked(light,fair) 1
+E 0 0 1 noticed_over[Q=light,L=high] ; c noticed(light,high) 1 ; p walked(light,high) 1
+E 0 0 1 noticed_over[Q=noise,L=low] ; c noticed(noise,low) 1 ; p walked(noise,low) 1
+E 0 0 1 noticed_over[Q=noise,L=fair] ; c noticed(noise,fair) 1 ; p walked(noise,fair) 1
+E 0 0 1 noticed_over[Q=noise,L=high] ; c noticed(noise,high) 1 ; p walked(noise,high) 1
+E 0 0 1 noticed_over[Q=freshness,L=low] ; c noticed(freshness,low) 1 ; p walked(freshness,low) 1
+E 0 0 1 noticed_over[Q=freshness,L=fair] ; c noticed(freshness,fair) 1 ; p walked(freshness,fair) 1
+E 0 0 1 noticed_over[Q=freshness,L=high] ; c noticed(freshness,high) 1 ; p walked(freshness,high) 1
+E 0 0 1 noticed_over[Q=presence,L=low] ; c noticed(presence,low) 1 ; p walked(presence,low) 1
+E 0 0 1 noticed_over[Q=presence,L=fair] ; c noticed(presence,fair) 1 ; p walked(presence,fair) 1
+E 0 0 1 noticed_over[Q=presence,L=high] ; c noticed(presence,high) 1 ; p walked(presence,high) 1
+E 0 0 1 noticed_over[Q=consumption,L=low] ; c noticed(consumption,low) 1 ; p walked(consumption,low) 1
+E 0 0 1 noticed_over[Q=consumption,L=fair] ; c noticed(consumption,fair) 1 ; p walked(consumption,fair) 1
+E 0 0 1 noticed_over[Q=consumption,L=high] ; c noticed(consumption,high) 1 ; p walked(consumption,high) 1
+E 0 0 1 alone_theirs[Q=temperature,L=low] ; c uncaused(temperature,low) 1
+E 0 0 1 alone_theirs[Q=temperature,L=fair] ; c uncaused(temperature,fair) 1
+E 0 0 1 alone_theirs[Q=temperature,L=high] ; c uncaused(temperature,high) 1
+E 0 0 1 alone_theirs[Q=humidity,L=low] ; c uncaused(humidity,low) 1
+E 0 0 1 alone_theirs[Q=humidity,L=fair] ; c uncaused(humidity,fair) 1
+E 0 0 1 alone_theirs[Q=humidity,L=high] ; c uncaused(humidity,high) 1
+E 0 0 1 alone_theirs[Q=light,L=low] ; c uncaused(light,low) 1
+E 0 0 1 alone_theirs[Q=light,L=fair] ; c uncaused(light,fair) 1
+E 0 0 1 alone_theirs[Q=light,L=high] ; c uncaused(light,high) 1
+E 0 0 1 alone_theirs[Q=noise,L=low] ; c uncaused(noise,low) 1
+E 0 0 1 alone_theirs[Q=noise,L=fair] ; c uncaused(noise,fair) 1
+E 0 0 1 alone_theirs[Q=noise,L=high] ; c uncaused(noise,high) 1
+E 0 0 1 alone_theirs[Q=freshness,L=low] ; c uncaused(freshness,low) 1
+E 0 0 1 alone_theirs[Q=freshness,L=fair] ; c uncaused(freshness,fair) 1
+E 0 0 1 alone_theirs[Q=freshness,L=high] ; c uncaused(freshness,high) 1
+E 0 0 1 alone_theirs[Q=presence,L=low] ; c uncaused(presence,low) 1
+E 0 0 1 alone_theirs[Q=presence,L=fair] ; c uncaused(presence,fair) 1
+E 0 0 1 alone_theirs[Q=presence,L=high] ; c uncaused(presence,high) 1
+E 0 0 1 alone_theirs[Q=consumption,L=low] ; c uncaused(consumption,low) 1
+E 0 0 1 alone_theirs[Q=consumption,L=fair] ; c uncaused(consumption,fair) 1
+E 0 0 1 alone_theirs[Q=consumption,L=high] ; c uncaused(consumption,high) 1
 E 0 2 1 start_remedies[T=named,Q=temperature,L=low,C=cooling,S=here] ; o remedy_idle 1 ; p remedy_pending(named,temperature,low,cooling,here) 1 walked(temperature,low) 1
 E 0 2 1 start_remedies[T=named,Q=temperature,L=low,C=cooling,S=outside] ; o remedy_idle 1 ; p remedy_pending(named,temperature,low,cooling,outside) 1 walked(temperature,low) 1
 E 0 2 1 start_remedies[T=named,Q=temperature,L=low,C=frost,S=here] ; o remedy_idle 1 ; p remedy_pending(named,temperature,low,frost,here) 1 walked(temperature,low) 1
