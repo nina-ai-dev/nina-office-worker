@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "4b01c58ebff9",
-      "source": "5457393ac4dc9964548d5b15d5f3ac03eff6df651ad6372612e94f53610b13c5",
+      "bundle": "a9f0ea402e8b",
+      "source": "2af8104e01f89d44404ce79a540b699e24684fcd593d0f7092eefa5ffff46c8b",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "53684e113da939e0da9ac6e08695aeb5c10ce8f31687062ecc487b07f2864066",
+      "program": "e20edc8bb4d130d088b2120468ee646c537086cbf564fec77024b3b5dca2452d",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -32,7 +32,7 @@
           "name": "ontology/ontology.llp",
           "place": "root",
           "path": "/build/office-worker/domains/ontology/ontology.llp",
-          "key": "31039152c7c024e21296e09fd12ea7c9fc8ef762f541f026fc05301d73446a6d"
+          "key": "8fee242280eda885f9267674ef0b41790aa931e73f0f748bc4e94ddf61e3194c"
         },
         {
           "name": "classes/classes.llp",
@@ -113,16 +113,28 @@
           "key": "95de65dafa3ded22371d5dddf51768cdf296c3d07fd35dd0c41289ee4e397e8b"
         },
         {
+          "name": "behavior/dialogue/dialogue.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/behavior/dialogue/dialogue.llp",
+          "key": "1f2dd2d79ef9789718fb1b68a97154fdf0702ec9044cfdd9bcfb32f2d28b93ab"
+        },
+        {
+          "name": "behavior/dialogue/facts.llp",
+          "place": "dir",
+          "path": "/build/office-worker/domains/ontology/behavior/dialogue/facts.llp",
+          "key": "7b668e77765e6eff290c6c999e40c1af58a3134a150c02e871626d01d90fdf84"
+        },
+        {
           "name": "behavior/agency/agency.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/agency/agency.llp",
-          "key": "6d7cfd28f0a55e640de3d4ac995ed668c10085f4dd108a192e0c80e5abcdfa30"
+          "key": "de2e82b35c96acd47f1f7db4a991ad58406c625e2300e0e16a3fbfcf10d0cf8b"
         },
         {
           "name": "behavior/agency/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/agency/facts.llp",
-          "key": "78818dadbd8afcda10f422cd81dad8a32237b786febb40c38e0488cea862c8cc"
+          "key": "f1eaa55ca83ebc35baa9f921b6a11cbba93c3b05ce77c1a2e78d30d4fc160cd2"
         },
         {
           "name": "behavior/meaning/meaning.llp",
@@ -140,7 +152,7 @@
           "name": "policy/security/security.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/policy/security/security.llp",
-          "key": "ec6ff1ca61be36072f296cf2bbf7b34d364d750685c3a0dfa6a6311f995a8cb4"
+          "key": "17054fe3dec2ee0d9aceb73fbb8a26d8fa278f0704a0f6bb847b4cf30b2f10c1"
         },
         {
           "name": "policy/security/facts.llp",
@@ -1095,5 +1107,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "888d3c141dcd9af7279830fc1f0a2bc72afea16d1d99582d779e195aa2af7fc2"
+  "image": "9059a05c0bc2621db8de7d592b838dd2ab3fa34ae4ae8c00034c61cdb6b3a02f"
 }
