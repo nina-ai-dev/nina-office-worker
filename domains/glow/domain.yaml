@@ -1,4 +1,4 @@
-# Glow: the bedroom's LED Geiling lights (Alexa, through Home Assistant), colours chosen by the person's taste and the home's character. The host is nina-live's (glow/).
+# Glow: her home's light in its room (home.glow_room, the bedroom by default), whichever plugin provides it, colours chosen by the person's taste and the home's character. The host is nina-live's (glow/).
 display: the bedroom light
 line: "glow: the bedroom light's colour and brightness, by your taste and the home's character"
 voice: line

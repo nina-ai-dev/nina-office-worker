@@ -1,5 +1,5 @@
-% Glow: the bedroom's LED Geiling lights (in Alexa, driven through Home Assistant's script
-% alexa_quiet), the second instance of the taste's lifted rules (../taste_domain.llp): over colours.
+% Glow: her home's light in its room (the bedroom by default), whichever plugin provides it, the second
+% instance of the taste's lifted rules (../taste_domain.llp): over colours.
 % The colours are items of the semantic world's taste (warm white, amber, sunset orange, ember,
 % white, daylight, cool white), tagged (warm, dim, calm, sunset, sleep, bright, focus, ...); the
 % person's kept and skipped are evidence for a colour at a time of day; the home's character leans

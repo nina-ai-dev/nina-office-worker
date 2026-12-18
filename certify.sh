@@ -13,7 +13,8 @@ cd "$(dirname "$0")"
 home="$NINA_NARRATIVES/devices"
 for unit in timers/timers.llp music/music.llp music/intent.yaml music/port.llp music/port.rows habits/habits.llp routines/routines.llp \
             told/told.llp escalate/escalate.llp shared/again.llp shared/offers.llp taste_domain.llp \
-            output_domain.llp output_mood.llp; do
+            output_domain.llp output_mood.llp glow/glow.llp glow/intent.yaml glow/joint.yaml glow/port.llp glow/port.rows \
+            glow/domain.yaml; do
   cmp -s "domains/$unit" "$home/$unit" || { echo "certify: domains/$unit differs from the home's ($home/$unit): copy it again" >&2; exit 1; }
 done
 # Her ontology: one ontology and one security protocol for every premises (the user, 2026-12-12: the office has no
