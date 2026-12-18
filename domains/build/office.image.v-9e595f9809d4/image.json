@@ -1,7 +1,7 @@
 {
   "format": "metis-image/1",
   "name": "office",
-  "composition_key": "088d393870933a0d68e244846b19981802bf17a77c9ba9e76b9c18b125df1a18",
+  "composition_key": "29e1b14ab6ac203acb52111129bf24694f213806a3c948d0ef787c4aa384d15f",
   "toolchain": {
     "metisc": "metisc",
     "spec": [15, 16, 17]
@@ -373,9 +373,9 @@
       "name": "music",
       "role": "specialist",
       "bundle": "members/music",
-      "bundle_key": "491ac3490226",
-      "wire_key": "932c4515d555d612837559694f5d71cd2d4c489bb5b9414d13989871bd9e804b",
-      "source_key": "eae7abd0aa63f47d4234ea0740994d81932f59a763d7126dc303b75f870a533a",
+      "bundle_key": "178cdcd1dcbe",
+      "wire_key": "e2d6843867f670a1487cf76cfdb2ad59638ab3db2296d5ad5e3bab68556cfaec",
+      "source_key": "0298a596210a0849a6cd6abf1abef27f40844641e83b0fa80f1a5cdacc5bcec7",
       "program": "music.llp",
       "host": null,
       "clock": {
@@ -443,9 +443,9 @@
       "name": "glow",
       "role": "specialist",
       "bundle": "members/glow",
-      "bundle_key": "862c7a53ca3c",
-      "wire_key": "937f916ebd7d8ec12208c28085ecd89ce997dc5cf003beed1df05f1ff9d5b66f",
-      "source_key": "0ecfcf060679393eda33cfbabf46a1e56f52a3a8676064cf7d599a0242ff7e22",
+      "bundle_key": "f61d7ba2d22a",
+      "wire_key": "8b4ade8e39ff6c7c4c2f51ea9c04d313127fe12be75a68e976ba6c8f11850672",
+      "source_key": "a56f77504def5dc09f5ca0d782199423828aeaef2a68a4216ee6349eb793a120",
       "program": "glow.llp",
       "host": null,
       "clock": {

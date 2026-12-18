@@ -163,7 +163,8 @@ E 0 -1 1 off[O=white] ; c active(white) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release
 E 0 -1 1 off[O=daylight] ; c active(daylight) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
 E 0 -1 1 off[O=cool] ; c active(cool) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
 E 0 -1 1 off[O=gx_colour] ; c active(gx_colour) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
-E 0 -1 1 off_none ; c cmd_off 1 ; o no 1 ; p idle 1
+E 0 -1 1 off_outside ; c cmd_off 1 ; o ok 1 release 1 ; p going 1 idle 1
+E 0 -1 1 off_none ; c cmd_off 1 ; o no 1 ; p idle 1 still 1
 E 0 -1 1 learn[O=jazz] ; c kept(jazz) 1 ; o learned(jazz) 1 ; p active(jazz) 1 on 1
 E 0 -1 1 learn[O=classical] ; c kept(classical) 1 ; o learned(classical) 1 ; p active(classical) 1 on 1
 E 0 -1 1 learn[O=ambient] ; c kept(ambient) 1 ; o learned(ambient) 1 ; p active(ambient) 1 on 1

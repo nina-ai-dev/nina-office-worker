@@ -397,14 +397,14 @@
       ]
     },
     "music": {
-      "bundle": "491ac3490226",
-      "source": "eae7abd0aa63f47d4234ea0740994d81932f59a763d7126dc303b75f870a533a",
+      "bundle": "178cdcd1dcbe",
+      "source": "0298a596210a0849a6cd6abf1abef27f40844641e83b0fa80f1a5cdacc5bcec7",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/music"
       },
-      "program": "932c4515d555d612837559694f5d71cd2d4c489bb5b9414d13989871bd9e804b",
+      "program": "e2d6843867f670a1487cf76cfdb2ad59638ab3db2296d5ad5e3bab68556cfaec",
       "includes": [
         {
           "name": "../shared/home_world.llp",
@@ -434,7 +434,7 @@
           "name": "../taste_domain.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/taste_domain.llp",
-          "key": "b97d549b44856a26e453164da8230c9daea1edd36fbf779cd81e2141df158790"
+          "key": "631c238156ac7d3095abf063b819e97bae868a7ef788470c4e95c3b050275da9"
         },
         {
           "name": "../output_domain.llp",
@@ -487,14 +487,14 @@
       ]
     },
     "glow": {
-      "bundle": "862c7a53ca3c",
-      "source": "0ecfcf060679393eda33cfbabf46a1e56f52a3a8676064cf7d599a0242ff7e22",
+      "bundle": "f61d7ba2d22a",
+      "source": "a56f77504def5dc09f5ca0d782199423828aeaef2a68a4216ee6349eb793a120",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/glow"
       },
-      "program": "937f916ebd7d8ec12208c28085ecd89ce997dc5cf003beed1df05f1ff9d5b66f",
+      "program": "8b4ade8e39ff6c7c4c2f51ea9c04d313127fe12be75a68e976ba6c8f11850672",
       "includes": [
         {
           "name": "../shared/home_world.llp",
@@ -524,7 +524,7 @@
           "name": "../taste_domain.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/taste_domain.llp",
-          "key": "b97d549b44856a26e453164da8230c9daea1edd36fbf779cd81e2141df158790"
+          "key": "631c238156ac7d3095abf063b819e97bae868a7ef788470c4e95c3b050275da9"
         },
         {
           "name": "../output_domain.llp",
@@ -1107,5 +1107,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "9059a05c0bc2621db8de7d592b838dd2ab3fa34ae4ae8c00034c61cdb6b3a02f"
+  "image": "9e595f9809d438265be9daa6d962598db12613079c81f0f51f347bdc8266be33"
 }
