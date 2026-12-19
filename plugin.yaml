@@ -2,8 +2,8 @@
 # keeps what she promised, reads a situation and the people in it, and wonders. One plugin, never split: a
 # personality in parts is not one person. It ships with her and is upgraded from the marketplace; it is not
 # uninstalled. A knowledge plugin: rules and data, no process and no code. It binds her to no place and gives her no
-# role. Until 0.5.0 this repository was the Office Worker plugin (the studio's role); its wide image, with the home's
-# members, is the household plugin's now (nina-household-plugin image/).
+# role. Until 0.5.0 this repository was the Office Worker plugin (nina-office-worker, the studio's role); its wide
+# image, with the home's members, is the household plugin's now (nina-household-plugin image/).
 name: personality
 version: 0.6.0
 kind: knowledge

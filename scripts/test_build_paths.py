@@ -30,7 +30,7 @@ class NeutralLock(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name) / "home" / "someone" / "src"     # a machine's own folder, as on a laptop
-        self.domains = root / "nina-office-worker" / "domains"
+        self.domains = root / "nina-personality-plugin" / "domains"
         self.iface = root / "packages" / "metis-lang" / "iface"
         self.lock = self.domains / "build" / "office.image.v-0123456789ab" / "image.lock"
         self.lock.parent.mkdir(parents=True)
@@ -44,11 +44,11 @@ class NeutralLock(unittest.TestCase):
         text = self.lock.read_text()
         self.assertNotIn(self.tmp.name, text)
         self.assertEqual(build_paths.carrying([self.lock]), [])
-        self.assertIn('"/build/office-worker/domains/office_director"', text)
+        self.assertIn('"/build/personality-plugin/domains/office_director"', text)
         self.assertIn('"/build/metis-lang/iface/director_domain.llp"', text)
-        self.assertEqual(json.loads(text)["places"], {"root": "/build/office-worker/domains",
+        self.assertEqual(json.loads(text)["places"], {"root": "/build/personality-plugin/domains",
                                                       "std": "/build/metis-lang/iface",
-                                                      "home": "/build/office-worker/domains"})
+                                                      "home": "/build/personality-plugin/domains"})
 
     def test_control_a_lock_left_as_built_is_found(self):
         self.assertEqual(len(build_paths.carrying([self.lock])), 1)
@@ -72,7 +72,7 @@ class NeutralLock(unittest.TestCase):
         other = Path(self.tmp.name) / "home" / "someone" / "elsewhere" / "domains"
         self.lock.write_text(lock_as_metisc_writes_it(other, self.iface))
         self.assertEqual(build_paths.neutral(self.domains), [])
-        self.assertIn('"/build/office-worker/domains/office_director"', self.lock.read_text())
+        self.assertIn('"/build/personality-plugin/domains/office_director"', self.lock.read_text())
 
     def test_a_neutral_lock_stays_as_it_is(self):
         build_paths.neutral(self.domains)

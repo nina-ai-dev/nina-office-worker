@@ -24,6 +24,7 @@ upgraded from the marketplace.
 When her ontology or one of these units changes: copy the units again, rebuild, replace the shipped folder and its
 name in `.gitignore`, and add a line to `domains/image.golden`.
 
-Until 0.5.0 this repository was the Office Worker plugin, which bound her to a studio as its communication
+Until 0.5.0 this repository was the Office Worker plugin (nina-office-worker, renamed nina-personality-plugin on
+2026-12-19; GitHub sends the old address here), which bound her to a studio as its communication
 assistant. Its image, with the home's members and these, is the household plugin's now (nina-household-plugin
 `image/`), with its twelve chapter fixtures. Design: nina-narratives `methodology/PREMISES-AND-ROLES.md`.

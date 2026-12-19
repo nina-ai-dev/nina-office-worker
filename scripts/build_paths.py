@@ -18,7 +18,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-DOMAINS = "/build/office-worker/domains"     # 0.4.2's neutral names
+DOMAINS = "/build/personality-plugin/domains"   # the neutral names (0.4.2 to 0.6.0: /build/office-worker/domains)
 IFACE = "/build/metis-lang/iface"
 HOME = re.compile(r"/home/|/Users/")
 REPO = Path(__file__).resolve().parent.parent

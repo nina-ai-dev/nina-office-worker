@@ -6,224 +6,224 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/director"
+        "path": "/build/personality-plugin/domains/director"
       },
       "program": "a7ceee465f6d005233444dece004e3f1051eaf0ae792e2dc75d7f76fc138a210",
       "includes": [
         {
           "name": "../director_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/director_domain.llp",
+          "path": "/build/personality-plugin/domains/director_domain.llp",
           "key": "ceb62da8892d3941c079e4e54556cd86edfc131ec500de1b486dc90f45331c91"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/capacity.llp",
+          "path": "/build/personality-plugin/domains/capacity.llp",
           "key": "090d017f014e7058f85740d658fe3fc3ed17331139190d80b49257a1b9bdf8c5"
         },
         {
           "name": "shared/place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "ontology/ontology.llp",
           "place": "root",
-          "path": "/build/office-worker/domains/ontology/ontology.llp",
+          "path": "/build/personality-plugin/domains/ontology/ontology.llp",
           "key": "04b1f1e317c1ea2b7684f872d7c8fa1aa2ae90b9db5b4d2bf72252b7fb697ed0"
         },
         {
           "name": "classes/classes.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/classes/classes.llp",
+          "path": "/build/personality-plugin/domains/ontology/classes/classes.llp",
           "key": "c47ae6e64f7c8b9a23d09aa9dcef77eaa3f68554e7cdf8385d416ee3ff0c3ea1"
         },
         {
           "name": "classes/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/classes/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/classes/facts.llp",
           "key": "bc7e90e6537878260a9c28124fcc0c6df77ebd7421262a42a3e1b2b22c15b2ba"
         },
         {
           "name": "behavior/qualities/qualities.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/qualities/qualities.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/qualities/qualities.llp",
           "key": "5f0586e334f6146de977ef91e5f56d1d84d194d8714155876ada39822d36d2c2"
         },
         {
           "name": "behavior/qualities/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/qualities/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/qualities/facts.llp",
           "key": "8fdce99b65bfd7e06504b6696253b2e9867e48916d126a4106749032c8177518"
         },
         {
           "name": "policy/evidence/evidence.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/policy/evidence/evidence.llp",
+          "path": "/build/personality-plugin/domains/ontology/policy/evidence/evidence.llp",
           "key": "48d8b5df716253c9a992adbc4e77723e7a49e5851a0c18047e7c640fb52dd8b8"
         },
         {
           "name": "policy/evidence/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/policy/evidence/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/policy/evidence/facts.llp",
           "key": "441f19d8f4f2fbbe7135cbeba2e8d77e91d5dbb8fa2ffe9a277aef218d7ddf1c"
         },
         {
           "name": "behavior/activity/activity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/activity/activity.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/activity/activity.llp",
           "key": "b6fcc38e83159d7dd75bc28d823cb49c5fbe90300bb3a853cf691a002e917868"
         },
         {
           "name": "behavior/activity/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/activity/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/activity/facts.llp",
           "key": "77bae6792d2932d7a5a35c0f97cc36353321ded31a3b47bc0f8ea9fa33d3b8ac"
         },
         {
           "name": "behavior/influence/influence.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/influence/influence.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/influence/influence.llp",
           "key": "80c824f6635485e3eb55acd338d7878416cae7949fa7a6139c900db7e0af03ef"
         },
         {
           "name": "behavior/influence/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/influence/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/influence/facts.llp",
           "key": "6d6aaf88e6ebecc6aa5ea820f826ec08bef97496e90edac5b2329dbeeec9bdba"
         },
         {
           "name": "behavior/remedy/remedy.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/remedy/remedy.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/remedy/remedy.llp",
           "key": "0a7117f3787bff2d112904d6a711a92b00659a92e074f10bd0788c987acb9136"
         },
         {
           "name": "behavior/remedy/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/remedy/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/remedy/facts.llp",
           "key": "43ad714c3ce08a6847f24f6b25bc071454388e143530f2ad6c2a9d1cc011314b"
         },
         {
           "name": "behavior/remedy/offer.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/remedy/offer.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/remedy/offer.llp",
           "key": "95de65dafa3ded22371d5dddf51768cdf296c3d07fd35dd0c41289ee4e397e8b"
         },
         {
           "name": "behavior/dialogue/dialogue.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/dialogue/dialogue.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/dialogue/dialogue.llp",
           "key": "1f2dd2d79ef9789718fb1b68a97154fdf0702ec9044cfdd9bcfb32f2d28b93ab"
         },
         {
           "name": "behavior/dialogue/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/dialogue/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/dialogue/facts.llp",
           "key": "7b668e77765e6eff290c6c999e40c1af58a3134a150c02e871626d01d90fdf84"
         },
         {
           "name": "behavior/agency/agency.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/agency/agency.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/agency/agency.llp",
           "key": "de2e82b35c96acd47f1f7db4a991ad58406c625e2300e0e16a3fbfcf10d0cf8b"
         },
         {
           "name": "behavior/agency/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/agency/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/agency/facts.llp",
           "key": "f1eaa55ca83ebc35baa9f921b6a11cbba93c3b05ce77c1a2e78d30d4fc160cd2"
         },
         {
           "name": "behavior/meaning/meaning.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/meaning/meaning.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/meaning/meaning.llp",
           "key": "135bd3c77980dcacd6f6f1cd0616c5d6def6727754b6763aac55bc347512bd53"
         },
         {
           "name": "behavior/meaning/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/meaning/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/meaning/facts.llp",
           "key": "7ae44bc245ec2bf43f3f51456dabaf7f513f510a6f430f4d42ccc079afa7358f"
         },
         {
           "name": "policy/security/security.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/policy/security/security.llp",
+          "path": "/build/personality-plugin/domains/ontology/policy/security/security.llp",
           "key": "17054fe3dec2ee0d9aceb73fbb8a26d8fa278f0704a0f6bb847b4cf30b2f10c1"
         },
         {
           "name": "policy/security/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/policy/security/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/policy/security/facts.llp",
           "key": "09b74519c2f87e9052c6537bedddd7db7e66c6956aaf3acd7bbc4118ad71c752"
         },
         {
           "name": "behavior/pursuit/pursuit.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/pursuit/pursuit.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/pursuit/pursuit.llp",
           "key": "abf0c7b2cfc60dc29aaf80530570e363f32b497b6e2409963986549349cfd9e4"
         },
         {
           "name": "behavior/pursuit/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/pursuit/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/pursuit/facts.llp",
           "key": "986bbfeadb29c66be99ef3b3e9eafb06f91dcec39cc5e635905978e576fec94e"
         },
         {
           "name": "behavior/pursuit/answer.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/pursuit/answer.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/pursuit/answer.llp",
           "key": "eac59893330fdbb6d27bd9cb2201092dcf8e1ae98af6bbcd64ef044c60c31451"
         },
         {
           "name": "behavior/attention/attention.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/attention/attention.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/attention/attention.llp",
           "key": "ef8e2dd02f386b63d556cce24cd9e9e82afcbb731f32b012c9afc3fc33ec2326"
         },
         {
           "name": "behavior/attention/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/attention/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/attention/facts.llp",
           "key": "70d76f0d1f6d4e8e772f9416b36362bde37812541ae0f36a7f69c4b60e93db2a"
         },
         {
           "name": "behavior/again/again.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/again/again.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/again/again.llp",
           "key": "60bf74fb62e4f077d5cd9662214ca887d899a823df2f3b0dc7a7807e62bb4b59"
         },
         {
           "name": "behavior/again/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/again/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/again/facts.llp",
           "key": "1eee508df765ad8c65e5997228c8d07f9e3bd811f7a11b84cbd573d3cb913653"
         },
         {
           "name": "behavior/pick/pick.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/pick/pick.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/pick/pick.llp",
           "key": "3e3b5f54844294d93eedb7cb26f7c71c0d8c314aa5596b9993eade415e9803ab"
         },
         {
           "name": "behavior/pick/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/pick/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/pick/facts.llp",
           "key": "b0389ec27d6a6b6bbf2b351916e1c62e4f977dafd380791a06985746e449549d"
         },
         {
           "name": "behavior/reach/reach.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/reach/reach.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/reach/reach.llp",
           "key": "3e7527901b00d7c793803dc286f066c7d358f4bb8dee602241b50fd5f0661f72"
         },
         {
           "name": "behavior/reach/facts.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/ontology/behavior/reach/facts.llp",
+          "path": "/build/personality-plugin/domains/ontology/behavior/reach/facts.llp",
           "key": "2180aa3f60752b648ed02897be98b7a515daf3828889f9cb941ca923f56da8e6"
         }
       ]
@@ -234,26 +234,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/timers"
+        "path": "/build/personality-plugin/domains/timers"
       },
       "program": "b96427afc2eaf822030ec6b5654e31f20de5aaf38346cdd4e4392b1a01e7ed28",
       "includes": [
         {
           "name": "../shared/place_world.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_world.llp",
+          "path": "/build/personality-plugin/domains/shared/place_world.llp",
           "key": "deb1ce3ff90d730f600c78b20572c4d3d11f0e62823ffd988d45f862bd7c39c7"
         },
         {
           "name": "place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../iface/place.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/iface/place.llp",
+          "path": "/build/personality-plugin/domains/iface/place.llp",
           "key": "e12a70e9c166e6ad7f16155cf8199e3f5d508d518c72c5c7031d272c64fd5ff3"
         }
       ]
@@ -264,44 +264,44 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/music"
+        "path": "/build/personality-plugin/domains/music"
       },
       "program": "d33146eed36be900c8c2f39cffbee628771023af92dfb7c442315ff1dcdcf273",
       "includes": [
         {
           "name": "../shared/place_world.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_world.llp",
+          "path": "/build/personality-plugin/domains/shared/place_world.llp",
           "key": "deb1ce3ff90d730f600c78b20572c4d3d11f0e62823ffd988d45f862bd7c39c7"
         },
         {
           "name": "place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../iface/place.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/iface/place.llp",
+          "path": "/build/personality-plugin/domains/iface/place.llp",
           "key": "e12a70e9c166e6ad7f16155cf8199e3f5d508d518c72c5c7031d272c64fd5ff3"
         },
         {
           "name": "../shared/offers.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/offers.llp",
+          "path": "/build/personality-plugin/domains/shared/offers.llp",
           "key": "9e298fdad9f543795ded394159557582b3d18bc2b5d6828c38d0d8953258c9a4"
         },
         {
           "name": "../taste_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/taste_domain.llp",
+          "path": "/build/personality-plugin/domains/taste_domain.llp",
           "key": "631c238156ac7d3095abf063b819e97bae868a7ef788470c4e95c3b050275da9"
         },
         {
           "name": "../output_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/output_domain.llp",
+          "path": "/build/personality-plugin/domains/output_domain.llp",
           "key": "58753ccb999bf8f2728a08f7fd269bb74763b3c0c7448b94dbc2ab7529083b16"
         }
       ]
@@ -312,32 +312,32 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/habits"
+        "path": "/build/personality-plugin/domains/habits"
       },
       "program": "55878e1e55d995f7362a1554b409ec90dfbca477f643a6e245c37a05eb83f274",
       "includes": [
         {
           "name": "../shared/place_world.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_world.llp",
+          "path": "/build/personality-plugin/domains/shared/place_world.llp",
           "key": "deb1ce3ff90d730f600c78b20572c4d3d11f0e62823ffd988d45f862bd7c39c7"
         },
         {
           "name": "place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../iface/place.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/iface/place.llp",
+          "path": "/build/personality-plugin/domains/iface/place.llp",
           "key": "e12a70e9c166e6ad7f16155cf8199e3f5d508d518c72c5c7031d272c64fd5ff3"
         },
         {
           "name": "../shared/again.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/again.llp",
+          "path": "/build/personality-plugin/domains/shared/again.llp",
           "key": "dd6d51341f5665f01c66bb966b3c96378a2e80153d2a172bc94394b20890d878"
         }
       ]
@@ -348,26 +348,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/temperament"
+        "path": "/build/personality-plugin/domains/temperament"
       },
       "program": "ba9ed370a22ac07667e8782d339e2cd9bb592e375a9721cfa185cebb9fdb4688",
       "includes": [
         {
           "name": "../shared/place_world.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_world.llp",
+          "path": "/build/personality-plugin/domains/shared/place_world.llp",
           "key": "deb1ce3ff90d730f600c78b20572c4d3d11f0e62823ffd988d45f862bd7c39c7"
         },
         {
           "name": "place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../iface/place.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/iface/place.llp",
+          "path": "/build/personality-plugin/domains/iface/place.llp",
           "key": "e12a70e9c166e6ad7f16155cf8199e3f5d508d518c72c5c7031d272c64fd5ff3"
         }
       ]
@@ -378,26 +378,26 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/escalate"
+        "path": "/build/personality-plugin/domains/escalate"
       },
       "program": "6e9bf6909fe56d9d25f3ba85df3f1622e10e1bcc4c066c10d28c2a401886ea0d",
       "includes": [
         {
           "name": "../shared/place_world.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_world.llp",
+          "path": "/build/personality-plugin/domains/shared/place_world.llp",
           "key": "deb1ce3ff90d730f600c78b20572c4d3d11f0e62823ffd988d45f862bd7c39c7"
         },
         {
           "name": "place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../iface/place.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/iface/place.llp",
+          "path": "/build/personality-plugin/domains/iface/place.llp",
           "key": "e12a70e9c166e6ad7f16155cf8199e3f5d508d518c72c5c7031d272c64fd5ff3"
         }
       ]
@@ -408,62 +408,62 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/situations"
+        "path": "/build/personality-plugin/domains/situations"
       },
       "program": "e8b6d242ae7a85f29bb90e4aff4d224f8d74ffd598512b38e966e93e6a2441d7",
       "includes": [
         {
           "name": "../situations_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/situations_domain.llp",
+          "path": "/build/personality-plugin/domains/situations_domain.llp",
           "key": "0bfdffc7873790de444739a65a562f63d46080feb366912d69ae4f72024d63f6"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/capacity.llp",
+          "path": "/build/personality-plugin/domains/capacity.llp",
           "key": "090d017f014e7058f85740d658fe3fc3ed17331139190d80b49257a1b9bdf8c5"
         },
         {
           "name": "shared/place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../interfaces/world/evidence_context.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/evidence_context.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/evidence_context.llp",
           "key": "83a3889de25ccb8aaf80073b29e52b3bc6ba7acf0443a3b23e5c06156cd1216d"
         },
         {
           "name": "../interfaces/world/attribute_reading_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/attribute_reading_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/attribute_reading_ports.llp",
           "key": "040ebff9cf98669bd603200856f5d2230fd0b5e229bc43838a3d4a8f71e0b949"
         },
         {
           "name": "../interfaces/members/attribute_reading_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/attribute_reading_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/attribute_reading_ports.llp",
           "key": "57ccdd0f99373d8ccbedbba8eeb0288f3e79d72f40100e40df6678deb8cb4d15"
         },
         {
           "name": "../interfaces/world/studio_chat.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/studio_chat.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/studio_chat.llp",
           "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
         },
         {
           "name": "../interfaces/world/public_search.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/public_search.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/public_search.llp",
           "key": "842bb20fddee7ea7eef86d38ee7ddb087a928ee05d6eb648fa0509d5e7e42250"
         },
         {
           "name": "../interfaces/world/community_media.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/community_media.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/community_media.llp",
           "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
         }
       ]
@@ -474,56 +474,56 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/commitments"
+        "path": "/build/personality-plugin/domains/commitments"
       },
       "program": "682c1a117d3f903bfa48aa2765c552714637d0c99944e873a436ac44bdbfec8a",
       "includes": [
         {
           "name": "../commitments_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/commitments_domain.llp",
+          "path": "/build/personality-plugin/domains/commitments_domain.llp",
           "key": "10e3c59c390ddb7cae6e8cfc6a64ebfcfd31d5ec9af3d74c968db837f2f8408a"
         },
         {
           "name": "../interfaces/members/reminders.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/reminders.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/reminders.llp",
           "key": "5f152755d55b3bfc150c5d2ae2f0667761e0eeeb033800e941cde8e58c96caaa"
         },
         {
           "name": "../interfaces/world/conversation.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/conversation.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/conversation.llp",
           "key": "9a182cffd11c4bbccbdd96e07e6b4c38b27beb02a69c38d0bec5a3859d07807c"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/capacity.llp",
+          "path": "/build/personality-plugin/domains/capacity.llp",
           "key": "090d017f014e7058f85740d658fe3fc3ed17331139190d80b49257a1b9bdf8c5"
         },
         {
           "name": "shared/place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../interfaces/world/confirm_group_slot_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/confirm_group_slot_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/confirm_group_slot_ports.llp",
           "key": "52ca5f0ddd8b2696d81bac489c81bb6c6478705e2767bfbb12c7d4bf2f296e31"
         },
         {
           "name": "../interfaces/members/confirm_group_slot_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/confirm_group_slot_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/confirm_group_slot_ports.llp",
           "key": "86782f0a214ed3259638e1186a2fd8289b9ac7ea53f498e7392f657e76e5d83e"
         },
         {
           "name": "../interfaces/world/community_calendar.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/community_calendar.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/community_calendar.llp",
           "key": "b43dba022f17538768a2c09efa9976cdf5d7762b34191bdc9da9908c768a3c8c"
         }
       ]
@@ -534,62 +534,62 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/attention"
+        "path": "/build/personality-plugin/domains/attention"
       },
       "program": "3e4a1e7863d77423a1e08f596132de4578d9371974d67123d7a16179d40bd281",
       "includes": [
         {
           "name": "../attention_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/attention_domain.llp",
+          "path": "/build/personality-plugin/domains/attention_domain.llp",
           "key": "a6d1514009a2264af3bc64364ccac3566cd733a8cf482cc807cdd2fcbe2f14f2"
         },
         {
           "name": "../interfaces/members/reminders.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/reminders.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/reminders.llp",
           "key": "5f152755d55b3bfc150c5d2ae2f0667761e0eeeb033800e941cde8e58c96caaa"
         },
         {
           "name": "../interfaces/world/conversation.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/conversation.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/conversation.llp",
           "key": "9a182cffd11c4bbccbdd96e07e6b4c38b27beb02a69c38d0bec5a3859d07807c"
         },
         {
           "name": "../interfaces/members/research.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/research.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/research.llp",
           "key": "6ae8625d315433b57e65362cec0d2068ffc08e7b6c3f64a53748c28a752eabbd"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/capacity.llp",
+          "path": "/build/personality-plugin/domains/capacity.llp",
           "key": "090d017f014e7058f85740d658fe3fc3ed17331139190d80b49257a1b9bdf8c5"
         },
         {
           "name": "shared/place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../interfaces/world/hold_for_listener_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/hold_for_listener_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/hold_for_listener_ports.llp",
           "key": "c070407d766ebe300f01ee031fffbf7243c75ea10b0dbb0a78c2359a40bc8da5"
         },
         {
           "name": "../interfaces/members/hold_for_listener_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/hold_for_listener_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/hold_for_listener_ports.llp",
           "key": "b81c8074cca39a7f25a2b89d507b3e762849d5ab29dc5e96f20ee194e43e169f"
         },
         {
           "name": "../interfaces/world/studio_chat.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/studio_chat.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/studio_chat.llp",
           "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
         }
       ]
@@ -600,68 +600,68 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/social"
+        "path": "/build/personality-plugin/domains/social"
       },
       "program": "03fccefe12fa69495657d89fe93968035a03dce2b156a6e024b34080e47b5599",
       "includes": [
         {
           "name": "../social_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/social_domain.llp",
+          "path": "/build/personality-plugin/domains/social_domain.llp",
           "key": "6b5746c226e85b988c984262072af5c2bcb817b5ab49e7b4f86620ad88586e88"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/capacity.llp",
+          "path": "/build/personality-plugin/domains/capacity.llp",
           "key": "090d017f014e7058f85740d658fe3fc3ed17331139190d80b49257a1b9bdf8c5"
         },
         {
           "name": "shared/place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../interfaces/world/channel.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/channel.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/channel.llp",
           "key": "ec3d1f109818b901ca6cde4ae98029edab1ab4f06bf397a7958c4d380d982adf"
         },
         {
           "name": "../interfaces/world/reply_in_confidence_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/reply_in_confidence_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/reply_in_confidence_ports.llp",
           "key": "7910e832f0a83b1af04fd34d75531a0b790e3f5a23c0fc7afb88ffbebd54d1cf"
         },
         {
           "name": "../interfaces/members/reply_in_confidence_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/reply_in_confidence_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/reply_in_confidence_ports.llp",
           "key": "31dbd90a076905097e6918c81ccb14566e014f2e5fe1cd831874bd952469fa19"
         },
         {
           "name": "../interfaces/world/take_addressed_turn_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/take_addressed_turn_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/take_addressed_turn_ports.llp",
           "key": "77f5908a59b6ee75f39c0149c85c10b70a004299f4a1087e9df236fe408bb64b"
         },
         {
           "name": "../interfaces/members/take_addressed_turn_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/take_addressed_turn_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/take_addressed_turn_ports.llp",
           "key": "1c5079e8c4f0e7ce3ed0b3badbe2130b06d40f89986edcc2f1bcd892d1faa319"
         },
         {
           "name": "../interfaces/world/studio_chat.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/studio_chat.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/studio_chat.llp",
           "key": "3e11e1ae249bd09871ea85826b448cdbbac86a35c2821155bdac1b13b6f1d3bc"
         },
         {
           "name": "../interfaces/world/community_media.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/community_media.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/community_media.llp",
           "key": "ba55d418f629e479c90e061cc711e6ea12c8162cc4986b5b17bf86ec8ee16e02"
         }
       ]
@@ -672,56 +672,56 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/curiosity"
+        "path": "/build/personality-plugin/domains/curiosity"
       },
       "program": "d05dfdd07f33ea85b47e07743188756330a011ef49e37f10d3a6606f21904967",
       "includes": [
         {
           "name": "../curiosity_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/curiosity_domain.llp",
+          "path": "/build/personality-plugin/domains/curiosity_domain.llp",
           "key": "ab7bfe38a15b68c98b9a8d04d18d0ae907acc5978a453026a8eb6b0908776a9f"
         },
         {
           "name": "../interfaces/members/research.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/research.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/research.llp",
           "key": "6ae8625d315433b57e65362cec0d2068ffc08e7b6c3f64a53748c28a752eabbd"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/capacity.llp",
+          "path": "/build/personality-plugin/domains/capacity.llp",
           "key": "090d017f014e7058f85740d658fe3fc3ed17331139190d80b49257a1b9bdf8c5"
         },
         {
           "name": "shared/place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../interfaces/world/research_context.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/research_context.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/research_context.llp",
           "key": "16789adf70172c127f183cef6e759d6112eb105df0424dd99a97be4813113219"
         },
         {
           "name": "../interfaces/world/retire_inquiry_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/retire_inquiry_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/retire_inquiry_ports.llp",
           "key": "4339ed1e31a446e7f5f0e5c7f0fa87449da18f5cf614fc227d81f51c4b1e06cc"
         },
         {
           "name": "../interfaces/members/retire_inquiry_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/retire_inquiry_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/retire_inquiry_ports.llp",
           "key": "312f7e4b06d9617006714201b9d389283091f0ebe0d24d8d9d0b937b3f52580e"
         },
         {
           "name": "../interfaces/world/public_search.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/public_search.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/public_search.llp",
           "key": "842bb20fddee7ea7eef86d38ee7ddb087a928ee05d6eb648fa0509d5e7e42250"
         }
       ]
@@ -732,44 +732,44 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/self_model"
+        "path": "/build/personality-plugin/domains/self_model"
       },
       "program": "6f901a5f0147ed125a5c8f38bcc62b9ae8b5c1c71906af750ea99c2877c8b7ba",
       "includes": [
         {
           "name": "../self_model_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/self_model_domain.llp",
+          "path": "/build/personality-plugin/domains/self_model_domain.llp",
           "key": "e3630a8eab04f5a05277393db7aa1350a52efdd54a559a53ed0d363d160d4e88"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/capacity.llp",
+          "path": "/build/personality-plugin/domains/capacity.llp",
           "key": "090d017f014e7058f85740d658fe3fc3ed17331139190d80b49257a1b9bdf8c5"
         },
         {
           "name": "shared/place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../interfaces/world/continuity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/continuity.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/continuity.llp",
           "key": "3881c4dd314b3f25091af9c4758d17ff0aed1ca4f4d1ec3b35809e9058e68c3a"
         },
         {
           "name": "../interfaces/world/resume_after_gap_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/resume_after_gap_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/resume_after_gap_ports.llp",
           "key": "1c55bba6a55e1017a41dc1a34987c386368b97d0804af00c7d7d03c3bd66c248"
         },
         {
           "name": "../interfaces/members/resume_after_gap_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/resume_after_gap_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/resume_after_gap_ports.llp",
           "key": "ddc965c45828a7c8ddecbb1574ae02c88a2fa710992542f3b20162293b9cdf59"
         }
       ]
@@ -780,44 +780,44 @@
       "host": "manifest",
       "dir": {
         "place": "dir",
-        "path": "/build/office-worker/domains/persona"
+        "path": "/build/personality-plugin/domains/persona"
       },
       "program": "c3bba9e558317b2a76fce0d60b008737f90b95169c1eaccbab9c69732fa91454",
       "includes": [
         {
           "name": "../persona_domain.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/persona_domain.llp",
+          "path": "/build/personality-plugin/domains/persona_domain.llp",
           "key": "c2d437cd663621e5632b9538397483f085d6fa810752a2f2f5c85a637c0761ff"
         },
         {
           "name": "../capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/capacity.llp",
+          "path": "/build/personality-plugin/domains/capacity.llp",
           "key": "090d017f014e7058f85740d658fe3fc3ed17331139190d80b49257a1b9bdf8c5"
         },
         {
           "name": "shared/place_capacity.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/shared/place_capacity.llp",
+          "path": "/build/personality-plugin/domains/shared/place_capacity.llp",
           "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
         },
         {
           "name": "../interfaces/world/temperament.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/temperament.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/temperament.llp",
           "key": "d7cb0a8053fc48fe2d6e285646187c18c91fc40d9ecdca5400a0dc56d7406475"
         },
         {
           "name": "../interfaces/world/keep_promised_notice_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/world/keep_promised_notice_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/world/keep_promised_notice_ports.llp",
           "key": "a1363e1e0653be368ad4d575e477fdb390580efa649500fc548cdacd94c9d50a"
         },
         {
           "name": "../interfaces/members/keep_promised_notice_ports.llp",
           "place": "dir",
-          "path": "/build/office-worker/domains/interfaces/members/keep_promised_notice_ports.llp",
+          "path": "/build/personality-plugin/domains/interfaces/members/keep_promised_notice_ports.llp",
           "key": "7f2365d6df648732dc8855a146f5f8ec601b31e058cb0798d0efb8452a3f30c1"
         }
       ]
@@ -833,9 +833,9 @@
     "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
   },
   "places": {
-    "root": "/build/office-worker/domains",
+    "root": "/build/personality-plugin/domains",
     "std": "/build/metis-lang/iface",
-    "home": "/build/office-worker/domains"
+    "home": "/build/personality-plugin/domains"
   },
   "image": "1fa01df01646748af1f96062047a21c4498ff08d554f4f08d8394ee33b725e4c"
 }
