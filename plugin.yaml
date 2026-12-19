@@ -14,4 +14,3 @@ skill:                     # read by nina-live app/binding.go: of the installed 
   composition: domains/composition.yaml   # her own five members (timers, music, habits, temperament, escalate) and her
                            # cognition's seven (situations, commitments, attention, social, curiosity, self_model,
                            # persona) under one director; shipped built (domains/build), certified (certify.sh)
-  day: day.yaml            # somebody coming in is greeted (until that is her own setting)

@@ -1,6 +1,0 @@
-# Somebody coming in after the place was empty this long is greeted, in her own words and by no name, unless quiet is
-# asked (her rules: the ontology's arrival); still there two minutes later with nobody speaking, they may hear one
-# remark of hers (small talk). Kept here as the office's day had it, until greeting is her own setting, scaled by her
-# mood and off unless the person turns it on (nina-narratives methodology/PREMISES-AND-ROLES.md, phase 2). With the
-# household plugin installed its day is read, not this one: nobody is greeted at home, as before.
-arrivals: {greet_after: 10m, small_talk_after: 2m}

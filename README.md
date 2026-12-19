@@ -14,7 +14,8 @@ behaves with them from the household plugin, whose image contains this one.
   when one differs: they are copied again, never edited here), and the built image it ships
   (`domains/build/personality.image.v-<hash>`, one of `domains/image.golden`'s lines). `domains/ontology` is a link
   to nina-narratives' beside this checkout, never a copy.
-- `day.yaml`: an arrival is greeted, until greeting is her own setting.
+- No day file: greeting whoever comes in is her own setting (her Settings card, off until turned on; nina-live
+  `core/greet.go`), not a plugin's.
 - `certify.sh`: its certification, run by `.github/workflows/certify.yml`.
 
 It is one plugin on purpose: a personality split into parts is not one person. It ships with her by default and is
