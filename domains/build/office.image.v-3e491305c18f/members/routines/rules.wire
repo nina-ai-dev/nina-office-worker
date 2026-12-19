@@ -114,7 +114,7 @@ R 0 -1 1 run_unknown ; c cmd_routine(run) ; o refused(routines) ; p unknown
 R 0 -1 1 start ; v R run ; c moment free(R) ; o under_way(R) started(R)
 R 0 -1 1 test_unmet ; v R run ; c reported(unmet,R) under_way(R) ; o free(R) skipped(R)
 R 0 -1 1 step ; v R run ; c reported(step_ok,R) ; o did(R) ; p under_way(R)
-R 0 -1 1 step_refused ; v R run ; c reported(step_no,R) ; o declined(R) ; p under_way(R)
+R 0 -1 1 step_refused ; v R run ; c reported(step_no,R) under_way(R) ; o free(R) declined(R)
 R 0 -1 1 step_yielded ; v R run ; c reported(step_hand,R) ; o yielded(R) ; p under_way(R)
 R 0 -1 1 step_unseen ; v R run ; c reported(step_lost,R) ; o unseen(R) ; p under_way(R)
 R 0 -1 1 wait ; v R run ; c reported(pause,R) under_way(R) ; o waiting(R) waited(R)

@@ -1,14 +1,14 @@
 {
   "members": {
     "office_director": {
-      "bundle": "3f687cf40d77",
-      "source": "e8b1e11bdff6ffb8182d2a710ed6893301a247edd863f14027343b8c7a658165",
+      "bundle": "c19295d658a2",
+      "source": "154a7f9d23f75c12b06c3d3dbb7432dd1256f991c41a0e407ee7ab186eb5250b",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/office_director"
       },
-      "program": "bf26ab0c0507433bec47c639914ea1c19b5a0817bbc14276f406bd94849a8a67",
+      "program": "0eb6030ff12a668e0abbb17fc2235651bf7b424f450c2d54c273a7ccf6eaae59",
       "includes": [
         {
           "name": "iface/director_domain.llp",
@@ -80,7 +80,7 @@
           "name": "behavior/activity/facts.llp",
           "place": "dir",
           "path": "/build/office-worker/domains/ontology/behavior/activity/facts.llp",
-          "key": "c155248fa32540a1d6422680b1430d469882172b2d46bef5647fcc6e8278a737"
+          "key": "77bae6792d2932d7a5a35c0f97cc36353321ded31a3b47bc0f8ea9fa33d3b8ac"
         },
         {
           "name": "behavior/influence/influence.llp",
@@ -625,14 +625,14 @@
       ]
     },
     "routines": {
-      "bundle": "fea8add3e8c9",
-      "source": "a6256691ea523dc2c836c5b070edb396a231db24089b6f3810162a0daaf2ec9d",
+      "bundle": "8a45b73c5493",
+      "source": "e31a338e812afa2540ce2f36ffaa8263e036cecc4a51012c65574c823cbd605f",
       "host": "manifest",
       "dir": {
         "place": "dir",
         "path": "/build/office-worker/domains/routines"
       },
-      "program": "ab2adb06e9e8a0d501efb6dbb987577d966f7d71b3f69381efe3d635274a9464",
+      "program": "2f6b5e7599a9a2320f041e7d820ccd6c6416ab156c179bf02b8b2d11ec18bc58",
       "includes": [
         {
           "name": "../shared/home_world.llp",
@@ -1131,5 +1131,5 @@
     "std": "/build/metis-lang/iface",
     "home": "/build/office-worker/domains"
   },
-  "image": "d7fb53a8cfb344f6ff7ba18344d3600a449954ede26153562099d320e18c7ea3"
+  "image": "3e491305c18f978e0e85db5542dd7402a0923b626fcee78907b49fe409265cbf"
 }

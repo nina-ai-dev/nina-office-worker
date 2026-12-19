@@ -29,3 +29,4 @@ a2d3290524b6 nina-core with nina-narratives 4ee840a (device_kept: the class a de
 9059a05c0bc2 nina-core with nina-narratives b9808f2 (dialogue: ISO 24617-2 and PROV-O; an unquoted request is held for the yes)
 9e595f9809d4 nina-core with nina-narratives (taste_domain: the output's own state, going|still; off_outside)
 d7fb53a8cfb3 nina-core with nina-narratives dccfc93 (pick and reach: a value only the person can choose, an agent's contact point)
+3e491305c18f nina-core with nina-narratives d20ff6f (set supply: a supply's level set, mild; routines.llp re-synced from f293f9c)

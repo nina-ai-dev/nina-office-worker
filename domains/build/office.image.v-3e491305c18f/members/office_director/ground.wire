@@ -1646,6 +1646,9 @@ E 0 -1 1 habit[D=remove,K=calendar] ; c repeated(remove,calendar) 1 ; o idea(ins
 E 0 -1 1 habit[D=remove,K=document] ; c repeated(remove,document) 1 ; o idea(install,automation_definition) 1 of_habit(remove,document) 1
 E 0 -1 1 habit[D=remove,K=document_collection] ; c repeated(remove,document_collection) 1 ; o idea(install,automation_definition) 1 of_habit(remove,document_collection) 1
 E 0 -1 1 habit[D=remove,K=feed] ; c repeated(remove,feed) 1 ; o idea(install,automation_definition) 1 of_habit(remove,feed) 1
+E 0 -1 1 habit[D=set,K=supply] ; c repeated(set,supply) 1 ; o idea(install,automation_definition) 1 of_habit(set,supply) 1
+E 0 -1 1 habit[D=set,K=food] ; c repeated(set,food) 1 ; o idea(install,automation_definition) 1 of_habit(set,food) 1
+E 0 -1 1 habit[D=set,K=cleaner] ; c repeated(set,cleaner) 1 ; o idea(install,automation_definition) 1 of_habit(set,cleaner) 1
 E 0 -1 1 habit[D=set,K=plan] ; c repeated(set,plan) 1 ; o idea(install,automation_definition) 1 of_habit(set,plan) 1
 E 0 -1 1 habit[D=set,K=appointment] ; c repeated(set,appointment) 1 ; o idea(install,automation_definition) 1 of_habit(set,appointment) 1
 E 0 -1 1 habit[D=set,K=automation_definition] ; c repeated(set,automation_definition) 1 ; o idea(install,automation_definition) 1 of_habit(set,automation_definition) 1
@@ -14415,6 +14418,9 @@ E 0 -1 1 offer_remedy[E=remove,K=calendar] ; c remedy_selected(remove,calendar) 
 E 0 -1 1 offer_remedy[E=remove,K=document] ; c remedy_selected(remove,document) 1 ; o idea(remove,document) 1
 E 0 -1 1 offer_remedy[E=remove,K=document_collection] ; c remedy_selected(remove,document_collection) 1 ; o idea(remove,document_collection) 1
 E 0 -1 1 offer_remedy[E=remove,K=feed] ; c remedy_selected(remove,feed) 1 ; o idea(remove,feed) 1
+E 0 -1 1 offer_remedy[E=set,K=supply] ; c remedy_selected(set,supply) 1 ; o idea(set,supply) 1
+E 0 -1 1 offer_remedy[E=set,K=food] ; c remedy_selected(set,food) 1 ; o idea(set,food) 1
+E 0 -1 1 offer_remedy[E=set,K=cleaner] ; c remedy_selected(set,cleaner) 1 ; o idea(set,cleaner) 1
 E 0 -1 1 offer_remedy[E=set,K=plan] ; c remedy_selected(set,plan) 1 ; o idea(set,plan) 1
 E 0 -1 1 offer_remedy[E=set,K=appointment] ; c remedy_selected(set,appointment) 1 ; o idea(set,appointment) 1
 E 0 -1 1 offer_remedy[E=set,K=automation_definition] ; c remedy_selected(set,automation_definition) 1 ; o idea(set,automation_definition) 1
@@ -15305,6 +15311,18 @@ E 0 -1 1 admit[D=add,K=feed,R=member] ; c asked(add,feed) 1 ; o go(add,feed) 1 ;
 E 0 -1 1 admit[D=add,K=feed,R=nina] ; c asked(add,feed) 1 ; o go(add,feed) 1 ; p asker(nina) 1
 E 0 -1 1 admit[D=add,K=feed,R=service] ; c asked(add,feed) 1 ; o go(add,feed) 1 ; p asker(service) 1
 E 0 -1 1 admit[D=add,K=feed,R=standing] ; c asked(add,feed) 1 ; o go(add,feed) 1 ; p asker(standing) 1
+E 0 -1 1 admit[D=set,K=supply,R=owner] ; c asked(set,supply) 1 ; o go(set,supply) 1 ; p asker(owner) 1
+E 0 -1 1 admit[D=set,K=supply,R=member] ; c asked(set,supply) 1 ; o go(set,supply) 1 ; p asker(member) 1
+E 0 -1 1 admit[D=set,K=supply,R=nina] ; c asked(set,supply) 1 ; o go(set,supply) 1 ; p asker(nina) 1
+E 0 -1 1 admit[D=set,K=supply,R=standing] ; c asked(set,supply) 1 ; o go(set,supply) 1 ; p asker(standing) 1
+E 0 -1 1 admit[D=set,K=food,R=owner] ; c asked(set,food) 1 ; o go(set,food) 1 ; p asker(owner) 1
+E 0 -1 1 admit[D=set,K=food,R=member] ; c asked(set,food) 1 ; o go(set,food) 1 ; p asker(member) 1
+E 0 -1 1 admit[D=set,K=food,R=nina] ; c asked(set,food) 1 ; o go(set,food) 1 ; p asker(nina) 1
+E 0 -1 1 admit[D=set,K=food,R=standing] ; c asked(set,food) 1 ; o go(set,food) 1 ; p asker(standing) 1
+E 0 -1 1 admit[D=set,K=cleaner,R=owner] ; c asked(set,cleaner) 1 ; o go(set,cleaner) 1 ; p asker(owner) 1
+E 0 -1 1 admit[D=set,K=cleaner,R=member] ; c asked(set,cleaner) 1 ; o go(set,cleaner) 1 ; p asker(member) 1
+E 0 -1 1 admit[D=set,K=cleaner,R=nina] ; c asked(set,cleaner) 1 ; o go(set,cleaner) 1 ; p asker(nina) 1
+E 0 -1 1 admit[D=set,K=cleaner,R=standing] ; c asked(set,cleaner) 1 ; o go(set,cleaner) 1 ; p asker(standing) 1
 E 0 -1 1 admit[D=set,K=function,R=owner] ; c asked(set,function) 1 ; o go(set,function) 1 ; p asker(owner) 1
 E 0 -1 1 admit[D=set,K=function,R=member] ; c asked(set,function) 1 ; o go(set,function) 1 ; p asker(member) 1
 E 0 -1 1 admit[D=set,K=function,R=nina] ; c asked(set,function) 1 ; o go(set,function) 1 ; p asker(nina) 1
@@ -16443,6 +16461,21 @@ E 0 -1 1 leave[D=remove,K=feed,F=supposition] ; c mentioned(remove,feed) 1 ; o l
 E 0 -1 1 leave[D=remove,K=feed,F=withdrawal] ; c mentioned(remove,feed) 1 ; o left(remove,feed) 1 ; p saying(withdrawal) 1
 E 0 -1 1 leave[D=remove,K=feed,F=report] ; c mentioned(remove,feed) 1 ; o left(remove,feed) 1 ; p saying(report) 1
 E 0 -1 1 leave[D=remove,K=feed,F=farewell] ; c mentioned(remove,feed) 1 ; o left(remove,feed) 1 ; p saying(farewell) 1
+E 0 -1 1 leave[D=set,K=supply,F=question] ; c mentioned(set,supply) 1 ; o left(set,supply) 1 ; p saying(question) 1
+E 0 -1 1 leave[D=set,K=supply,F=supposition] ; c mentioned(set,supply) 1 ; o left(set,supply) 1 ; p saying(supposition) 1
+E 0 -1 1 leave[D=set,K=supply,F=withdrawal] ; c mentioned(set,supply) 1 ; o left(set,supply) 1 ; p saying(withdrawal) 1
+E 0 -1 1 leave[D=set,K=supply,F=report] ; c mentioned(set,supply) 1 ; o left(set,supply) 1 ; p saying(report) 1
+E 0 -1 1 leave[D=set,K=supply,F=farewell] ; c mentioned(set,supply) 1 ; o left(set,supply) 1 ; p saying(farewell) 1
+E 0 -1 1 leave[D=set,K=food,F=question] ; c mentioned(set,food) 1 ; o left(set,food) 1 ; p saying(question) 1
+E 0 -1 1 leave[D=set,K=food,F=supposition] ; c mentioned(set,food) 1 ; o left(set,food) 1 ; p saying(supposition) 1
+E 0 -1 1 leave[D=set,K=food,F=withdrawal] ; c mentioned(set,food) 1 ; o left(set,food) 1 ; p saying(withdrawal) 1
+E 0 -1 1 leave[D=set,K=food,F=report] ; c mentioned(set,food) 1 ; o left(set,food) 1 ; p saying(report) 1
+E 0 -1 1 leave[D=set,K=food,F=farewell] ; c mentioned(set,food) 1 ; o left(set,food) 1 ; p saying(farewell) 1
+E 0 -1 1 leave[D=set,K=cleaner,F=question] ; c mentioned(set,cleaner) 1 ; o left(set,cleaner) 1 ; p saying(question) 1
+E 0 -1 1 leave[D=set,K=cleaner,F=supposition] ; c mentioned(set,cleaner) 1 ; o left(set,cleaner) 1 ; p saying(supposition) 1
+E 0 -1 1 leave[D=set,K=cleaner,F=withdrawal] ; c mentioned(set,cleaner) 1 ; o left(set,cleaner) 1 ; p saying(withdrawal) 1
+E 0 -1 1 leave[D=set,K=cleaner,F=report] ; c mentioned(set,cleaner) 1 ; o left(set,cleaner) 1 ; p saying(report) 1
+E 0 -1 1 leave[D=set,K=cleaner,F=farewell] ; c mentioned(set,cleaner) 1 ; o left(set,cleaner) 1 ; p saying(farewell) 1
 E 0 -1 1 leave[D=set,K=plan,F=question] ; c mentioned(set,plan) 1 ; o left(set,plan) 1 ; p saying(question) 1
 E 0 -1 1 leave[D=set,K=plan,F=supposition] ; c mentioned(set,plan) 1 ; o left(set,plan) 1 ; p saying(supposition) 1
 E 0 -1 1 leave[D=set,K=plan,F=withdrawal] ; c mentioned(set,plan) 1 ; o left(set,plan) 1 ; p saying(withdrawal) 1
@@ -16903,6 +16936,9 @@ E 0 -1 1 hear[D=remove,K=calendar,F=statement,N=note] ; c mentioned(remove,calen
 E 0 -1 1 hear[D=remove,K=document,F=statement,N=note] ; c mentioned(remove,document) 1 ; o left(remove,document) 1 ; p saying(statement) 1
 E 0 -1 1 hear[D=remove,K=document_collection,F=statement,N=note] ; c mentioned(remove,document_collection) 1 ; o left(remove,document_collection) 1 ; p saying(statement) 1
 E 0 -1 1 hear[D=remove,K=feed,F=statement,N=note] ; c mentioned(remove,feed) 1 ; o left(remove,feed) 1 ; p saying(statement) 1
+E 0 -1 1 hear[D=set,K=supply,F=statement,N=note] ; c mentioned(set,supply) 1 ; o left(set,supply) 1 ; p saying(statement) 1
+E 0 -1 1 hear[D=set,K=food,F=statement,N=note] ; c mentioned(set,food) 1 ; o left(set,food) 1 ; p saying(statement) 1
+E 0 -1 1 hear[D=set,K=cleaner,F=statement,N=note] ; c mentioned(set,cleaner) 1 ; o left(set,cleaner) 1 ; p saying(statement) 1
 E 0 -1 1 hear[D=set,K=plan,F=statement,N=note] ; c mentioned(set,plan) 1 ; o left(set,plan) 1 ; p saying(statement) 1
 E 0 -1 1 hear[D=set,K=appointment,F=statement,N=note] ; c mentioned(set,appointment) 1 ; o left(set,appointment) 1 ; p saying(statement) 1
 E 0 -1 1 hear[D=set,K=automation_definition,F=statement,N=note] ; c mentioned(set,automation_definition) 1 ; o left(set,automation_definition) 1 ; p saying(statement) 1
@@ -17064,6 +17100,9 @@ E 0 -1 1 step[D=add,K=calendar,F=step] ; c mentioned(add,calendar) 1 ; o asked(a
 E 0 -1 1 step[D=add,K=document,F=step] ; c mentioned(add,document) 1 ; o asked(add,document) 1 ; p saying(step) 1
 E 0 -1 1 step[D=add,K=document_collection,F=step] ; c mentioned(add,document_collection) 1 ; o asked(add,document_collection) 1 ; p saying(step) 1
 E 0 -1 1 step[D=add,K=feed,F=step] ; c mentioned(add,feed) 1 ; o asked(add,feed) 1 ; p saying(step) 1
+E 0 -1 1 step[D=set,K=supply,F=step] ; c mentioned(set,supply) 1 ; o asked(set,supply) 1 ; p saying(step) 1
+E 0 -1 1 step[D=set,K=food,F=step] ; c mentioned(set,food) 1 ; o asked(set,food) 1 ; p saying(step) 1
+E 0 -1 1 step[D=set,K=cleaner,F=step] ; c mentioned(set,cleaner) 1 ; o asked(set,cleaner) 1 ; p saying(step) 1
 E 0 -1 1 step[D=set,K=function,F=step] ; c mentioned(set,function) 1 ; o asked(set,function) 1 ; p saying(step) 1
 E 0 -1 1 step[D=set,K=play,F=step] ; c mentioned(set,play) 1 ; o asked(set,play) 1 ; p saying(step) 1
 E 0 -1 1 step[D=set,K=music,F=step] ; c mentioned(set,music) 1 ; o asked(set,music) 1 ; p saying(step) 1
@@ -17310,6 +17349,9 @@ E 0 -1 1 unheard[D=remove,K=calendar] ; c mentioned(remove,calendar) 1 ; o doubt
 E 0 -1 1 unheard[D=remove,K=document] ; c mentioned(remove,document) 1 ; o doubt(remove,document) 1 held(remove,document) 1 ; p unquoted(remove,document) 1
 E 0 -1 1 unheard[D=remove,K=document_collection] ; c mentioned(remove,document_collection) 1 ; o doubt(remove,document_collection) 1 held(remove,document_collection) 1 ; p unquoted(remove,document_collection) 1
 E 0 -1 1 unheard[D=remove,K=feed] ; c mentioned(remove,feed) 1 ; o doubt(remove,feed) 1 held(remove,feed) 1 ; p unquoted(remove,feed) 1
+E 0 -1 1 unheard[D=set,K=supply] ; c mentioned(set,supply) 1 ; o doubt(set,supply) 1 held(set,supply) 1 ; p unquoted(set,supply) 1
+E 0 -1 1 unheard[D=set,K=food] ; c mentioned(set,food) 1 ; o doubt(set,food) 1 held(set,food) 1 ; p unquoted(set,food) 1
+E 0 -1 1 unheard[D=set,K=cleaner] ; c mentioned(set,cleaner) 1 ; o doubt(set,cleaner) 1 held(set,cleaner) 1 ; p unquoted(set,cleaner) 1
 E 0 -1 1 unheard[D=set,K=plan] ; c mentioned(set,plan) 1 ; o doubt(set,plan) 1 held(set,plan) 1 ; p unquoted(set,plan) 1
 E 0 -1 1 unheard[D=set,K=appointment] ; c mentioned(set,appointment) 1 ; o doubt(set,appointment) 1 held(set,appointment) 1 ; p unquoted(set,appointment) 1
 E 0 -1 1 unheard[D=set,K=automation_definition] ; c mentioned(set,automation_definition) 1 ; o doubt(set,automation_definition) 1 held(set,automation_definition) 1 ; p unquoted(set,automation_definition) 1
@@ -17529,6 +17571,9 @@ E 0 -1 1 defer[D=remove,K=calendar,F=condition] ; c mentioned(remove,calendar) 1
 E 0 -1 1 defer[D=remove,K=document,F=condition] ; c mentioned(remove,document) 1 ; o deferred(remove,document) 1 ; p saying(condition) 1
 E 0 -1 1 defer[D=remove,K=document_collection,F=condition] ; c mentioned(remove,document_collection) 1 ; o deferred(remove,document_collection) 1 ; p saying(condition) 1
 E 0 -1 1 defer[D=remove,K=feed,F=condition] ; c mentioned(remove,feed) 1 ; o deferred(remove,feed) 1 ; p saying(condition) 1
+E 0 -1 1 defer[D=set,K=supply,F=condition] ; c mentioned(set,supply) 1 ; o deferred(set,supply) 1 ; p saying(condition) 1
+E 0 -1 1 defer[D=set,K=food,F=condition] ; c mentioned(set,food) 1 ; o deferred(set,food) 1 ; p saying(condition) 1
+E 0 -1 1 defer[D=set,K=cleaner,F=condition] ; c mentioned(set,cleaner) 1 ; o deferred(set,cleaner) 1 ; p saying(condition) 1
 E 0 -1 1 defer[D=set,K=plan,F=condition] ; c mentioned(set,plan) 1 ; o deferred(set,plan) 1 ; p saying(condition) 1
 E 0 -1 1 defer[D=set,K=appointment,F=condition] ; c mentioned(set,appointment) 1 ; o deferred(set,appointment) 1 ; p saying(condition) 1
 E 0 -1 1 defer[D=set,K=automation_definition,F=condition] ; c mentioned(set,automation_definition) 1 ; o deferred(set,automation_definition) 1 ; p saying(condition) 1
@@ -17699,6 +17744,9 @@ E 0 -1 1 again[D=remove,K=calendar] ; c resent(remove,calendar) 1 ; o asked(remo
 E 0 -1 1 again[D=remove,K=document] ; c resent(remove,document) 1 ; o asked(remove,document) 1
 E 0 -1 1 again[D=remove,K=document_collection] ; c resent(remove,document_collection) 1 ; o asked(remove,document_collection) 1
 E 0 -1 1 again[D=remove,K=feed] ; c resent(remove,feed) 1 ; o asked(remove,feed) 1
+E 0 -1 1 again[D=set,K=supply] ; c resent(set,supply) 1 ; o asked(set,supply) 1
+E 0 -1 1 again[D=set,K=food] ; c resent(set,food) 1 ; o asked(set,food) 1
+E 0 -1 1 again[D=set,K=cleaner] ; c resent(set,cleaner) 1 ; o asked(set,cleaner) 1
 E 0 -1 1 again[D=set,K=plan] ; c resent(set,plan) 1 ; o asked(set,plan) 1
 E 0 -1 1 again[D=set,K=appointment] ; c resent(set,appointment) 1 ; o asked(set,appointment) 1
 E 0 -1 1 again[D=set,K=automation_definition] ; c resent(set,automation_definition) 1 ; o asked(set,automation_definition) 1
@@ -17986,6 +18034,9 @@ E 0 -1 1 lend[D=reserve,K=journey,E=release] ; c lent(reserve,journey) 1 ; o ask
 E 0 -1 1 lend[D=reserve,K=leg,E=release] ; c lent(reserve,leg) 1 ; o asked(reserve,leg) 1 owed(release,leg) 1
 E 0 -1 1 lend[D=release,K=journey,E=reserve] ; c lent(release,journey) 1 ; o asked(release,journey) 1 owed(reserve,journey) 1
 E 0 -1 1 lend[D=release,K=leg,E=reserve] ; c lent(release,leg) 1 ; o asked(release,leg) 1 owed(reserve,leg) 1
+E 0 -1 1 lend_state[D=set,K=supply] ; c lent(set,supply) 1 ; o asked(set,supply) 1 owed_as_was(set,supply) 1
+E 0 -1 1 lend_state[D=set,K=food] ; c lent(set,food) 1 ; o asked(set,food) 1 owed_as_was(set,food) 1
+E 0 -1 1 lend_state[D=set,K=cleaner] ; c lent(set,cleaner) 1 ; o asked(set,cleaner) 1 owed_as_was(set,cleaner) 1
 E 0 -1 1 lend_state[D=set,K=plan] ; c lent(set,plan) 1 ; o asked(set,plan) 1 owed_as_was(set,plan) 1
 E 0 -1 1 lend_state[D=set,K=appointment] ; c lent(set,appointment) 1 ; o asked(set,appointment) 1 owed_as_was(set,appointment) 1
 E 0 -1 1 lend_state[D=set,K=automation_definition] ; c lent(set,automation_definition) 1 ; o asked(set,automation_definition) 1 owed_as_was(set,automation_definition) 1
@@ -18203,6 +18254,9 @@ E 0 -1 1 take_back[D=reserve,K=journey,E=release] ; c taken_back(reserve,journey
 E 0 -1 1 take_back[D=reserve,K=leg,E=release] ; c taken_back(reserve,leg) 1 ; o asked(release,leg) 1
 E 0 -1 1 take_back[D=release,K=journey,E=reserve] ; c taken_back(release,journey) 1 ; o asked(reserve,journey) 1
 E 0 -1 1 take_back[D=release,K=leg,E=reserve] ; c taken_back(release,leg) 1 ; o asked(reserve,leg) 1
+E 0 -1 1 take_back_state[D=set,K=supply] ; c taken_back(set,supply) 1 ; o as_was(set,supply) 1 asked(set,supply) 1
+E 0 -1 1 take_back_state[D=set,K=food] ; c taken_back(set,food) 1 ; o as_was(set,food) 1 asked(set,food) 1
+E 0 -1 1 take_back_state[D=set,K=cleaner] ; c taken_back(set,cleaner) 1 ; o as_was(set,cleaner) 1 asked(set,cleaner) 1
 E 0 -1 1 take_back_state[D=set,K=plan] ; c taken_back(set,plan) 1 ; o as_was(set,plan) 1 asked(set,plan) 1
 E 0 -1 1 take_back_state[D=set,K=appointment] ; c taken_back(set,appointment) 1 ; o as_was(set,appointment) 1 asked(set,appointment) 1
 E 0 -1 1 take_back_state[D=set,K=automation_definition] ; c taken_back(set,automation_definition) 1 ; o as_was(set,automation_definition) 1 asked(set,automation_definition) 1
@@ -19600,6 +19654,12 @@ E 0 -1 1 bar[D=remove,K=document_collection,R=guest] ; c asked(remove,document_c
 E 0 -1 1 bar[D=remove,K=document_collection,R=service] ; c asked(remove,document_collection) 1 ; o turned_away(remove,document_collection) 1 ; p asker(service) 1
 E 0 -1 1 bar[D=remove,K=feed,R=guest] ; c asked(remove,feed) 1 ; o turned_away(remove,feed) 1 ; p asker(guest) 1
 E 0 -1 1 bar[D=remove,K=feed,R=service] ; c asked(remove,feed) 1 ; o turned_away(remove,feed) 1 ; p asker(service) 1
+E 0 -1 1 bar[D=set,K=supply,R=guest] ; c asked(set,supply) 1 ; o turned_away(set,supply) 1 ; p asker(guest) 1
+E 0 -1 1 bar[D=set,K=supply,R=service] ; c asked(set,supply) 1 ; o turned_away(set,supply) 1 ; p asker(service) 1
+E 0 -1 1 bar[D=set,K=food,R=guest] ; c asked(set,food) 1 ; o turned_away(set,food) 1 ; p asker(guest) 1
+E 0 -1 1 bar[D=set,K=food,R=service] ; c asked(set,food) 1 ; o turned_away(set,food) 1 ; p asker(service) 1
+E 0 -1 1 bar[D=set,K=cleaner,R=guest] ; c asked(set,cleaner) 1 ; o turned_away(set,cleaner) 1 ; p asker(guest) 1
+E 0 -1 1 bar[D=set,K=cleaner,R=service] ; c asked(set,cleaner) 1 ; o turned_away(set,cleaner) 1 ; p asker(service) 1
 E 0 -1 1 bar[D=set,K=plan,R=guest] ; c asked(set,plan) 1 ; o turned_away(set,plan) 1 ; p asker(guest) 1
 E 0 -1 1 bar[D=set,K=plan,R=service] ; c asked(set,plan) 1 ; o turned_away(set,plan) 1 ; p asker(service) 1
 E 0 -1 1 bar[D=set,K=appointment,R=guest] ; c asked(set,appointment) 1 ; o turned_away(set,appointment) 1 ; p asker(guest) 1
@@ -19825,6 +19885,9 @@ E 0 -1 1 own[D=add,K=calendar] ; c idea(add,calendar) 1 ; o propose(add,calendar
 E 0 -1 1 own[D=add,K=document] ; c idea(add,document) 1 ; o propose(add,document) 1
 E 0 -1 1 own[D=add,K=document_collection] ; c idea(add,document_collection) 1 ; o propose(add,document_collection) 1
 E 0 -1 1 own[D=add,K=feed] ; c idea(add,feed) 1 ; o propose(add,feed) 1
+E 0 -1 1 own[D=set,K=supply] ; c idea(set,supply) 1 ; o propose(set,supply) 1
+E 0 -1 1 own[D=set,K=food] ; c idea(set,food) 1 ; o propose(set,food) 1
+E 0 -1 1 own[D=set,K=cleaner] ; c idea(set,cleaner) 1 ; o propose(set,cleaner) 1
 E 0 -1 1 own[D=set,K=function] ; c idea(set,function) 1 ; o propose(set,function) 1
 E 0 -1 1 own[D=set,K=play] ; c idea(set,play) 1 ; o propose(set,play) 1
 E 0 -1 1 own[D=set,K=music] ; c idea(set,music) 1 ; o propose(set,music) 1
@@ -21479,6 +21542,9 @@ E 0 -1 1 advised[D=remove,K=calendar] ; c advice(remove,calendar) 1 ; o suggest(
 E 0 -1 1 advised[D=remove,K=document] ; c advice(remove,document) 1 ; o suggest(remove,document) 1
 E 0 -1 1 advised[D=remove,K=document_collection] ; c advice(remove,document_collection) 1 ; o suggest(remove,document_collection) 1
 E 0 -1 1 advised[D=remove,K=feed] ; c advice(remove,feed) 1 ; o suggest(remove,feed) 1
+E 0 -1 1 advised[D=set,K=supply] ; c advice(set,supply) 1 ; o suggest(set,supply) 1
+E 0 -1 1 advised[D=set,K=food] ; c advice(set,food) 1 ; o suggest(set,food) 1
+E 0 -1 1 advised[D=set,K=cleaner] ; c advice(set,cleaner) 1 ; o suggest(set,cleaner) 1
 E 0 -1 1 advised[D=set,K=plan] ; c advice(set,plan) 1 ; o suggest(set,plan) 1
 E 0 -1 1 advised[D=set,K=appointment] ; c advice(set,appointment) 1 ; o suggest(set,appointment) 1
 E 0 -1 1 advised[D=set,K=automation_definition] ; c advice(set,automation_definition) 1 ; o suggest(set,automation_definition) 1
@@ -22471,6 +22537,15 @@ E 0 -1 1 by_request[D=remove,K=document_collection,W=plugin] ; c confirm_asked(r
 E 0 -1 1 by_request[D=remove,K=feed,W=rules] ; c confirm_asked(remove,feed,rules) 1 ; o release(remove,feed) 1 ; p requested(remove,feed) 1
 E 0 -1 1 by_request[D=remove,K=feed,W=provider] ; c confirm_asked(remove,feed,provider) 1 ; o release(remove,feed) 1 ; p requested(remove,feed) 1
 E 0 -1 1 by_request[D=remove,K=feed,W=plugin] ; c confirm_asked(remove,feed,plugin) 1 ; o release(remove,feed) 1 ; p requested(remove,feed) 1
+E 0 -1 1 by_request[D=set,K=supply,W=rules] ; c confirm_asked(set,supply,rules) 1 ; o release(set,supply) 1 ; p requested(set,supply) 1
+E 0 -1 1 by_request[D=set,K=supply,W=provider] ; c confirm_asked(set,supply,provider) 1 ; o release(set,supply) 1 ; p requested(set,supply) 1
+E 0 -1 1 by_request[D=set,K=supply,W=plugin] ; c confirm_asked(set,supply,plugin) 1 ; o release(set,supply) 1 ; p requested(set,supply) 1
+E 0 -1 1 by_request[D=set,K=food,W=rules] ; c confirm_asked(set,food,rules) 1 ; o release(set,food) 1 ; p requested(set,food) 1
+E 0 -1 1 by_request[D=set,K=food,W=provider] ; c confirm_asked(set,food,provider) 1 ; o release(set,food) 1 ; p requested(set,food) 1
+E 0 -1 1 by_request[D=set,K=food,W=plugin] ; c confirm_asked(set,food,plugin) 1 ; o release(set,food) 1 ; p requested(set,food) 1
+E 0 -1 1 by_request[D=set,K=cleaner,W=rules] ; c confirm_asked(set,cleaner,rules) 1 ; o release(set,cleaner) 1 ; p requested(set,cleaner) 1
+E 0 -1 1 by_request[D=set,K=cleaner,W=provider] ; c confirm_asked(set,cleaner,provider) 1 ; o release(set,cleaner) 1 ; p requested(set,cleaner) 1
+E 0 -1 1 by_request[D=set,K=cleaner,W=plugin] ; c confirm_asked(set,cleaner,plugin) 1 ; o release(set,cleaner) 1 ; p requested(set,cleaner) 1
 E 0 -1 1 by_request[D=set,K=plan,W=rules] ; c confirm_asked(set,plan,rules) 1 ; o release(set,plan) 1 ; p requested(set,plan) 1
 E 0 -1 1 by_request[D=set,K=plan,W=provider] ; c confirm_asked(set,plan,provider) 1 ; o release(set,plan) 1 ; p requested(set,plan) 1
 E 0 -1 1 by_request[D=set,K=plan,W=plugin] ; c confirm_asked(set,plan,plugin) 1 ; o release(set,plan) 1 ; p requested(set,plan) 1
@@ -22810,6 +22885,9 @@ E 0 -1 1 by_owner_near[D=remove,K=calendar] ; c confirm_asked(remove,calendar,ru
 E 0 -1 1 by_owner_near[D=remove,K=document] ; c confirm_asked(remove,document,rules) 1 ; o consented(remove,document) 1 ; p office_consent 1 owner_near 1
 E 0 -1 1 by_owner_near[D=remove,K=document_collection] ; c confirm_asked(remove,document_collection,rules) 1 ; o consented(remove,document_collection) 1 ; p office_consent 1 owner_near 1
 E 0 -1 1 by_owner_near[D=remove,K=feed] ; c confirm_asked(remove,feed,rules) 1 ; o consented(remove,feed) 1 ; p office_consent 1 owner_near 1
+E 0 -1 1 by_owner_near[D=set,K=supply] ; c confirm_asked(set,supply,rules) 1 ; o consented(set,supply) 1 ; p office_consent 1 owner_near 1
+E 0 -1 1 by_owner_near[D=set,K=food] ; c confirm_asked(set,food,rules) 1 ; o consented(set,food) 1 ; p office_consent 1 owner_near 1
+E 0 -1 1 by_owner_near[D=set,K=cleaner] ; c confirm_asked(set,cleaner,rules) 1 ; o consented(set,cleaner) 1 ; p office_consent 1 owner_near 1
 E 0 -1 1 by_owner_near[D=set,K=plan] ; c confirm_asked(set,plan,rules) 1 ; o consented(set,plan) 1 ; p office_consent 1 owner_near 1
 E 0 -1 1 by_owner_near[D=set,K=appointment] ; c confirm_asked(set,appointment,rules) 1 ; o consented(set,appointment) 1 ; p office_consent 1 owner_near 1
 E 0 -1 1 by_owner_near[D=set,K=automation_definition] ; c confirm_asked(set,automation_definition,rules) 1 ; o consented(set,automation_definition) 1 ; p office_consent 1 owner_near 1
@@ -23506,6 +23584,18 @@ E 0 -1 1 answered[D=remove,K=feed,W=provider,C=room] ; c ask_person(remove,feed,
 E 0 -1 1 answered[D=remove,K=feed,W=provider,C=direct] ; c ask_person(remove,feed,provider) 1 confirm_given(remove,feed,direct) 1 ; o release(remove,feed) 1
 E 0 -1 1 answered[D=remove,K=feed,W=plugin,C=room] ; c ask_person(remove,feed,plugin) 1 confirm_given(remove,feed,room) 1 ; o release(remove,feed) 1
 E 0 -1 1 answered[D=remove,K=feed,W=plugin,C=direct] ; c ask_person(remove,feed,plugin) 1 confirm_given(remove,feed,direct) 1 ; o release(remove,feed) 1
+E 0 -1 1 answered[D=set,K=supply,W=provider,C=room] ; c ask_person(set,supply,provider) 1 confirm_given(set,supply,room) 1 ; o release(set,supply) 1
+E 0 -1 1 answered[D=set,K=supply,W=provider,C=direct] ; c ask_person(set,supply,provider) 1 confirm_given(set,supply,direct) 1 ; o release(set,supply) 1
+E 0 -1 1 answered[D=set,K=supply,W=plugin,C=room] ; c ask_person(set,supply,plugin) 1 confirm_given(set,supply,room) 1 ; o release(set,supply) 1
+E 0 -1 1 answered[D=set,K=supply,W=plugin,C=direct] ; c ask_person(set,supply,plugin) 1 confirm_given(set,supply,direct) 1 ; o release(set,supply) 1
+E 0 -1 1 answered[D=set,K=food,W=provider,C=room] ; c ask_person(set,food,provider) 1 confirm_given(set,food,room) 1 ; o release(set,food) 1
+E 0 -1 1 answered[D=set,K=food,W=provider,C=direct] ; c ask_person(set,food,provider) 1 confirm_given(set,food,direct) 1 ; o release(set,food) 1
+E 0 -1 1 answered[D=set,K=food,W=plugin,C=room] ; c ask_person(set,food,plugin) 1 confirm_given(set,food,room) 1 ; o release(set,food) 1
+E 0 -1 1 answered[D=set,K=food,W=plugin,C=direct] ; c ask_person(set,food,plugin) 1 confirm_given(set,food,direct) 1 ; o release(set,food) 1
+E 0 -1 1 answered[D=set,K=cleaner,W=provider,C=room] ; c ask_person(set,cleaner,provider) 1 confirm_given(set,cleaner,room) 1 ; o release(set,cleaner) 1
+E 0 -1 1 answered[D=set,K=cleaner,W=provider,C=direct] ; c ask_person(set,cleaner,provider) 1 confirm_given(set,cleaner,direct) 1 ; o release(set,cleaner) 1
+E 0 -1 1 answered[D=set,K=cleaner,W=plugin,C=room] ; c ask_person(set,cleaner,plugin) 1 confirm_given(set,cleaner,room) 1 ; o release(set,cleaner) 1
+E 0 -1 1 answered[D=set,K=cleaner,W=plugin,C=direct] ; c ask_person(set,cleaner,plugin) 1 confirm_given(set,cleaner,direct) 1 ; o release(set,cleaner) 1
 E 0 -1 1 answered[D=set,K=plan,W=provider,C=room] ; c ask_person(set,plan,provider) 1 confirm_given(set,plan,room) 1 ; o release(set,plan) 1
 E 0 -1 1 answered[D=set,K=plan,W=provider,C=direct] ; c ask_person(set,plan,provider) 1 confirm_given(set,plan,direct) 1 ; o release(set,plan) 1
 E 0 -1 1 answered[D=set,K=plan,W=plugin,C=room] ; c ask_person(set,plan,plugin) 1 confirm_given(set,plan,room) 1 ; o release(set,plan) 1
@@ -24064,6 +24154,12 @@ E 0 -1 1 answered_rules[D=remove,K=document_collection,C=room] ; c ask_person(re
 E 0 -1 1 answered_rules[D=remove,K=document_collection,C=direct] ; c ask_person(remove,document_collection,rules) 1 confirm_given(remove,document_collection,direct) 1 ; o consented(remove,document_collection) 1
 E 0 -1 1 answered_rules[D=remove,K=feed,C=room] ; c ask_person(remove,feed,rules) 1 confirm_given(remove,feed,room) 1 ; o consented(remove,feed) 1
 E 0 -1 1 answered_rules[D=remove,K=feed,C=direct] ; c ask_person(remove,feed,rules) 1 confirm_given(remove,feed,direct) 1 ; o consented(remove,feed) 1
+E 0 -1 1 answered_rules[D=set,K=supply,C=room] ; c ask_person(set,supply,rules) 1 confirm_given(set,supply,room) 1 ; o consented(set,supply) 1
+E 0 -1 1 answered_rules[D=set,K=supply,C=direct] ; c ask_person(set,supply,rules) 1 confirm_given(set,supply,direct) 1 ; o consented(set,supply) 1
+E 0 -1 1 answered_rules[D=set,K=food,C=room] ; c ask_person(set,food,rules) 1 confirm_given(set,food,room) 1 ; o consented(set,food) 1
+E 0 -1 1 answered_rules[D=set,K=food,C=direct] ; c ask_person(set,food,rules) 1 confirm_given(set,food,direct) 1 ; o consented(set,food) 1
+E 0 -1 1 answered_rules[D=set,K=cleaner,C=room] ; c ask_person(set,cleaner,rules) 1 confirm_given(set,cleaner,room) 1 ; o consented(set,cleaner) 1
+E 0 -1 1 answered_rules[D=set,K=cleaner,C=direct] ; c ask_person(set,cleaner,rules) 1 confirm_given(set,cleaner,direct) 1 ; o consented(set,cleaner) 1
 E 0 -1 1 answered_rules[D=set,K=plan,C=room] ; c ask_person(set,plan,rules) 1 confirm_given(set,plan,room) 1 ; o consented(set,plan) 1
 E 0 -1 1 answered_rules[D=set,K=plan,C=direct] ; c ask_person(set,plan,rules) 1 confirm_given(set,plan,direct) 1 ; o consented(set,plan) 1
 E 0 -1 1 answered_rules[D=set,K=appointment,C=room] ; c ask_person(set,appointment,rules) 1 confirm_given(set,appointment,room) 1 ; o consented(set,appointment) 1
@@ -24820,6 +24916,18 @@ E 0 -1 1 answered_always[D=remove,K=feed,W=provider,C=room] ; c ask_person(remov
 E 0 -1 1 answered_always[D=remove,K=feed,W=provider,C=direct] ; c ask_person(remove,feed,provider) 1 confirm_always(remove,feed,direct) 1 ; o release_always(remove,feed) 1
 E 0 -1 1 answered_always[D=remove,K=feed,W=plugin,C=room] ; c ask_person(remove,feed,plugin) 1 confirm_always(remove,feed,room) 1 ; o release_always(remove,feed) 1
 E 0 -1 1 answered_always[D=remove,K=feed,W=plugin,C=direct] ; c ask_person(remove,feed,plugin) 1 confirm_always(remove,feed,direct) 1 ; o release_always(remove,feed) 1
+E 0 -1 1 answered_always[D=set,K=supply,W=provider,C=room] ; c ask_person(set,supply,provider) 1 confirm_always(set,supply,room) 1 ; o release_always(set,supply) 1
+E 0 -1 1 answered_always[D=set,K=supply,W=provider,C=direct] ; c ask_person(set,supply,provider) 1 confirm_always(set,supply,direct) 1 ; o release_always(set,supply) 1
+E 0 -1 1 answered_always[D=set,K=supply,W=plugin,C=room] ; c ask_person(set,supply,plugin) 1 confirm_always(set,supply,room) 1 ; o release_always(set,supply) 1
+E 0 -1 1 answered_always[D=set,K=supply,W=plugin,C=direct] ; c ask_person(set,supply,plugin) 1 confirm_always(set,supply,direct) 1 ; o release_always(set,supply) 1
+E 0 -1 1 answered_always[D=set,K=food,W=provider,C=room] ; c ask_person(set,food,provider) 1 confirm_always(set,food,room) 1 ; o release_always(set,food) 1
+E 0 -1 1 answered_always[D=set,K=food,W=provider,C=direct] ; c ask_person(set,food,provider) 1 confirm_always(set,food,direct) 1 ; o release_always(set,food) 1
+E 0 -1 1 answered_always[D=set,K=food,W=plugin,C=room] ; c ask_person(set,food,plugin) 1 confirm_always(set,food,room) 1 ; o release_always(set,food) 1
+E 0 -1 1 answered_always[D=set,K=food,W=plugin,C=direct] ; c ask_person(set,food,plugin) 1 confirm_always(set,food,direct) 1 ; o release_always(set,food) 1
+E 0 -1 1 answered_always[D=set,K=cleaner,W=provider,C=room] ; c ask_person(set,cleaner,provider) 1 confirm_always(set,cleaner,room) 1 ; o release_always(set,cleaner) 1
+E 0 -1 1 answered_always[D=set,K=cleaner,W=provider,C=direct] ; c ask_person(set,cleaner,provider) 1 confirm_always(set,cleaner,direct) 1 ; o release_always(set,cleaner) 1
+E 0 -1 1 answered_always[D=set,K=cleaner,W=plugin,C=room] ; c ask_person(set,cleaner,plugin) 1 confirm_always(set,cleaner,room) 1 ; o release_always(set,cleaner) 1
+E 0 -1 1 answered_always[D=set,K=cleaner,W=plugin,C=direct] ; c ask_person(set,cleaner,plugin) 1 confirm_always(set,cleaner,direct) 1 ; o release_always(set,cleaner) 1
 E 0 -1 1 answered_always[D=set,K=plan,W=provider,C=room] ; c ask_person(set,plan,provider) 1 confirm_always(set,plan,room) 1 ; o release_always(set,plan) 1
 E 0 -1 1 answered_always[D=set,K=plan,W=provider,C=direct] ; c ask_person(set,plan,provider) 1 confirm_always(set,plan,direct) 1 ; o release_always(set,plan) 1
 E 0 -1 1 answered_always[D=set,K=plan,W=plugin,C=room] ; c ask_person(set,plan,plugin) 1 confirm_always(set,plan,room) 1 ; o release_always(set,plan) 1
@@ -25378,6 +25486,12 @@ E 0 -1 1 answered_rules_always[D=remove,K=document_collection,C=room] ; c ask_pe
 E 0 -1 1 answered_rules_always[D=remove,K=document_collection,C=direct] ; c ask_person(remove,document_collection,rules) 1 confirm_always(remove,document_collection,direct) 1 ; o consented(remove,document_collection) 1
 E 0 -1 1 answered_rules_always[D=remove,K=feed,C=room] ; c ask_person(remove,feed,rules) 1 confirm_always(remove,feed,room) 1 ; o consented(remove,feed) 1
 E 0 -1 1 answered_rules_always[D=remove,K=feed,C=direct] ; c ask_person(remove,feed,rules) 1 confirm_always(remove,feed,direct) 1 ; o consented(remove,feed) 1
+E 0 -1 1 answered_rules_always[D=set,K=supply,C=room] ; c ask_person(set,supply,rules) 1 confirm_always(set,supply,room) 1 ; o consented(set,supply) 1
+E 0 -1 1 answered_rules_always[D=set,K=supply,C=direct] ; c ask_person(set,supply,rules) 1 confirm_always(set,supply,direct) 1 ; o consented(set,supply) 1
+E 0 -1 1 answered_rules_always[D=set,K=food,C=room] ; c ask_person(set,food,rules) 1 confirm_always(set,food,room) 1 ; o consented(set,food) 1
+E 0 -1 1 answered_rules_always[D=set,K=food,C=direct] ; c ask_person(set,food,rules) 1 confirm_always(set,food,direct) 1 ; o consented(set,food) 1
+E 0 -1 1 answered_rules_always[D=set,K=cleaner,C=room] ; c ask_person(set,cleaner,rules) 1 confirm_always(set,cleaner,room) 1 ; o consented(set,cleaner) 1
+E 0 -1 1 answered_rules_always[D=set,K=cleaner,C=direct] ; c ask_person(set,cleaner,rules) 1 confirm_always(set,cleaner,direct) 1 ; o consented(set,cleaner) 1
 E 0 -1 1 answered_rules_always[D=set,K=plan,C=room] ; c ask_person(set,plan,rules) 1 confirm_always(set,plan,room) 1 ; o consented(set,plan) 1
 E 0 -1 1 answered_rules_always[D=set,K=plan,C=direct] ; c ask_person(set,plan,rules) 1 confirm_always(set,plan,direct) 1 ; o consented(set,plan) 1
 E 0 -1 1 answered_rules_always[D=set,K=appointment,C=room] ; c ask_person(set,appointment,rules) 1 confirm_always(set,appointment,room) 1 ; o consented(set,appointment) 1
@@ -26452,6 +26566,24 @@ E 0 -1 1 declined[D=remove,K=feed,W=provider,C=room] ; c ask_person(remove,feed,
 E 0 -1 1 declined[D=remove,K=feed,W=provider,C=direct] ; c ask_person(remove,feed,provider) 1 confirm_refused(remove,feed,direct) 1 ; o drop(remove,feed) 1
 E 0 -1 1 declined[D=remove,K=feed,W=plugin,C=room] ; c ask_person(remove,feed,plugin) 1 confirm_refused(remove,feed,room) 1 ; o drop(remove,feed) 1
 E 0 -1 1 declined[D=remove,K=feed,W=plugin,C=direct] ; c ask_person(remove,feed,plugin) 1 confirm_refused(remove,feed,direct) 1 ; o drop(remove,feed) 1
+E 0 -1 1 declined[D=set,K=supply,W=rules,C=room] ; c ask_person(set,supply,rules) 1 confirm_refused(set,supply,room) 1 ; o drop(set,supply) 1
+E 0 -1 1 declined[D=set,K=supply,W=rules,C=direct] ; c ask_person(set,supply,rules) 1 confirm_refused(set,supply,direct) 1 ; o drop(set,supply) 1
+E 0 -1 1 declined[D=set,K=supply,W=provider,C=room] ; c ask_person(set,supply,provider) 1 confirm_refused(set,supply,room) 1 ; o drop(set,supply) 1
+E 0 -1 1 declined[D=set,K=supply,W=provider,C=direct] ; c ask_person(set,supply,provider) 1 confirm_refused(set,supply,direct) 1 ; o drop(set,supply) 1
+E 0 -1 1 declined[D=set,K=supply,W=plugin,C=room] ; c ask_person(set,supply,plugin) 1 confirm_refused(set,supply,room) 1 ; o drop(set,supply) 1
+E 0 -1 1 declined[D=set,K=supply,W=plugin,C=direct] ; c ask_person(set,supply,plugin) 1 confirm_refused(set,supply,direct) 1 ; o drop(set,supply) 1
+E 0 -1 1 declined[D=set,K=food,W=rules,C=room] ; c ask_person(set,food,rules) 1 confirm_refused(set,food,room) 1 ; o drop(set,food) 1
+E 0 -1 1 declined[D=set,K=food,W=rules,C=direct] ; c ask_person(set,food,rules) 1 confirm_refused(set,food,direct) 1 ; o drop(set,food) 1
+E 0 -1 1 declined[D=set,K=food,W=provider,C=room] ; c ask_person(set,food,provider) 1 confirm_refused(set,food,room) 1 ; o drop(set,food) 1
+E 0 -1 1 declined[D=set,K=food,W=provider,C=direct] ; c ask_person(set,food,provider) 1 confirm_refused(set,food,direct) 1 ; o drop(set,food) 1
+E 0 -1 1 declined[D=set,K=food,W=plugin,C=room] ; c ask_person(set,food,plugin) 1 confirm_refused(set,food,room) 1 ; o drop(set,food) 1
+E 0 -1 1 declined[D=set,K=food,W=plugin,C=direct] ; c ask_person(set,food,plugin) 1 confirm_refused(set,food,direct) 1 ; o drop(set,food) 1
+E 0 -1 1 declined[D=set,K=cleaner,W=rules,C=room] ; c ask_person(set,cleaner,rules) 1 confirm_refused(set,cleaner,room) 1 ; o drop(set,cleaner) 1
+E 0 -1 1 declined[D=set,K=cleaner,W=rules,C=direct] ; c ask_person(set,cleaner,rules) 1 confirm_refused(set,cleaner,direct) 1 ; o drop(set,cleaner) 1
+E 0 -1 1 declined[D=set,K=cleaner,W=provider,C=room] ; c ask_person(set,cleaner,provider) 1 confirm_refused(set,cleaner,room) 1 ; o drop(set,cleaner) 1
+E 0 -1 1 declined[D=set,K=cleaner,W=provider,C=direct] ; c ask_person(set,cleaner,provider) 1 confirm_refused(set,cleaner,direct) 1 ; o drop(set,cleaner) 1
+E 0 -1 1 declined[D=set,K=cleaner,W=plugin,C=room] ; c ask_person(set,cleaner,plugin) 1 confirm_refused(set,cleaner,room) 1 ; o drop(set,cleaner) 1
+E 0 -1 1 declined[D=set,K=cleaner,W=plugin,C=direct] ; c ask_person(set,cleaner,plugin) 1 confirm_refused(set,cleaner,direct) 1 ; o drop(set,cleaner) 1
 E 0 -1 1 declined[D=set,K=plan,W=rules,C=room] ; c ask_person(set,plan,rules) 1 confirm_refused(set,plan,room) 1 ; o drop(set,plan) 1
 E 0 -1 1 declined[D=set,K=plan,W=rules,C=direct] ; c ask_person(set,plan,rules) 1 confirm_refused(set,plan,direct) 1 ; o drop(set,plan) 1
 E 0 -1 1 declined[D=set,K=plan,W=provider,C=room] ; c ask_person(set,plan,provider) 1 confirm_refused(set,plan,room) 1 ; o drop(set,plan) 1
@@ -27289,6 +27421,15 @@ E 0 -1 1 timed_out[D=remove,K=document_collection,W=plugin] ; c ask_person(remov
 E 0 -1 1 timed_out[D=remove,K=feed,W=rules] ; c ask_person(remove,feed,rules) 1 confirm_lapsed(remove,feed) 1 ; o drop(remove,feed) 1 unanswered(remove,feed) 1
 E 0 -1 1 timed_out[D=remove,K=feed,W=provider] ; c ask_person(remove,feed,provider) 1 confirm_lapsed(remove,feed) 1 ; o drop(remove,feed) 1 unanswered(remove,feed) 1
 E 0 -1 1 timed_out[D=remove,K=feed,W=plugin] ; c ask_person(remove,feed,plugin) 1 confirm_lapsed(remove,feed) 1 ; o drop(remove,feed) 1 unanswered(remove,feed) 1
+E 0 -1 1 timed_out[D=set,K=supply,W=rules] ; c ask_person(set,supply,rules) 1 confirm_lapsed(set,supply) 1 ; o drop(set,supply) 1 unanswered(set,supply) 1
+E 0 -1 1 timed_out[D=set,K=supply,W=provider] ; c ask_person(set,supply,provider) 1 confirm_lapsed(set,supply) 1 ; o drop(set,supply) 1 unanswered(set,supply) 1
+E 0 -1 1 timed_out[D=set,K=supply,W=plugin] ; c ask_person(set,supply,plugin) 1 confirm_lapsed(set,supply) 1 ; o drop(set,supply) 1 unanswered(set,supply) 1
+E 0 -1 1 timed_out[D=set,K=food,W=rules] ; c ask_person(set,food,rules) 1 confirm_lapsed(set,food) 1 ; o drop(set,food) 1 unanswered(set,food) 1
+E 0 -1 1 timed_out[D=set,K=food,W=provider] ; c ask_person(set,food,provider) 1 confirm_lapsed(set,food) 1 ; o drop(set,food) 1 unanswered(set,food) 1
+E 0 -1 1 timed_out[D=set,K=food,W=plugin] ; c ask_person(set,food,plugin) 1 confirm_lapsed(set,food) 1 ; o drop(set,food) 1 unanswered(set,food) 1
+E 0 -1 1 timed_out[D=set,K=cleaner,W=rules] ; c ask_person(set,cleaner,rules) 1 confirm_lapsed(set,cleaner) 1 ; o drop(set,cleaner) 1 unanswered(set,cleaner) 1
+E 0 -1 1 timed_out[D=set,K=cleaner,W=provider] ; c ask_person(set,cleaner,provider) 1 confirm_lapsed(set,cleaner) 1 ; o drop(set,cleaner) 1 unanswered(set,cleaner) 1
+E 0 -1 1 timed_out[D=set,K=cleaner,W=plugin] ; c ask_person(set,cleaner,plugin) 1 confirm_lapsed(set,cleaner) 1 ; o drop(set,cleaner) 1 unanswered(set,cleaner) 1
 E 0 -1 1 timed_out[D=set,K=plan,W=rules] ; c ask_person(set,plan,rules) 1 confirm_lapsed(set,plan) 1 ; o drop(set,plan) 1 unanswered(set,plan) 1
 E 0 -1 1 timed_out[D=set,K=plan,W=provider] ; c ask_person(set,plan,provider) 1 confirm_lapsed(set,plan) 1 ; o drop(set,plan) 1 unanswered(set,plan) 1
 E 0 -1 1 timed_out[D=set,K=plan,W=plugin] ; c ask_person(set,plan,plugin) 1 confirm_lapsed(set,plan) 1 ; o drop(set,plan) 1 unanswered(set,plan) 1
@@ -28900,6 +29041,33 @@ E 0 -1 1 not_a_yes[D=remove,K=feed,W=provider,C=model] ; c confirm_given(remove,
 E 0 -1 1 not_a_yes[D=remove,K=feed,W=plugin,C=group_chat] ; c confirm_given(remove,feed,group_chat) 1 ; o not_theirs(remove,feed,group_chat) 1 ; p ask_person(remove,feed,plugin) 1
 E 0 -1 1 not_a_yes[D=remove,K=feed,W=plugin,C=content] ; c confirm_given(remove,feed,content) 1 ; o not_theirs(remove,feed,content) 1 ; p ask_person(remove,feed,plugin) 1
 E 0 -1 1 not_a_yes[D=remove,K=feed,W=plugin,C=model] ; c confirm_given(remove,feed,model) 1 ; o not_theirs(remove,feed,model) 1 ; p ask_person(remove,feed,plugin) 1
+E 0 -1 1 not_a_yes[D=set,K=supply,W=rules,C=group_chat] ; c confirm_given(set,supply,group_chat) 1 ; o not_theirs(set,supply,group_chat) 1 ; p ask_person(set,supply,rules) 1
+E 0 -1 1 not_a_yes[D=set,K=supply,W=rules,C=content] ; c confirm_given(set,supply,content) 1 ; o not_theirs(set,supply,content) 1 ; p ask_person(set,supply,rules) 1
+E 0 -1 1 not_a_yes[D=set,K=supply,W=rules,C=model] ; c confirm_given(set,supply,model) 1 ; o not_theirs(set,supply,model) 1 ; p ask_person(set,supply,rules) 1
+E 0 -1 1 not_a_yes[D=set,K=supply,W=provider,C=group_chat] ; c confirm_given(set,supply,group_chat) 1 ; o not_theirs(set,supply,group_chat) 1 ; p ask_person(set,supply,provider) 1
+E 0 -1 1 not_a_yes[D=set,K=supply,W=provider,C=content] ; c confirm_given(set,supply,content) 1 ; o not_theirs(set,supply,content) 1 ; p ask_person(set,supply,provider) 1
+E 0 -1 1 not_a_yes[D=set,K=supply,W=provider,C=model] ; c confirm_given(set,supply,model) 1 ; o not_theirs(set,supply,model) 1 ; p ask_person(set,supply,provider) 1
+E 0 -1 1 not_a_yes[D=set,K=supply,W=plugin,C=group_chat] ; c confirm_given(set,supply,group_chat) 1 ; o not_theirs(set,supply,group_chat) 1 ; p ask_person(set,supply,plugin) 1
+E 0 -1 1 not_a_yes[D=set,K=supply,W=plugin,C=content] ; c confirm_given(set,supply,content) 1 ; o not_theirs(set,supply,content) 1 ; p ask_person(set,supply,plugin) 1
+E 0 -1 1 not_a_yes[D=set,K=supply,W=plugin,C=model] ; c confirm_given(set,supply,model) 1 ; o not_theirs(set,supply,model) 1 ; p ask_person(set,supply,plugin) 1
+E 0 -1 1 not_a_yes[D=set,K=food,W=rules,C=group_chat] ; c confirm_given(set,food,group_chat) 1 ; o not_theirs(set,food,group_chat) 1 ; p ask_person(set,food,rules) 1
+E 0 -1 1 not_a_yes[D=set,K=food,W=rules,C=content] ; c confirm_given(set,food,content) 1 ; o not_theirs(set,food,content) 1 ; p ask_person(set,food,rules) 1
+E 0 -1 1 not_a_yes[D=set,K=food,W=rules,C=model] ; c confirm_given(set,food,model) 1 ; o not_theirs(set,food,model) 1 ; p ask_person(set,food,rules) 1
+E 0 -1 1 not_a_yes[D=set,K=food,W=provider,C=group_chat] ; c confirm_given(set,food,group_chat) 1 ; o not_theirs(set,food,group_chat) 1 ; p ask_person(set,food,provider) 1
+E 0 -1 1 not_a_yes[D=set,K=food,W=provider,C=content] ; c confirm_given(set,food,content) 1 ; o not_theirs(set,food,content) 1 ; p ask_person(set,food,provider) 1
+E 0 -1 1 not_a_yes[D=set,K=food,W=provider,C=model] ; c confirm_given(set,food,model) 1 ; o not_theirs(set,food,model) 1 ; p ask_person(set,food,provider) 1
+E 0 -1 1 not_a_yes[D=set,K=food,W=plugin,C=group_chat] ; c confirm_given(set,food,group_chat) 1 ; o not_theirs(set,food,group_chat) 1 ; p ask_person(set,food,plugin) 1
+E 0 -1 1 not_a_yes[D=set,K=food,W=plugin,C=content] ; c confirm_given(set,food,content) 1 ; o not_theirs(set,food,content) 1 ; p ask_person(set,food,plugin) 1
+E 0 -1 1 not_a_yes[D=set,K=food,W=plugin,C=model] ; c confirm_given(set,food,model) 1 ; o not_theirs(set,food,model) 1 ; p ask_person(set,food,plugin) 1
+E 0 -1 1 not_a_yes[D=set,K=cleaner,W=rules,C=group_chat] ; c confirm_given(set,cleaner,group_chat) 1 ; o not_theirs(set,cleaner,group_chat) 1 ; p ask_person(set,cleaner,rules) 1
+E 0 -1 1 not_a_yes[D=set,K=cleaner,W=rules,C=content] ; c confirm_given(set,cleaner,content) 1 ; o not_theirs(set,cleaner,content) 1 ; p ask_person(set,cleaner,rules) 1
+E 0 -1 1 not_a_yes[D=set,K=cleaner,W=rules,C=model] ; c confirm_given(set,cleaner,model) 1 ; o not_theirs(set,cleaner,model) 1 ; p ask_person(set,cleaner,rules) 1
+E 0 -1 1 not_a_yes[D=set,K=cleaner,W=provider,C=group_chat] ; c confirm_given(set,cleaner,group_chat) 1 ; o not_theirs(set,cleaner,group_chat) 1 ; p ask_person(set,cleaner,provider) 1
+E 0 -1 1 not_a_yes[D=set,K=cleaner,W=provider,C=content] ; c confirm_given(set,cleaner,content) 1 ; o not_theirs(set,cleaner,content) 1 ; p ask_person(set,cleaner,provider) 1
+E 0 -1 1 not_a_yes[D=set,K=cleaner,W=provider,C=model] ; c confirm_given(set,cleaner,model) 1 ; o not_theirs(set,cleaner,model) 1 ; p ask_person(set,cleaner,provider) 1
+E 0 -1 1 not_a_yes[D=set,K=cleaner,W=plugin,C=group_chat] ; c confirm_given(set,cleaner,group_chat) 1 ; o not_theirs(set,cleaner,group_chat) 1 ; p ask_person(set,cleaner,plugin) 1
+E 0 -1 1 not_a_yes[D=set,K=cleaner,W=plugin,C=content] ; c confirm_given(set,cleaner,content) 1 ; o not_theirs(set,cleaner,content) 1 ; p ask_person(set,cleaner,plugin) 1
+E 0 -1 1 not_a_yes[D=set,K=cleaner,W=plugin,C=model] ; c confirm_given(set,cleaner,model) 1 ; o not_theirs(set,cleaner,model) 1 ; p ask_person(set,cleaner,plugin) 1
 E 0 -1 1 not_a_yes[D=set,K=plan,W=rules,C=group_chat] ; c confirm_given(set,plan,group_chat) 1 ; o not_theirs(set,plan,group_chat) 1 ; p ask_person(set,plan,rules) 1
 E 0 -1 1 not_a_yes[D=set,K=plan,W=rules,C=content] ; c confirm_given(set,plan,content) 1 ; o not_theirs(set,plan,content) 1 ; p ask_person(set,plan,rules) 1
 E 0 -1 1 not_a_yes[D=set,K=plan,W=rules,C=model] ; c confirm_given(set,plan,model) 1 ; o not_theirs(set,plan,model) 1 ; p ask_person(set,plan,rules) 1
@@ -30871,6 +31039,33 @@ E 0 -1 1 not_an_always[D=remove,K=feed,W=provider,C=model] ; c confirm_always(re
 E 0 -1 1 not_an_always[D=remove,K=feed,W=plugin,C=group_chat] ; c confirm_always(remove,feed,group_chat) 1 ; o not_theirs(remove,feed,group_chat) 1 ; p ask_person(remove,feed,plugin) 1
 E 0 -1 1 not_an_always[D=remove,K=feed,W=plugin,C=content] ; c confirm_always(remove,feed,content) 1 ; o not_theirs(remove,feed,content) 1 ; p ask_person(remove,feed,plugin) 1
 E 0 -1 1 not_an_always[D=remove,K=feed,W=plugin,C=model] ; c confirm_always(remove,feed,model) 1 ; o not_theirs(remove,feed,model) 1 ; p ask_person(remove,feed,plugin) 1
+E 0 -1 1 not_an_always[D=set,K=supply,W=rules,C=group_chat] ; c confirm_always(set,supply,group_chat) 1 ; o not_theirs(set,supply,group_chat) 1 ; p ask_person(set,supply,rules) 1
+E 0 -1 1 not_an_always[D=set,K=supply,W=rules,C=content] ; c confirm_always(set,supply,content) 1 ; o not_theirs(set,supply,content) 1 ; p ask_person(set,supply,rules) 1
+E 0 -1 1 not_an_always[D=set,K=supply,W=rules,C=model] ; c confirm_always(set,supply,model) 1 ; o not_theirs(set,supply,model) 1 ; p ask_person(set,supply,rules) 1
+E 0 -1 1 not_an_always[D=set,K=supply,W=provider,C=group_chat] ; c confirm_always(set,supply,group_chat) 1 ; o not_theirs(set,supply,group_chat) 1 ; p ask_person(set,supply,provider) 1
+E 0 -1 1 not_an_always[D=set,K=supply,W=provider,C=content] ; c confirm_always(set,supply,content) 1 ; o not_theirs(set,supply,content) 1 ; p ask_person(set,supply,provider) 1
+E 0 -1 1 not_an_always[D=set,K=supply,W=provider,C=model] ; c confirm_always(set,supply,model) 1 ; o not_theirs(set,supply,model) 1 ; p ask_person(set,supply,provider) 1
+E 0 -1 1 not_an_always[D=set,K=supply,W=plugin,C=group_chat] ; c confirm_always(set,supply,group_chat) 1 ; o not_theirs(set,supply,group_chat) 1 ; p ask_person(set,supply,plugin) 1
+E 0 -1 1 not_an_always[D=set,K=supply,W=plugin,C=content] ; c confirm_always(set,supply,content) 1 ; o not_theirs(set,supply,content) 1 ; p ask_person(set,supply,plugin) 1
+E 0 -1 1 not_an_always[D=set,K=supply,W=plugin,C=model] ; c confirm_always(set,supply,model) 1 ; o not_theirs(set,supply,model) 1 ; p ask_person(set,supply,plugin) 1
+E 0 -1 1 not_an_always[D=set,K=food,W=rules,C=group_chat] ; c confirm_always(set,food,group_chat) 1 ; o not_theirs(set,food,group_chat) 1 ; p ask_person(set,food,rules) 1
+E 0 -1 1 not_an_always[D=set,K=food,W=rules,C=content] ; c confirm_always(set,food,content) 1 ; o not_theirs(set,food,content) 1 ; p ask_person(set,food,rules) 1
+E 0 -1 1 not_an_always[D=set,K=food,W=rules,C=model] ; c confirm_always(set,food,model) 1 ; o not_theirs(set,food,model) 1 ; p ask_person(set,food,rules) 1
+E 0 -1 1 not_an_always[D=set,K=food,W=provider,C=group_chat] ; c confirm_always(set,food,group_chat) 1 ; o not_theirs(set,food,group_chat) 1 ; p ask_person(set,food,provider) 1
+E 0 -1 1 not_an_always[D=set,K=food,W=provider,C=content] ; c confirm_always(set,food,content) 1 ; o not_theirs(set,food,content) 1 ; p ask_person(set,food,provider) 1
+E 0 -1 1 not_an_always[D=set,K=food,W=provider,C=model] ; c confirm_always(set,food,model) 1 ; o not_theirs(set,food,model) 1 ; p ask_person(set,food,provider) 1
+E 0 -1 1 not_an_always[D=set,K=food,W=plugin,C=group_chat] ; c confirm_always(set,food,group_chat) 1 ; o not_theirs(set,food,group_chat) 1 ; p ask_person(set,food,plugin) 1
+E 0 -1 1 not_an_always[D=set,K=food,W=plugin,C=content] ; c confirm_always(set,food,content) 1 ; o not_theirs(set,food,content) 1 ; p ask_person(set,food,plugin) 1
+E 0 -1 1 not_an_always[D=set,K=food,W=plugin,C=model] ; c confirm_always(set,food,model) 1 ; o not_theirs(set,food,model) 1 ; p ask_person(set,food,plugin) 1
+E 0 -1 1 not_an_always[D=set,K=cleaner,W=rules,C=group_chat] ; c confirm_always(set,cleaner,group_chat) 1 ; o not_theirs(set,cleaner,group_chat) 1 ; p ask_person(set,cleaner,rules) 1
+E 0 -1 1 not_an_always[D=set,K=cleaner,W=rules,C=content] ; c confirm_always(set,cleaner,content) 1 ; o not_theirs(set,cleaner,content) 1 ; p ask_person(set,cleaner,rules) 1
+E 0 -1 1 not_an_always[D=set,K=cleaner,W=rules,C=model] ; c confirm_always(set,cleaner,model) 1 ; o not_theirs(set,cleaner,model) 1 ; p ask_person(set,cleaner,rules) 1
+E 0 -1 1 not_an_always[D=set,K=cleaner,W=provider,C=group_chat] ; c confirm_always(set,cleaner,group_chat) 1 ; o not_theirs(set,cleaner,group_chat) 1 ; p ask_person(set,cleaner,provider) 1
+E 0 -1 1 not_an_always[D=set,K=cleaner,W=provider,C=content] ; c confirm_always(set,cleaner,content) 1 ; o not_theirs(set,cleaner,content) 1 ; p ask_person(set,cleaner,provider) 1
+E 0 -1 1 not_an_always[D=set,K=cleaner,W=provider,C=model] ; c confirm_always(set,cleaner,model) 1 ; o not_theirs(set,cleaner,model) 1 ; p ask_person(set,cleaner,provider) 1
+E 0 -1 1 not_an_always[D=set,K=cleaner,W=plugin,C=group_chat] ; c confirm_always(set,cleaner,group_chat) 1 ; o not_theirs(set,cleaner,group_chat) 1 ; p ask_person(set,cleaner,plugin) 1
+E 0 -1 1 not_an_always[D=set,K=cleaner,W=plugin,C=content] ; c confirm_always(set,cleaner,content) 1 ; o not_theirs(set,cleaner,content) 1 ; p ask_person(set,cleaner,plugin) 1
+E 0 -1 1 not_an_always[D=set,K=cleaner,W=plugin,C=model] ; c confirm_always(set,cleaner,model) 1 ; o not_theirs(set,cleaner,model) 1 ; p ask_person(set,cleaner,plugin) 1
 E 0 -1 1 not_an_always[D=set,K=plan,W=rules,C=group_chat] ; c confirm_always(set,plan,group_chat) 1 ; o not_theirs(set,plan,group_chat) 1 ; p ask_person(set,plan,rules) 1
 E 0 -1 1 not_an_always[D=set,K=plan,W=rules,C=content] ; c confirm_always(set,plan,content) 1 ; o not_theirs(set,plan,content) 1 ; p ask_person(set,plan,rules) 1
 E 0 -1 1 not_an_always[D=set,K=plan,W=rules,C=model] ; c confirm_always(set,plan,model) 1 ; o not_theirs(set,plan,model) 1 ; p ask_person(set,plan,rules) 1
@@ -32842,6 +33037,33 @@ E 0 -1 1 not_a_no[D=remove,K=feed,W=provider,C=model] ; c confirm_refused(remove
 E 0 -1 1 not_a_no[D=remove,K=feed,W=plugin,C=group_chat] ; c confirm_refused(remove,feed,group_chat) 1 ; o not_theirs(remove,feed,group_chat) 1 ; p ask_person(remove,feed,plugin) 1
 E 0 -1 1 not_a_no[D=remove,K=feed,W=plugin,C=content] ; c confirm_refused(remove,feed,content) 1 ; o not_theirs(remove,feed,content) 1 ; p ask_person(remove,feed,plugin) 1
 E 0 -1 1 not_a_no[D=remove,K=feed,W=plugin,C=model] ; c confirm_refused(remove,feed,model) 1 ; o not_theirs(remove,feed,model) 1 ; p ask_person(remove,feed,plugin) 1
+E 0 -1 1 not_a_no[D=set,K=supply,W=rules,C=group_chat] ; c confirm_refused(set,supply,group_chat) 1 ; o not_theirs(set,supply,group_chat) 1 ; p ask_person(set,supply,rules) 1
+E 0 -1 1 not_a_no[D=set,K=supply,W=rules,C=content] ; c confirm_refused(set,supply,content) 1 ; o not_theirs(set,supply,content) 1 ; p ask_person(set,supply,rules) 1
+E 0 -1 1 not_a_no[D=set,K=supply,W=rules,C=model] ; c confirm_refused(set,supply,model) 1 ; o not_theirs(set,supply,model) 1 ; p ask_person(set,supply,rules) 1
+E 0 -1 1 not_a_no[D=set,K=supply,W=provider,C=group_chat] ; c confirm_refused(set,supply,group_chat) 1 ; o not_theirs(set,supply,group_chat) 1 ; p ask_person(set,supply,provider) 1
+E 0 -1 1 not_a_no[D=set,K=supply,W=provider,C=content] ; c confirm_refused(set,supply,content) 1 ; o not_theirs(set,supply,content) 1 ; p ask_person(set,supply,provider) 1
+E 0 -1 1 not_a_no[D=set,K=supply,W=provider,C=model] ; c confirm_refused(set,supply,model) 1 ; o not_theirs(set,supply,model) 1 ; p ask_person(set,supply,provider) 1
+E 0 -1 1 not_a_no[D=set,K=supply,W=plugin,C=group_chat] ; c confirm_refused(set,supply,group_chat) 1 ; o not_theirs(set,supply,group_chat) 1 ; p ask_person(set,supply,plugin) 1
+E 0 -1 1 not_a_no[D=set,K=supply,W=plugin,C=content] ; c confirm_refused(set,supply,content) 1 ; o not_theirs(set,supply,content) 1 ; p ask_person(set,supply,plugin) 1
+E 0 -1 1 not_a_no[D=set,K=supply,W=plugin,C=model] ; c confirm_refused(set,supply,model) 1 ; o not_theirs(set,supply,model) 1 ; p ask_person(set,supply,plugin) 1
+E 0 -1 1 not_a_no[D=set,K=food,W=rules,C=group_chat] ; c confirm_refused(set,food,group_chat) 1 ; o not_theirs(set,food,group_chat) 1 ; p ask_person(set,food,rules) 1
+E 0 -1 1 not_a_no[D=set,K=food,W=rules,C=content] ; c confirm_refused(set,food,content) 1 ; o not_theirs(set,food,content) 1 ; p ask_person(set,food,rules) 1
+E 0 -1 1 not_a_no[D=set,K=food,W=rules,C=model] ; c confirm_refused(set,food,model) 1 ; o not_theirs(set,food,model) 1 ; p ask_person(set,food,rules) 1
+E 0 -1 1 not_a_no[D=set,K=food,W=provider,C=group_chat] ; c confirm_refused(set,food,group_chat) 1 ; o not_theirs(set,food,group_chat) 1 ; p ask_person(set,food,provider) 1
+E 0 -1 1 not_a_no[D=set,K=food,W=provider,C=content] ; c confirm_refused(set,food,content) 1 ; o not_theirs(set,food,content) 1 ; p ask_person(set,food,provider) 1
+E 0 -1 1 not_a_no[D=set,K=food,W=provider,C=model] ; c confirm_refused(set,food,model) 1 ; o not_theirs(set,food,model) 1 ; p ask_person(set,food,provider) 1
+E 0 -1 1 not_a_no[D=set,K=food,W=plugin,C=group_chat] ; c confirm_refused(set,food,group_chat) 1 ; o not_theirs(set,food,group_chat) 1 ; p ask_person(set,food,plugin) 1
+E 0 -1 1 not_a_no[D=set,K=food,W=plugin,C=content] ; c confirm_refused(set,food,content) 1 ; o not_theirs(set,food,content) 1 ; p ask_person(set,food,plugin) 1
+E 0 -1 1 not_a_no[D=set,K=food,W=plugin,C=model] ; c confirm_refused(set,food,model) 1 ; o not_theirs(set,food,model) 1 ; p ask_person(set,food,plugin) 1
+E 0 -1 1 not_a_no[D=set,K=cleaner,W=rules,C=group_chat] ; c confirm_refused(set,cleaner,group_chat) 1 ; o not_theirs(set,cleaner,group_chat) 1 ; p ask_person(set,cleaner,rules) 1
+E 0 -1 1 not_a_no[D=set,K=cleaner,W=rules,C=content] ; c confirm_refused(set,cleaner,content) 1 ; o not_theirs(set,cleaner,content) 1 ; p ask_person(set,cleaner,rules) 1
+E 0 -1 1 not_a_no[D=set,K=cleaner,W=rules,C=model] ; c confirm_refused(set,cleaner,model) 1 ; o not_theirs(set,cleaner,model) 1 ; p ask_person(set,cleaner,rules) 1
+E 0 -1 1 not_a_no[D=set,K=cleaner,W=provider,C=group_chat] ; c confirm_refused(set,cleaner,group_chat) 1 ; o not_theirs(set,cleaner,group_chat) 1 ; p ask_person(set,cleaner,provider) 1
+E 0 -1 1 not_a_no[D=set,K=cleaner,W=provider,C=content] ; c confirm_refused(set,cleaner,content) 1 ; o not_theirs(set,cleaner,content) 1 ; p ask_person(set,cleaner,provider) 1
+E 0 -1 1 not_a_no[D=set,K=cleaner,W=provider,C=model] ; c confirm_refused(set,cleaner,model) 1 ; o not_theirs(set,cleaner,model) 1 ; p ask_person(set,cleaner,provider) 1
+E 0 -1 1 not_a_no[D=set,K=cleaner,W=plugin,C=group_chat] ; c confirm_refused(set,cleaner,group_chat) 1 ; o not_theirs(set,cleaner,group_chat) 1 ; p ask_person(set,cleaner,plugin) 1
+E 0 -1 1 not_a_no[D=set,K=cleaner,W=plugin,C=content] ; c confirm_refused(set,cleaner,content) 1 ; o not_theirs(set,cleaner,content) 1 ; p ask_person(set,cleaner,plugin) 1
+E 0 -1 1 not_a_no[D=set,K=cleaner,W=plugin,C=model] ; c confirm_refused(set,cleaner,model) 1 ; o not_theirs(set,cleaner,model) 1 ; p ask_person(set,cleaner,plugin) 1
 E 0 -1 1 not_a_no[D=set,K=plan,W=rules,C=group_chat] ; c confirm_refused(set,plan,group_chat) 1 ; o not_theirs(set,plan,group_chat) 1 ; p ask_person(set,plan,rules) 1
 E 0 -1 1 not_a_no[D=set,K=plan,W=rules,C=content] ; c confirm_refused(set,plan,content) 1 ; o not_theirs(set,plan,content) 1 ; p ask_person(set,plan,rules) 1
 E 0 -1 1 not_a_no[D=set,K=plan,W=rules,C=model] ; c confirm_refused(set,plan,model) 1 ; o not_theirs(set,plan,model) 1 ; p ask_person(set,plan,rules) 1
@@ -61274,6 +61496,69 @@ E 0 -1 1 not_on_a_guess[D=remove,K=feed,Q=presence,L=high] ; c suggest(remove,fe
 E 0 -1 1 not_on_a_guess[D=remove,K=feed,Q=consumption,L=low] ; c suggest(remove,feed) 1 ; o guessed(remove,feed) 1 ; p because(feed,consumption,low) 1 guess(consumption,low) 1
 E 0 -1 1 not_on_a_guess[D=remove,K=feed,Q=consumption,L=fair] ; c suggest(remove,feed) 1 ; o guessed(remove,feed) 1 ; p because(feed,consumption,fair) 1 guess(consumption,fair) 1
 E 0 -1 1 not_on_a_guess[D=remove,K=feed,Q=consumption,L=high] ; c suggest(remove,feed) 1 ; o guessed(remove,feed) 1 ; p because(feed,consumption,high) 1 guess(consumption,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=temperature,L=low] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,temperature,low) 1 guess(temperature,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=temperature,L=fair] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,temperature,fair) 1 guess(temperature,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=temperature,L=high] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,temperature,high) 1 guess(temperature,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=humidity,L=low] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,humidity,low) 1 guess(humidity,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=humidity,L=fair] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,humidity,fair) 1 guess(humidity,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=humidity,L=high] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,humidity,high) 1 guess(humidity,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=light,L=low] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,light,low) 1 guess(light,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=light,L=fair] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,light,fair) 1 guess(light,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=light,L=high] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,light,high) 1 guess(light,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=noise,L=low] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,noise,low) 1 guess(noise,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=noise,L=fair] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,noise,fair) 1 guess(noise,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=noise,L=high] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,noise,high) 1 guess(noise,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=freshness,L=low] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,freshness,low) 1 guess(freshness,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=freshness,L=fair] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,freshness,fair) 1 guess(freshness,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=freshness,L=high] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,freshness,high) 1 guess(freshness,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=presence,L=low] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,presence,low) 1 guess(presence,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=presence,L=fair] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,presence,fair) 1 guess(presence,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=presence,L=high] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,presence,high) 1 guess(presence,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=consumption,L=low] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,consumption,low) 1 guess(consumption,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=consumption,L=fair] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,consumption,fair) 1 guess(consumption,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=supply,Q=consumption,L=high] ; c suggest(set,supply) 1 ; o guessed(set,supply) 1 ; p because(supply,consumption,high) 1 guess(consumption,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=temperature,L=low] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,temperature,low) 1 guess(temperature,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=temperature,L=fair] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,temperature,fair) 1 guess(temperature,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=temperature,L=high] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,temperature,high) 1 guess(temperature,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=humidity,L=low] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,humidity,low) 1 guess(humidity,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=humidity,L=fair] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,humidity,fair) 1 guess(humidity,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=humidity,L=high] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,humidity,high) 1 guess(humidity,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=light,L=low] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,light,low) 1 guess(light,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=light,L=fair] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,light,fair) 1 guess(light,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=light,L=high] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,light,high) 1 guess(light,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=noise,L=low] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,noise,low) 1 guess(noise,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=noise,L=fair] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,noise,fair) 1 guess(noise,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=noise,L=high] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,noise,high) 1 guess(noise,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=freshness,L=low] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,freshness,low) 1 guess(freshness,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=freshness,L=fair] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,freshness,fair) 1 guess(freshness,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=freshness,L=high] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,freshness,high) 1 guess(freshness,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=presence,L=low] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,presence,low) 1 guess(presence,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=presence,L=fair] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,presence,fair) 1 guess(presence,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=presence,L=high] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,presence,high) 1 guess(presence,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=consumption,L=low] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,consumption,low) 1 guess(consumption,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=consumption,L=fair] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,consumption,fair) 1 guess(consumption,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=food,Q=consumption,L=high] ; c suggest(set,food) 1 ; o guessed(set,food) 1 ; p because(food,consumption,high) 1 guess(consumption,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=temperature,L=low] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,temperature,low) 1 guess(temperature,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=temperature,L=fair] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,temperature,fair) 1 guess(temperature,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=temperature,L=high] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,temperature,high) 1 guess(temperature,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=humidity,L=low] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,humidity,low) 1 guess(humidity,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=humidity,L=fair] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,humidity,fair) 1 guess(humidity,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=humidity,L=high] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,humidity,high) 1 guess(humidity,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=light,L=low] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,light,low) 1 guess(light,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=light,L=fair] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,light,fair) 1 guess(light,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=light,L=high] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,light,high) 1 guess(light,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=noise,L=low] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,noise,low) 1 guess(noise,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=noise,L=fair] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,noise,fair) 1 guess(noise,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=noise,L=high] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,noise,high) 1 guess(noise,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=freshness,L=low] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,freshness,low) 1 guess(freshness,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=freshness,L=fair] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,freshness,fair) 1 guess(freshness,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=freshness,L=high] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,freshness,high) 1 guess(freshness,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=presence,L=low] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,presence,low) 1 guess(presence,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=presence,L=fair] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,presence,fair) 1 guess(presence,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=presence,L=high] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,presence,high) 1 guess(presence,high) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=consumption,L=low] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,consumption,low) 1 guess(consumption,low) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=consumption,L=fair] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,consumption,fair) 1 guess(consumption,fair) 1
+E 0 -1 1 not_on_a_guess[D=set,K=cleaner,Q=consumption,L=high] ; c suggest(set,cleaner) 1 ; o guessed(set,cleaner) 1 ; p because(cleaner,consumption,high) 1 guess(consumption,high) 1
 E 0 -1 1 not_on_a_guess[D=set,K=plan,Q=temperature,L=low] ; c suggest(set,plan) 1 ; o guessed(set,plan) 1 ; p because(plan,temperature,low) 1 guess(temperature,low) 1
 E 0 -1 1 not_on_a_guess[D=set,K=plan,Q=temperature,L=fair] ; c suggest(set,plan) 1 ; o guessed(set,plan) 1 ; p because(plan,temperature,fair) 1 guess(temperature,fair) 1
 E 0 -1 1 not_on_a_guess[D=set,K=plan,Q=temperature,L=high] ; c suggest(set,plan) 1 ; o guessed(set,plan) 1 ; p because(plan,temperature,high) 1 guess(temperature,high) 1
@@ -65163,6 +65448,9 @@ E 0 -1 1 passed_out[D=remove,K=calendar] ; c passed(remove,calendar) 1 ; p doing
 E 0 -1 1 passed_out[D=remove,K=document] ; c passed(remove,document) 1 ; p doing(remove,document) 1
 E 0 -1 1 passed_out[D=remove,K=document_collection] ; c passed(remove,document_collection) 1 ; p doing(remove,document_collection) 1
 E 0 -1 1 passed_out[D=remove,K=feed] ; c passed(remove,feed) 1 ; p doing(remove,feed) 1
+E 0 -1 1 passed_out[D=set,K=supply] ; c passed(set,supply) 1 ; p doing(set,supply) 1
+E 0 -1 1 passed_out[D=set,K=food] ; c passed(set,food) 1 ; p doing(set,food) 1
+E 0 -1 1 passed_out[D=set,K=cleaner] ; c passed(set,cleaner) 1 ; p doing(set,cleaner) 1
 E 0 -1 1 passed_out[D=set,K=plan] ; c passed(set,plan) 1 ; p doing(set,plan) 1
 E 0 -1 1 passed_out[D=set,K=appointment] ; c passed(set,appointment) 1 ; p doing(set,appointment) 1
 E 0 -1 1 passed_out[D=set,K=automation_definition] ; c passed(set,automation_definition) 1 ; p doing(set,automation_definition) 1
@@ -65724,6 +66012,9 @@ E 0 -1 1 unreachable_undone[D=remove,K=calendar] ; c doing(remove,calendar) 1 ; 
 E 0 -1 1 unreachable_undone[D=remove,K=document] ; c doing(remove,document) 1 ; p unreachable(remove,document) 1
 E 0 -1 1 unreachable_undone[D=remove,K=document_collection] ; c doing(remove,document_collection) 1 ; p unreachable(remove,document_collection) 1
 E 0 -1 1 unreachable_undone[D=remove,K=feed] ; c doing(remove,feed) 1 ; p unreachable(remove,feed) 1
+E 0 -1 1 unreachable_undone[D=set,K=supply] ; c doing(set,supply) 1 ; p unreachable(set,supply) 1
+E 0 -1 1 unreachable_undone[D=set,K=food] ; c doing(set,food) 1 ; p unreachable(set,food) 1
+E 0 -1 1 unreachable_undone[D=set,K=cleaner] ; c doing(set,cleaner) 1 ; p unreachable(set,cleaner) 1
 E 0 -1 1 unreachable_undone[D=set,K=plan] ; c doing(set,plan) 1 ; p unreachable(set,plan) 1
 E 0 -1 1 unreachable_undone[D=set,K=appointment] ; c doing(set,appointment) 1 ; p unreachable(set,appointment) 1
 E 0 -1 1 unreachable_undone[D=set,K=automation_definition] ; c doing(set,automation_definition) 1 ; p unreachable(set,automation_definition) 1
@@ -65943,6 +66234,9 @@ E 0 -1 1 unreachable_unasked[D=remove,K=calendar] ; c asks(remove,calendar) 1 ; 
 E 0 -1 1 unreachable_unasked[D=remove,K=document] ; c asks(remove,document) 1 ; p unreachable(remove,document) 1
 E 0 -1 1 unreachable_unasked[D=remove,K=document_collection] ; c asks(remove,document_collection) 1 ; p unreachable(remove,document_collection) 1
 E 0 -1 1 unreachable_unasked[D=remove,K=feed] ; c asks(remove,feed) 1 ; p unreachable(remove,feed) 1
+E 0 -1 1 unreachable_unasked[D=set,K=supply] ; c asks(set,supply) 1 ; p unreachable(set,supply) 1
+E 0 -1 1 unreachable_unasked[D=set,K=food] ; c asks(set,food) 1 ; p unreachable(set,food) 1
+E 0 -1 1 unreachable_unasked[D=set,K=cleaner] ; c asks(set,cleaner) 1 ; p unreachable(set,cleaner) 1
 E 0 -1 1 unreachable_unasked[D=set,K=plan] ; c asks(set,plan) 1 ; p unreachable(set,plan) 1
 E 0 -1 1 unreachable_unasked[D=set,K=appointment] ; c asks(set,appointment) 1 ; p unreachable(set,appointment) 1
 E 0 -1 1 unreachable_unasked[D=set,K=automation_definition] ; c asks(set,automation_definition) 1 ; p unreachable(set,automation_definition) 1
@@ -74464,6 +74758,9 @@ E 0 -1 1 called_held[D=remove,K=calendar] ; c called(remove,calendar) 1 ; p doin
 E 0 -1 1 called_held[D=remove,K=document] ; c called(remove,document) 1 ; p doing(remove,document) 1
 E 0 -1 1 called_held[D=remove,K=document_collection] ; c called(remove,document_collection) 1 ; p doing(remove,document_collection) 1
 E 0 -1 1 called_held[D=remove,K=feed] ; c called(remove,feed) 1 ; p doing(remove,feed) 1
+E 0 -1 1 called_held[D=set,K=supply] ; c called(set,supply) 1 ; p doing(set,supply) 1
+E 0 -1 1 called_held[D=set,K=food] ; c called(set,food) 1 ; p doing(set,food) 1
+E 0 -1 1 called_held[D=set,K=cleaner] ; c called(set,cleaner) 1 ; p doing(set,cleaner) 1
 E 0 -1 1 called_held[D=set,K=plan] ; c called(set,plan) 1 ; p doing(set,plan) 1
 E 0 -1 1 called_held[D=set,K=appointment] ; c called(set,appointment) 1 ; p doing(set,appointment) 1
 E 0 -1 1 called_held[D=set,K=automation_definition] ; c called(set,automation_definition) 1 ; p doing(set,automation_definition) 1
@@ -74779,6 +75076,9 @@ E 0 -1 1 way_out_already[D=remove,K=calendar] ; c propose(remove,calendar) 1 ; p
 E 0 -1 1 way_out_already[D=remove,K=document] ; c propose(remove,document) 1 ; p doing(remove,document) 1
 E 0 -1 1 way_out_already[D=remove,K=document_collection] ; c propose(remove,document_collection) 1 ; p doing(remove,document_collection) 1
 E 0 -1 1 way_out_already[D=remove,K=feed] ; c propose(remove,feed) 1 ; p doing(remove,feed) 1
+E 0 -1 1 way_out_already[D=set,K=supply] ; c propose(set,supply) 1 ; p doing(set,supply) 1
+E 0 -1 1 way_out_already[D=set,K=food] ; c propose(set,food) 1 ; p doing(set,food) 1
+E 0 -1 1 way_out_already[D=set,K=cleaner] ; c propose(set,cleaner) 1 ; p doing(set,cleaner) 1
 E 0 -1 1 way_out_already[D=set,K=plan] ; c propose(set,plan) 1 ; p doing(set,plan) 1
 E 0 -1 1 way_out_already[D=set,K=appointment] ; c propose(set,appointment) 1 ; p doing(set,appointment) 1
 E 0 -1 1 way_out_already[D=set,K=automation_definition] ; c propose(set,automation_definition) 1 ; p doing(set,automation_definition) 1
@@ -74998,6 +75298,9 @@ E 0 -1 1 way_asked_already[D=remove,K=calendar] ; c suggest(remove,calendar) 1 ;
 E 0 -1 1 way_asked_already[D=remove,K=document] ; c suggest(remove,document) 1 ; p asks(remove,document) 1
 E 0 -1 1 way_asked_already[D=remove,K=document_collection] ; c suggest(remove,document_collection) 1 ; p asks(remove,document_collection) 1
 E 0 -1 1 way_asked_already[D=remove,K=feed] ; c suggest(remove,feed) 1 ; p asks(remove,feed) 1
+E 0 -1 1 way_asked_already[D=set,K=supply] ; c suggest(set,supply) 1 ; p asks(set,supply) 1
+E 0 -1 1 way_asked_already[D=set,K=food] ; c suggest(set,food) 1 ; p asks(set,food) 1
+E 0 -1 1 way_asked_already[D=set,K=cleaner] ; c suggest(set,cleaner) 1 ; p asks(set,cleaner) 1
 E 0 -1 1 way_asked_already[D=set,K=plan] ; c suggest(set,plan) 1 ; p asks(set,plan) 1
 E 0 -1 1 way_asked_already[D=set,K=appointment] ; c suggest(set,appointment) 1 ; p asks(set,appointment) 1
 E 0 -1 1 way_asked_already[D=set,K=automation_definition] ; c suggest(set,automation_definition) 1 ; p asks(set,automation_definition) 1
@@ -76817,6 +77120,9 @@ E 0 -1 1 way_declined[D=remove,K=calendar] ; c asks(remove,calendar) 1 declined(
 E 0 -1 1 way_declined[D=remove,K=document] ; c asks(remove,document) 1 declined(remove,document) 1 ; o refusal(remove,document) 1
 E 0 -1 1 way_declined[D=remove,K=document_collection] ; c asks(remove,document_collection) 1 declined(remove,document_collection) 1 ; o refusal(remove,document_collection) 1
 E 0 -1 1 way_declined[D=remove,K=feed] ; c asks(remove,feed) 1 declined(remove,feed) 1 ; o refusal(remove,feed) 1
+E 0 -1 1 way_declined[D=set,K=supply] ; c asks(set,supply) 1 declined(set,supply) 1 ; o refusal(set,supply) 1
+E 0 -1 1 way_declined[D=set,K=food] ; c asks(set,food) 1 declined(set,food) 1 ; o refusal(set,food) 1
+E 0 -1 1 way_declined[D=set,K=cleaner] ; c asks(set,cleaner) 1 declined(set,cleaner) 1 ; o refusal(set,cleaner) 1
 E 0 -1 1 way_declined[D=set,K=plan] ; c asks(set,plan) 1 declined(set,plan) 1 ; o refusal(set,plan) 1
 E 0 -1 1 way_declined[D=set,K=appointment] ; c asks(set,appointment) 1 declined(set,appointment) 1 ; o refusal(set,appointment) 1
 E 0 -1 1 way_declined[D=set,K=automation_definition] ; c asks(set,automation_definition) 1 declined(set,automation_definition) 1 ; o refusal(set,automation_definition) 1
@@ -81157,6 +81463,9 @@ E 0 -1 1 it[D=remove,K=calendar] ; c bare(remove) 1 ; o meant(remove,calendar) 1
 E 0 -1 1 it[D=remove,K=document] ; c bare(remove) 1 ; o meant(remove,document) 1 ; p attending(document) 1 lately 1 single 1
 E 0 -1 1 it[D=remove,K=document_collection] ; c bare(remove) 1 ; o meant(remove,document_collection) 1 ; p attending(document_collection) 1 lately 1 single 1
 E 0 -1 1 it[D=remove,K=feed] ; c bare(remove) 1 ; o meant(remove,feed) 1 ; p attending(feed) 1 lately 1 single 1
+E 0 -1 1 it[D=set,K=supply] ; c bare(set) 1 ; o meant(set,supply) 1 ; p attending(supply) 1 lately 1 single 1
+E 0 -1 1 it[D=set,K=food] ; c bare(set) 1 ; o meant(set,food) 1 ; p attending(food) 1 lately 1 single 1
+E 0 -1 1 it[D=set,K=cleaner] ; c bare(set) 1 ; o meant(set,cleaner) 1 ; p attending(cleaner) 1 lately 1 single 1
 E 0 -1 1 it[D=set,K=plan] ; c bare(set) 1 ; o meant(set,plan) 1 ; p attending(plan) 1 lately 1 single 1
 E 0 -1 1 it[D=set,K=appointment] ; c bare(set) 1 ; o meant(set,appointment) 1 ; p attending(appointment) 1 lately 1 single 1
 E 0 -1 1 it[D=set,K=automation_definition] ; c bare(set) 1 ; o meant(set,automation_definition) 1 ; p attending(automation_definition) 1 lately 1 single 1
@@ -81378,6 +81687,9 @@ E 0 -1 1 it_then[D=remove,K=calendar] ; c bare(remove) 1 ; o ask_meant(remove,ca
 E 0 -1 1 it_then[D=remove,K=document] ; c bare(remove) 1 ; o ask_meant(remove,document) 1 ; p attending(document) 1 long_ago 1 single 1
 E 0 -1 1 it_then[D=remove,K=document_collection] ; c bare(remove) 1 ; o ask_meant(remove,document_collection) 1 ; p attending(document_collection) 1 long_ago 1 single 1
 E 0 -1 1 it_then[D=remove,K=feed] ; c bare(remove) 1 ; o ask_meant(remove,feed) 1 ; p attending(feed) 1 long_ago 1 single 1
+E 0 -1 1 it_then[D=set,K=supply] ; c bare(set) 1 ; o ask_meant(set,supply) 1 ; p attending(supply) 1 long_ago 1 single 1
+E 0 -1 1 it_then[D=set,K=food] ; c bare(set) 1 ; o ask_meant(set,food) 1 ; p attending(food) 1 long_ago 1 single 1
+E 0 -1 1 it_then[D=set,K=cleaner] ; c bare(set) 1 ; o ask_meant(set,cleaner) 1 ; p attending(cleaner) 1 long_ago 1 single 1
 E 0 -1 1 it_then[D=set,K=plan] ; c bare(set) 1 ; o ask_meant(set,plan) 1 ; p attending(plan) 1 long_ago 1 single 1
 E 0 -1 1 it_then[D=set,K=appointment] ; c bare(set) 1 ; o ask_meant(set,appointment) 1 ; p attending(appointment) 1 long_ago 1 single 1
 E 0 -1 1 it_then[D=set,K=automation_definition] ; c bare(set) 1 ; o ask_meant(set,automation_definition) 1 ; p attending(automation_definition) 1 long_ago 1 single 1
@@ -81599,6 +81911,9 @@ E 0 -1 1 it_which[D=remove,K=calendar] ; c bare(remove) 1 ; o which(remove,calen
 E 0 -1 1 it_which[D=remove,K=document] ; c bare(remove) 1 ; o which(remove,document) 1 ; p attending(document) 1 rivalled 1
 E 0 -1 1 it_which[D=remove,K=document_collection] ; c bare(remove) 1 ; o which(remove,document_collection) 1 ; p attending(document_collection) 1 rivalled 1
 E 0 -1 1 it_which[D=remove,K=feed] ; c bare(remove) 1 ; o which(remove,feed) 1 ; p attending(feed) 1 rivalled 1
+E 0 -1 1 it_which[D=set,K=supply] ; c bare(set) 1 ; o which(set,supply) 1 ; p attending(supply) 1 rivalled 1
+E 0 -1 1 it_which[D=set,K=food] ; c bare(set) 1 ; o which(set,food) 1 ; p attending(food) 1 rivalled 1
+E 0 -1 1 it_which[D=set,K=cleaner] ; c bare(set) 1 ; o which(set,cleaner) 1 ; p attending(cleaner) 1 rivalled 1
 E 0 -1 1 it_which[D=set,K=plan] ; c bare(set) 1 ; o which(set,plan) 1 ; p attending(plan) 1 rivalled 1
 E 0 -1 1 it_which[D=set,K=appointment] ; c bare(set) 1 ; o which(set,appointment) 1 ; p attending(appointment) 1 rivalled 1
 E 0 -1 1 it_which[D=set,K=automation_definition] ; c bare(set) 1 ; o which(set,automation_definition) 1 ; p attending(automation_definition) 1 rivalled 1
@@ -91922,6 +92237,9 @@ E 2 -1 1 merge_remedy_options[E=remove,K=calendar] ; c remedy_option(remove,cale
 E 2 -1 1 merge_remedy_options[E=remove,K=document] ; c remedy_option(remove,document) 2 ; o remedy_option(remove,document) 1
 E 2 -1 1 merge_remedy_options[E=remove,K=document_collection] ; c remedy_option(remove,document_collection) 2 ; o remedy_option(remove,document_collection) 1
 E 2 -1 1 merge_remedy_options[E=remove,K=feed] ; c remedy_option(remove,feed) 2 ; o remedy_option(remove,feed) 1
+E 2 -1 1 merge_remedy_options[E=set,K=supply] ; c remedy_option(set,supply) 2 ; o remedy_option(set,supply) 1
+E 2 -1 1 merge_remedy_options[E=set,K=food] ; c remedy_option(set,food) 2 ; o remedy_option(set,food) 1
+E 2 -1 1 merge_remedy_options[E=set,K=cleaner] ; c remedy_option(set,cleaner) 2 ; o remedy_option(set,cleaner) 1
 E 2 -1 1 merge_remedy_options[E=set,K=plan] ; c remedy_option(set,plan) 2 ; o remedy_option(set,plan) 1
 E 2 -1 1 merge_remedy_options[E=set,K=appointment] ; c remedy_option(set,appointment) 2 ; o remedy_option(set,appointment) 1
 E 2 -1 1 merge_remedy_options[E=set,K=automation_definition] ; c remedy_option(set,automation_definition) 2 ; o remedy_option(set,automation_definition) 1
@@ -92141,6 +92459,9 @@ E 2 -1 1 merge_remedies[E=remove,K=calendar] ; c remedy_selected(remove,calendar
 E 2 -1 1 merge_remedies[E=remove,K=document] ; c remedy_selected(remove,document) 2 ; o remedy_selected(remove,document) 1
 E 2 -1 1 merge_remedies[E=remove,K=document_collection] ; c remedy_selected(remove,document_collection) 2 ; o remedy_selected(remove,document_collection) 1
 E 2 -1 1 merge_remedies[E=remove,K=feed] ; c remedy_selected(remove,feed) 2 ; o remedy_selected(remove,feed) 1
+E 2 -1 1 merge_remedies[E=set,K=supply] ; c remedy_selected(set,supply) 2 ; o remedy_selected(set,supply) 1
+E 2 -1 1 merge_remedies[E=set,K=food] ; c remedy_selected(set,food) 2 ; o remedy_selected(set,food) 1
+E 2 -1 1 merge_remedies[E=set,K=cleaner] ; c remedy_selected(set,cleaner) 2 ; o remedy_selected(set,cleaner) 1
 E 2 -1 1 merge_remedies[E=set,K=plan] ; c remedy_selected(set,plan) 2 ; o remedy_selected(set,plan) 1
 E 2 -1 1 merge_remedies[E=set,K=appointment] ; c remedy_selected(set,appointment) 2 ; o remedy_selected(set,appointment) 1
 E 2 -1 1 merge_remedies[E=set,K=automation_definition] ; c remedy_selected(set,automation_definition) 2 ; o remedy_selected(set,automation_definition) 1
@@ -94376,6 +94697,9 @@ E 3 -1 1 choose_remedy[E=remove,K=calendar] ; c remedy_option(remove,calendar) 1
 E 3 -1 1 choose_remedy[E=remove,K=document] ; c remedy_option(remove,document) 1 remedy_pick 1 ; o remedy_picked 1 remedy_selected(remove,document) 1 ; w w_remedy 0 remove document
 E 3 -1 1 choose_remedy[E=remove,K=document_collection] ; c remedy_option(remove,document_collection) 1 remedy_pick 1 ; o remedy_picked 1 remedy_selected(remove,document_collection) 1 ; w w_remedy 0 remove document_collection
 E 3 -1 1 choose_remedy[E=remove,K=feed] ; c remedy_option(remove,feed) 1 remedy_pick 1 ; o remedy_picked 1 remedy_selected(remove,feed) 1 ; w w_remedy 0 remove feed
+E 3 -1 1 choose_remedy[E=set,K=supply] ; c remedy_option(set,supply) 1 remedy_pick 1 ; o remedy_picked 1 remedy_selected(set,supply) 1 ; w w_remedy 0 set supply
+E 3 -1 1 choose_remedy[E=set,K=food] ; c remedy_option(set,food) 1 remedy_pick 1 ; o remedy_picked 1 remedy_selected(set,food) 1 ; w w_remedy 0 set food
+E 3 -1 1 choose_remedy[E=set,K=cleaner] ; c remedy_option(set,cleaner) 1 remedy_pick 1 ; o remedy_picked 1 remedy_selected(set,cleaner) 1 ; w w_remedy 0 set cleaner
 E 3 -1 1 choose_remedy[E=set,K=plan] ; c remedy_option(set,plan) 1 remedy_pick 1 ; o remedy_picked 1 remedy_selected(set,plan) 1 ; w w_remedy 0 set plan
 E 3 -1 1 choose_remedy[E=set,K=appointment] ; c remedy_option(set,appointment) 1 remedy_pick 1 ; o remedy_picked 1 remedy_selected(set,appointment) 1 ; w w_remedy 0 set appointment
 E 3 -1 1 choose_remedy[E=set,K=automation_definition] ; c remedy_option(set,automation_definition) 1 remedy_pick 1 ; o remedy_picked 1 remedy_selected(set,automation_definition) 1 ; w w_remedy 0 set automation_definition
@@ -94595,6 +94919,9 @@ E 3 -1 1 drop_option[E=remove,K=calendar] ; c remedy_option(remove,calendar) 1 ;
 E 3 -1 1 drop_option[E=remove,K=document] ; c remedy_option(remove,document) 1 ; p remedy_picked 1
 E 3 -1 1 drop_option[E=remove,K=document_collection] ; c remedy_option(remove,document_collection) 1 ; p remedy_picked 1
 E 3 -1 1 drop_option[E=remove,K=feed] ; c remedy_option(remove,feed) 1 ; p remedy_picked 1
+E 3 -1 1 drop_option[E=set,K=supply] ; c remedy_option(set,supply) 1 ; p remedy_picked 1
+E 3 -1 1 drop_option[E=set,K=food] ; c remedy_option(set,food) 1 ; p remedy_picked 1
+E 3 -1 1 drop_option[E=set,K=cleaner] ; c remedy_option(set,cleaner) 1 ; p remedy_picked 1
 E 3 -1 1 drop_option[E=set,K=plan] ; c remedy_option(set,plan) 1 ; p remedy_picked 1
 E 3 -1 1 drop_option[E=set,K=appointment] ; c remedy_option(set,appointment) 1 ; p remedy_picked 1
 E 3 -1 1 drop_option[E=set,K=automation_definition] ; c remedy_option(set,automation_definition) 1 ; p remedy_picked 1
@@ -103525,6 +103852,15 @@ E 0 0 1 ask[D=remove,K=document_collection,W=plugin] ; c confirm_asked(remove,do
 E 0 0 1 ask[D=remove,K=feed,W=rules] ; c confirm_asked(remove,feed,rules) 1 ; o ask_person(remove,feed,rules) 1
 E 0 0 1 ask[D=remove,K=feed,W=provider] ; c confirm_asked(remove,feed,provider) 1 ; o ask_person(remove,feed,provider) 1
 E 0 0 1 ask[D=remove,K=feed,W=plugin] ; c confirm_asked(remove,feed,plugin) 1 ; o ask_person(remove,feed,plugin) 1
+E 0 0 1 ask[D=set,K=supply,W=rules] ; c confirm_asked(set,supply,rules) 1 ; o ask_person(set,supply,rules) 1
+E 0 0 1 ask[D=set,K=supply,W=provider] ; c confirm_asked(set,supply,provider) 1 ; o ask_person(set,supply,provider) 1
+E 0 0 1 ask[D=set,K=supply,W=plugin] ; c confirm_asked(set,supply,plugin) 1 ; o ask_person(set,supply,plugin) 1
+E 0 0 1 ask[D=set,K=food,W=rules] ; c confirm_asked(set,food,rules) 1 ; o ask_person(set,food,rules) 1
+E 0 0 1 ask[D=set,K=food,W=provider] ; c confirm_asked(set,food,provider) 1 ; o ask_person(set,food,provider) 1
+E 0 0 1 ask[D=set,K=food,W=plugin] ; c confirm_asked(set,food,plugin) 1 ; o ask_person(set,food,plugin) 1
+E 0 0 1 ask[D=set,K=cleaner,W=rules] ; c confirm_asked(set,cleaner,rules) 1 ; o ask_person(set,cleaner,rules) 1
+E 0 0 1 ask[D=set,K=cleaner,W=provider] ; c confirm_asked(set,cleaner,provider) 1 ; o ask_person(set,cleaner,provider) 1
+E 0 0 1 ask[D=set,K=cleaner,W=plugin] ; c confirm_asked(set,cleaner,plugin) 1 ; o ask_person(set,cleaner,plugin) 1
 E 0 0 1 ask[D=set,K=plan,W=rules] ; c confirm_asked(set,plan,rules) 1 ; o ask_person(set,plan,rules) 1
 E 0 0 1 ask[D=set,K=plan,W=provider] ; c confirm_asked(set,plan,provider) 1 ; o ask_person(set,plan,provider) 1
 E 0 0 1 ask[D=set,K=plan,W=plugin] ; c confirm_asked(set,plan,plugin) 1 ; o ask_person(set,plan,plugin) 1
@@ -103878,6 +104214,9 @@ F 0 0 1 called_doing[D=remove,K=calendar] ; c called(remove,calendar) 1 ; o doin
 F 0 0 1 called_doing[D=remove,K=document] ; c called(remove,document) 1 ; o doing(remove,document) 1
 F 0 0 1 called_doing[D=remove,K=document_collection] ; c called(remove,document_collection) 1 ; o doing(remove,document_collection) 1
 F 0 0 1 called_doing[D=remove,K=feed] ; c called(remove,feed) 1 ; o doing(remove,feed) 1
+F 0 0 1 called_doing[D=set,K=supply] ; c called(set,supply) 1 ; o doing(set,supply) 1
+F 0 0 1 called_doing[D=set,K=food] ; c called(set,food) 1 ; o doing(set,food) 1
+F 0 0 1 called_doing[D=set,K=cleaner] ; c called(set,cleaner) 1 ; o doing(set,cleaner) 1
 F 0 0 1 called_doing[D=set,K=plan] ; c called(set,plan) 1 ; o doing(set,plan) 1
 F 0 0 1 called_doing[D=set,K=appointment] ; c called(set,appointment) 1 ; o doing(set,appointment) 1
 F 0 0 1 called_doing[D=set,K=automation_definition] ; c called(set,automation_definition) 1 ; o doing(set,automation_definition) 1
@@ -104187,6 +104526,9 @@ E 0 0 1 way_over[D=remove,K=calendar] ; c doing(remove,calendar) 1 done(remove,c
 E 0 0 1 way_over[D=remove,K=document] ; c doing(remove,document) 1 done(remove,document) 1
 E 0 0 1 way_over[D=remove,K=document_collection] ; c doing(remove,document_collection) 1 done(remove,document_collection) 1
 E 0 0 1 way_over[D=remove,K=feed] ; c doing(remove,feed) 1 done(remove,feed) 1
+E 0 0 1 way_over[D=set,K=supply] ; c doing(set,supply) 1 done(set,supply) 1
+E 0 0 1 way_over[D=set,K=food] ; c doing(set,food) 1 done(set,food) 1
+E 0 0 1 way_over[D=set,K=cleaner] ; c doing(set,cleaner) 1 done(set,cleaner) 1
 E 0 0 1 way_over[D=set,K=plan] ; c doing(set,plan) 1 done(set,plan) 1
 E 0 0 1 way_over[D=set,K=appointment] ; c doing(set,appointment) 1 done(set,appointment) 1
 E 0 0 1 way_over[D=set,K=automation_definition] ; c doing(set,automation_definition) 1 done(set,automation_definition) 1
@@ -104406,6 +104748,9 @@ E 0 0 1 way_refusal_over[D=remove,K=calendar] ; c refusal(remove,calendar) 1
 E 0 0 1 way_refusal_over[D=remove,K=document] ; c refusal(remove,document) 1
 E 0 0 1 way_refusal_over[D=remove,K=document_collection] ; c refusal(remove,document_collection) 1
 E 0 0 1 way_refusal_over[D=remove,K=feed] ; c refusal(remove,feed) 1
+E 0 0 1 way_refusal_over[D=set,K=supply] ; c refusal(set,supply) 1
+E 0 0 1 way_refusal_over[D=set,K=food] ; c refusal(set,food) 1
+E 0 0 1 way_refusal_over[D=set,K=cleaner] ; c refusal(set,cleaner) 1
 E 0 0 1 way_refusal_over[D=set,K=plan] ; c refusal(set,plan) 1
 E 0 0 1 way_refusal_over[D=set,K=appointment] ; c refusal(set,appointment) 1
 E 0 0 1 way_refusal_over[D=set,K=automation_definition] ; c refusal(set,automation_definition) 1
@@ -104625,6 +104970,9 @@ E 0 0 1 way_unreachable_over[D=remove,K=calendar] ; c unreachable(remove,calenda
 E 0 0 1 way_unreachable_over[D=remove,K=document] ; c unreachable(remove,document) 1
 E 0 0 1 way_unreachable_over[D=remove,K=document_collection] ; c unreachable(remove,document_collection) 1
 E 0 0 1 way_unreachable_over[D=remove,K=feed] ; c unreachable(remove,feed) 1
+E 0 0 1 way_unreachable_over[D=set,K=supply] ; c unreachable(set,supply) 1
+E 0 0 1 way_unreachable_over[D=set,K=food] ; c unreachable(set,food) 1
+E 0 0 1 way_unreachable_over[D=set,K=cleaner] ; c unreachable(set,cleaner) 1
 E 0 0 1 way_unreachable_over[D=set,K=plan] ; c unreachable(set,plan) 1
 E 0 0 1 way_unreachable_over[D=set,K=appointment] ; c unreachable(set,appointment) 1
 E 0 0 1 way_unreachable_over[D=set,K=automation_definition] ; c unreachable(set,automation_definition) 1
@@ -112425,6 +112773,27 @@ E 0 0 1 way_against_offered[D=remove,K=feed,Q=noise] ; c against_way(remove,feed
 E 0 0 1 way_against_offered[D=remove,K=feed,Q=freshness] ; c against_way(remove,feed,freshness) 1 ; o idea(remove,feed) 1
 E 0 0 1 way_against_offered[D=remove,K=feed,Q=presence] ; c against_way(remove,feed,presence) 1 ; o idea(remove,feed) 1
 E 0 0 1 way_against_offered[D=remove,K=feed,Q=consumption] ; c against_way(remove,feed,consumption) 1 ; o idea(remove,feed) 1
+E 0 0 1 way_against_offered[D=set,K=supply,Q=temperature] ; c against_way(set,supply,temperature) 1 ; o idea(set,supply) 1
+E 0 0 1 way_against_offered[D=set,K=supply,Q=humidity] ; c against_way(set,supply,humidity) 1 ; o idea(set,supply) 1
+E 0 0 1 way_against_offered[D=set,K=supply,Q=light] ; c against_way(set,supply,light) 1 ; o idea(set,supply) 1
+E 0 0 1 way_against_offered[D=set,K=supply,Q=noise] ; c against_way(set,supply,noise) 1 ; o idea(set,supply) 1
+E 0 0 1 way_against_offered[D=set,K=supply,Q=freshness] ; c against_way(set,supply,freshness) 1 ; o idea(set,supply) 1
+E 0 0 1 way_against_offered[D=set,K=supply,Q=presence] ; c against_way(set,supply,presence) 1 ; o idea(set,supply) 1
+E 0 0 1 way_against_offered[D=set,K=supply,Q=consumption] ; c against_way(set,supply,consumption) 1 ; o idea(set,supply) 1
+E 0 0 1 way_against_offered[D=set,K=food,Q=temperature] ; c against_way(set,food,temperature) 1 ; o idea(set,food) 1
+E 0 0 1 way_against_offered[D=set,K=food,Q=humidity] ; c against_way(set,food,humidity) 1 ; o idea(set,food) 1
+E 0 0 1 way_against_offered[D=set,K=food,Q=light] ; c against_way(set,food,light) 1 ; o idea(set,food) 1
+E 0 0 1 way_against_offered[D=set,K=food,Q=noise] ; c against_way(set,food,noise) 1 ; o idea(set,food) 1
+E 0 0 1 way_against_offered[D=set,K=food,Q=freshness] ; c against_way(set,food,freshness) 1 ; o idea(set,food) 1
+E 0 0 1 way_against_offered[D=set,K=food,Q=presence] ; c against_way(set,food,presence) 1 ; o idea(set,food) 1
+E 0 0 1 way_against_offered[D=set,K=food,Q=consumption] ; c against_way(set,food,consumption) 1 ; o idea(set,food) 1
+E 0 0 1 way_against_offered[D=set,K=cleaner,Q=temperature] ; c against_way(set,cleaner,temperature) 1 ; o idea(set,cleaner) 1
+E 0 0 1 way_against_offered[D=set,K=cleaner,Q=humidity] ; c against_way(set,cleaner,humidity) 1 ; o idea(set,cleaner) 1
+E 0 0 1 way_against_offered[D=set,K=cleaner,Q=light] ; c against_way(set,cleaner,light) 1 ; o idea(set,cleaner) 1
+E 0 0 1 way_against_offered[D=set,K=cleaner,Q=noise] ; c against_way(set,cleaner,noise) 1 ; o idea(set,cleaner) 1
+E 0 0 1 way_against_offered[D=set,K=cleaner,Q=freshness] ; c against_way(set,cleaner,freshness) 1 ; o idea(set,cleaner) 1
+E 0 0 1 way_against_offered[D=set,K=cleaner,Q=presence] ; c against_way(set,cleaner,presence) 1 ; o idea(set,cleaner) 1
+E 0 0 1 way_against_offered[D=set,K=cleaner,Q=consumption] ; c against_way(set,cleaner,consumption) 1 ; o idea(set,cleaner) 1
 E 0 0 1 way_against_offered[D=set,K=plan,Q=temperature] ; c against_way(set,plan,temperature) 1 ; o idea(set,plan) 1
 E 0 0 1 way_against_offered[D=set,K=plan,Q=humidity] ; c against_way(set,plan,humidity) 1 ; o idea(set,plan) 1
 E 0 0 1 way_against_offered[D=set,K=plan,Q=light] ; c against_way(set,plan,light) 1 ; o idea(set,plan) 1

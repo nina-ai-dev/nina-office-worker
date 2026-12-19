@@ -1,7 +1,7 @@
 {
  "format": "metis-sidecar/1",
  "catalog": "routines",
- "key": "ab2adb06e9e8a0d501efb6dbb987577d966f7d71b3f69381efe3d635274a9464",
+ "key": "2f6b5e7599a9a2320f041e7d820ccd6c6416ab156c179bf02b8b2d11ec18bc58",
  "extensions": [],
  "init": {},
  "steps": 0,
@@ -128,7 +128,7 @@
    "name": "step_refused",
    "kind": "clause",
    "stage": "serve",
-   "line": "A step of routine {R} was refused. It goes on with the next."
+   "line": "A step of routine {R} was refused. The routine stops there: what came after it is not done."
   },
   {
    "name": "step_yielded",
@@ -715,7 +715,7 @@
     {
      "name": "step_refused",
      "stage": "serve",
-     "doc": "A step of routine {R} was refused. It goes on with the next.",
+     "doc": "A step of routine {R} was refused. The routine stops there: what came after it is not done.",
      "premises": [
       {
        "atom": "reported(step_no,R)",
@@ -725,10 +725,15 @@
       {
        "atom": "under_way(R)",
        "n": 1,
-       "kept": true
+       "kept": false
       }
      ],
      "effects": [
+      {
+       "atom": "free(R)",
+       "n": 1,
+       "kept": false
+      },
       {
        "atom": "declined(R)",
        "n": 1,
