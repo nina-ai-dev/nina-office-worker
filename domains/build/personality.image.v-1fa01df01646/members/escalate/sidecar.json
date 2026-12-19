@@ -1,0 +1,260 @@
+{
+ "format": "metis-sidecar/1",
+ "catalog": "escalate",
+ "key": "6e9bf6909fe56d9d25f3ba85df3f1622e10e1bcc4c066c10d28c2a401886ea0d",
+ "extensions": [],
+ "init": {
+  "load(free)": 1
+ },
+ "steps": 0,
+ "stages": [
+  "serve"
+ ],
+ "events": [
+  {
+   "i": 0,
+   "canon": 0,
+   "name": "start",
+   "rule": "start",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I'm on it; the result will come as a note."
+  },
+  {
+   "i": 1,
+   "canon": 1,
+   "name": "busy",
+   "rule": "busy",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I'm already on two things: ask me again when one is done."
+  },
+  {
+   "i": 2,
+   "canon": 2,
+   "name": "full",
+   "rule": "full",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I've taken on enough this hour: not another one now."
+  }
+ ],
+ "cards": [
+  {
+   "name": "escalate",
+   "text": "escalate: a goal the voice cannot do with one card, handed to the task runner when the rules allow",
+   "relation": "served",
+   "moves": [],
+   "effects": [],
+   "slots": [
+    "load",
+    "escalate_act"
+   ]
+  }
+ ],
+ "queries": [],
+ "script": [
+  {
+   "name": "escalate",
+   "relation": "served",
+   "text": "escalate: a goal the voice cannot do with one card, handed to the task runner when the rules allow",
+   "clauses": [
+    {
+     "name": "start",
+     "stage": "serve",
+     "doc": "I'm on it; the result will come as a note.",
+     "premises": [
+      {
+       "atom": "cmd_escalate(escalate)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "load(free)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "done(escalate)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "busy",
+     "stage": "serve",
+     "doc": "I'm already on two things: ask me again when one is done.",
+     "premises": [
+      {
+       "atom": "cmd_escalate(escalate)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "load(busy)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(escalate)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "full",
+     "stage": "serve",
+     "doc": "I've taken on enough this hour: not another one now.",
+     "premises": [
+      {
+       "atom": "cmd_escalate(escalate)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "load(full)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "refused(escalate)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    }
+   ],
+   "atoms": [
+    {
+     "name": "place_mode",
+     "doc": "",
+     "args": [
+      "sure",
+      "scene"
+     ]
+    },
+    {
+     "name": "place_mood",
+     "doc": "",
+     "args": [
+      "sure",
+      "mood"
+     ]
+    },
+    {
+     "name": "mode_b",
+     "doc": "",
+     "args": [
+      "scene"
+     ]
+    },
+    {
+     "name": "mood_b",
+     "doc": "",
+     "args": [
+      "mood"
+     ]
+    },
+    {
+     "name": "swept",
+     "doc": "",
+     "args": [
+      "scene"
+     ]
+    },
+    {
+     "name": "moodseen",
+     "doc": "",
+     "args": [
+      "mood"
+     ]
+    },
+    {
+     "name": "ask_timers",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "ask_music",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "ask_habits",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "ask_temperament",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "ask_escalate",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "cmd_escalate",
+     "doc": "",
+     "args": [
+      "escalate_act"
+     ]
+    },
+    {
+     "name": "load",
+     "doc": "",
+     "args": [
+      "load"
+     ]
+    },
+    {
+     "name": "done",
+     "doc": "",
+     "args": [
+      "escalate_act"
+     ]
+    },
+    {
+     "name": "refused",
+     "doc": "",
+     "args": [
+      "escalate_act"
+     ]
+    }
+   ],
+   "missing": {
+    "clause_doc": [],
+    "atom_doc": [
+     "place_mode",
+     "place_mood",
+     "mode_b",
+     "mood_b",
+     "swept",
+     "moodseen",
+     "ask_timers",
+     "ask_music",
+     "ask_habits",
+     "ask_temperament",
+     "ask_escalate",
+     "cmd_escalate",
+     "load",
+     "done",
+     "refused"
+    ]
+   }
+  }
+ ],
+ "ir": null
+}

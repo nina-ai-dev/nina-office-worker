@@ -1,0 +1,2961 @@
+# metis rule-wire artifact — catalog director v1; GENERATED, do not edit.
+M 1
+N 4 0
+G act settle remedies price_remedies
+B weight w_attend
+B weight w_remedy
+B needs first
+T task - closed k1 k2 k3 k4 k5 k6 k7 k8
+T domain - closed timers music habits temperament escalate situations commitments attention social curiosity self_model persona
+T scene - closed present absent quiet
+T plan - closed original simple
+T channel - closed hall direct group
+T encounter - closed home_visit
+T message - closed home_question
+T participant - closed resident visitor
+T slot - closed first_slot revised_slot
+T reference - closed public_link nina_simone
+T source_record - closed local_report original_report
+T asset - closed personal_photo
+T contribution - closed contributor
+T class - closed thing agent person group service_agent place device opening window closure door lock supply food cleaner tool record plan appointment entry automation_definition statement occurrence activity guarding alarming watching function phenomenon procedure mowing cooking washing cleaning gathering meeting meal rest sleep play music viewing bathing task airing heating cooling dehumidifying humidifying water_heating lighting shading timer scene mood climate weather rain sunshine frost heatwave storm hazard smoke leak gas_hazard overheating arrival lingering coming_back work journey leg stop departure disruption ticket order parcel delivery recipe calendar document document_collection feed physical_object information unnamed_a unnamed_b unnamed_c
+T ported class closed
+T quality - closed temperature humidity light noise freshness presence consumption
+T level - closed low fair high
+T sphere - closed here beside outside
+T origin - closed sensed reported forecast inferred assumed
+T deed - closed begin end pause resume raise lower add remove set tune open shut publish invite tell note install revise arm disarm retire reserve release
+T daypart - closed morning day evening night
+T way - closed oppose draw ease shut_out
+T remedy_source - closed named transport
+T function - closed question propositional_question check_question set_question choice_question test_question inform answer confirm disconfirm agreement disagreement correction offer promise address_request accept_request decline_request address_suggest accept_suggest decline_suggest request instruct suggest address_offer accept_offer decline_offer self_error retraction init_goodbye
+T conditionality - closed conditional unconditional
+T force - closed request question supposition condition withdrawal report farewell statement step
+T role - closed owner member guest nina service standing
+T urgency - closed urgent plain
+T match - closed exact broad narrow close related
+T demander - closed rules provider plugin
+T via - closed room direct group_chat content model
+T sense - closed none device direction
+T audience - closed one_person group anyone service
+T grant - closed read comment write
+T closing - closed no_effect refused unreachable
+T aim - closed wish question
+T left - closed zero one two three four five six seven eight
+T gain - closed learned moved acted asked
+T halt - closed spent stuck moot
+T bent - closed more less enough
+T span - closed moment quarter half_hour hour
+T draw - closed rang touched named told shown
+T guard - closed alerts ideas
+T again_span - closed ten_minutes two_hours
+T pick_count - closed no_candidate one_candidate several_candidates
+T pick_slot - closed group_member
+T reach_channel - closed by_mail by_phone
+T contact_kind pick_slot closed mail_address phone_number
+T kind - closed ask_timers ask_music ask_habits ask_temperament ask_escalate reminder_offer uttered topic_offer
+T age - closed a0 a1 a2 a3
+P active domain
+P inactive domain
+P attention domain
+P sent domain kind
+P pending domain kind
+P fresh
+P rerouted
+P seen kind
+P idle domain
+P wake domain
+P sleep domain
+P forward domain kind
+P ask kind
+P ended kind
+P level_is quality sphere level
+P became quality sphere level
+P why quality level
+P looking quality level
+P wanted quality sphere level
+P below quality level
+P asked_why quality level
+P noticed quality level
+P reads_fair quality
+P level_said quality sphere level
+P level_word quality sphere level
+P read_anew quality sphere
+P differ origin origin
+P stands origin
+P overruled origin
+P unsure origin origin
+P noted deed class
+P going class
+P over class
+P next_up class
+P coming class
+P part daypart
+P over_for class
+P short class
+P wanted_for class class
+P restocked class
+P back class
+P check class
+P out_of_place class class
+P repeated deed class
+P of_habit deed class
+P idea deed class
+P advice deed class
+P weigh deed class
+P doubt deed class
+P at class sphere
+P going_on class sphere
+P still class sphere
+P joined class class sphere
+P ahead class sphere
+P ahead_unsaid class
+P placed class sphere
+P cause quality level class sphere
+P seeking_cause quality level class
+P cause_at quality level class
+P causes_looked quality level
+P walked quality level
+P uncaused quality level
+P carried quality level sphere
+P want way quality level class sphere
+P want_from way quality level sphere
+P foreseen class class quality level
+P threatened class class
+P warned class
+P because class quality level
+P because_from sphere quality level
+P at_risk class quality level
+P arose class sphere
+P harm class sphere
+P came class sphere
+P alert class quality level
+P warning class quality level
+P remedy_work way remedy_source quality level class sphere
+P remedy_pending remedy_source quality level class sphere
+P remedy_active remedy_source quality level class sphere
+P remedy_reason remedy_source quality level class sphere
+P remedy_option deed class
+P remedy_selected deed class
+P remedy_idle
+P remedy_pick
+P remedy_picked
+P remedy_phase way
+P remedy_easing deed
+P remedy_opposing class
+P remedy_drawing class
+P remedy_scanned
+P alone_at quality level class
+P alone_drawing quality level class
+P alone_found quality level
+P alone_over quality level
+P person_chooses
+P offering quality level
+P offering_here quality level class
+P offered deed class quality level
+P chosen deed class quality level
+P withdrawn quality level
+P offer_support deed class quality level class
+P offer_ended class
+P withdrawn_end quality level class
+P requested deed class
+P unquoted deed class
+P asker role
+P asked deed class
+P asked_all deed class sphere
+P there class sphere
+P mentioned deed class
+P saying force
+P left deed class
+P deferred deed class
+P resent deed class
+P not_twice deed class
+P lent deed class
+P owed deed class
+P owed_as_was deed class
+P taken_back deed class
+P as_was deed class
+P for_good deed class
+P telling urgency class
+P quiet
+P say_now class
+P say_later class
+P nobody_near
+P past_quiet class
+P go deed class
+P held deed class
+P review_lasting role deed class
+P office_consent
+P consented deed class
+P owner_near
+P lapsed deed class
+P revoked deed class
+P run_out deed class
+P no_longer deed class
+P turned_away deed class
+P propose deed class
+P suggest deed class
+P heard match class
+P means class
+P hint class
+P telling_apart sense
+P confirm_asked deed class demander
+P ask_person deed class demander
+P confirm_given deed class via
+P confirm_always deed class via
+P confirm_refused deed class via
+P confirm_lapsed deed class
+P release deed class
+P release_always deed class
+P drop deed class
+P not_theirs deed class via
+P unanswered deed class
+P sharing audience grant
+P share_as audience grant
+P not_hers audience grant
+P pursue aim quality level
+P wish quality
+P pursuing aim quality level
+P budget aim quality level left
+P patience aim quality level left
+P round aim quality level
+P gained aim quality level gain
+P raise quality level quality level
+P brought aim quality level
+P satisfied aim quality level
+P go_on aim quality level
+P given_up aim quality level halt
+P pursuit_over aim quality level
+P awaits aim quality level
+P toward quality bent
+P felt quality level
+P beyond quality level
+P supposed class quality level
+P judged quality level class
+P guess quality level
+P guessed deed class
+P serves quality level quality level
+P opening quality
+P unexplained quality level
+P wayless quality
+P waits_on quality deed class
+P wished deed class quality
+P passed deed class
+P untaken quality deed class
+P answered quality deed class
+P closed deed class quality closing
+P relook quality
+P retrying quality level
+P seeking quality level
+P looked quality level
+P step_wanted
+P next_step
+P blind quality level
+P against_way deed class quality
+P doing deed class
+P asks deed class
+P asked_for quality deed class
+P asks_free quality deed class
+P done deed class
+P called deed class
+P refusal deed class
+P unreachable deed class
+P declined deed class
+P drawn class draw
+P attending class
+P held_by draw
+P unattended
+P lately
+P long_ago
+P single
+P rivalled
+P anew class
+P bare deed
+P contender class draw
+P defended
+P contest
+P settled
+P attend class draw
+P beside class draw
+P tell_of class
+P meant deed class
+P ask_meant deed class
+P which deed class
+P no_thing deed
+P called_on class
+P it_carried deed class
+P alerted class quality level
+P alert_said_before class quality level
+P again_alert class quality level
+P ask_pick pick_slot class
+P candidates pick_slot class pick_count
+P picking pick_slot class
+P pick_sole pick_slot class
+P pick_empty pick_slot class
+P picked pick_slot class
+P pick_none pick_slot class
+P pick_lapsed pick_slot class
+P pick_taken pick_slot class
+P pick_declined pick_slot class
+P pick_unanswered pick_slot class
+P sending reach_channel class
+P unaddressed reach_channel class
+P asked_point reach_channel class
+P addressed_point reach_channel class
+P unreachable_on reach_channel class
+P unsent reach_channel class
+P unaddressed_still reach_channel class
+P changed domain
+P tick_s domain
+P age_of domain age
+H above
+h activity activity
+h activity occurrence
+h activity thing
+h agent agent
+h agent thing
+h airing airing
+h airing function
+h airing occurrence
+h airing thing
+h alarming activity
+h alarming alarming
+h alarming occurrence
+h alarming thing
+h appointment appointment
+h appointment information
+h appointment plan
+h appointment record
+h appointment thing
+h arrival activity
+h arrival arrival
+h arrival occurrence
+h arrival thing
+h automation_definition automation_definition
+h automation_definition information
+h automation_definition plan
+h automation_definition record
+h automation_definition thing
+h bathing activity
+h bathing bathing
+h bathing occurrence
+h bathing thing
+h calendar calendar
+h calendar information
+h calendar record
+h calendar thing
+h cleaner cleaner
+h cleaner physical_object
+h cleaner supply
+h cleaner thing
+h cleaning activity
+h cleaning cleaning
+h cleaning occurrence
+h cleaning procedure
+h cleaning thing
+h climate climate
+h climate function
+h climate occurrence
+h climate thing
+h closure closure
+h closure physical_object
+h closure thing
+h coming_back activity
+h coming_back arrival
+h coming_back coming_back
+h coming_back occurrence
+h coming_back thing
+h cooking activity
+h cooking cooking
+h cooking occurrence
+h cooking procedure
+h cooking thing
+h cooling cooling
+h cooling function
+h cooling occurrence
+h cooling thing
+h dehumidifying dehumidifying
+h dehumidifying function
+h dehumidifying occurrence
+h dehumidifying thing
+h delivery delivery
+h delivery occurrence
+h delivery phenomenon
+h delivery thing
+h departure departure
+h departure occurrence
+h departure phenomenon
+h departure thing
+h device device
+h device physical_object
+h device thing
+h disruption disruption
+h disruption occurrence
+h disruption phenomenon
+h disruption thing
+h document document
+h document information
+h document record
+h document thing
+h document_collection document_collection
+h document_collection information
+h document_collection record
+h document_collection thing
+h door closure
+h door door
+h door physical_object
+h door thing
+h entry entry
+h entry information
+h entry record
+h entry thing
+h feed feed
+h feed information
+h feed record
+h feed thing
+h food food
+h food physical_object
+h food supply
+h food thing
+h frost frost
+h frost occurrence
+h frost phenomenon
+h frost thing
+h frost weather
+h function function
+h function occurrence
+h function thing
+h gas_hazard gas_hazard
+h gas_hazard hazard
+h gas_hazard occurrence
+h gas_hazard phenomenon
+h gas_hazard thing
+h gathering activity
+h gathering gathering
+h gathering occurrence
+h gathering thing
+h group agent
+h group group
+h group thing
+h guarding activity
+h guarding guarding
+h guarding occurrence
+h guarding thing
+h hazard hazard
+h hazard occurrence
+h hazard phenomenon
+h hazard thing
+h heating function
+h heating heating
+h heating occurrence
+h heating thing
+h heatwave heatwave
+h heatwave occurrence
+h heatwave phenomenon
+h heatwave thing
+h heatwave weather
+h humidifying function
+h humidifying humidifying
+h humidifying occurrence
+h humidifying thing
+h information information
+h information thing
+h journey activity
+h journey journey
+h journey occurrence
+h journey thing
+h leak hazard
+h leak leak
+h leak occurrence
+h leak phenomenon
+h leak thing
+h leg activity
+h leg journey
+h leg leg
+h leg occurrence
+h leg thing
+h lighting function
+h lighting lighting
+h lighting occurrence
+h lighting thing
+h lingering activity
+h lingering lingering
+h lingering occurrence
+h lingering thing
+h lock closure
+h lock lock
+h lock physical_object
+h lock thing
+h meal activity
+h meal gathering
+h meal meal
+h meal occurrence
+h meal thing
+h meeting activity
+h meeting gathering
+h meeting meeting
+h meeting occurrence
+h meeting thing
+h mood function
+h mood mood
+h mood occurrence
+h mood thing
+h mowing activity
+h mowing mowing
+h mowing occurrence
+h mowing procedure
+h mowing thing
+h music activity
+h music music
+h music occurrence
+h music play
+h music thing
+h occurrence occurrence
+h occurrence thing
+h opening opening
+h opening physical_object
+h opening thing
+h order information
+h order order
+h order record
+h order thing
+h overheating hazard
+h overheating occurrence
+h overheating overheating
+h overheating phenomenon
+h overheating thing
+h parcel parcel
+h parcel physical_object
+h parcel thing
+h person agent
+h person person
+h person thing
+h phenomenon occurrence
+h phenomenon phenomenon
+h phenomenon thing
+h physical_object physical_object
+h physical_object thing
+h place place
+h place thing
+h plan information
+h plan plan
+h plan record
+h plan thing
+h play activity
+h play occurrence
+h play play
+h play thing
+h procedure activity
+h procedure occurrence
+h procedure procedure
+h procedure thing
+h rain occurrence
+h rain phenomenon
+h rain rain
+h rain thing
+h rain weather
+h recipe information
+h recipe recipe
+h recipe record
+h recipe thing
+h record information
+h record record
+h record thing
+h rest activity
+h rest occurrence
+h rest rest
+h rest thing
+h scene function
+h scene occurrence
+h scene scene
+h scene thing
+h service_agent agent
+h service_agent service_agent
+h service_agent thing
+h shading function
+h shading occurrence
+h shading shading
+h shading thing
+h sleep activity
+h sleep occurrence
+h sleep rest
+h sleep sleep
+h sleep thing
+h smoke hazard
+h smoke occurrence
+h smoke phenomenon
+h smoke smoke
+h smoke thing
+h statement information
+h statement record
+h statement statement
+h statement thing
+h stop place
+h stop stop
+h stop thing
+h storm occurrence
+h storm phenomenon
+h storm storm
+h storm thing
+h storm weather
+h sunshine occurrence
+h sunshine phenomenon
+h sunshine sunshine
+h sunshine thing
+h sunshine weather
+h supply physical_object
+h supply supply
+h supply thing
+h task activity
+h task occurrence
+h task task
+h task thing
+h thing thing
+h ticket information
+h ticket record
+h ticket thing
+h ticket ticket
+h timer function
+h timer occurrence
+h timer thing
+h timer timer
+h tool physical_object
+h tool thing
+h tool tool
+h unnamed_a occurrence
+h unnamed_a thing
+h unnamed_a unnamed_a
+h unnamed_b occurrence
+h unnamed_b thing
+h unnamed_b unnamed_b
+h unnamed_c occurrence
+h unnamed_c thing
+h unnamed_c unnamed_c
+h viewing activity
+h viewing occurrence
+h viewing play
+h viewing thing
+h viewing viewing
+h washing activity
+h washing occurrence
+h washing procedure
+h washing thing
+h washing washing
+h watching activity
+h watching occurrence
+h watching thing
+h watching watching
+h water_heating function
+h water_heating occurrence
+h water_heating thing
+h water_heating water_heating
+h weather occurrence
+h weather phenomenon
+h weather thing
+h weather weather
+h window opening
+h window physical_object
+h window thing
+h window window
+h work activity
+h work occurrence
+h work thing
+h work work
+H after
+h eight seven
+h five four
+h four three
+h one zero
+h seven six
+h six five
+h three two
+h two one
+H against
+h airing freshness low
+h cooling consumption low
+h cooling temperature high
+h dehumidifying humidity high
+h heating consumption low
+h heating temperature low
+h humidifying humidity low
+h lighting light low
+h shading light high
+h water_heating consumption low
+H airborne
+h freshness
+h humidity
+h temperature
+H allowed
+h guest begin
+h guest end
+h guest lower
+h guest note
+h guest pause
+h guest raise
+h guest resume
+h guest tell
+h guest tune
+h member add
+h member arm
+h member begin
+h member disarm
+h member end
+h member install
+h member invite
+h member lower
+h member note
+h member open
+h member pause
+h member publish
+h member raise
+h member release
+h member remove
+h member reserve
+h member resume
+h member retire
+h member revise
+h member set
+h member shut
+h member tell
+h member tune
+h nina add
+h nina begin
+h nina end
+h nina invite
+h nina lower
+h nina open
+h nina pause
+h nina publish
+h nina raise
+h nina remove
+h nina resume
+h nina set
+h nina shut
+h nina tell
+h nina tune
+h owner add
+h owner arm
+h owner begin
+h owner disarm
+h owner end
+h owner install
+h owner invite
+h owner lower
+h owner note
+h owner open
+h owner pause
+h owner publish
+h owner raise
+h owner release
+h owner remove
+h owner reserve
+h owner resume
+h owner retire
+h owner revise
+h owner set
+h owner shut
+h owner tell
+h owner tune
+h service add
+h standing add
+h standing begin
+h standing end
+h standing invite
+h standing lower
+h standing open
+h standing pause
+h standing publish
+h standing raise
+h standing remove
+h standing resume
+h standing set
+h standing shut
+h standing tell
+h standing tune
+H amiss
+h consumption high
+h freshness low
+h temperature high
+h temperature low
+H answers
+h direct
+h room
+H applying
+h add appointment
+h add automation_definition
+h add calendar
+h add cleaner
+h add document
+h add document_collection
+h add entry
+h add feed
+h add food
+h add group
+h add order
+h add plan
+h add recipe
+h add record
+h add statement
+h add supply
+h add ticket
+h arm automation_definition
+h arm guarding
+h begin activity
+h begin airing
+h begin alarming
+h begin arrival
+h begin automation_definition
+h begin bathing
+h begin cleaning
+h begin climate
+h begin coming_back
+h begin cooking
+h begin cooling
+h begin dehumidifying
+h begin function
+h begin gathering
+h begin guarding
+h begin heating
+h begin humidifying
+h begin journey
+h begin leg
+h begin lighting
+h begin lingering
+h begin meal
+h begin meeting
+h begin mood
+h begin mowing
+h begin music
+h begin play
+h begin procedure
+h begin rest
+h begin scene
+h begin shading
+h begin sleep
+h begin task
+h begin timer
+h begin viewing
+h begin washing
+h begin watching
+h begin water_heating
+h begin work
+h disarm automation_definition
+h disarm guarding
+h end activity
+h end airing
+h end alarming
+h end arrival
+h end bathing
+h end cleaning
+h end climate
+h end coming_back
+h end cooking
+h end cooling
+h end dehumidifying
+h end function
+h end gathering
+h end guarding
+h end heating
+h end humidifying
+h end journey
+h end leg
+h end lighting
+h end lingering
+h end meal
+h end meeting
+h end mood
+h end mowing
+h end music
+h end play
+h end procedure
+h end rest
+h end scene
+h end shading
+h end sleep
+h end statement
+h end task
+h end timer
+h end viewing
+h end washing
+h end watching
+h end water_heating
+h end work
+h install automation_definition
+h invite person
+h lower airing
+h lower climate
+h lower cooling
+h lower dehumidifying
+h lower function
+h lower heating
+h lower humidifying
+h lower lighting
+h lower mood
+h lower music
+h lower play
+h lower scene
+h lower shading
+h lower timer
+h lower viewing
+h lower water_heating
+h note statement
+h open closure
+h open door
+h open lock
+h open opening
+h open window
+h pause cleaning
+h pause cooking
+h pause mowing
+h pause music
+h pause play
+h pause procedure
+h pause viewing
+h pause washing
+h publish appointment
+h publish automation_definition
+h publish calendar
+h publish document
+h publish document_collection
+h publish entry
+h publish feed
+h publish order
+h publish plan
+h publish recipe
+h publish record
+h publish statement
+h publish ticket
+h raise airing
+h raise climate
+h raise cooling
+h raise dehumidifying
+h raise function
+h raise heating
+h raise humidifying
+h raise lighting
+h raise mood
+h raise music
+h raise play
+h raise scene
+h raise shading
+h raise timer
+h raise viewing
+h raise water_heating
+h release journey
+h release leg
+h remove appointment
+h remove automation_definition
+h remove calendar
+h remove cleaner
+h remove document
+h remove document_collection
+h remove entry
+h remove feed
+h remove food
+h remove order
+h remove plan
+h remove recipe
+h remove record
+h remove statement
+h remove supply
+h remove ticket
+h reserve journey
+h reserve leg
+h resume cleaning
+h resume cooking
+h resume mowing
+h resume music
+h resume play
+h resume procedure
+h resume viewing
+h resume washing
+h retire automation_definition
+h revise automation_definition
+h revise document
+h set airing
+h set appointment
+h set automation_definition
+h set cleaner
+h set climate
+h set cooling
+h set dehumidifying
+h set document
+h set food
+h set function
+h set heating
+h set humidifying
+h set lighting
+h set mood
+h set music
+h set plan
+h set play
+h set scene
+h set shading
+h set supply
+h set timer
+h set viewing
+h set water_heating
+h shut closure
+h shut door
+h shut lock
+h shut opening
+h shut window
+h tell group
+h tell person
+h tune mood
+H barred
+h guest add
+h guest arm
+h guest disarm
+h guest install
+h guest invite
+h guest open
+h guest publish
+h guest release
+h guest remove
+h guest reserve
+h guest retire
+h guest revise
+h guest set
+h guest shut
+h nina arm
+h nina disarm
+h nina install
+h nina note
+h nina release
+h nina reserve
+h nina retire
+h nina revise
+h service arm
+h service begin
+h service disarm
+h service end
+h service install
+h service invite
+h service lower
+h service note
+h service open
+h service pause
+h service publish
+h service raise
+h service release
+h service remove
+h service reserve
+h service resume
+h service retire
+h service revise
+h service set
+h service shut
+h service tell
+h service tune
+h standing arm
+h standing disarm
+h standing install
+h standing note
+h standing release
+h standing reserve
+h standing retire
+h standing revise
+H bears
+h question two
+h wish two
+H beats
+h forecast assumed
+h inferred assumed
+h reported assumed
+h reported forecast
+h sensed assumed
+h sensed forecast
+h sensed inferred
+h sensed reported
+H binds
+h broad
+h exact
+H carries
+h humidity outside here
+h light outside here
+h noise beside here
+h noise outside here
+h temperature outside here
+H carries_it
+h task
+H counts
+h acted
+h learned
+h moved
+H detour
+H device_kept
+h airing
+h alarming
+h climate
+h cooling
+h dehumidifying
+h function
+h guarding
+h heating
+h humidifying
+h lighting
+h music
+h play
+h shading
+h viewing
+h water_heating
+H dire
+h hazard
+H drawer_first
+h airing
+H drawer_last
+h airing
+H drawer_next
+H draws
+h airing outside
+H easer_first
+h lower
+H easer_last
+h end
+H easer_next
+h lower pause
+h pause end
+H easing
+h end airing freshness
+h end cooling consumption
+h end cooling temperature
+h end dehumidifying humidity
+h end heating consumption
+h end heating temperature
+h end humidifying humidity
+h end lighting light
+h end shading light
+h end water_heating consumption
+h lower music noise
+h lower play noise
+h lower viewing noise
+h pause cleaning noise
+h pause cooking noise
+h pause mowing noise
+h pause procedure noise
+h pause washing noise
+H end
+H ending
+h activity end activity
+h airing end airing
+h alarming end alarming
+h arrival end arrival
+h bathing end bathing
+h cleaning end cleaning
+h climate end climate
+h coming_back end coming_back
+h cooking end cooking
+h cooling end cooling
+h dehumidifying end dehumidifying
+h function end function
+h gathering end gathering
+h guarding end guarding
+h heating end heating
+h humidifying end humidifying
+h journey end journey
+h leg end leg
+h lighting end lighting
+h lingering end lingering
+h meal end meal
+h meeting end meeting
+h mood end mood
+h mowing end mowing
+h music end music
+h play end play
+h procedure end procedure
+h rest end rest
+h scene end scene
+h shading end shading
+h sleep end sleep
+h statement end statement
+h task end task
+h timer end timer
+h viewing end viewing
+h washing end washing
+h watching end watching
+h water_heating end water_heating
+h work end work
+H escalate
+H expects
+h night rest
+H final
+h invite
+h publish
+h tell
+H finished
+H fits
+h add appointment
+h add automation_definition
+h add calendar
+h add cleaner
+h add document
+h add document_collection
+h add entry
+h add feed
+h add food
+h add group
+h add order
+h add plan
+h add recipe
+h add record
+h add statement
+h add supply
+h add ticket
+h arm automation_definition
+h arm guarding
+h begin activity
+h begin airing
+h begin alarming
+h begin arrival
+h begin automation_definition
+h begin bathing
+h begin cleaning
+h begin climate
+h begin coming_back
+h begin cooking
+h begin cooling
+h begin dehumidifying
+h begin function
+h begin gathering
+h begin guarding
+h begin heating
+h begin humidifying
+h begin journey
+h begin leg
+h begin lighting
+h begin lingering
+h begin meal
+h begin meeting
+h begin mood
+h begin mowing
+h begin music
+h begin play
+h begin procedure
+h begin rest
+h begin scene
+h begin shading
+h begin sleep
+h begin task
+h begin timer
+h begin viewing
+h begin washing
+h begin watching
+h begin water_heating
+h begin work
+h disarm automation_definition
+h disarm guarding
+h end activity
+h end airing
+h end alarming
+h end arrival
+h end bathing
+h end cleaning
+h end climate
+h end coming_back
+h end cooking
+h end cooling
+h end dehumidifying
+h end function
+h end gathering
+h end guarding
+h end heating
+h end humidifying
+h end journey
+h end leg
+h end lighting
+h end lingering
+h end meal
+h end meeting
+h end mood
+h end mowing
+h end music
+h end play
+h end procedure
+h end rest
+h end scene
+h end shading
+h end sleep
+h end statement
+h end task
+h end timer
+h end viewing
+h end washing
+h end watching
+h end water_heating
+h end work
+h install automation_definition
+h invite person
+h lower airing
+h lower climate
+h lower cooling
+h lower dehumidifying
+h lower function
+h lower heating
+h lower humidifying
+h lower lighting
+h lower mood
+h lower music
+h lower play
+h lower scene
+h lower shading
+h lower timer
+h lower viewing
+h lower water_heating
+h note statement
+h open closure
+h open door
+h open lock
+h open opening
+h open window
+h pause cleaning
+h pause cooking
+h pause mowing
+h pause music
+h pause play
+h pause procedure
+h pause viewing
+h pause washing
+h publish appointment
+h publish automation_definition
+h publish calendar
+h publish document
+h publish document_collection
+h publish entry
+h publish feed
+h publish group
+h publish order
+h publish person
+h publish plan
+h publish recipe
+h publish record
+h publish statement
+h publish ticket
+h raise airing
+h raise climate
+h raise cooling
+h raise dehumidifying
+h raise function
+h raise heating
+h raise humidifying
+h raise lighting
+h raise mood
+h raise music
+h raise play
+h raise scene
+h raise shading
+h raise timer
+h raise viewing
+h raise water_heating
+h release journey
+h release leg
+h remove appointment
+h remove automation_definition
+h remove calendar
+h remove cleaner
+h remove document
+h remove document_collection
+h remove entry
+h remove feed
+h remove food
+h remove order
+h remove plan
+h remove recipe
+h remove record
+h remove statement
+h remove supply
+h remove ticket
+h reserve journey
+h reserve leg
+h resume cleaning
+h resume cooking
+h resume mowing
+h resume music
+h resume play
+h resume procedure
+h resume viewing
+h resume washing
+h retire automation_definition
+h revise automation_definition
+h revise document
+h set airing
+h set appointment
+h set automation_definition
+h set cleaner
+h set climate
+h set cooling
+h set dehumidifying
+h set document
+h set food
+h set function
+h set heating
+h set humidifying
+h set lighting
+h set mood
+h set music
+h set plan
+h set play
+h set scene
+h set shading
+h set supply
+h set timer
+h set viewing
+h set water_heating
+h shut closure
+h shut door
+h shut lock
+h shut opening
+h shut window
+h tell group
+h tell person
+h tune mood
+H gives
+h anyone read
+h group comment
+h group read
+h one_person comment
+h one_person read
+h service read
+H grants
+h question six
+h wish eight
+H grave
+h cooking presence low
+H greeted
+h arrival
+h lingering
+H guarding
+h pause cooking
+H handles
+h attention reminder_offer
+h attention topic_offer
+h commitments uttered
+h escalate ask_escalate
+h habits ask_habits
+h music ask_music
+h temperament ask_temperament
+h timers ask_timers
+H hints
+h close
+h narrow
+h related
+H holds_call
+h plugin
+h provider
+H interlocked
+H lacks
+h less high
+h more low
+H lastingly
+h add group
+h begin cleaning
+h begin cooking
+h begin mowing
+h begin procedure
+h begin washing
+h begin watching
+h disarm guarding
+h end alarming
+h end cleaning
+h end cooking
+h end mowing
+h end procedure
+h end washing
+h open closure
+h open door
+h open lock
+h publish appointment
+h publish automation_definition
+h publish calendar
+h publish document
+h publish document_collection
+h publish entry
+h publish feed
+h publish order
+h publish plan
+h publish recipe
+h publish record
+h publish statement
+h publish ticket
+h release journey
+h release leg
+h remove appointment
+h remove automation_definition
+h remove calendar
+h remove cleaner
+h remove document
+h remove document_collection
+h remove entry
+h remove feed
+h remove food
+h remove order
+h remove plan
+h remove recipe
+h remove record
+h remove statement
+h remove supply
+h remove ticket
+h reserve journey
+h reserve leg
+h retire automation_definition
+h revise document
+h set appointment
+h set automation_definition
+h set plan
+H leaves
+h farewell
+h question
+h report
+h supposition
+h withdrawal
+H levelled
+h airing
+h alarming
+h bathing
+h cleaning
+h cooking
+h cooling
+h dehumidifying
+h frost
+h gathering
+h heating
+h heatwave
+h humidifying
+h lighting
+h meal
+h meeting
+h mowing
+h music
+h place
+h play
+h rain
+h shading
+h storm
+h sunshine
+h viewing
+h washing
+h water_heating
+H local_offer
+h begin airing freshness low cooking
+h begin airing freshness low gathering
+h begin airing freshness low meal
+h begin airing freshness low meeting
+h begin airing humidity high bathing
+h begin airing humidity high cooking
+h begin airing humidity high humidifying
+h begin airing humidity high rain
+h begin airing humidity high washing
+h begin airing humidity low dehumidifying
+h begin airing temperature high cooking
+h begin airing temperature high heating
+h begin airing temperature high heatwave
+h begin airing temperature high sunshine
+h begin airing temperature low cooling
+h begin airing temperature low frost
+h begin cooling temperature high cooking
+h begin cooling temperature high heating
+h begin cooling temperature high heatwave
+h begin cooling temperature high sunshine
+h begin dehumidifying humidity high bathing
+h begin dehumidifying humidity high cooking
+h begin dehumidifying humidity high humidifying
+h begin dehumidifying humidity high rain
+h begin dehumidifying humidity high washing
+h begin heating temperature low cooling
+h begin heating temperature low frost
+h begin humidifying humidity low dehumidifying
+h begin lighting light low shading
+h begin shading light high lighting
+h begin shading light high sunshine
+h end airing freshness high airing
+h end cooling consumption high cooling
+h end cooling temperature low cooling
+h end dehumidifying humidity low dehumidifying
+h end heating consumption high heating
+h end heating temperature high heating
+h end humidifying humidity high humidifying
+h end lighting light high lighting
+h end shading light low shading
+h end water_heating consumption high water_heating
+h lower music noise high music
+h lower play noise high play
+h lower viewing noise high viewing
+h pause cleaning noise high cleaning
+h pause mowing noise high mowing
+h pause washing noise high washing
+H loose
+h activity
+h arrival
+h automation_definition
+h bathing
+h cleaning
+h coming_back
+h cooking
+h delivery
+h departure
+h disruption
+h frost
+h gas_hazard
+h gathering
+h hazard
+h heatwave
+h journey
+h leak
+h leg
+h lingering
+h meal
+h meeting
+h mood
+h mowing
+h occurrence
+h overheating
+h phenomenon
+h procedure
+h rain
+h rest
+h scene
+h sleep
+h smoke
+h storm
+h sunshine
+h task
+h timer
+h unnamed_a
+h unnamed_b
+h unnamed_c
+h washing
+h watching
+h weather
+h work
+H milding
+h add appointment
+h add automation_definition
+h add calendar
+h add cleaner
+h add document
+h add document_collection
+h add entry
+h add feed
+h add food
+h add order
+h add plan
+h add recipe
+h add record
+h add statement
+h add supply
+h add ticket
+h arm automation_definition
+h arm guarding
+h begin airing
+h begin alarming
+h begin automation_definition
+h begin climate
+h begin cooling
+h begin dehumidifying
+h begin function
+h begin heating
+h begin humidifying
+h begin lighting
+h begin mood
+h begin music
+h begin play
+h begin scene
+h begin shading
+h begin task
+h begin timer
+h begin viewing
+h begin water_heating
+h disarm automation_definition
+h end airing
+h end climate
+h end cooling
+h end dehumidifying
+h end function
+h end heating
+h end humidifying
+h end lighting
+h end mood
+h end music
+h end play
+h end scene
+h end shading
+h end statement
+h end task
+h end timer
+h end viewing
+h end watching
+h end water_heating
+h invite person
+h lower airing
+h lower climate
+h lower cooling
+h lower dehumidifying
+h lower function
+h lower heating
+h lower humidifying
+h lower lighting
+h lower mood
+h lower music
+h lower play
+h lower scene
+h lower shading
+h lower timer
+h lower viewing
+h lower water_heating
+h note statement
+h open opening
+h open window
+h pause cleaning
+h pause cooking
+h pause mowing
+h pause music
+h pause play
+h pause procedure
+h pause viewing
+h pause washing
+h raise airing
+h raise climate
+h raise cooling
+h raise dehumidifying
+h raise function
+h raise heating
+h raise humidifying
+h raise lighting
+h raise mood
+h raise music
+h raise play
+h raise scene
+h raise shading
+h raise timer
+h raise viewing
+h raise water_heating
+h resume cleaning
+h resume cooking
+h resume mowing
+h resume music
+h resume play
+h resume procedure
+h resume viewing
+h resume washing
+h set airing
+h set cleaner
+h set climate
+h set cooling
+h set dehumidifying
+h set document
+h set food
+h set function
+h set heating
+h set humidifying
+h set lighting
+h set mood
+h set music
+h set play
+h set scene
+h set shading
+h set supply
+h set timer
+h set viewing
+h set water_heating
+h shut closure
+h shut door
+h shut lock
+h shut opening
+h shut window
+h tell group
+h tell person
+h tune mood
+H minding
+h cooking presence low
+h meeting noise high
+h rest light high
+h rest noise high
+h sleep light high
+h sleep noise high
+h viewing light high
+h work noise high
+H mute
+h content
+h group_chat
+h model
+H nohandler
+H noting
+h note
+H objection
+h begin alarming meeting noise high
+h begin alarming rest noise high
+h begin alarming sleep noise high
+h begin alarming work noise high
+h begin cleaning meeting noise high
+h begin cleaning rest noise high
+h begin cleaning sleep noise high
+h begin cleaning work noise high
+h begin lighting rest light high
+h begin lighting sleep light high
+h begin lighting viewing light high
+h begin mowing meeting noise high
+h begin mowing rest noise high
+h begin mowing sleep noise high
+h begin mowing work noise high
+h begin music meeting noise high
+h begin music rest noise high
+h begin music sleep noise high
+h begin music work noise high
+h begin play meeting noise high
+h begin play rest noise high
+h begin play sleep noise high
+h begin play work noise high
+h begin storm meeting noise high
+h begin storm rest noise high
+h begin storm sleep noise high
+h begin storm work noise high
+h begin sunshine rest light high
+h begin sunshine sleep light high
+h begin sunshine viewing light high
+h begin viewing meeting noise high
+h begin viewing rest noise high
+h begin viewing sleep noise high
+h begin viewing work noise high
+h begin washing meeting noise high
+h begin washing rest noise high
+h begin washing sleep noise high
+h begin washing work noise high
+h open alarming meeting noise high
+h open alarming rest noise high
+h open alarming sleep noise high
+h open alarming work noise high
+h open cleaning meeting noise high
+h open cleaning rest noise high
+h open cleaning sleep noise high
+h open cleaning work noise high
+h open lighting rest light high
+h open lighting sleep light high
+h open lighting viewing light high
+h open mowing meeting noise high
+h open mowing rest noise high
+h open mowing sleep noise high
+h open mowing work noise high
+h open music meeting noise high
+h open music rest noise high
+h open music sleep noise high
+h open music work noise high
+h open play meeting noise high
+h open play rest noise high
+h open play sleep noise high
+h open play work noise high
+h open storm meeting noise high
+h open storm rest noise high
+h open storm sleep noise high
+h open storm work noise high
+h open sunshine rest light high
+h open sunshine sleep light high
+h open sunshine viewing light high
+h open viewing meeting noise high
+h open viewing rest noise high
+h open viewing sleep noise high
+h open viewing work noise high
+h open washing meeting noise high
+h open washing rest noise high
+h open washing sleep noise high
+h open washing work noise high
+h raise alarming meeting noise high
+h raise alarming rest noise high
+h raise alarming sleep noise high
+h raise alarming work noise high
+h raise cleaning meeting noise high
+h raise cleaning rest noise high
+h raise cleaning sleep noise high
+h raise cleaning work noise high
+h raise lighting rest light high
+h raise lighting sleep light high
+h raise lighting viewing light high
+h raise mowing meeting noise high
+h raise mowing rest noise high
+h raise mowing sleep noise high
+h raise mowing work noise high
+h raise music meeting noise high
+h raise music rest noise high
+h raise music sleep noise high
+h raise music work noise high
+h raise play meeting noise high
+h raise play rest noise high
+h raise play sleep noise high
+h raise play work noise high
+h raise storm meeting noise high
+h raise storm rest noise high
+h raise storm sleep noise high
+h raise storm work noise high
+h raise sunshine rest light high
+h raise sunshine sleep light high
+h raise sunshine viewing light high
+h raise viewing meeting noise high
+h raise viewing rest noise high
+h raise viewing sleep noise high
+h raise viewing work noise high
+h raise washing meeting noise high
+h raise washing rest noise high
+h raise washing sleep noise high
+h raise washing work noise high
+h resume alarming meeting noise high
+h resume alarming rest noise high
+h resume alarming sleep noise high
+h resume alarming work noise high
+h resume cleaning meeting noise high
+h resume cleaning rest noise high
+h resume cleaning sleep noise high
+h resume cleaning work noise high
+h resume lighting rest light high
+h resume lighting sleep light high
+h resume lighting viewing light high
+h resume mowing meeting noise high
+h resume mowing rest noise high
+h resume mowing sleep noise high
+h resume mowing work noise high
+h resume music meeting noise high
+h resume music rest noise high
+h resume music sleep noise high
+h resume music work noise high
+h resume play meeting noise high
+h resume play rest noise high
+h resume play sleep noise high
+h resume play work noise high
+h resume storm meeting noise high
+h resume storm rest noise high
+h resume storm sleep noise high
+h resume storm work noise high
+h resume sunshine rest light high
+h resume sunshine sleep light high
+h resume sunshine viewing light high
+h resume viewing meeting noise high
+h resume viewing rest noise high
+h resume viewing sleep noise high
+h resume viewing work noise high
+h resume washing meeting noise high
+h resume washing rest noise high
+h resume washing sleep noise high
+h resume washing work noise high
+H offer_case
+h consumption high
+h freshness high
+h freshness low
+h humidity fair
+h humidity high
+h humidity low
+h light fair
+h light high
+h light low
+h noise fair
+h noise high
+h noise low
+h temperature fair
+h temperature high
+h temperature low
+H offerable
+h begin airing freshness low
+h begin airing humidity high
+h begin airing humidity low
+h begin airing temperature high
+h begin airing temperature low
+h begin cooling temperature high
+h begin dehumidifying humidity high
+h begin heating temperature low
+h begin humidifying humidity low
+h begin lighting light low
+h begin shading light high
+h end airing freshness high
+h end cooling consumption high
+h end cooling temperature low
+h end dehumidifying humidity low
+h end heating consumption high
+h end heating temperature high
+h end humidifying humidity high
+h end lighting light high
+h end shading light low
+h end water_heating consumption high
+h lower music noise high
+h lower play noise high
+h lower viewing noise high
+h pause cleaning noise high
+h pause mowing noise high
+h pause washing noise high
+h shut opening noise fair
+h shut opening noise high
+h shut opening noise low
+h shut opening temperature fair
+h shut opening temperature high
+h shut opening temperature low
+H older
+h a0 a1
+h a1 a2
+h a2 a3
+H opp
+h high low
+h low high
+H opposer_first
+h airing
+H opposer_last
+h shading
+H opposer_next
+h airing heating
+h cooling dehumidifying
+h dehumidifying humidifying
+h heating cooling
+h humidifying water_heating
+h lighting shading
+h water_heating lighting
+H other_source
+h named beside
+h named outside
+h transport beside
+h transport outside
+H own_step
+h step
+H past
+h less low
+h more high
+H peers
+h forecast inferred
+h inferred forecast
+h inferred reported
+h reported inferred
+H piles
+h add
+h invite
+h lower
+h publish
+h raise
+h reserve
+h tell
+H planner
+h attention
+H point_on
+h by_mail mail_address
+h by_phone phone_number
+H precedes
+h cooking meal
+h meal cleaning
+H pusher_first
+h consumption high cooking
+h freshness high airing
+h freshness low cooking
+h humidity high cooking
+h humidity low dehumidifying
+h light high lighting
+h light low shading
+h noise high washing
+h temperature high cooking
+h temperature low cooling
+H pusher_last
+h consumption high water_heating
+h freshness high airing
+h freshness low gathering
+h humidity high rain
+h humidity low dehumidifying
+h light high sunshine
+h light low shading
+h noise high storm
+h temperature high heatwave
+h temperature low frost
+H pusher_next
+h consumption high cooking washing
+h consumption high cooling water_heating
+h consumption high heating cooling
+h consumption high washing heating
+h freshness low cooking gathering
+h humidity high bathing humidifying
+h humidity high cooking washing
+h humidity high humidifying rain
+h humidity high washing bathing
+h light high lighting sunshine
+h noise high alarming mowing
+h noise high cleaning play
+h noise high mowing storm
+h noise high play alarming
+h noise high washing cleaning
+h temperature high cooking heating
+h temperature high heating sunshine
+h temperature high sunshine heatwave
+h temperature low cooling frost
+H pusher_none
+h consumption low
+h noise low
+h presence high
+h presence low
+H pushes
+h airing freshness high
+h alarming noise high
+h bathing humidity high
+h cleaning noise high
+h cooking consumption high
+h cooking freshness low
+h cooking humidity high
+h cooking temperature high
+h cooling consumption high
+h cooling temperature low
+h dehumidifying humidity low
+h frost temperature low
+h gathering freshness low
+h heating consumption high
+h heating temperature high
+h heatwave temperature high
+h humidifying humidity high
+h lighting light high
+h mowing noise high
+h play noise high
+h rain humidity high
+h shading light low
+h storm noise high
+h sunshine light high
+h sunshine temperature high
+h washing consumption high
+h washing humidity high
+h washing noise high
+h water_heating consumption high
+H pushing
+h airing freshness high
+h alarming noise high
+h bathing humidity high
+h cleaning noise high
+h cooking consumption high
+h cooking freshness low
+h cooking humidity high
+h cooking temperature high
+h cooling consumption high
+h cooling temperature low
+h dehumidifying humidity low
+h frost temperature low
+h gathering freshness low
+h heating consumption high
+h heating temperature high
+h heatwave temperature high
+h humidifying humidity high
+h lighting light high
+h meal freshness low
+h meeting freshness low
+h mowing noise high
+h music noise high
+h play noise high
+h rain humidity high
+h shading light low
+h storm noise high
+h sunshine light high
+h sunshine temperature high
+h viewing noise high
+h washing consumption high
+h washing humidity high
+h washing noise high
+h water_heating consumption high
+H remedy_cause
+h named consumption high cooking here
+h named consumption high cooling here
+h named consumption high heating here
+h named consumption high washing here
+h named consumption high water_heating here
+h named freshness high airing here
+h named freshness low cooking here
+h named freshness low gathering here
+h named freshness low meal here
+h named freshness low meeting here
+h named humidity high bathing here
+h named humidity high bathing outside
+h named humidity high cooking here
+h named humidity high cooking outside
+h named humidity high humidifying here
+h named humidity high humidifying outside
+h named humidity high rain here
+h named humidity high rain outside
+h named humidity high washing here
+h named humidity high washing outside
+h named humidity low dehumidifying here
+h named humidity low dehumidifying outside
+h named light high lighting here
+h named light high lighting outside
+h named light high sunshine here
+h named light high sunshine outside
+h named light low shading here
+h named light low shading outside
+h named noise high alarming beside
+h named noise high alarming here
+h named noise high alarming outside
+h named noise high cleaning beside
+h named noise high cleaning here
+h named noise high cleaning outside
+h named noise high mowing beside
+h named noise high mowing here
+h named noise high mowing outside
+h named noise high music beside
+h named noise high music here
+h named noise high music outside
+h named noise high play beside
+h named noise high play here
+h named noise high play outside
+h named noise high storm beside
+h named noise high storm here
+h named noise high storm outside
+h named noise high viewing beside
+h named noise high viewing here
+h named noise high viewing outside
+h named noise high washing beside
+h named noise high washing here
+h named noise high washing outside
+h named temperature high cooking here
+h named temperature high cooking outside
+h named temperature high heating here
+h named temperature high heating outside
+h named temperature high heatwave here
+h named temperature high heatwave outside
+h named temperature high sunshine here
+h named temperature high sunshine outside
+h named temperature low cooling here
+h named temperature low cooling outside
+h named temperature low frost here
+h named temperature low frost outside
+h transport humidity fair occurrence outside
+h transport humidity high occurrence outside
+h transport humidity low occurrence outside
+h transport light fair occurrence outside
+h transport light high occurrence outside
+h transport light low occurrence outside
+h transport noise fair occurrence beside
+h transport noise fair occurrence outside
+h transport noise high occurrence beside
+h transport noise high occurrence outside
+h transport noise low occurrence beside
+h transport noise low occurrence outside
+h transport temperature fair occurrence outside
+h transport temperature high occurrence outside
+h transport temperature low occurrence outside
+H remedy_opportunity
+h draw named humidity high bathing here
+h draw named humidity high cooking here
+h draw named humidity high humidifying here
+h draw named humidity high rain here
+h draw named humidity high washing here
+h draw named humidity low dehumidifying here
+h draw named temperature high cooking here
+h draw named temperature high heating here
+h draw named temperature high heatwave here
+h draw named temperature high sunshine here
+h draw named temperature low cooling here
+h draw named temperature low frost here
+h ease named consumption high cooling here
+h ease named consumption high heating here
+h ease named consumption high water_heating here
+h ease named freshness high airing here
+h ease named humidity high humidifying here
+h ease named humidity high humidifying outside
+h ease named humidity low dehumidifying here
+h ease named humidity low dehumidifying outside
+h ease named light high lighting here
+h ease named light high lighting outside
+h ease named light low shading here
+h ease named light low shading outside
+h ease named noise high cleaning beside
+h ease named noise high cleaning here
+h ease named noise high cleaning outside
+h ease named noise high mowing beside
+h ease named noise high mowing here
+h ease named noise high mowing outside
+h ease named noise high music beside
+h ease named noise high music here
+h ease named noise high music outside
+h ease named noise high play beside
+h ease named noise high play here
+h ease named noise high play outside
+h ease named noise high viewing beside
+h ease named noise high viewing here
+h ease named noise high viewing outside
+h ease named noise high washing beside
+h ease named noise high washing here
+h ease named noise high washing outside
+h ease named temperature high heating here
+h ease named temperature high heating outside
+h ease named temperature low cooling here
+h ease named temperature low cooling outside
+h oppose named freshness low cooking here
+h oppose named freshness low gathering here
+h oppose named freshness low meal here
+h oppose named freshness low meeting here
+h oppose named humidity high bathing here
+h oppose named humidity high bathing outside
+h oppose named humidity high cooking here
+h oppose named humidity high cooking outside
+h oppose named humidity high humidifying here
+h oppose named humidity high humidifying outside
+h oppose named humidity high rain here
+h oppose named humidity high rain outside
+h oppose named humidity high washing here
+h oppose named humidity high washing outside
+h oppose named humidity low dehumidifying here
+h oppose named humidity low dehumidifying outside
+h oppose named light high lighting here
+h oppose named light high lighting outside
+h oppose named light high sunshine here
+h oppose named light high sunshine outside
+h oppose named light low shading here
+h oppose named light low shading outside
+h oppose named temperature high cooking here
+h oppose named temperature high cooking outside
+h oppose named temperature high heating here
+h oppose named temperature high heating outside
+h oppose named temperature high heatwave here
+h oppose named temperature high heatwave outside
+h oppose named temperature high sunshine here
+h oppose named temperature high sunshine outside
+h oppose named temperature low cooling here
+h oppose named temperature low cooling outside
+h oppose named temperature low frost here
+h oppose named temperature low frost outside
+h oppose transport humidity high occurrence outside
+h oppose transport humidity low occurrence outside
+h oppose transport light high occurrence outside
+h oppose transport light low occurrence outside
+h oppose transport temperature high occurrence outside
+h oppose transport temperature low occurrence outside
+h shut_out named noise high alarming beside
+h shut_out named noise high alarming outside
+h shut_out named noise high cleaning beside
+h shut_out named noise high cleaning outside
+h shut_out named noise high mowing beside
+h shut_out named noise high mowing outside
+h shut_out named noise high music beside
+h shut_out named noise high music outside
+h shut_out named noise high play beside
+h shut_out named noise high play outside
+h shut_out named noise high storm beside
+h shut_out named noise high storm outside
+h shut_out named noise high viewing beside
+h shut_out named noise high viewing outside
+h shut_out named noise high washing beside
+h shut_out named noise high washing outside
+h shut_out named temperature high cooking outside
+h shut_out named temperature high heating outside
+h shut_out named temperature high heatwave outside
+h shut_out named temperature high sunshine outside
+h shut_out named temperature low cooling outside
+h shut_out named temperature low frost outside
+h shut_out transport noise fair occurrence beside
+h shut_out transport noise fair occurrence outside
+h shut_out transport noise high occurrence beside
+h shut_out transport noise high occurrence outside
+h shut_out transport noise low occurrence beside
+h shut_out transport noise low occurrence outside
+h shut_out transport temperature fair occurrence outside
+h shut_out transport temperature high occurrence outside
+h shut_out transport temperature low occurrence outside
+H remedy_without_reading
+h ease
+h oppose
+h shut_out
+H restores
+h revise
+h set
+h tune
+H result
+H reviewable
+h guest begin cleaning
+h guest begin mowing
+h guest begin washing
+h member begin cleaning
+h member begin mowing
+h member begin washing
+h nina begin cleaning
+h nina begin mowing
+h nina begin washing
+h owner add group
+h owner begin cleaning
+h owner begin cooking
+h owner begin mowing
+h owner begin procedure
+h owner begin washing
+h owner begin watching
+h owner disarm guarding
+h owner end alarming
+h owner end cleaning
+h owner end cooking
+h owner end mowing
+h owner end procedure
+h owner end washing
+h owner open closure
+h owner open door
+h owner open lock
+h owner publish appointment
+h owner publish automation_definition
+h owner publish calendar
+h owner publish document
+h owner publish document_collection
+h owner publish entry
+h owner publish feed
+h owner publish order
+h owner publish plan
+h owner publish recipe
+h owner publish record
+h owner publish statement
+h owner publish ticket
+h owner release journey
+h owner release leg
+h owner remove appointment
+h owner remove automation_definition
+h owner remove calendar
+h owner remove cleaner
+h owner remove document
+h owner remove document_collection
+h owner remove entry
+h owner remove feed
+h owner remove food
+h owner remove order
+h owner remove plan
+h owner remove recipe
+h owner remove record
+h owner remove statement
+h owner remove supply
+h owner remove ticket
+h owner reserve journey
+h owner reserve leg
+h owner retire automation_definition
+h owner revise document
+h owner set appointment
+h owner set automation_definition
+h owner set plan
+h standing begin cleaning
+h standing begin mowing
+h standing begin washing
+H settles
+h arm
+h begin
+h disarm
+h end
+h install
+h note
+h open
+h pause
+h release
+h remove
+h resume
+h retire
+h revise
+h set
+h shut
+h tune
+H shields
+h shut opening noise beside
+h shut opening noise outside
+h shut opening temperature outside
+H specialist
+h commitments
+h curiosity
+h escalate
+h habits
+h music
+h persona
+h self_model
+h situations
+h social
+h temperament
+h timers
+H spoiling
+h disruption journey
+h disruption leg
+H starts
+h begin
+H steady
+h add
+h arm
+h disarm
+h end
+h install
+h invite
+h lower
+h note
+h open
+h pause
+h publish
+h raise
+h release
+h remove
+h reserve
+h resume
+h retire
+h revise
+h set
+h shut
+h tell
+h tune
+H stops
+h end
+h pause
+H tells
+h statement
+H tied
+h begin airing freshness low
+h begin cooling consumption low
+h begin cooling temperature high
+h begin dehumidifying humidity high
+h begin heating consumption low
+h begin heating temperature low
+h begin humidifying humidity low
+h begin lighting light low
+h begin shading light high
+h begin water_heating consumption low
+h end airing freshness high
+h end cooling consumption high
+h end cooling temperature low
+h end dehumidifying humidity low
+h end heating consumption high
+h end heating temperature high
+h end humidifying humidity high
+h end lighting light high
+h end shading light low
+h end water_heating consumption high
+h lower music noise high
+h lower play noise high
+h lower viewing noise high
+h pause cleaning noise high
+h pause mowing noise high
+h pause washing noise high
+h shut opening noise fair
+h shut opening noise high
+h shut opening noise low
+h shut opening temperature fair
+h shut opening temperature high
+h shut opening temperature low
+H trouble
+h high
+h low
+H undoing
+h add remove
+h arm disarm
+h begin end
+h disarm arm
+h end begin
+h install retire
+h lower raise
+h note remove
+h open shut
+h pause resume
+h raise lower
+h release reserve
+h remove add
+h remove note
+h reserve release
+h resume pause
+h retire install
+h shut open
+H using
+h cleaning cleaner
+h cooking food
+h washing cleaner
+H waits
+h condition
+H way_for
+h begin airing freshness low
+h begin airing humidity high
+h begin airing humidity low
+h begin airing temperature high
+h begin airing temperature low
+h begin cooling consumption low
+h begin cooling temperature high
+h begin dehumidifying humidity high
+h begin heating consumption low
+h begin heating temperature low
+h begin humidifying humidity low
+h begin lighting light low
+h begin shading light high
+h begin water_heating consumption low
+h end airing freshness high
+h end cooling consumption high
+h end cooling temperature low
+h end dehumidifying humidity low
+h end heating consumption high
+h end heating temperature high
+h end humidifying humidity high
+h end lighting light high
+h end shading light low
+h end water_heating consumption high
+h lower music noise high
+h lower play noise high
+h lower viewing noise high
+h pause cleaning noise high
+h pause mowing noise high
+h pause washing noise high
+h shut opening noise fair
+h shut opening noise high
+h shut opening noise low
+h shut opening temperature fair
+h shut opening temperature high
+h shut opening temperature low
+H way_of
+h begin airing freshness
+h begin airing humidity
+h begin airing temperature
+h begin cooling consumption
+h begin cooling temperature
+h begin dehumidifying humidity
+h begin heating consumption
+h begin heating temperature
+h begin humidifying humidity
+h begin lighting light
+h begin shading light
+h begin water_heating consumption
+h end airing freshness
+h end cooling consumption
+h end cooling temperature
+h end dehumidifying humidity
+h end heating consumption
+h end heating temperature
+h end humidifying humidity
+h end lighting light
+h end shading light
+h end water_heating consumption
+h lower music noise
+h lower play noise
+h lower viewing noise
+h pause cleaning noise
+h pause mowing noise
+h pause washing noise
+h shut opening noise
+h shut opening temperature
+H withheld
+h anyone comment
+h anyone write
+h group write
+h one_person write
+h service comment
+h service write
+H without
+h rest lighting
+h rest play
+R 0 -1 1 wake_for ; v K kind D domain D0 domain ; c seen(K) inactive(D) attention(D0) ; o active(D) wake(D) forward(D,K) sent(D,K) attention(D) ; g handles(D,K) specialist(D)
+R 0 -1 1 route ; v K kind D domain D0 domain ; c seen(K) attention(D0) ; o forward(D,K) attention(D) ; p active(D) fresh ; g handles(D,K) planner(D)
+R 0 -1 1 route_busy ; v K kind D domain D0 domain ; c seen(K) attention(D0) ; o forward(D,K) sent(D,K) attention(D) ; p active(D) ; g handles(D,K) specialist(D)
+R 0 -1 1 sleep ; v D domain K kind ; c idle(D) active(D) sent(D,K) ; o inactive(D) sleep(D) ; g specialist(D)
+R 0 -1 1 idle_gone ; v D domain ; c idle(D) ; p inactive(D)
+R 0 -1 1 detour ; v K1 kind K2 kind D2 domain S domain K0 kind ; c seen(K1) sent(S,K0) active(S) inactive(D2) fresh attention(S) ; o pending(S,K0) inactive(S) sleep(S) active(D2) wake(D2) forward(D2,K2) sent(D2,K2) rerouted attention(D2) ; g detour(K1,K2) handles(D2,K2)
+R 0 -1 1 resume ; v K kind D2 domain K2 kind S domain K0 kind ; c seen(K) pending(S,K0) inactive(S) rerouted attention(D2) ; o active(S) wake(S) forward(S,K0) sent(S,K0) fresh attention(S) ; p sent(D2,K2) ; g result(K)
+R 0 -1 1 escalate ; v K1 kind K2 kind K3 kind P domain S domain K0 kind ; c seen(K1) sent(S,K0) active(S) rerouted attention(S) ; o forward(P,K3) fresh attention(P) ; g detour(K1,K2) escalate(K1,K3) planner(P)
+R 0 -1 1 finished ; v K kind ; c seen(K) ; o ended(K) ; g finished(K)
+R 0 -1 1 cornered ; v K kind ; c seen(K) ; o ended(K) ask(K) ; g end(K)
+R 0 -1 1 unknown ; v K kind ; c seen(K) ; o ask(K) ; g nohandler(K)
+R 0 -1 1 notice ; v Q quality L level ; c became(Q,here,L) ; o why(Q,L) looking(Q,L) noticed(Q,L) ; g amiss(Q,L)
+R 0 -1 1 miss ; v Q quality L level M level ; c became(Q,here,L) ; o why(Q,L) looking(Q,L) ; p wanted(Q,here,M) ; g opp(L,M)
+R 0 -1 1 over ; v Q quality L level M level ; c became(Q,here,L) ; o why(Q,L) looking(Q,L) ; p wanted(Q,here,fair) ; g opp(L,M)
+R 0 -1 1 under ; v Q quality M level L level ; c became(Q,here,fair) ; o below(Q,M) ; p wanted(Q,here,M) ; g opp(M,L)
+R 0 -1 1 why_read ; v Q quality M level L level ; c asked_why(Q,M) ; o why(Q,L) looking(Q,L) ; p level_is(Q,here,L) ; g trouble(L)
+R 0 -1 1 why_fair ; v Q quality M level ; c asked_why(Q,M) ; o reads_fair(Q) ; p level_is(Q,here,fair)
+R 0 -1 1 newer_word ; v Q quality S sphere L level M level ; c level_said(Q,S,L) level_word(Q,S,M) ; o level_said(Q,S,L)
+R 0 -1 1 newer_reading ; v Q quality S sphere L level ; c level_word(Q,S,L) ; p read_anew(Q,S)
+R 0 0 1 why_unread ; v Q quality M level ; c asked_why(Q,M) ; o why(Q,M) looking(Q,M) ; g trouble(M)
+R 0 0 1 word_stands ; v Q quality S sphere L level ; c level_said(Q,S,L) ; o level_word(Q,S,L)
+R 0 -1 1 overrule ; v A origin B origin ; c differ(A,B) ; o stands(A) overruled(B) ; g beats(A,B)
+R 0 -1 1 overrule_back ; v A origin B origin ; c differ(A,B) ; o stands(B) overruled(A) ; g beats(B,A)
+R 0 -1 1 tie ; v A origin B origin ; c differ(A,B) ; o unsure(A,B) ; g peers(A,B)
+R 0 -1 1 tie_same ; v A origin ; c differ(A,A) ; o unsure(A,A)
+R 0 -1 1 see_begin ; v K class ; c noted(begin,K) ; o going(K) ; g above(K,occurrence)
+R 0 -1 1 see_end ; v K class ; c noted(end,K) going(K) ; o over(K)
+R 0 -1 1 follow_on ; v K class N class ; c over(K) ; o next_up(N) ; g precedes(K,N)
+R 0 -1 1 wait_over ; v K class ; c over_for(K) ; o idea(resume,K) ; p going(K) ; g applying(resume,K)
+R 0 -1 1 unmet ; v K class R class J class I class D deed C class ; c check(K) ; o idea(D,C) out_of_place(K,J) ; p going(R) ; g above(R,J) without(J,I) above(K,I) ending(K,D,C)
+R 0 -1 1 unmet_hour ; v K class P daypart J class I class D deed C class ; c check(K) ; o idea(D,C) out_of_place(K,J) ; p part(P) ; g expects(P,J) without(J,I) above(K,I) ending(K,D,C)
+R 0 -1 1 habit ; v D deed K class ; c repeated(D,K) ; o idea(install,automation_definition) of_habit(D,K) ; g applying(D,K) applying(install,automation_definition)
+R 0 -1 1 restock ; v S class C class ; c short(S) ; o idea(add,entry) wanted_for(S,C) ; p coming(C) ; g using(C,S) applying(add,entry)
+R 0 -1 1 unwant ; v S class C class ; c restocked(S) wanted_for(S,C) ; o idea(remove,entry) back(S) ; g using(C,S) applying(remove,entry)
+R 0 -1 1 looking_once ; v Q quality L level ; c looking(Q,L) looking(Q,L) ; o looking(Q,L)
+R 0 -1 1 walked_once ; v Q quality L level ; c walked(Q,L) walked(Q,L) ; o walked(Q,L)
+R 0 -1 1 cause_step ; v Q quality L level J class N class ; c seeking_cause(Q,L,J) ; o cause_at(Q,L,J) seeking_cause(Q,L,N) ; g pusher_next(Q,L,J,N)
+R 0 -1 1 cause_step_last ; v Q quality L level J class ; c seeking_cause(Q,L,J) ; o cause_at(Q,L,J) causes_looked(Q,L) walked(Q,L) uncaused(Q,L) ; g pusher_last(Q,L,J)
+R 0 -1 1 local ; v Q quality L level J class C class ; c cause_at(Q,L,J) ; o cause(Q,L,C,here) want(oppose,Q,L,C,here) want(draw,Q,L,C,here) want(ease,Q,L,C,here) ; p why(Q,L) at(C,here) ; g above(C,J) pushes(J,Q,L)
+R 0 -1 1 far ; v Q quality L level J class C class S sphere ; c cause_at(Q,L,J) ; o cause(Q,L,C,S) want(oppose,Q,L,C,S) want(shut_out,Q,L,C,S) want(ease,Q,L,C,S) ; p why(Q,L) at(C,S) ; g above(C,J) pushes(J,Q,L) carries(Q,S,here)
+R 0 -1 1 causes_found ; v Q quality L level C class S sphere ; c causes_looked(Q,L) ; p cause(Q,L,C,S)
+R 0 -1 1 explained_here ; v Q quality L level C class S sphere ; c uncaused(Q,L) ; p cause(Q,L,C,S)
+R 0 -1 1 explained_carried ; v Q quality L level S sphere ; c uncaused(Q,L) ; p carried(Q,L,S)
+R 0 -1 1 through ; v Q quality L level S sphere ; c level_is(Q,S,L) ; o carried(Q,L,S) want_from(oppose,Q,L,S) want_from(shut_out,Q,L,S) ; p why(Q,L) ; g carries(Q,S,here)
+R 0 -1 1 clash ; v C class D class Q quality L level ; c joined(C,D,here) ; o cause(Q,L,D,here) want(oppose,Q,L,D,here) want(ease,Q,L,D,here) walked(Q,L) ; g minding(C,Q,L) pushing(D,Q,L)
+R 0 -1 1 clash_back ; v D class C class Q quality L level ; c joined(D,C,here) ; o cause(Q,L,D,here) want(oppose,Q,L,D,here) want(ease,Q,L,D,here) walked(Q,L) ; g minding(C,Q,L) pushing(D,Q,L)
+R 0 -1 1 clash_far ; v C class D class S sphere Q quality L level ; c joined(C,D,S) ; o cause(Q,L,D,S) want(oppose,Q,L,D,S) want(shut_out,Q,L,D,S) want(ease,Q,L,D,S) walked(Q,L) ; g carries(Q,S,here) minding(C,Q,L) pushing(D,Q,L)
+R 0 -1 1 placed_outside ; v D class ; c ahead_unsaid(D) ; o ahead(D,outside) placed(D,outside) ; g above(D,phenomenon)
+R 0 -1 1 foresee ; v D class C class Q quality L level ; c ahead(D,here) ; o foreseen(C,D,Q,L) ; p at(C,here) ; g minding(C,Q,L) pushing(D,Q,L)
+R 0 -1 1 foresee_far ; v D class S sphere Q quality C class L level ; c ahead(D,S) ; o foreseen(C,D,Q,L) ; p at(C,here) ; g carries(Q,S,here) minding(C,Q,L) pushing(D,Q,L)
+R 0 -1 1 spoil ; v D class S sphere C class ; c ahead(D,S) ; o threatened(C,D) warned(C) ; p coming(C) ; g spoiling(D,C)
+R 0 -1 1 spoil_now ; v D class S sphere C class ; c ahead(D,S) ; o threatened(C,D) warned(C) ; p going(C) ; g spoiling(D,C)
+R 0 -1 1 harmed ; v K class S sphere J class ; c arose(K,S) ; o harm(K,S) at(K,S) ; g above(K,J) dire(J)
+R 0 -1 1 came_in ; v K class S sphere J class ; c arose(K,S) ; o came(K,S) ; g above(K,J) greeted(J)
+R 0 -1 1 object ; v D deed K class R class Q quality L level ; c weigh(D,K) ; o doubt(D,K) because(K,Q,L) ; p at(R,here) ; g objection(D,K,R,Q,L)
+R 0 -1 1 object_usual ; v D deed K class P daypart R class Q quality L level ; c weigh(D,K) ; o doubt(D,K) because(K,Q,L) ; p part(P) ; g expects(P,R) objection(D,K,R,Q,L)
+R 0 0 1 placed_here ; v D class ; c ahead_unsaid(D) ; o ahead(D,here) placed(D,here)
+F 0 0 1 cause_walk ; v Q quality L level J class ; c looking(Q,L) ; o seeking_cause(Q,L,J) ; g pusher_first(Q,L,J)
+F 0 0 1 cause_walk_none ; v Q quality L level ; c looking(Q,L) ; o causes_looked(Q,L) walked(Q,L) uncaused(Q,L) ; g pusher_none(Q,L)
+R 0 0 1 cause_not_at ; v Q quality L level J class ; c cause_at(Q,L,J) ; g pushes(J,Q,L)
+R 0 -1 1 collect_named_remedy ; v W way Q quality L level C class S sphere ; c want(W,Q,L,C,S) ; o remedy_work(W,named,Q,L,C,S) remedy_pending(named,Q,L,C,S) ; g remedy_opportunity(W,named,Q,L,C,S) remedy_without_reading(W)
+R 0 -1 1 collect_drawing_remedy ; v Q quality L level C class S sphere M level ; c want(draw,Q,L,C,here) ; o remedy_work(draw,named,Q,L,C,here) remedy_pending(named,Q,L,C,here) ; p level_is(Q,S,M) ; g remedy_opportunity(draw,named,Q,L,C,here) carries(Q,S,here) ; d L M
+R 0 -1 1 collect_transport_remedy ; v W way Q quality L level S sphere ; c want_from(W,Q,L,S) ; o remedy_work(W,transport,Q,L,occurrence,S) remedy_pending(transport,Q,L,occurrence,S) ; g remedy_opportunity(W,transport,Q,L,occurrence,S)
+R 0 -1 1 merge_pending_remedies ; v T remedy_source Q quality L level C class S sphere ; c remedy_pending(T,Q,L,C,S) remedy_pending(T,Q,L,C,S) ; o remedy_pending(T,Q,L,C,S) ; g remedy_cause(T,Q,L,C,S)
+R 0 -1 1 risk ; v Q quality L level C class E deed ; c at(C,here) ; o idea(E,C) because(C,Q,L) at_risk(C,Q,L) ; p became(Q,here,L) ; g minding(C,Q,L) guarding(E,C) applying(E,C)
+R 0 -1 1 risk_why ; v Q quality L level C class E deed ; c at(C,here) ; o idea(E,C) because(C,Q,L) at_risk(C,Q,L) ; p why(Q,L) ; g minding(C,Q,L) guarding(E,C) applying(E,C)
+R 0 -1 1 reach ; v Q quality M level K class ; c below(Q,M) ; o idea(begin,K) because(K,Q,M) ; g above(K,function) pushing(K,Q,M) applying(begin,K)
+R 0 -1 1 warn ; v C class Q quality L level J class ; c at_risk(C,Q,L) ; o warning(C,Q,L) ; g minding(C,Q,L) above(C,J) grave(J,Q,L)
+R 0 -1 1 let_in ; v K class C class S sphere Q quality M level L level ; c joined(K,C,here) ; o idea(end,K) because(K,Q,L) ; p level_is(Q,S,L) ; g draws(K,S) airborne(Q) carries(Q,S,here) pushing(C,Q,M) opp(M,L) applying(end,K)
+R 0 -1 1 let_in_back ; v C class K class S sphere Q quality M level L level ; c joined(C,K,here) ; o idea(end,K) because(K,Q,L) ; p level_is(Q,S,L) ; g draws(K,S) airborne(Q) carries(Q,S,here) pushing(C,Q,M) opp(M,L) applying(end,K)
+F 0 0 1 alone_start ; v Q quality L level K class ; c uncaused(Q,L) noticed(Q,L) ; o alone_at(Q,L,K) ; p why(Q,L) ; g opposer_first(K)
+R 0 -1 1 alone_oppose ; v Q quality L level K class N class ; c alone_at(Q,L,K) ; o advice(begin,K) because(K,Q,L) alone_found(Q,L) alone_at(Q,L,N) ; p still(K,here) ; g against(K,Q,L) device_kept(K) applying(begin,K) opposer_next(K,N)
+R 0 -1 1 alone_oppose_last ; v Q quality L level K class F class ; c alone_at(Q,L,K) ; o advice(begin,K) because(K,Q,L) alone_found(Q,L) alone_drawing(Q,L,F) ; p still(K,here) ; g against(K,Q,L) device_kept(K) applying(begin,K) opposer_last(K) drawer_first(F)
+R 0 -1 1 alone_draw ; v Q quality L level K class S sphere M level N class ; c alone_drawing(Q,L,K) ; o advice(begin,K) because(K,Q,L) alone_found(Q,L) alone_drawing(Q,L,N) ; p level_is(Q,S,M) still(K,here) ; g draws(K,S) airborne(Q) carries(Q,S,here) device_kept(K) applying(begin,K) drawer_next(K,N) ; d L M
+R 0 -1 1 alone_draw_last ; v Q quality L level K class S sphere M level ; c alone_drawing(Q,L,K) ; o advice(begin,K) because(K,Q,L) alone_found(Q,L) alone_over(Q,L) ; p level_is(Q,S,M) still(K,here) ; g draws(K,S) airborne(Q) carries(Q,S,here) device_kept(K) applying(begin,K) drawer_last(K) ; d L M
+R 0 -1 1 alone_once ; v Q quality L level ; c alone_found(Q,L) alone_found(Q,L) ; o alone_found(Q,L)
+R 0 0 1 alone_on ; v Q quality L level K class N class ; c alone_at(Q,L,K) ; o alone_at(Q,L,N) ; g opposer_next(K,N)
+R 0 0 1 alone_to_draw ; v Q quality L level K class F class ; c alone_at(Q,L,K) ; o alone_drawing(Q,L,F) ; g opposer_last(K) drawer_first(F)
+R 0 0 1 alone_draw_on ; v Q quality L level K class N class ; c alone_drawing(Q,L,K) ; o alone_drawing(Q,L,N) ; g drawer_next(K,N)
+R 0 0 1 alone_draw_over ; v Q quality L level K class ; c alone_drawing(Q,L,K) ; o alone_over(Q,L) ; g drawer_last(K)
+F 0 0 1 alone_advised ; v Q quality L level ; c alone_over(Q,L) alone_found(Q,L)
+R 0 0 1 alone_none ; v Q quality L level ; c alone_over(Q,L)
+R 0 0 1 noticed_over ; v Q quality L level ; c noticed(Q,L) ; p walked(Q,L)
+R 0 0 1 alone_theirs ; v Q quality L level ; c uncaused(Q,L)
+R 0 2 1 start_remedies ; v T remedy_source Q quality L level C class S sphere ; o remedy_idle ; p remedy_pending(T,Q,L,C,S) walked(Q,L) ; g remedy_cause(T,Q,L,C,S)
+R 2 -1 1 open_cause ; v T remedy_source Q quality L level C class S sphere ; c remedy_idle remedy_pending(T,Q,L,C,S) ; o remedy_active(T,Q,L,C,S) remedy_phase(ease) ; g remedy_cause(T,Q,L,C,S)
+R 2 -1 1 ease_wanted ; v Q quality L level C class S sphere E deed ; c remedy_phase(ease) ; o remedy_easing(E) ; p remedy_work(ease,named,Q,L,C,S) remedy_active(named,Q,L,C,S) ; g remedy_cause(named,Q,L,C,S) easer_first(E)
+R 2 -1 1 by_easing ; v E deed Q quality L level C class S sphere N deed ; c remedy_easing(E) ; o remedy_option(E,C) remedy_easing(N) ; p remedy_work(ease,named,Q,L,C,S) remedy_active(named,Q,L,C,S) ; g remedy_opportunity(ease,named,Q,L,C,S) easing(E,C,Q) applying(E,C) easer_next(E,N)
+R 2 -1 1 by_easing_last ; v E deed Q quality L level C class S sphere ; c remedy_easing(E) ; o remedy_option(E,C) remedy_phase(oppose) ; p remedy_work(ease,named,Q,L,C,S) remedy_active(named,Q,L,C,S) ; g remedy_opportunity(ease,named,Q,L,C,S) easing(E,C,Q) applying(E,C) easer_last(E)
+R 2 -1 1 oppose_wanted ; v T remedy_source Q quality L level C class S sphere K class ; c remedy_phase(oppose) ; o remedy_opposing(K) ; p remedy_work(oppose,T,Q,L,C,S) remedy_active(T,Q,L,C,S) ; g remedy_cause(T,Q,L,C,S) opposer_first(K)
+R 2 -1 1 by_opposing ; v K class T remedy_source Q quality L level C class S sphere N class ; c remedy_opposing(K) ; o remedy_option(begin,K) remedy_opposing(N) ; p remedy_work(oppose,T,Q,L,C,S) remedy_active(T,Q,L,C,S) ; g remedy_opportunity(oppose,T,Q,L,C,S) against(K,Q,L) applying(begin,K) opposer_next(K,N)
+R 2 -1 1 by_opposing_last ; v K class T remedy_source Q quality L level C class S sphere ; c remedy_opposing(K) ; o remedy_option(begin,K) remedy_phase(draw) ; p remedy_work(oppose,T,Q,L,C,S) remedy_active(T,Q,L,C,S) ; g remedy_opportunity(oppose,T,Q,L,C,S) against(K,Q,L) applying(begin,K) opposer_last(K)
+R 2 -1 1 draw_wanted ; v Q quality L level C class K class ; c remedy_phase(draw) ; o remedy_drawing(K) ; p remedy_work(draw,named,Q,L,C,here) remedy_active(named,Q,L,C,here) ; g remedy_cause(named,Q,L,C,here) drawer_first(K)
+R 2 -1 1 by_drawing ; v K class Q quality L level C class S sphere M level N class ; c remedy_drawing(K) ; o remedy_option(begin,K) remedy_drawing(N) ; p remedy_work(draw,named,Q,L,C,here) remedy_active(named,Q,L,C,here) level_is(Q,S,M) ; g remedy_opportunity(draw,named,Q,L,C,here) draws(K,S) airborne(Q) carries(Q,S,here) applying(begin,K) drawer_next(K,N) ; d L M
+R 2 -1 1 by_drawing_last ; v K class Q quality L level C class S sphere M level ; c remedy_drawing(K) ; o remedy_option(begin,K) remedy_scanned ; p remedy_work(draw,named,Q,L,C,here) remedy_active(named,Q,L,C,here) level_is(Q,S,M) ; g remedy_opportunity(draw,named,Q,L,C,here) draws(K,S) airborne(Q) carries(Q,S,here) applying(begin,K) drawer_last(K) ; d L M
+R 2 -1 1 by_shutting ; v T remedy_source Q quality L level C class S sphere E deed K class ; c remedy_work(shut_out,T,Q,L,C,S) ; o remedy_option(E,K) ; p remedy_active(T,Q,L,C,S) ; g remedy_opportunity(shut_out,T,Q,L,C,S) shields(E,K,Q,S) applying(E,K)
+R 2 -1 1 end_first ; v C class Q quality L level S sphere K class ; c remedy_option(begin,K) ; p remedy_option(end,C) remedy_active(named,Q,L,C,S) ; g against(K,Q,L)
+R 2 -1 1 merge_remedy_options ; v E deed K class ; c remedy_option(E,K) remedy_option(E,K) ; o remedy_option(E,K) ; g applying(E,K)
+R 2 -1 1 merge_remedies ; v E deed K class ; c remedy_selected(E,K) remedy_selected(E,K) ; o remedy_selected(E,K) ; g applying(E,K)
+R 2 2 1 ease_unwanted ; c remedy_phase(ease) ; o remedy_phase(oppose)
+R 2 2 1 ease_on ; v E deed N deed ; c remedy_easing(E) ; o remedy_easing(N) ; g easer_next(E,N)
+R 2 2 1 ease_over ; v E deed ; c remedy_easing(E) ; o remedy_phase(oppose) ; g easer_last(E)
+R 2 2 1 oppose_unwanted ; c remedy_phase(oppose) ; o remedy_phase(draw)
+R 2 2 1 oppose_on ; v K class N class ; c remedy_opposing(K) ; o remedy_opposing(N) ; g opposer_next(K,N)
+R 2 2 1 oppose_over ; v K class ; c remedy_opposing(K) ; o remedy_phase(draw) ; g opposer_last(K)
+R 2 2 1 draw_unwanted ; c remedy_phase(draw) ; o remedy_scanned
+R 2 2 1 draw_on ; v K class N class ; c remedy_drawing(K) ; o remedy_drawing(N) ; g drawer_next(K,N)
+R 2 2 1 draw_over ; v K class ; c remedy_drawing(K) ; o remedy_scanned ; g drawer_last(K)
+R 2 3 1 price_remedy ; v T remedy_source Q quality L level C class S sphere ; c remedy_scanned ; o remedy_pick ; p remedy_active(T,Q,L,C,S) ; g remedy_cause(T,Q,L,C,S)
+R 3 -1 1 choose_remedy ; v E deed K class ; c remedy_option(E,K) remedy_pick ; o remedy_selected(E,K) remedy_picked ; g applying(E,K) ; w w_remedy 0 E K
+R 3 -1 1 drop_option ; v E deed K class ; c remedy_option(E,K) ; p remedy_picked ; g applying(E,K)
+R 3 -1 1 work_seen ; v W way T remedy_source Q quality L level C class S sphere ; c remedy_work(W,T,Q,L,C,S) ; p remedy_active(T,Q,L,C,S) ; g remedy_cause(T,Q,L,C,S)
+R 3 3 1 unpriced_remedy ; c remedy_pick ; o remedy_picked
+R 3 2 1 finish_remedy ; v T remedy_source Q quality L level C class S sphere ; c remedy_picked remedy_active(T,Q,L,C,S) ; o remedy_idle remedy_reason(T,Q,L,C,S) ; g remedy_cause(T,Q,L,C,S)
+R 2 0 1 finish_remedies ; c remedy_idle
+R 0 -1 1 keep_remedy_reason ; v Q quality L level C class S sphere ; c remedy_reason(named,Q,L,C,S) ; o because(C,Q,L) ; g remedy_cause(named,Q,L,C,S)
+R 0 -1 1 keep_transport_reason ; v Q quality L level S sphere ; c remedy_reason(transport,Q,L,occurrence,S) ; o because_from(S,Q,L) ; g remedy_cause(transport,Q,L,occurrence,S)
+R 0 -1 1 offer_remedy ; v E deed K class ; c remedy_selected(E,K) ; o idea(E,K) ; g applying(E,K)
+R 3 -1 1 start_offering ; v T remedy_source Q quality L level C class S sphere ; c remedy_pick ; o offering(Q,L) ; p person_chooses remedy_active(T,Q,L,C,S) ; g remedy_cause(T,Q,L,C,S) other_source(T,S)
+R 3 -1 1 start_offering_here ; v Q quality L level C class ; c remedy_pick ; o offering_here(Q,L,C) ; p person_chooses remedy_active(named,Q,L,C,here) ; g remedy_cause(named,Q,L,C,here)
+R 3 -1 1 offer_remedy_choice ; v E deed K class Q quality L level ; c remedy_option(E,K) ; o offered(E,K,Q,L) ; p offering(Q,L) ; g offerable(E,K,Q,L)
+R 3 -1 1 offer_from_here ; v E deed K class Q quality L level C class ; c remedy_option(E,K) ; o offered(E,K,Q,L) offer_support(E,K,Q,L,C) ; p offering_here(Q,L,C) ; g local_offer(E,K,Q,L,C)
+R 3 3 1 finish_offering ; v Q quality L level ; c offering(Q,L) ; o remedy_picked ; g offer_case(Q,L)
+R 3 3 1 finish_offering_here ; v Q quality L level C class ; c offering_here(Q,L,C) ; o remedy_picked ; g remedy_cause(named,Q,L,C,here)
+R 0 -1 1 merge_same_support ; v E deed K class Q quality L level C class ; c offer_support(E,K,Q,L,C) offer_support(E,K,Q,L,C) offered(E,K,Q,L) ; o offer_support(E,K,Q,L,C) ; g local_offer(E,K,Q,L,C)
+R 0 -1 1 withdraw_ended_offer ; v E deed K class Q quality L level C class ; c offer_support(E,K,Q,L,C) offered(E,K,Q,L) ; o withdrawn_end(Q,L,C) ; p offer_ended(C) ; g local_offer(E,K,Q,L,C)
+R 0 -1 1 withdraw_support ; v E deed K class Q quality L level C class M level ; c offer_support(E,K,Q,L,C) ; p became(Q,here,M) ; g local_offer(E,K,Q,L,C) ; d L M
+R 0 -1 1 withdraw_offer ; v E deed K class Q quality L level M level ; c offered(E,K,Q,L) ; o withdrawn(Q,L) ; p became(Q,here,M) ; g offerable(E,K,Q,L) ; d L M
+R 0 -1 1 withdraw_choice ; v E deed K class Q quality L level M level ; c chosen(E,K,Q,L) ; p became(Q,here,M) ; g offerable(E,K,Q,L) ; d L M
+R 0 0 1 take_choice ; v E deed K class Q quality L level ; c chosen(E,K,Q,L) offered(E,K,Q,L) ; o remedy_selected(E,K) ; g offerable(E,K,Q,L)
+R 0 -1 1 admit ; v D deed K class R role ; c asked(D,K) ; o go(D,K) ; p asker(R) ; g applying(D,K) allowed(R,D) milding(D,K)
+R 0 -1 1 admit_lasting ; v D deed K class R role ; c asked(D,K) ; o held(D,K) review_lasting(R,D,K) ; p asker(R) ; g applying(D,K) allowed(R,D) lastingly(D,K)
+R 0 -1 1 leave ; v D deed K class F force ; c mentioned(D,K) ; o left(D,K) ; p saying(F) ; g applying(D,K) leaves(F)
+R 0 -1 1 heed ; v D deed K class F force ; c mentioned(D,K) ; o asked(D,K) ; p saying(F) ; g applying(D,K) tells(F) noting(D)
+R 0 -1 1 hear ; v D deed K class F force N deed ; c mentioned(D,K) ; o left(D,K) ; p saying(F) ; g applying(D,K) tells(F) noting(N) ; d D N
+R 0 -1 1 step ; v D deed K class F force ; c mentioned(D,K) ; o asked(D,K) ; p saying(F) ; g applying(D,K) own_step(F) milding(D,K)
+R 0 -1 1 step_lasting ; v D deed K class F force ; c mentioned(D,K) ; o held(D,K) doubt(D,K) ; p saying(F) ; g applying(D,K) own_step(F) lastingly(D,K)
+R 0 -1 1 unheard ; v D deed K class ; c mentioned(D,K) ; o held(D,K) doubt(D,K) ; p unquoted(D,K) ; g applying(D,K)
+R 0 -1 1 defer ; v D deed K class F force ; c mentioned(D,K) ; o deferred(D,K) ; p saying(F) ; g applying(D,K) waits(F)
+R 0 -1 1 again ; v D deed K class ; c resent(D,K) ; o asked(D,K) ; g applying(D,K) settles(D)
+R 0 -1 1 once ; v D deed K class ; c resent(D,K) ; o not_twice(D,K) ; g applying(D,K) piles(D)
+R 0 -1 1 lend ; v D deed K class E deed ; c lent(D,K) ; o asked(D,K) owed(E,K) ; g applying(D,K) undoing(D,E) applying(E,K)
+R 0 -1 1 lend_state ; v D deed K class ; c lent(D,K) ; o asked(D,K) owed_as_was(D,K) ; g applying(D,K) restores(D)
+R 0 -1 1 lend_never ; v D deed K class ; c lent(D,K) ; o for_good(D,K) ; g applying(D,K) final(D)
+R 0 -1 1 take_back ; v D deed K class E deed ; c taken_back(D,K) ; o asked(E,K) ; g applying(D,K) undoing(D,E) applying(E,K)
+R 0 -1 1 take_back_state ; v D deed K class ; c taken_back(D,K) ; o asked(D,K) as_was(D,K) ; g applying(D,K) restores(D)
+R 0 -1 1 take_back_never ; v D deed K class ; c taken_back(D,K) ; o for_good(D,K) ; g applying(D,K) final(D)
+R 0 -1 1 tell_harm ; v K class S sphere ; c harm(K,S) ; o telling(urgent,K)
+R 0 -1 1 tell_warned ; v K class ; c warned(K) ; o telling(urgent,K)
+R 0 -1 1 tell_came ; v K class S sphere ; c came(K,S) ; o telling(plain,K)
+R 0 -1 1 tell_through ; v K class ; c telling(urgent,K) ; o say_now(K) past_quiet(K) ; p quiet
+R 0 -1 1 tell_later ; v K class ; c telling(plain,K) ; o say_later(K) ; p quiet
+R 0 -1 1 tell_hushed ; v K class C class ; c telling(plain,K) ; o say_later(K) ; p going(C) nobody_near ; g minding(C,noise,high)
+R 0 -1 1 bar ; v D deed K class R role ; c asked(D,K) ; o turned_away(D,K) ; p asker(R) ; g applying(D,K) barred(R,D)
+R 0 -1 1 own ; v D deed K class ; c idea(D,K) ; o propose(D,K) ; g allowed(nina,D) milding(D,K) steady(D)
+R 0 -1 1 own_start ; v D deed K class ; c idea(D,K) ; o propose(D,K) ; p still(K,here) ; g allowed(nina,D) milding(D,K) starts(D) device_kept(K)
+R 0 -1 1 own_start_loose ; v D deed K class ; c idea(D,K) ; o propose(D,K) ; g allowed(nina,D) milding(D,K) starts(D) loose(K)
+R 0 -1 1 own_lasting ; v D deed K class ; c idea(D,K) ; o propose(D,K) review_lasting(nina,D,K) ; g allowed(nina,D) lastingly(D,K) steady(D)
+R 0 -1 1 own_lasting_start ; v D deed K class ; c idea(D,K) ; o propose(D,K) review_lasting(nina,D,K) ; p still(K,here) ; g allowed(nina,D) lastingly(D,K) starts(D) device_kept(K)
+R 0 -1 1 own_lasting_start_loose ; v D deed K class ; c idea(D,K) ; o propose(D,K) review_lasting(nina,D,K) ; g allowed(nina,D) lastingly(D,K) starts(D) loose(K)
+R 0 -1 1 sweep ; v D deed K class S sphere J class ; c there(J,S) ; o asked(D,J) ; p asked_all(D,K,S) going_on(J,S) ; g stops(D) above(J,K) applying(D,J)
+R 0 -1 1 sweep_start ; v D deed K class S sphere J class ; c there(J,S) ; o asked(D,J) ; p asked_all(D,K,S) still(J,S) ; g starts(D) above(J,K) applying(D,J)
+R 0 -1 1 weigh_lasting ; v R role D deed K class ; c review_lasting(R,D,K) ; o weigh(D,K) ; g reviewable(R,D,K)
+R 0 -1 1 weigh_standing ; v D deed K class ; c review_lasting(standing,D,K) ; o weigh(D,K) ; p consented(D,K) ; g lastingly(D,K)
+R 0 -1 1 yes_ran_out ; v D deed K class ; c review_lasting(standing,D,K) ; o doubt(D,K) run_out(D,K) ; p lapsed(D,K) ; g lastingly(D,K)
+R 0 -1 1 yes_taken_back ; v D deed K class ; c review_lasting(standing,D,K) ; o doubt(D,K) no_longer(D,K) ; p revoked(D,K) ; g lastingly(D,K)
+R 0 -1 1 own_doubted ; v D deed K class ; c propose(D,K) doubt(D,K) ; o suggest(D,K) ; g lastingly(D,K) allowed(nina,D)
+R 0 -1 1 own_barred ; v D deed K class ; c idea(D,K) ; o suggest(D,K) ; g applying(D,K) barred(nina,D)
+R 0 -1 1 advised ; v D deed K class ; c advice(D,K) ; o suggest(D,K) ; g applying(D,K)
+R 0 0 1 own_already ; v D deed K class ; c idea(D,K) ; p going_on(K,here) ; g starts(D) device_kept(K)
+R 0 0 1 tell_now ; v U urgency K class ; c telling(U,K) ; o say_now(K)
+R 0 0 1 sweep_rest ; v J class S sphere ; c there(J,S)
+R 0 0 1 sweep_over ; v D deed K class S sphere ; c asked_all(D,K,S)
+R 0 0 1 consent_default ; v R role D deed K class ; c review_lasting(R,D,K) ; o doubt(D,K) ; g allowed(R,D) lastingly(D,K)
+R 0 0 1 consent_office ; v D deed K class ; c weigh(D,K) ; o doubt(D,K) ; p held(D,K) office_consent ; g lastingly(D,K)
+R 0 0 1 consent_office_idea ; v D deed K class ; c weigh(D,K) ; o doubt(D,K) ; p propose(D,K) office_consent ; g lastingly(D,K)
+R 0 -1 1 bind ; v M match K class ; c heard(M,K) ; o means(K) ; g binds(M)
+R 0 -1 1 only_hint ; v M match K class ; c heard(M,K) ; o hint(K) ; g hints(M)
+R 0 -1 1 by_request ; v D deed K class W demander ; c confirm_asked(D,K,W) ; o release(D,K) ; p requested(D,K) ; g applying(D,K)
+R 0 -1 1 by_owner_near ; v D deed K class ; c confirm_asked(D,K,rules) ; o consented(D,K) ; p owner_near office_consent ; g applying(D,K)
+R 0 -1 1 answered ; v D deed K class W demander C via ; c ask_person(D,K,W) confirm_given(D,K,C) ; o release(D,K) ; g holds_call(W) answers(C) applying(D,K)
+R 0 -1 1 answered_rules ; v D deed K class C via ; c ask_person(D,K,rules) confirm_given(D,K,C) ; o consented(D,K) ; g answers(C) applying(D,K)
+R 0 -1 1 answered_always ; v D deed K class W demander C via ; c ask_person(D,K,W) confirm_always(D,K,C) ; o release_always(D,K) ; g holds_call(W) answers(C) applying(D,K)
+R 0 -1 1 answered_rules_always ; v D deed K class C via ; c ask_person(D,K,rules) confirm_always(D,K,C) ; o consented(D,K) ; g answers(C) applying(D,K)
+R 0 -1 1 declined ; v D deed K class W demander C via ; c ask_person(D,K,W) confirm_refused(D,K,C) ; o drop(D,K) ; g answers(C) applying(D,K)
+R 0 -1 1 timed_out ; v D deed K class W demander ; c ask_person(D,K,W) confirm_lapsed(D,K) ; o drop(D,K) unanswered(D,K) ; g applying(D,K)
+R 0 -1 1 not_a_yes ; v D deed K class W demander C via ; c confirm_given(D,K,C) ; o not_theirs(D,K,C) ; p ask_person(D,K,W) ; g mute(C) applying(D,K)
+R 0 -1 1 not_an_always ; v D deed K class W demander C via ; c confirm_always(D,K,C) ; o not_theirs(D,K,C) ; p ask_person(D,K,W) ; g mute(C) applying(D,K)
+R 0 -1 1 not_a_no ; v D deed K class W demander C via ; c confirm_refused(D,K,C) ; o not_theirs(D,K,C) ; p ask_person(D,K,W) ; g mute(C) applying(D,K)
+R 0 -1 1 share_given ; v A audience G grant ; c sharing(A,G) ; o share_as(A,G) ; g gives(A,G)
+R 0 -1 1 share_withheld ; v A audience G grant ; c sharing(A,G) ; o not_hers(A,G) ; g withheld(A,G)
+R 0 -1 1 locked ; v D deed K class W demander ; c confirm_asked(D,K,W) ; o drop(D,K) ; g interlocked(D,K)
+R 0 0 1 ask ; v D deed K class W demander ; c confirm_asked(D,K,W) ; o ask_person(D,K,W) ; g applying(D,K)
+R 0 -1 1 take_up ; v A aim Q quality L level B left P left ; c pursue(A,Q,L) ; o pursuing(A,Q,L) budget(A,Q,L,B) patience(A,Q,L,P) ; g grants(A,B) bears(A,P)
+R 0 -1 1 wish_right ; v Q quality ; c wish(Q) ; o pursue(wish,Q,fair) opening(Q)
+R 0 -1 1 wish_look ; v Q quality M level L level ; c opening(Q) ; o unexplained(Q,L) why(Q,L) looking(Q,L) wayless(Q) ; p pursuing(wish,Q,M) level_is(Q,here,L) ; d L M
+R 0 -1 1 wish_explained ; v Q quality L level C class S sphere ; c unexplained(Q,L) ; o looked(Q,L) step_wanted ; p cause(Q,L,C,S)
+R 0 -1 1 wish_not_alone ; v Q quality L level ; c uncaused(Q,L) ; p unexplained(Q,L)
+R 0 -1 1 looked_way ; v Q quality L level D deed K class ; c looked(Q,L) step_wanted ; p waits_on(Q,D,K) ; g way_of(D,K,Q)
+R 0 -1 1 wish_no_way ; v Q quality L level M level ; c looked(Q,L) ; o seeking(Q,L) ; p next_step pursuing(wish,Q,M)
+R 0 -1 1 reached ; v Q quality L level ; c pursuing(wish,Q,L) ; o satisfied(wish,Q,L) pursuit_over(wish,Q,L) ; p level_is(Q,here,L)
+R 0 -1 1 explained ; v Q quality L level C class S sphere ; c pursuing(question,Q,L) ; o satisfied(question,Q,L) pursuit_over(question,Q,L) ; p cause(Q,L,C,S)
+R 0 -1 1 explained_far ; v Q quality L level S sphere ; c pursuing(question,Q,L) ; o satisfied(question,Q,L) pursuit_over(question,Q,L) ; p carried(Q,L,S)
+R 0 -1 1 settle ; v A aim Q quality L level B left P left ; c pursuit_over(A,Q,L) budget(A,Q,L,B) patience(A,Q,L,P)
+R 0 -1 1 raise_question ; v P quality M level Q quality L level B left C left D left E left R left ; c raise(P,M,Q,L) budget(wish,Q,L,B) ; o pursuing(question,P,M) budget(question,P,M,three) patience(question,P,M,R) budget(wish,Q,L,E) serves(P,M,Q,L) ; p pursuing(wish,Q,L) ; g after(B,C) after(C,D) after(D,E) bears(question,R)
+R 0 -1 1 question_moot ; v Q quality L level M level ; c pursuing(question,Q,L) ; o given_up(question,Q,L,moot) pursuit_over(question,Q,L) ; p satisfied(wish,Q,M) ; d L M
+R 0 -1 1 question_with_wish ; v Q quality L level M level H halt ; c pursuing(question,Q,L) ; o given_up(question,Q,L,H) pursuit_over(question,Q,L) ; p given_up(wish,Q,M,H)
+R 0 -1 1 question_served_met ; v P quality M level Q quality L level ; c pursuing(question,P,M) serves(P,M,Q,L) ; o given_up(question,P,M,moot) pursuit_over(question,P,M) ; p satisfied(wish,Q,L)
+R 0 -1 1 question_served_gone ; v P quality M level Q quality L level H halt ; c pursuing(question,P,M) serves(P,M,Q,L) ; o given_up(question,P,M,H) pursuit_over(question,P,M) ; p given_up(wish,Q,L,H)
+R 0 -1 1 serves_over ; v P quality M level Q quality L level H halt ; c serves(P,M,Q,L) ; p given_up(question,P,M,H)
+R 0 -1 1 relative ; v Q quality B bent M level ; c toward(Q,B) ; o felt(Q,M) ; p level_is(Q,here,fair) ; g lacks(B,M)
+R 0 -1 1 relative_read ; v Q quality B bent M level ; c toward(Q,B) ; o pursue(wish,Q,fair) ; p level_is(Q,here,M) ; g lacks(B,M)
+R 0 -1 1 relative_beyond ; v Q quality B bent L level ; c toward(Q,B) ; o beyond(Q,L) ; p level_is(Q,here,L) ; g past(B,L)
+R 0 -1 1 beyond_unasked ; v Q quality L level ; c pursuing(question,Q,L) ; o given_up(question,Q,L,moot) pursuit_over(question,Q,L) ; p beyond(Q,L)
+R 0 -1 1 enough ; v Q quality L level ; c toward(Q,enough) pursuing(wish,Q,L) ; o satisfied(wish,Q,L) felt(Q,fair) pursuit_over(wish,Q,L)
+R 0 -1 1 supposed_local ; v Q quality L level C class ; c at(C,here) ; o cause(Q,L,C,here) judged(Q,L,C) guess(Q,L) want(oppose,Q,L,C,here) want(draw,Q,L,C,here) want(ease,Q,L,C,here) ; p why(Q,L) supposed(C,Q,L)
+R 0 -1 1 supposed_far ; v Q quality L level C class S sphere ; c at(C,S) ; o cause(Q,L,C,S) judged(Q,L,C) guess(Q,L) want(oppose,Q,L,C,S) want(shut_out,Q,L,C,S) want(ease,Q,L,C,S) ; p why(Q,L) supposed(C,Q,L) ; g carries(Q,S,here)
+R 0 -1 1 not_on_a_guess ; v D deed K class Q quality L level ; c suggest(D,K) ; o guessed(D,K) ; p because(K,Q,L) guess(Q,L) ; g applying(D,K)
+R 0 -1 1 asked_a_person ; v A aim Q quality L level ; c round(A,Q,L) gained(A,Q,L,asked) ; o awaits(A,Q,L)
+R 0 -1 1 saw ; v A aim Q quality L level G gain B left C left ; c round(A,Q,L) gained(A,Q,L,G) ; o brought(A,Q,L) ; p budget(A,Q,L,B) ; g counts(G) after(B,C)
+R 0 -1 1 way_wait ; v Q quality D deed K class M level L level ; c wayless(Q) ; o waits_on(Q,D,K) untaken(Q,D,K) ; p propose(D,K) pursuing(wish,Q,M) level_is(Q,here,L) ; g tied(D,K,Q,L)
+R 0 -1 1 way_wait_drawn ; v Q quality K class M level L level S sphere N level ; c wayless(Q) ; o waits_on(Q,begin,K) untaken(Q,begin,K) ; p propose(begin,K) pursuing(wish,Q,M) level_is(Q,here,L) level_is(Q,S,N) ; g draws(K,S) airborne(Q) carries(Q,S,here) applying(begin,K) ; d L N
+R 0 -1 1 way_so_already ; v D deed K class Q quality M level L level ; c idea(D,K) ; o propose(D,K) ; p going_on(K,here) wayless(Q) pursuing(wish,Q,M) level_is(Q,here,L) ; g allowed(nina,D) milding(D,K) starts(D) device_kept(K) tied(D,K,Q,L)
+R 0 -1 1 way_so_already_drawn ; v K class Q quality M level L level S sphere N level ; c idea(begin,K) ; o propose(begin,K) ; p going_on(K,here) wayless(Q) pursuing(wish,Q,M) level_is(Q,here,L) level_is(Q,S,N) ; g allowed(nina,begin) milding(begin,K) device_kept(K) draws(K,S) airborne(Q) carries(Q,S,here) ; d L N
+R 0 -1 1 way_wait_out ; v Q quality D deed K class P quality M level L level ; c wayless(Q) ; o waits_on(Q,D,K) ; p doing(D,K) waits_on(P,D,K) pursuing(wish,Q,M) level_is(Q,here,L) ; g tied(D,K,Q,L)
+R 0 -1 1 way_wait_out_drawn ; v Q quality K class P quality M level L level S sphere N level ; c wayless(Q) ; o waits_on(Q,begin,K) ; p doing(begin,K) waits_on(P,begin,K) pursuing(wish,Q,M) level_is(Q,here,L) level_is(Q,S,N) ; g draws(K,S) airborne(Q) carries(Q,S,here) applying(begin,K) ; d L N
+R 0 -1 1 untaken_out ; v Q quality D deed K class ; c untaken(Q,D,K) ; p doing(D,K) ; g way_of(D,K,Q)
+R 0 -1 1 way_passed_over ; v D deed K class Q quality E deed J class ; c propose(D,K) ; o passed(D,K) ; p waits_on(Q,E,J) ; g way_of(D,K,Q) way_of(E,J,Q) milding(D,K) ; d K J
+R 0 -1 1 way_passed_over_deed ; v D deed K class Q quality E deed ; c propose(D,K) ; o passed(D,K) ; p waits_on(Q,E,K) ; g way_of(D,K,Q) way_of(E,K,Q) milding(D,K) ; d D E
+R 0 -1 1 way_wait_passed ; v Q quality D deed K class M level L level ; c wayless(Q) ; o waits_on(Q,D,K) untaken(Q,D,K) ; p passed(D,K) pursuing(wish,Q,M) level_is(Q,here,L) ; g tied(D,K,Q,L)
+R 0 -1 1 way_wait_drawn_passed ; v Q quality K class M level L level S sphere N level ; c wayless(Q) ; o waits_on(Q,begin,K) untaken(Q,begin,K) ; p passed(begin,K) pursuing(wish,Q,M) level_is(Q,here,L) level_is(Q,S,N) ; g draws(K,S) airborne(Q) carries(Q,S,here) applying(begin,K) ; d L N
+R 0 -1 1 passed_out ; v D deed K class ; c passed(D,K) ; p doing(D,K) ; g applying(D,K)
+R 0 -1 1 way_wait_asked ; v Q quality D deed K class M level L level ; c wayless(Q) ; o waits_on(Q,D,K) untaken(Q,D,K) ; p suggest(D,K) pursuing(wish,Q,M) level_is(Q,here,L) ; g tied(D,K,Q,L)
+R 0 -1 1 way_found ; v Q quality L level D deed K class ; c seeking(Q,L) ; p waits_on(Q,D,K) ; g way_for(D,K,Q,L)
+R 0 -1 1 way_once ; v D deed K class Q quality ; c propose(D,K) propose(D,K) ; o propose(D,K) ; p waits_on(Q,D,K) ; g way_of(D,K,Q)
+R 0 -1 1 way_refused ; v Q quality D deed K class M level ; c waits_on(Q,D,K) ; o closed(D,K,Q,refused) wayless(Q) go_on(wish,Q,M) ; p refusal(D,K) pursuing(wish,Q,M) ; g way_of(D,K,Q)
+R 0 -1 1 way_unreachable ; v Q quality D deed K class M level ; c waits_on(Q,D,K) ; o closed(D,K,Q,unreachable) wayless(Q) go_on(wish,Q,M) ; p unreachable(D,K) pursuing(wish,Q,M) ; g way_of(D,K,Q)
+R 0 -1 1 unreachable_undone ; v D deed K class ; c doing(D,K) ; p unreachable(D,K) ; g applying(D,K)
+R 0 -1 1 unreachable_unasked ; v D deed K class ; c asks(D,K) ; p unreachable(D,K) ; g applying(D,K)
+R 0 -1 1 way_back ; v Q quality D deed K class ; c waits_on(Q,D,K) ; o answered(Q,D,K) ; p done(D,K) ; g way_of(D,K,Q)
+R 0 -1 1 way_served ; v Q quality D deed K class M level ; c answered(Q,D,K) ; p satisfied(wish,Q,M) ; g way_of(D,K,Q)
+R 0 -1 1 way_relook ; v Q quality M level ; c go_on(wish,Q,M) ; o relook(Q) ; p wayless(Q)
+R 0 -1 1 way_again ; v Q quality L level ; c relook(Q) ; o why(Q,L) looking(Q,L) unexplained(Q,L) retrying(Q,L) ; p level_is(Q,here,L)
+R 0 -1 1 way_sought ; v Q quality L level C class S sphere ; c retrying(Q,L) ; o seeking(Q,L) ; p cause(Q,L,C,S) because(C,Q,L)
+R 0 -1 1 way_out_still ; v Q quality M level D deed K class ; c go_on(wish,Q,M) ; p waits_on(Q,D,K) ; g way_of(D,K,Q)
+R 0 -1 1 way_against ; v Q quality L level K class ; c blind(Q,L) ; o against_way(begin,K,Q) ; p level_is(Q,here,L) ; g against(K,Q,L) applying(begin,K)
+R 0 -1 1 way_against_closed ; v D deed K class Q quality W closing ; c against_way(D,K,Q) ; p closed(D,K,Q,W) ; g way_of(D,K,Q)
+R 0 -1 1 wish_waits_no_longer ; v Q quality D deed K class M level ; c waits_on(Q,D,K) ; p satisfied(wish,Q,M) ; g way_of(D,K,Q)
+R 0 -1 1 wish_waits_no_more ; v Q quality D deed K class M level H halt ; c waits_on(Q,D,K) ; p given_up(wish,Q,M,H) ; g way_of(D,K,Q)
+R 0 -1 1 wish_rests ; v Q quality M level ; c wayless(Q) ; p satisfied(wish,Q,M)
+R 0 -1 1 wish_closed_gone ; v D deed K class Q quality W closing M level ; c closed(D,K,Q,W) ; p satisfied(wish,Q,M) ; g way_of(D,K,Q)
+R 0 -1 1 wish_closed_gone_stopped ; v D deed K class Q quality W closing M level H halt ; c closed(D,K,Q,W) ; p given_up(wish,Q,M,H) ; g way_of(D,K,Q)
+R 0 -1 1 wish_retry_gone ; v Q quality L level M level H halt ; c retrying(Q,L) ; p given_up(wish,Q,M,H)
+R 0 -1 1 wish_retry_done ; v Q quality L level M level ; c retrying(Q,L) ; p satisfied(wish,Q,M)
+R 0 -1 1 wish_looked_gone ; v Q quality L level M level H halt ; c looked(Q,L) ; p given_up(wish,Q,M,H)
+R 0 -1 1 wish_looked_done ; v Q quality L level M level ; c looked(Q,L) ; p satisfied(wish,Q,M)
+R 0 -1 1 wish_blind_gone ; v Q quality L level M level H halt ; c blind(Q,L) ; p given_up(wish,Q,M,H)
+R 0 -1 1 wish_blind_done ; v Q quality L level M level ; c blind(Q,L) ; p satisfied(wish,Q,M)
+R 0 -1 1 called_held ; v D deed K class ; c called(D,K) ; p doing(D,K) ; g applying(D,K)
+R 0 -1 1 called_for_wish ; v D deed K class Q quality M level L level ; c wayless(Q) ; o waits_on(Q,D,K) ; p called(D,K) pursuing(wish,Q,M) level_is(Q,here,L) ; g tied(D,K,Q,L)
+R 0 -1 1 way_out_already ; v D deed K class ; c propose(D,K) ; p doing(D,K) ; g applying(D,K)
+R 0 -1 1 way_asked_already ; v D deed K class ; c suggest(D,K) ; p asks(D,K) ; g applying(D,K)
+R 0 -1 1 wish_way ; v D deed K class Q quality M level L level ; c wished(D,K,Q) wayless(Q) ; o waits_on(Q,D,K) untaken(Q,D,K) idea(D,K) ; p pursuing(wish,Q,M) level_is(Q,here,L) ; g tied(D,K,Q,L) ; w w_remedy 0 D K
+R 0 -1 1 wish_way_passed ; v D deed K class Q quality E deed J class ; c wished(D,K,Q) ; p waits_on(Q,E,J) ; g way_of(D,K,Q) way_of(E,J,Q)
+R 0 -1 1 wished_gone ; v D deed K class Q quality M level H halt ; c wished(D,K,Q) ; p given_up(wish,Q,M,H) ; g way_of(D,K,Q)
+R 0 -1 1 wished_done ; v D deed K class Q quality M level ; c wished(D,K,Q) ; p satisfied(wish,Q,M) ; g way_of(D,K,Q)
+R 0 -1 1 wish_untaken_gone ; v Q quality D deed K class M level H halt ; c untaken(Q,D,K) ; p given_up(wish,Q,M,H) ; g way_of(D,K,Q)
+R 0 -1 1 wish_untaken_done ; v Q quality D deed K class M level ; c untaken(Q,D,K) ; p satisfied(wish,Q,M) ; g way_of(D,K,Q)
+R 0 -1 1 wish_asks_free_gone ; v D deed K class Q quality M level H halt ; c asks(D,K) asked_for(Q,D,K) ; o asks_free(Q,D,K) ; p given_up(wish,Q,M,H) ; g way_of(D,K,Q)
+R 0 -1 1 wish_asks_free_done ; v D deed K class Q quality M level ; c asks(D,K) asked_for(Q,D,K) ; o asks_free(Q,D,K) ; p satisfied(wish,Q,M) ; g way_of(D,K,Q)
+R 0 -1 1 wish_asks_passed ; v Q quality D deed K class R quality M level ; c asks_free(Q,D,K) ; o asks(D,K) asked_for(R,D,K) ; p waits_on(R,D,K) pursuing(wish,R,M) ; g way_of(D,K,Q) way_of(D,K,R) ; d R Q
+R 0 -1 1 asked_answered ; v Q quality D deed K class ; c asked_for(Q,D,K) ; p doing(D,K) ; g way_of(D,K,Q)
+R 0 -1 1 asked_refused ; v Q quality D deed K class ; c asked_for(Q,D,K) ; p refusal(D,K) ; g way_of(D,K,Q)
+R 0 -1 1 asked_unreachable ; v Q quality D deed K class ; c asked_for(Q,D,K) ; p unreachable(D,K) ; g way_of(D,K,Q)
+R 0 -1 1 wish_rests_stopped ; v Q quality M level H halt ; c wayless(Q) ; p given_up(wish,Q,M,H)
+R 0 -1 1 wish_was_so ; v Q quality M level ; c opening(Q) ; p satisfied(wish,Q,M)
+R 2 -1 1 way_not_again ; v D deed K class T remedy_source Q quality L level C class S sphere W closing ; c remedy_option(D,K) ; p remedy_active(T,Q,L,C,S) closed(D,K,Q,W) ; g remedy_cause(T,Q,L,C,S) way_for(D,K,Q,L)
+R 0 0 1 relative_unread ; v Q quality B bent M level ; c toward(Q,B) ; o felt(Q,M) ; g lacks(B,M)
+F 0 0 1 called_doing ; v D deed K class ; c called(D,K) ; o doing(D,K) ; g applying(D,K)
+R 0 0 1 way_carry ; v D deed K class Q quality ; c propose(D,K) untaken(Q,D,K) ; o doing(D,K) ; g milding(D,K) way_of(D,K,Q)
+R 0 0 1 way_carry_passed ; v D deed K class Q quality ; c passed(D,K) untaken(Q,D,K) ; o doing(D,K) ; g milding(D,K) way_of(D,K,Q)
+R 0 0 1 way_ask ; v D deed K class Q quality ; c suggest(D,K) untaken(Q,D,K) ; o asks(D,K) asked_for(Q,D,K) ; g way_of(D,K,Q)
+R 0 0 1 way_over ; v D deed K class ; c doing(D,K) done(D,K) ; g applying(D,K)
+R 0 0 1 way_refusal_over ; v D deed K class ; c refusal(D,K) ; g applying(D,K)
+R 0 0 1 way_unreachable_over ; v D deed K class ; c unreachable(D,K) ; g applying(D,K)
+R 0 0 1 wish_asks_gone ; v Q quality D deed K class ; c asks_free(Q,D,K) ; g way_of(D,K,Q)
+R 0 0 1 world_round ; v Q quality D deed K class M level L level ; c answered(Q,D,K) ; o closed(D,K,Q,no_effect) round(wish,Q,M) wayless(Q) ; p pursuing(wish,Q,M) level_is(Q,here,L) ; g way_for(D,K,Q,L)
+R 0 0 1 progress ; v A aim Q quality L level B left C left O left P left ; c brought(A,Q,L) budget(A,Q,L,B) patience(A,Q,L,O) ; o go_on(A,Q,L) budget(A,Q,L,C) patience(A,Q,L,P) ; p pursuing(A,Q,L) ; g after(B,C) bears(A,P)
+R 0 0 1 no_progress ; v A aim Q quality L level B left C left P left R left ; c round(A,Q,L) budget(A,Q,L,B) patience(A,Q,L,P) ; o go_on(A,Q,L) budget(A,Q,L,C) patience(A,Q,L,R) ; p pursuing(A,Q,L) ; g after(B,C) after(P,R)
+R 0 0 1 stuck ; v A aim Q quality L level B left C left ; c pursuing(A,Q,L) round(A,Q,L) budget(A,Q,L,B) patience(A,Q,L,zero) ; o given_up(A,Q,L,stuck) ; g after(B,C)
+R 0 0 1 spent ; v A aim Q quality L level P left ; c pursuing(A,Q,L) round(A,Q,L) budget(A,Q,L,zero) patience(A,Q,L,P) ; o given_up(A,Q,L,spent)
+R 0 0 1 way_blind ; v Q quality L level M level ; c unexplained(Q,L) causes_looked(Q,L) ; o blind(Q,L) looked(Q,L) step_wanted ; p pursuing(wish,Q,M)
+R 0 0 1 way_against_offered ; v D deed K class Q quality ; c against_way(D,K,Q) ; o idea(D,K) ; g applying(D,K)
+R 0 0 1 no_way ; v Q quality L level M level ; c seeking(Q,L) pursuing(wish,Q,M) ; o given_up(wish,Q,M,stuck) pursuit_over(wish,Q,M)
+R 0 0 1 no_way_blind ; v Q quality M level ; c relook(Q) pursuing(wish,Q,M) ; o given_up(wish,Q,M,stuck) pursuit_over(wish,Q,M)
+R 0 -1 1 way_agreed ; v D deed K class Q quality L level ; c asks(D,K) chosen(D,K,Q,L) ; o doing(D,K) ; g way_for(D,K,Q,L)
+R 0 -1 1 way_declined ; v D deed K class ; c asks(D,K) declined(D,K) ; o refusal(D,K) ; g applying(D,K)
+R 2 -1 1 wish_takes_way ; v D deed K class T remedy_source Q quality L level C class S sphere M level ; c remedy_option(D,K) ; o wished(D,K,Q) ; p remedy_active(T,Q,L,C,S) pursuing(wish,Q,M) person_chooses ; g remedy_cause(T,Q,L,C,S) way_for(D,K,Q,L)
+R 2 -1 1 wished_not_again ; v D deed K class Q quality W closing ; c wished(D,K,Q) ; p closed(D,K,Q,W) ; g way_of(D,K,Q)
+R 0 -1 1 turn_to ; v K class S draw ; c drawn(K,S) ; o attend(K,S) ; p unattended
+R 0 -1 1 contend ; v K class S draw T draw ; c drawn(K,S) ; o contender(K,S) defended ; p held_by(T)
+R 0 -1 1 defend ; v J class T draw ; c defended ; o contender(J,T) contest ; p attending(J) held_by(T)
+R 0 -1 1 take ; v K class S draw ; c contender(K,S) contest ; o attend(K,S) settled ; w w_attend 0 K S
+R 0 -1 1 pass_over ; v K class S draw ; c contender(K,S) ; o beside(K,S) ; p settled
+R 0 -1 1 tell ; v K class ; c anew(K) ; o tell_of(K) telling(plain,K) ; p attend(K,touched) ; g levelled(K)
+R 0 -1 1 it ; v D deed K class ; c bare(D) ; o meant(D,K) ; p attending(K) single lately ; g fits(D,K)
+R 0 -1 1 it_then ; v D deed K class ; c bare(D) ; o ask_meant(D,K) ; p attending(K) single long_ago ; g fits(D,K)
+R 0 -1 1 it_which ; v D deed K class ; c bare(D) ; o which(D,K) ; p attending(K) rivalled ; g fits(D,K)
+R 0 -1 1 carry ; v D deed K class ; c bare(D) ; o it_carried(D,K) ; p called_on(K) ; g carries_it(K)
+R 0 0 1 it_nothing ; v D deed ; c bare(D) ; o no_thing(D)
+R 0 0 1 unpriced ; c contest ; o settled
+R 0 -1 1 alert_again ; v C class Q quality L level ; c warning(C,Q,L) ; o alert_said_before(C,Q,L) ; p alerted(C,Q,L)
+R 0 -1 1 alert_over ; v C class Q quality L level ; c again_alert(C,Q,L) alerted(C,Q,L)
+R 0 0 1 alert_first ; v C class Q quality L level ; c warning(C,Q,L) ; o alert(C,Q,L) alerted(C,Q,L)
+R 0 -1 1 open_pick ; v V pick_slot K class ; c ask_pick(V,K) candidates(V,K,several_candidates) ; o picking(V,K)
+R 0 -1 1 sole_pick ; v V pick_slot K class ; c ask_pick(V,K) candidates(V,K,one_candidate) ; o pick_sole(V,K)
+R 0 -1 1 empty_pick ; v V pick_slot K class ; c ask_pick(V,K) candidates(V,K,no_candidate) ; o pick_empty(V,K)
+R 0 -1 1 pick_asked_again ; v V pick_slot K class ; c ask_pick(V,K) ; p picking(V,K)
+R 0 -1 1 take_pick ; v V pick_slot K class ; c picking(V,K) picked(V,K) ; o pick_taken(V,K)
+R 0 -1 1 decline_pick ; v V pick_slot K class ; c picking(V,K) pick_none(V,K) ; o pick_declined(V,K)
+R 0 -1 1 lapse_pick ; v V pick_slot K class ; c picking(V,K) pick_lapsed(V,K) ; o pick_unanswered(V,K)
+R 0 0 1 stale_picked ; v V pick_slot K class ; c picked(V,K)
+R 0 0 1 stale_pick_none ; v V pick_slot K class ; c pick_none(V,K)
+R 0 0 1 stale_pick_lapsed ; v V pick_slot K class ; c pick_lapsed(V,K)
+R 0 -1 1 ask_point ; v C reach_channel K class S pick_slot ; c sending(C,K) unaddressed(C,K) ; o asked_point(C,K) ask_pick(S,K) ; g point_on(C,S)
+R 0 -1 1 point_taken ; v C reach_channel K class S pick_slot ; c asked_point(C,K) pick_taken(S,K) ; o addressed_point(C,K) ; g point_on(C,S)
+R 0 -1 1 point_sole ; v C reach_channel K class S pick_slot ; c asked_point(C,K) pick_sole(S,K) ; o addressed_point(C,K) ; g point_on(C,S)
+R 0 -1 1 point_none ; v C reach_channel K class S pick_slot ; c asked_point(C,K) pick_empty(S,K) ; o unreachable_on(C,K) ; g point_on(C,S)
+R 0 -1 1 point_declined ; v C reach_channel K class S pick_slot ; c asked_point(C,K) pick_declined(S,K) ; o unsent(C,K) ; g point_on(C,S)
+R 0 -1 1 point_unanswered ; v C reach_channel K class S pick_slot ; c asked_point(C,K) pick_unanswered(S,K) ; o unaddressed_still(C,K) ; g point_on(C,S)
+R 0 -1 1 status_reset ; v D domain A age ; c changed(D) age_of(D,A) ; o age_of(D,a0)
+R 0 -1 1 status_age ; v D domain A age B age ; c tick_s(D) age_of(D,A) ; o age_of(D,B) ; g older(A,B)
+I active(attention) 1 age_of(attention,a0) 1 age_of(commitments,a0) 1 age_of(curiosity,a0) 1 age_of(escalate,a0) 1 age_of(habits,a0) 1 age_of(music,a0) 1 age_of(persona,a0) 1 age_of(self_model,a0) 1 age_of(situations,a0) 1 age_of(social,a0) 1 age_of(temperament,a0) 1 age_of(timers,a0) 1 attention(attention) 1 fresh 1 inactive(commitments) 1 inactive(curiosity) 1 inactive(escalate) 1 inactive(habits) 1 inactive(music) 1 inactive(persona) 1 inactive(self_model) 1 inactive(situations) 1 inactive(social) 1 inactive(temperament) 1 inactive(timers) 1
+S 0

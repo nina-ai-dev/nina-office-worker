@@ -1,32 +1,30 @@
-% Timers: countdowns and alarms, periodic ones, and reminders for when the home changes its mode (nina-live,
+% Timers: countdowns and alarms, periodic ones, and reminders for when the place changes its mode (nina-live,
 % 2026-11-24; docs/DOMAINS.md: time and reminders, release 0.1). The rules keep each timer's lifecycle; the
 % host (nina-live timers/) keeps what the program cannot: the minutes, the subject and the time, which come
 % with the call as its payload. A slot is taken by the rules (free → counting, repeating or waiting), so two
 % timers never share one. The time is the semantic world's: the host sets an entry in the world's schedule
 % (one-shot, or periodic: a cron spec, a period), the world fires it on its own clock (the redesign's W5) and
-% the host asserts due(T) once for each firing; it has a slot free for each request that comes (the type is open,
-% metis-lang spec/21 §3: there is no most of them), and retracts what lasts one beat (clearing, a scene's wish). One
-% stage: a cycle of stage links would spin. A reminder waits for a scene: the director routes scenes' wish
-% the home's mode as the world holds it (home_mode, a level: the scenes conclude it), so "remind me when I leave"
-% fires while the mode is away (set while away already, at once).
+% the host asserts due(T) once for each firing; it asserts full when no slot is free, and retracts what lasts
+% one beat. A reminder arms on a different place mode, then rings on its requested mode.
 catalog timers 1.
-provenance text "timers: countdowns at a word, and reminders for when the home goes away, to night or back home" "2026-11-24".
+provenance text "timers: countdowns at a word, and reminders for when the place changes mode" "2026-11-24".
 layers (dyn fallback).
 stages (serve).
-include "../shared/home_world.llp".
-include "../iface/home.llp".
+include "../shared/place_world.llp".
+include "../iface/place.llp".
 
 namespace timer_state produce (dyn fallback).
 
-type timer open.
+type timer {k1 k2 k3 k4 k5 k6}.
 type timers_act {timers}.
 
 pred free(timer) : timer_state.
 pred counting(timer) : timer_state.
 pred repeating(timer) : timer_state.         % an alarm or a reminder that comes back (daily, on weekdays, every n minutes)
-pred waiting(timer, scene) : timer_state.   % a reminder for when the home goes to its S mode
-pred ready(timer, scene) : timer_state.     % … the home is in another mode now: it rings when the mode turns S
+pred waiting(timer, scene) : timer_state.   % a reminder for when the place goes to its S mode
+pred ready(timer, scene) : timer_state.     % … the place is in another mode now: it rings when the mode turns S
 pred due(timer) : timer_state.              % the host: its time has come (the world's schedule fired it)
+pred full : timer_state.                    % the host: no slot is free
 pred held(timer) : timer_state.             % the host, after a restart: a countdown it remembers
 pred held_for(timer, scene) : timer_state.  % … a reminder it remembers
 pred held_every(timer) : timer_state.       % … one that comes back
@@ -55,19 +53,25 @@ pred kept(timer) : timer_state.
 stage serve {
   %% I set a timer for {T}.
   set [dyn] : cmd_timer * free(T) -o counting(T) * started(T) * done(timers).
+  %% I can't set another timer: all six are in use.
+  set_full [dyn] : cmd_timer * $full -o refused(timers).
   %% I set {T}; it comes back.
   every_set [dyn] : cmd_every * free(T) -o repeating(T) * started(T) * done(timers).
-  %% I'll remind you of {T} when the home goes to its {S} mode.
+  %% I can't set another one: all six are in use.
+  every_full [dyn] : cmd_every * $full -o refused(timers).
+  %% I'll remind you of {T} when the place goes to its {S} mode.
   remind_set [dyn] : cmd_remind(S) * free(T) -o waiting(T, S) * armed(T, S) * done(timers).
+  %% I can't keep another reminder: all six slots are in use.
+  remind_full [dyn] : cmd_remind(S) * $full -o refused(timers).
 
   %% Time's up: {T}.
   ring [dyn] : due(T) * counting(T) -o free(T) * rang(T).
   %% Time's up: {T}. It comes back.
   ring_every [dyn] : due(T) * $repeating(T) -o rang(T).
-  %% The home is in another mode: the reminder rings when it turns {S}.
-  arm [dyn] : $home_mode(yes, X) * waiting(T, S) * other(X, S) -o ready(T, S).
+  %% The place is in another mode: the reminder rings when it turns {S}.
+  arm [dyn] : $place_mode(yes, X) * waiting(T, S) * other(X, S) -o ready(T, S).
   %% Reminder: {T}.
-  remind [dyn] : $home_mode(yes, S) * ready(T, S) -o free(T) * rang(T).
+  remind [dyn] : $place_mode(yes, S) * ready(T, S) -o free(T) * rang(T).
 
   %% I cancel {T}.
   cancel_one [dyn] : cmd_cancel(T) * counting(T) -o free(T) * cancelled(T) * done(timers).
@@ -118,6 +122,10 @@ stage serve {
   restore_every [dyn] : held_every(T) * free(T) -o repeating(T) * kept(T).
 }
 
-#init free(T) 1
-#member timer k1 k2 k3 k4 k5 k6
+#init free(k1) 1
+#init free(k2) 1
+#init free(k3) 1
+#init free(k4) 1
+#init free(k5) 1
+#init free(k6) 1
 #init none_set 1

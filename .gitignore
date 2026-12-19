@@ -1,7 +1,8 @@
 # the metis loops' own state (records, sessions, scratch)
 /.metis/
-# the built composition IS shipped (domains/build/office.image.v-<image.golden>): a machine running nina-core has no
-# compiler, and the marketplace installs this repository as it is (pero, 2026-12-10). Other builds are not.
+__pycache__/
+# the built composition IS shipped (domains/build/personality.image.v-<image.golden>): a machine running nina-core has
+# no compiler, and the marketplace installs this repository as it is. Other builds are not.
 domains/build/*
-!domains/build/office.build
-!domains/build/office.image.v-3e491305c18f/
+!domains/build/personality.build
+!domains/build/personality.image.v-1fa01df01646/

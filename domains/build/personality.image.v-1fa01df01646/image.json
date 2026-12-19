@@ -1,0 +1,417 @@
+{
+  "format": "metis-image/1",
+  "name": "personality",
+  "composition_key": "d6dfc6c39353ea79bede8d0c8f5179b3674f823f07ea3c257708bdda4c79b572",
+  "toolchain": {
+    "metisc": "metisc",
+    "spec": [15, 16, 17]
+  },
+  "capacity": {
+    "domain": ["timers", "music", "habits", "temperament", "escalate", "situations", "commitments", "attention", "social", "curiosity", "self_model", "persona"],
+    "resource": [],
+    "key": "481022b3250783ea7e4dea944f070d0faf08d3b1b5d19dfd921eb77005e6270e"
+  },
+  "protocol": {
+    "file": "",
+    "key": "",
+    "tokens": {
+      "tick": "injected",
+      "tick_s": "injected",
+      "changed": "injected"
+    }
+  },
+  "planner": "attention",
+  "director": {
+    "name": "director",
+    "generated": false,
+    "facts": ["specialist(timers).", "specialist(music).", "specialist(habits).", "specialist(temperament).", "specialist(escalate).", "specialist(situations).", "specialist(commitments).", "specialist(social).", "specialist(curiosity).", "specialist(self_model).", "specialist(persona).", "planner(attention).", "handles(timers, ask_timers).", "handles(music, ask_music).", "handles(habits, ask_habits).", "handles(temperament, ask_temperament).", "handles(escalate, ask_escalate).", "handles(commitments, uttered).", "handles(attention, reminder_offer).", "handles(attention, topic_offer)."],
+    "kinds": ["ask_escalate", "ask_habits", "ask_music", "ask_temperament", "ask_timers", "reminder_offer", "topic_offer", "uttered"]
+  },
+  "members": [
+    {
+      "name": "director",
+      "role": "direct",
+      "bundle": "members/director",
+      "bundle_key": "751dda972618",
+      "wire_key": "a7ceee465f6d005233444dece004e3f1051eaf0ae792e2dc75d7f76fc138a210",
+      "source_key": "583a8dfe08b923774aaaa70ac129c74601d6d1a478248102572b661819f5df4b",
+      "program": "director.llp",
+      "generated": false,
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "the director",
+      "line": "the director: the person's goals to the cards, the cognition's offers to attention",
+      "voice": "line"
+    },
+    {
+      "name": "timers",
+      "role": "specialist",
+      "bundle": "members/timers",
+      "bundle_key": "305dd142e345",
+      "wire_key": "b96427afc2eaf822030ec6b5654e31f20de5aaf38346cdd4e4392b1a01e7ed28",
+      "source_key": "c33f9b0f92f1ecbecd4fcdbc324e5668bb90745e8de17b3f011e24d416561f5f",
+      "program": "timers.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_timers": "in"
+      },
+      "status": {},
+      "levels": {
+        "place_mode": {
+          "from": {
+            "belief": "place_mode"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        }
+      },
+      "beliefs": {
+        "mode_b": {
+          "port": "place_mode",
+          "one": "M"
+        }
+      },
+      "display": "the timers",
+      "line": "timers: countdowns and alarms, ones that come back, and reminders for for departure, quiet time or arrival; cancel one by its number, or all",
+      "voice": "line"
+    },
+    {
+      "name": "music",
+      "role": "specialist",
+      "bundle": "members/music",
+      "bundle_key": "aba6c93c9beb",
+      "wire_key": "d33146eed36be900c8c2f39cffbee628771023af92dfb7c442315ff1dcdcf273",
+      "source_key": "67eada29de12bfdeac34d66197b93f333be282f58297ed0553de667d5c24bd55",
+      "program": "music.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_music": "in"
+      },
+      "status": {},
+      "levels": {
+        "place_mode": {
+          "from": {
+            "belief": "place_mode"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        },
+        "place_mood": {
+          "from": {
+            "belief": "place_mood"
+          },
+          "at": ["0.5"],
+          "names": ["no", "yes"]
+        }
+      },
+      "beliefs": {
+        "mode_b": {
+          "port": "place_mode",
+          "one": "M"
+        },
+        "mood_b": {
+          "port": "place_mood",
+          "one": "M"
+        }
+      },
+      "display": "the music",
+      "line": "music: radio on MPD, your taste learned per time of day, paused while you talk to her",
+      "voice": "line"
+    },
+    {
+      "name": "habits",
+      "role": "specialist",
+      "bundle": "members/habits",
+      "bundle_key": "57e12bd1d1ea",
+      "wire_key": "55878e1e55d995f7362a1554b409ec90dfbca477f643a6e245c37a05eb83f274",
+      "source_key": "c32f9ebd864a9655ae2c96b64351fb68f0394deb5d8ef79af8da7f34b0907219",
+      "program": "habits.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_habits": "in"
+      },
+      "status": {},
+      "display": "the habits",
+      "line": "habits: again, and the usual at this time of day, in any domain",
+      "voice": "line"
+    },
+    {
+      "name": "temperament",
+      "role": "specialist",
+      "bundle": "members/temperament",
+      "bundle_key": "1db14e80b85d",
+      "wire_key": "ba9ed370a22ac07667e8782d339e2cd9bb592e375a9721cfa185cebb9fdb4688",
+      "source_key": "b3f937b8be9a7e8e896756c423ea1b1f08146290dabcdabaae9114f1a21562ea",
+      "program": "temperament.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_temperament": "in"
+      },
+      "status": {},
+      "display": "her temperament",
+      "line": "temperament: the moments that set your temperament aside, and the person's wishes for your mood",
+      "voice": "line"
+    },
+    {
+      "name": "escalate",
+      "role": "specialist",
+      "bundle": "members/escalate",
+      "bundle_key": "65d364c7998f",
+      "wire_key": "6e9bf6909fe56d9d25f3ba85df3f1622e10e1bcc4c066c10d28c2a401886ea0d",
+      "source_key": "7f548a56c2a7aac3a2c9b9003ea96f3fa8a4e0cbf92a208bb5d8c29f8f5e9d2d",
+      "program": "escalate.llp",
+      "host": null,
+      "clock": {
+        "beats": "1",
+        "period": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "ask_escalate": "in"
+      },
+      "status": {},
+      "display": "the task runner",
+      "line": "escalate: hand an open-ended goal to your task runner (several steps, checking things in order, or what was said before); the result comes later as a note. Not for a single command another card does by itself",
+      "voice": "line"
+    },
+    {
+      "name": "situations",
+      "role": "specialist",
+      "bundle": "members/situations",
+      "bundle_key": "cd7e2f90d7eb",
+      "wire_key": "e8b6d242ae7a85f29bb90e4aff4d224f8d74ffd598512b38e966e93e6a2441d7",
+      "source_key": "42ae050d9777626af26b132156291c91c555f55f109161a12bd2817c63bb90d8",
+      "program": "situations.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "situations",
+      "line": "Book I situations",
+      "voice": "third"
+    },
+    {
+      "name": "commitments",
+      "role": "specialist",
+      "bundle": "members/commitments",
+      "bundle_key": "174fd47f63fb",
+      "wire_key": "682c1a117d3f903bfa48aa2765c552714637d0c99944e873a436ac44bdbfec8a",
+      "source_key": "3c4d9c52744a1f34715fc8d4bcfe4884effb31d31e34c6dd2c402b1f43cfa4ba",
+      "program": "commitments.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "reminder_offer": "out",
+        "uttered": "in"
+      },
+      "status": {},
+      "display": "commitments",
+      "line": "Book I commitments",
+      "voice": "third"
+    },
+    {
+      "name": "attention",
+      "role": "specialist",
+      "bundle": "members/attention",
+      "bundle_key": "610a6d88c137",
+      "wire_key": "3e4a1e7863d77423a1e08f596132de4578d9371974d67123d7a16179d40bd281",
+      "source_key": "e0d40545ed0e4cfe9582b15851ca4cef9378b034bed335cf134308f6fb6a9f23",
+      "program": "attention.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "reminder_offer": "in",
+        "topic_offer": "in",
+        "uttered": "out"
+      },
+      "status": {},
+      "display": "attention",
+      "line": "Book I attention",
+      "voice": "third"
+    },
+    {
+      "name": "social",
+      "role": "specialist",
+      "bundle": "members/social",
+      "bundle_key": "6487ca2c3081",
+      "wire_key": "03fccefe12fa69495657d89fe93968035a03dce2b156a6e024b34080e47b5599",
+      "source_key": "6b3d7970119e2db4ad6a67d532bb7dee5701dd4c0c3b4a9ce2656691a799f364",
+      "program": "social.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "social",
+      "line": "Book I social",
+      "voice": "third"
+    },
+    {
+      "name": "curiosity",
+      "role": "specialist",
+      "bundle": "members/curiosity",
+      "bundle_key": "22db6cc80097",
+      "wire_key": "d05dfdd07f33ea85b47e07743188756330a011ef49e37f10d3a6606f21904967",
+      "source_key": "da11ef39673c8b5e24ba85db0bf8749d04c9e4450fa4a8a8ba4aba2b5a2851ac",
+      "program": "curiosity.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {
+        "topic_offer": "out"
+      },
+      "status": {},
+      "display": "curiosity",
+      "line": "Book I curiosity",
+      "voice": "third"
+    },
+    {
+      "name": "self_model",
+      "role": "specialist",
+      "bundle": "members/self_model",
+      "bundle_key": "4b81e717e355",
+      "wire_key": "6f901a5f0147ed125a5c8f38bcc62b9ae8b5c1c71906af750ea99c2877c8b7ba",
+      "source_key": "a0b9dbf5e0af50e84df37490ac461c599c3d12f3bc1b927e44bc25bac27b9954",
+      "program": "self_model.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "self_model",
+      "line": "Book I self_model",
+      "voice": "third"
+    },
+    {
+      "name": "persona",
+      "role": "specialist",
+      "bundle": "members/persona",
+      "bundle_key": "f8240bc301d4",
+      "wire_key": "c3bba9e558317b2a76fce0d60b008737f90b95169c1eaccbab9c69732fa91454",
+      "source_key": "72d47973275abb6dbdd34a2e3ba52afc92fd5fbea40566ebdd4a78980232fe23",
+      "program": "persona.llp",
+      "host": null,
+      "clock": {
+        "beats": "1"
+      },
+      "response_turns": 2,
+      "shared": {},
+      "status": {},
+      "display": "persona",
+      "line": "Book I persona",
+      "voice": "third"
+    }
+  ],
+  "ports": [
+    {
+      "pred": "ask_escalate",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["escalate"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_habits",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["habits"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_music",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["music"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_temperament",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["temperament"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "ask_timers",
+      "nature": "state",
+      "producers": ["world"],
+      "consumers": ["timers"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "reminder_offer",
+      "nature": "state",
+      "producers": ["commitments"],
+      "consumers": ["attention"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "topic_offer",
+      "nature": "state",
+      "producers": ["curiosity"],
+      "consumers": ["attention"],
+      "holders": [],
+      "private": []
+    },
+    {
+      "pred": "uttered",
+      "nature": "state",
+      "producers": ["attention"],
+      "consumers": ["commitments"],
+      "holders": [],
+      "private": []
+    }
+  ],
+  "world": {
+    "out": ["ask_timers", "ask_music", "ask_habits", "ask_temperament", "ask_escalate"],
+    "in": []
+  },
+  "response": 2,
+  "priority": []
+}

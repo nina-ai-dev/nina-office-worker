@@ -7,17 +7,17 @@ catalog escalate 1.
 provenance text "escalate: a goal the voice cannot do with one card, handed to the task runner when the rules allow" "2026-11-27".
 layers (dyn).
 stages (serve).
-include "../shared/home_world.llp".
-include "../iface/home.llp".   % the person's intent through the director (ask_escalate)
+include "../shared/place_world.llp".
+include "../iface/place.llp".   % the person's intent through the director (ask_escalate)
 
 type load {free busy full}.
 type escalate_act {escalate}.
 
-pred cmd_escalate(escalate_act) : home.   % a goal (the payload: its words)
-pred load(load) : home.       % the host: free; busy, two tasks running; full, the hour's budget spent or no task runner
+pred cmd_escalate(escalate_act) : place.   % a goal (the payload: its words)
+pred load(load) : place.       % the host: free; busy, two tasks running; full, the hour's budget spent or no task runner
 
-pred done(escalate_act) : home.
-pred refused(escalate_act) : home.
+pred done(escalate_act) : place.
+pred refused(escalate_act) : place.
 
 stage serve {
   %% I'm on it; the result will come as a note.

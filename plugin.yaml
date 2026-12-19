@@ -1,22 +1,17 @@
-name: office-worker
-version: 0.5.0
+# Nina's personality (nina-narratives methodology/PREMISES-AND-ROLES.md, "One Nina, many skills"): how she attends,
+# keeps what she promised, reads a situation and the people in it, and wonders. One plugin, never split: a
+# personality in parts is not one person. It ships with her and is upgraded from the marketplace; it is not
+# uninstalled. A knowledge plugin: rules and data, no process and no code. It binds her to no place and gives her no
+# role. Until 0.5.0 this repository was the Office Worker plugin (the studio's role); its wide image, with the home's
+# members, is the household plugin's now (nina-household-plugin image/).
+name: personality
+version: 0.6.0
 kind: knowledge
-category: skills/office
+category: skills
 targets: [host, android]   # the devices it is deployed on (nina-live market/targets.go): computers and Android
-line: "The studio's communication assistant"
-binds:
-  premises: office
-  role: community-organizer
-  called: communication assistant
-  charter: charter/office.md
-  map: discover                             # the home's providers find the studio's rooms and devices, as in a house
-                                            # (world/office.map.json is the SITL's studio)
-  composition: domains/composition.yaml
-  principals: principals.yaml
-  day: day.yaml
-  initiative: initiative.yaml
-  escalate: {channel: communication}
-  tasks:                                    # whose tools her tasks see in the studio, besides the home's own providers
-    plugins: [google-services, communication, host, search]   # (any plugin with home: true is the home's, admitted with it:
-                                            # nina-live app/binding.go, a composition on top of the home)
-fixtures: scenarios/cognition/
+line: "Nina's personality: what she attends to, what she promised, the people around her"
+skill:                     # read by nina-live app/binding.go: of the installed plugins that bring an image, the widest runs
+  composition: domains/composition.yaml   # her own five members (timers, music, habits, temperament, escalate) and her
+                           # cognition's seven (situations, commitments, attention, social, curiosity, self_model,
+                           # persona) under one director; shipped built (domains/build), certified (certify.sh)
+  day: day.yaml            # somebody coming in is greeted (until that is her own setting)

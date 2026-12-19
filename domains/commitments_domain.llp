@@ -12,7 +12,7 @@ pred changed_circumstances(task) : commitments.
 pred reconsideration_offered(task) : commitments.
 stage live {
   %% B01-C01-S03. The promised occurrence has arrived.
-  due [story] : office_arrival(T,P) -o ledger(T,ready).
+  due [story] : arrived(T) -o ledger(T,ready).
   %% B01-C06-S01. Send the ready reminder to the floor specialist.
   offer [story] : ledger(T,ready) -o ledger(T,queued) * reminder_offer(T).
   %% An utterance receipt, independent of completion.

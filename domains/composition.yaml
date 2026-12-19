@@ -1,12 +1,13 @@
-# The office on top of the home (the maintainer, 2026-12-09): the home's packages (the household's interface and map,
-# the providers' device cards, her own cards) and the office's members under one director. Sensing and devices are
-# the home's skills here as in a house; the office adds who she is in a studio.
-name: office
-capacity: shared/home_map.llp
-interfaces: [iface/home.llp, interfaces/members/reminders.llp, interfaces/members/research.llp]
-specialists: [devices, air, comfort, scenes, timers, agenda, music, habits, glow, temperament, escalate, routines, told, situations, commitments, attention, social, curiosity, self_model, persona]
-direct: office_director
+# Her personality: her core's own domains and her cognition (Book II) under one director, the planner attention, and
+# no home in it (nina-narratives methodology/PREMISES-AND-ROLES.md: "keep personality into plugin. is default into
+# Nina and can be upgraded", the maintainer, 2026-12-19).
+name: personality
+capacity: shared/place_capacity.llp
+interfaces: [iface/place.llp, interfaces/members/reminders.llp, interfaces/members/research.llp]
+specialists: [timers, music, habits, temperament, escalate, situations, commitments, attention, social, curiosity, self_model, persona]
+direct: director
 planner: attention
 response: 2
-world: {out: [ask_devices, ask_air, ask_comfort, ask_scenes, ask_timers, ask_agenda, ask_music, ask_habits, ask_glow, ask_temperament, ask_escalate, ask_routines, ask_told], in: []}   # from outside: the person
-person: [ask_devices, ask_air, ask_comfort, ask_scenes, ask_timers, ask_agenda, ask_music, ask_habits, ask_glow, ask_temperament, ask_escalate, ask_routines, ask_told]   # those of world.out that are the person
+world: {out: [ask_timers, ask_music, ask_habits, ask_temperament, ask_escalate], in: []}
+person: [ask_timers, ask_music, ask_habits, ask_temperament, ask_escalate]
+given: {ported: [ports]}   # metis-lang spec 21 §11: a class under ported is kept only if some member's port reaches it

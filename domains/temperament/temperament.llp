@@ -9,8 +9,8 @@ catalog temperament 1.
 provenance text "temperament (was persona): the moments that set Nina's temperament aside" "2026-11-24".
 layers (dyn).
 stages (serve).
-include "../shared/home_world.llp".
-include "../iface/home.llp".   % the person's intent through the director (ask_temperament)
+include "../shared/place_world.llp".
+include "../iface/place.llp".   % the person's intent through the director (ask_temperament)
 
 type temperament_act {temperament}.
 type temper {calm wake focus lively cozy playful evening sleep}.
@@ -25,15 +25,15 @@ steadies(debate, focus).
 bwd natural(moment).
 natural(casual).
 
-pred cmd_moment(moment) : home.   % the voice: what this moment of the conversation is
-pred cmd_wish(temper) : home.     % the person: "be more playful", "calm down"
-pred cmd_natural : home.          % the person: "be yourself again"
-pred free : home.                 % her own temperament speaks
-pred held(temper) : home.         % a mood the moment holds
-pred wished(temper) : home.       % a mood the person asked for (casual talk keeps it)
-pred expired : home.              % the host: the mood's time is up
-pred done(temperament_act) : home.
-pred refused(temperament_act) : home.
+pred cmd_moment(moment) : place.   % the voice: what this moment of the conversation is
+pred cmd_wish(temper) : place.     % the person: "be more playful", "calm down"
+pred cmd_natural : place.          % the person: "be yourself again"
+pred free : place.                 % her own temperament speaks
+pred held(temper) : place.         % a mood the moment holds
+pred wished(temper) : place.       % a mood the person asked for (casual talk keeps it)
+pred expired : place.              % the host: the mood's time is up
+pred done(temperament_act) : place.
+pred refused(temperament_act) : place.
 
 stage serve {
   %% This calls for {T}: my mood can wait.

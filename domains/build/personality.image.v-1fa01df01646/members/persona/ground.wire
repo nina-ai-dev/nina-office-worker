@@ -1,0 +1,15 @@
+# metis ground-wire artifact — catalog persona v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 quiet_expression ; c quiet_period 1 ; o graphite_expression 1 ; p persona_continuity 1
+E 0 -1 1 reflect ; c discretionary_attention 1 saved_conversations 1 ; o reflection_done 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=k1] ; c notice_due(k1) 1 promised_notice(k1) 1 ; o notice_ready(k1) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=k2] ; c notice_due(k2) 1 promised_notice(k2) 1 ; o notice_ready(k2) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=k3] ; c notice_due(k3) 1 promised_notice(k3) 1 ; o notice_ready(k3) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=k4] ; c notice_due(k4) 1 promised_notice(k4) 1 ; o notice_ready(k4) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=k5] ; c notice_due(k5) 1 promised_notice(k5) 1 ; o notice_ready(k5) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=k6] ; c notice_due(k6) 1 promised_notice(k6) 1 ; o notice_ready(k6) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=k7] ; c notice_due(k7) 1 promised_notice(k7) 1 ; o notice_ready(k7) 1 ; p graphite_expression 1
+E 0 -1 1 keep_promised_notice[T=k8] ; c notice_due(k8) 1 promised_notice(k8) 1 ; o notice_ready(k8) 1 ; p graphite_expression 1
+E 0 -1 1 lower_night_ventilation ; c evening_farewell 1 quieter_air_allowed 1 ; o quieter_air_proposed 1 ; p graphite_expression 1
+I persona_continuity 1
+S 0

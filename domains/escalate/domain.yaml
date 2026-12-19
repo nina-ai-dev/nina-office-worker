@@ -8,4 +8,4 @@ intent: {spec: intent.yaml}
 clock: {beats: 1, period: 1}
 records: records/
 commands: [start]
-shared: {ask_escalate: in}   # the person's intent through the director (iface/home.llp)
+shared: {ask_escalate: in}   # the person's intent through the director (iface/place.llp)

@@ -9,6 +9,3 @@ pred later(task) : world_conversation.
 pred renewed(task) : world_conversation.
 pred completion_report(task) : world_conversation.
 pred addressed(channel) : world_conversation.
-
-pred office_floor(channel) : world_conversation.
-pred office_arrival(task,participant) : world_conversation.

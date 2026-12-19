@@ -2,16 +2,15 @@
 % use is just another domain: a cross-domain skill reusing the last intent"). The host keeps every
 % card call from the log (stream call) and, for a request, finds the call meant: "again" is the
 % most recent, "the usual" the most frequent at this time of day, the person's words narrowing
-% either (a fuzzy match over the calls' words). The rules decide what may be repeated: a home
-% command, a scene, the music, a timer; never a calendar entry (it would be written twice).
+% either (a fuzzy match over the calls' words). The composition declares which earlier intents may be repeated.
 % The call is answered at once (the host's finding comes a beat later), and what was found, or why
 % nothing is repeated, is the next line.
 catalog habits 1.
 provenance text "habits: again and the usual, in any domain, from the history of the person's requests" "2026-11-24".
 layers (dyn).
 stages (serve).
-include "../shared/home_world.llp".
-include "../iface/home.llp".   % the person's intent through the director (ask_habits)
+include "../shared/place_world.llp".
+include "../iface/place.llp".   % the person's intent through the director (ask_habits)
 
 type habits_act {habits}.
 
@@ -19,14 +18,14 @@ bwd repeatable(domain).
 bwd once(domain).
 include "../shared/again.llp".   % which domains: each composition says, for the domains it has
 
-pred cmd_repeat : home.          % "again" (the person's words: the payload)
-pred cmd_usual : home.           % "the usual"
-pred seeking : home.
-pred found(domain) : home.       % the host: the call meant is in this domain
-pred nothing : home.             % the host: no call matches
-pred replay(domain) : home.
-pred done(habits_act) : home.
-pred refused(habits_act) : home.
+pred cmd_repeat : place.          % "again" (the person's words: the payload)
+pred cmd_usual : place.           % "the usual"
+pred seeking : place.
+pred found(domain) : place.       % the host: the call meant is in this domain
+pred nothing : place.             % the host: no call matches
+pred replay(domain) : place.
+pred done(habits_act) : place.
+pred refused(habits_act) : place.
 
 stage serve {
   %% Let me see what you did last.

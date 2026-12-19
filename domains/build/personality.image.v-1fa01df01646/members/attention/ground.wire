@@ -1,0 +1,63 @@
+# metis ground-wire artifact — catalog attention v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 enqueue[T=k1] ; c reminder_offer(k1) 1 ; o pending(k1) 1
+E 0 -1 1 enqueue[T=k2] ; c reminder_offer(k2) 1 ; o pending(k2) 1
+E 0 -1 1 enqueue[T=k3] ; c reminder_offer(k3) 1 ; o pending(k3) 1
+E 0 -1 1 enqueue[T=k4] ; c reminder_offer(k4) 1 ; o pending(k4) 1
+E 0 -1 1 enqueue[T=k5] ; c reminder_offer(k5) 1 ; o pending(k5) 1
+E 0 -1 1 enqueue[T=k6] ; c reminder_offer(k6) 1 ; o pending(k6) 1
+E 0 -1 1 enqueue[T=k7] ; c reminder_offer(k7) 1 ; o pending(k7) 1
+E 0 -1 1 enqueue[T=k8] ; c reminder_offer(k8) 1 ; o pending(k8) 1
+E 0 -1 1 speak[T=k1] ; c available 1 floor 1 pending(k1) 1 ; o speaking(k1) 1
+E 0 -1 1 speak[T=k2] ; c available 1 floor 1 pending(k2) 1 ; o speaking(k2) 1
+E 0 -1 1 speak[T=k3] ; c available 1 floor 1 pending(k3) 1 ; o speaking(k3) 1
+E 0 -1 1 speak[T=k4] ; c available 1 floor 1 pending(k4) 1 ; o speaking(k4) 1
+E 0 -1 1 speak[T=k5] ; c available 1 floor 1 pending(k5) 1 ; o speaking(k5) 1
+E 0 -1 1 speak[T=k6] ; c available 1 floor 1 pending(k6) 1 ; o speaking(k6) 1
+E 0 -1 1 speak[T=k7] ; c available 1 floor 1 pending(k7) 1 ; o speaking(k7) 1
+E 0 -1 1 speak[T=k8] ; c available 1 floor 1 pending(k8) 1 ; o speaking(k8) 1
+E 0 -1 1 finish[T=k1] ; c speaking(k1) 1 ; o available 1 uttered(k1) 1
+E 0 -1 1 finish[T=k2] ; c speaking(k2) 1 ; o available 1 uttered(k2) 1
+E 0 -1 1 finish[T=k3] ; c speaking(k3) 1 ; o available 1 uttered(k3) 1
+E 0 -1 1 finish[T=k4] ; c speaking(k4) 1 ; o available 1 uttered(k4) 1
+E 0 -1 1 finish[T=k5] ; c speaking(k5) 1 ; o available 1 uttered(k5) 1
+E 0 -1 1 finish[T=k6] ; c speaking(k6) 1 ; o available 1 uttered(k6) 1
+E 0 -1 1 finish[T=k7] ; c speaking(k7) 1 ; o available 1 uttered(k7) 1
+E 0 -1 1 finish[T=k8] ; c speaking(k8) 1 ; o available 1 uttered(k8) 1
+E 0 -1 1 save_topic ; c topic_offer 1 ; o topic_pending 1
+E 0 -1 1 mention ; c floor 1 topic_pending 1 ; p available 1
+E 0 -1 1 hold_for_listener[P=guest] ; c proposed_turn(guest) 1 ; o held_turn(guest) 1 ; p busy_listener(guest) 1 person_present(guest) 1
+E 0 -1 1 offer_in_opted_channel[T=k1,C=hall] ; c prepared_prompt(k1) 1 prompt_opening(hall) 1 ; o eligible_prompt(k1,hall) 1 ; p discussion_opt_in(hall) 1
+E 0 -1 1 offer_in_opted_channel[T=k1,C=direct] ; c prepared_prompt(k1) 1 prompt_opening(direct) 1 ; o eligible_prompt(k1,direct) 1 ; p discussion_opt_in(direct) 1
+E 0 -1 1 offer_in_opted_channel[T=k1,C=group] ; c prepared_prompt(k1) 1 prompt_opening(group) 1 ; o eligible_prompt(k1,group) 1 ; p discussion_opt_in(group) 1
+E 0 -1 1 offer_in_opted_channel[T=k2,C=hall] ; c prepared_prompt(k2) 1 prompt_opening(hall) 1 ; o eligible_prompt(k2,hall) 1 ; p discussion_opt_in(hall) 1
+E 0 -1 1 offer_in_opted_channel[T=k2,C=direct] ; c prepared_prompt(k2) 1 prompt_opening(direct) 1 ; o eligible_prompt(k2,direct) 1 ; p discussion_opt_in(direct) 1
+E 0 -1 1 offer_in_opted_channel[T=k2,C=group] ; c prepared_prompt(k2) 1 prompt_opening(group) 1 ; o eligible_prompt(k2,group) 1 ; p discussion_opt_in(group) 1
+E 0 -1 1 offer_in_opted_channel[T=k3,C=hall] ; c prepared_prompt(k3) 1 prompt_opening(hall) 1 ; o eligible_prompt(k3,hall) 1 ; p discussion_opt_in(hall) 1
+E 0 -1 1 offer_in_opted_channel[T=k3,C=direct] ; c prepared_prompt(k3) 1 prompt_opening(direct) 1 ; o eligible_prompt(k3,direct) 1 ; p discussion_opt_in(direct) 1
+E 0 -1 1 offer_in_opted_channel[T=k3,C=group] ; c prepared_prompt(k3) 1 prompt_opening(group) 1 ; o eligible_prompt(k3,group) 1 ; p discussion_opt_in(group) 1
+E 0 -1 1 offer_in_opted_channel[T=k4,C=hall] ; c prepared_prompt(k4) 1 prompt_opening(hall) 1 ; o eligible_prompt(k4,hall) 1 ; p discussion_opt_in(hall) 1
+E 0 -1 1 offer_in_opted_channel[T=k4,C=direct] ; c prepared_prompt(k4) 1 prompt_opening(direct) 1 ; o eligible_prompt(k4,direct) 1 ; p discussion_opt_in(direct) 1
+E 0 -1 1 offer_in_opted_channel[T=k4,C=group] ; c prepared_prompt(k4) 1 prompt_opening(group) 1 ; o eligible_prompt(k4,group) 1 ; p discussion_opt_in(group) 1
+E 0 -1 1 offer_in_opted_channel[T=k5,C=hall] ; c prepared_prompt(k5) 1 prompt_opening(hall) 1 ; o eligible_prompt(k5,hall) 1 ; p discussion_opt_in(hall) 1
+E 0 -1 1 offer_in_opted_channel[T=k5,C=direct] ; c prepared_prompt(k5) 1 prompt_opening(direct) 1 ; o eligible_prompt(k5,direct) 1 ; p discussion_opt_in(direct) 1
+E 0 -1 1 offer_in_opted_channel[T=k5,C=group] ; c prepared_prompt(k5) 1 prompt_opening(group) 1 ; o eligible_prompt(k5,group) 1 ; p discussion_opt_in(group) 1
+E 0 -1 1 offer_in_opted_channel[T=k6,C=hall] ; c prepared_prompt(k6) 1 prompt_opening(hall) 1 ; o eligible_prompt(k6,hall) 1 ; p discussion_opt_in(hall) 1
+E 0 -1 1 offer_in_opted_channel[T=k6,C=direct] ; c prepared_prompt(k6) 1 prompt_opening(direct) 1 ; o eligible_prompt(k6,direct) 1 ; p discussion_opt_in(direct) 1
+E 0 -1 1 offer_in_opted_channel[T=k6,C=group] ; c prepared_prompt(k6) 1 prompt_opening(group) 1 ; o eligible_prompt(k6,group) 1 ; p discussion_opt_in(group) 1
+E 0 -1 1 offer_in_opted_channel[T=k7,C=hall] ; c prepared_prompt(k7) 1 prompt_opening(hall) 1 ; o eligible_prompt(k7,hall) 1 ; p discussion_opt_in(hall) 1
+E 0 -1 1 offer_in_opted_channel[T=k7,C=direct] ; c prepared_prompt(k7) 1 prompt_opening(direct) 1 ; o eligible_prompt(k7,direct) 1 ; p discussion_opt_in(direct) 1
+E 0 -1 1 offer_in_opted_channel[T=k7,C=group] ; c prepared_prompt(k7) 1 prompt_opening(group) 1 ; o eligible_prompt(k7,group) 1 ; p discussion_opt_in(group) 1
+E 0 -1 1 offer_in_opted_channel[T=k8,C=hall] ; c prepared_prompt(k8) 1 prompt_opening(hall) 1 ; o eligible_prompt(k8,hall) 1 ; p discussion_opt_in(hall) 1
+E 0 -1 1 offer_in_opted_channel[T=k8,C=direct] ; c prepared_prompt(k8) 1 prompt_opening(direct) 1 ; o eligible_prompt(k8,direct) 1 ; p discussion_opt_in(direct) 1
+E 0 -1 1 offer_in_opted_channel[T=k8,C=group] ; c prepared_prompt(k8) 1 prompt_opening(group) 1 ; o eligible_prompt(k8,group) 1 ; p discussion_opt_in(group) 1
+E 0 -1 1 withdraw[T=k1] ; c completion_report(k1) 1 pending(k1) 1
+E 0 -1 1 withdraw[T=k2] ; c completion_report(k2) 1 pending(k2) 1
+E 0 -1 1 withdraw[T=k3] ; c completion_report(k3) 1 pending(k3) 1
+E 0 -1 1 withdraw[T=k4] ; c completion_report(k4) 1 pending(k4) 1
+E 0 -1 1 withdraw[T=k5] ; c completion_report(k5) 1 pending(k5) 1
+E 0 -1 1 withdraw[T=k6] ; c completion_report(k6) 1 pending(k6) 1
+E 0 -1 1 withdraw[T=k7] ; c completion_report(k7) 1 pending(k7) 1
+E 0 -1 1 withdraw[T=k8] ; c completion_report(k8) 1 pending(k8) 1
+I available 1
+S 0

@@ -1,0 +1,746 @@
+{
+ "format": "metis-sidecar/1",
+ "catalog": "curiosity",
+ "key": "d05dfdd07f33ea85b47e07743188756330a011ef49e37f10d3a6606f21904967",
+ "extensions": [],
+ "init": {},
+ "steps": 0,
+ "stages": [
+  "live"
+ ],
+ "events": [
+  {
+   "i": 0,
+   "canon": 11,
+   "name": "begin_research",
+   "rule": "begin_research",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C05-S01] \"within her research permissions and resource budget.\""
+  },
+  {
+   "i": 1,
+   "canon": 1,
+   "name": "separate_idea_from_implementation",
+   "rule": "separate_idea_from_implementation",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C05-S02] \"separated the promising idea from the unreliable implementation\""
+  },
+  {
+   "i": 2,
+   "canon": 0,
+   "name": "offer_note",
+   "rule": "offer_note",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C05-S03] \"she waited until he had taken off his coat.\""
+  },
+  {
+   "i": 3,
+   "canon": 28,
+   "name": "discuss",
+   "rule": "discuss",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C05-S03] \"Show me.\""
+  },
+  {
+   "i": 4,
+   "canon": 2,
+   "name": "revise_together",
+   "rule": "revise_together",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C05-S04] \"the conclusion belonged to neither participant at the beginning.\""
+  },
+  {
+   "i": 5,
+   "canon": 3,
+   "name": "retire_inquiry[T=k1]",
+   "rule": "retire_inquiry",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B03-C04-end] Retire an open question on its investigator’s decision without offering it publicly."
+  },
+  {
+   "i": 6,
+   "canon": 4,
+   "name": "retire_inquiry[T=k2]",
+   "rule": "retire_inquiry",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B03-C04-end] Retire an open question on its investigator’s decision without offering it publicly."
+  },
+  {
+   "i": 7,
+   "canon": 5,
+   "name": "retire_inquiry[T=k3]",
+   "rule": "retire_inquiry",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B03-C04-end] Retire an open question on its investigator’s decision without offering it publicly."
+  },
+  {
+   "i": 8,
+   "canon": 6,
+   "name": "retire_inquiry[T=k4]",
+   "rule": "retire_inquiry",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B03-C04-end] Retire an open question on its investigator’s decision without offering it publicly."
+  },
+  {
+   "i": 9,
+   "canon": 7,
+   "name": "retire_inquiry[T=k5]",
+   "rule": "retire_inquiry",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B03-C04-end] Retire an open question on its investigator’s decision without offering it publicly."
+  },
+  {
+   "i": 10,
+   "canon": 8,
+   "name": "retire_inquiry[T=k6]",
+   "rule": "retire_inquiry",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B03-C04-end] Retire an open question on its investigator’s decision without offering it publicly."
+  },
+  {
+   "i": 11,
+   "canon": 9,
+   "name": "retire_inquiry[T=k7]",
+   "rule": "retire_inquiry",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B03-C04-end] Retire an open question on its investigator’s decision without offering it publicly."
+  },
+  {
+   "i": 12,
+   "canon": 10,
+   "name": "retire_inquiry[T=k8]",
+   "rule": "retire_inquiry",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B03-C04-end] Retire an open question on its investigator’s decision without offering it publicly."
+  },
+  {
+   "i": 13,
+   "canon": 13,
+   "name": "offer_identified_public_source[T=k1,R=public_link]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 14,
+   "canon": 12,
+   "name": "offer_identified_public_source[T=k1,R=nina_simone]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 15,
+   "canon": 15,
+   "name": "offer_identified_public_source[T=k2,R=public_link]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 16,
+   "canon": 14,
+   "name": "offer_identified_public_source[T=k2,R=nina_simone]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 17,
+   "canon": 17,
+   "name": "offer_identified_public_source[T=k3,R=public_link]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 18,
+   "canon": 16,
+   "name": "offer_identified_public_source[T=k3,R=nina_simone]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 19,
+   "canon": 19,
+   "name": "offer_identified_public_source[T=k4,R=public_link]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 20,
+   "canon": 18,
+   "name": "offer_identified_public_source[T=k4,R=nina_simone]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 21,
+   "canon": 21,
+   "name": "offer_identified_public_source[T=k5,R=public_link]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 22,
+   "canon": 20,
+   "name": "offer_identified_public_source[T=k5,R=nina_simone]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 23,
+   "canon": 23,
+   "name": "offer_identified_public_source[T=k6,R=public_link]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 24,
+   "canon": 22,
+   "name": "offer_identified_public_source[T=k6,R=nina_simone]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 25,
+   "canon": 25,
+   "name": "offer_identified_public_source[T=k7,R=public_link]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 26,
+   "canon": 24,
+   "name": "offer_identified_public_source[T=k7,R=nina_simone]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 27,
+   "canon": 27,
+   "name": "offer_identified_public_source[T=k8,R=public_link]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  },
+  {
+   "i": 28,
+   "canon": 26,
+   "name": "offer_identified_public_source[T=k8,R=nina_simone]",
+   "rule": "offer_identified_public_source",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements."
+  }
+ ],
+ "cards": [
+  {
+   "name": "curiosity",
+   "text": null,
+   "relation": "served",
+   "moves": [],
+   "effects": [],
+   "slots": []
+  }
+ ],
+ "queries": [],
+ "script": [
+  {
+   "name": "curiosity",
+   "relation": "served",
+   "text": null,
+   "clauses": [
+    {
+     "name": "begin_research",
+     "stage": "live",
+     "doc": "[B01-C05-S01] \"within her research permissions and resource budget.\"",
+     "premises": [
+      {
+       "atom": "shared_interest",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "research_permission",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "research_budget",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "tasks_clear",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "private_research_window",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "research_active",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "separate_idea_from_implementation",
+     "stage": "live",
+     "doc": "[B01-C05-S02] \"separated the promising idea from the unreliable implementation\"",
+     "premises": [
+      {
+       "atom": "research_active",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "promising_connection",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "weak_support",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "costly_demo",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "note_capacity",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "qualified_note",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "implementation_doubted",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "offer_note",
+     "stage": "live",
+     "doc": "[B01-C05-S03] \"she waited until he had taken off his coat.\"",
+     "premises": [
+      {
+       "atom": "qualified_note",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "listener_present",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "conversational_opening",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "research_offer",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "topic_offer",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "discuss",
+     "stage": "live",
+     "doc": "[B01-C05-S03] \"Show me.\"",
+     "premises": [
+      {
+       "atom": "research_offer",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "show_me",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "discussion_active",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "revise_together",
+     "stage": "live",
+     "doc": "[B01-C05-S04] \"the conclusion belonged to neither participant at the beginning.\"",
+     "premises": [
+      {
+       "atom": "discussion_active",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "objections_exchanged",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "better_question",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "initial_approach_abandoned",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "research_useful",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "retire_inquiry",
+     "stage": "live",
+     "doc": "[B03-C04-end] Retire an open question on its investigator’s decision without offering it publicly.",
+     "premises": [
+      {
+       "atom": "open_inquiry(T)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "retirement_decision(T)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "retired_inquiry(T)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "offer_identified_public_source",
+     "stage": "live",
+     "doc": "[V02-C05-S2] Treat the requester’s verification and the public origin as separate requirements.",
+     "premises": [
+      {
+       "atom": "source_requested(T)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "public_hit(T,R)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "requester_verified(T,R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "verified_source(T,R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    }
+   ],
+   "atoms": [
+    {
+     "name": "better_question",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "costly_demo",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "discussion_active",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "implementation_doubted",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "initial_approach_abandoned",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "note_capacity",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "promising_connection",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "qualified_note",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "research_active",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "research_budget",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "research_offer",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "research_useful",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "shared_interest",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "tasks_clear",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "weak_support",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "verified_source",
+     "doc": "",
+     "args": [
+      "task",
+      "reference"
+     ]
+    },
+    {
+     "name": "topic_offer",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "show_me",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "objections_exchanged",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "private_research_window",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "research_permission",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "listener_present",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "conversational_opening",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "open_inquiry",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "retirement_decision",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "retired_inquiry",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "source_requested",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "public_hit",
+     "doc": "",
+     "args": [
+      "task",
+      "reference"
+     ]
+    },
+    {
+     "name": "requester_verified",
+     "doc": "",
+     "args": [
+      "task",
+      "reference"
+     ]
+    },
+    {
+     "name": "credited_evidence",
+     "doc": "",
+     "args": [
+      "reference",
+      "source_record"
+     ]
+    },
+    {
+     "name": "reported_common_origin",
+     "doc": "",
+     "args": [
+      "reference",
+      "source_record"
+     ]
+    }
+   ],
+   "missing": {
+    "clause_doc": [],
+    "atom_doc": [
+     "better_question",
+     "costly_demo",
+     "discussion_active",
+     "implementation_doubted",
+     "initial_approach_abandoned",
+     "note_capacity",
+     "promising_connection",
+     "qualified_note",
+     "research_active",
+     "research_budget",
+     "research_offer",
+     "research_useful",
+     "shared_interest",
+     "tasks_clear",
+     "weak_support",
+     "verified_source",
+     "topic_offer",
+     "show_me",
+     "objections_exchanged",
+     "private_research_window",
+     "research_permission",
+     "listener_present",
+     "conversational_opening",
+     "open_inquiry",
+     "retirement_decision",
+     "retired_inquiry",
+     "source_requested",
+     "public_hit",
+     "requester_verified",
+     "credited_evidence",
+     "reported_common_origin"
+    ]
+   }
+  }
+ ],
+ "ir": null
+}

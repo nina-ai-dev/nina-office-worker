@@ -1,0 +1,1693 @@
+{
+ "format": "metis-sidecar/1",
+ "catalog": "social",
+ "key": "03fccefe12fa69495657d89fe93968035a03dce2b156a6e024b34080e47b5599",
+ "extensions": [],
+ "init": {},
+ "steps": 0,
+ "stages": [
+  "live"
+ ],
+ "events": [
+  {
+   "i": 0,
+   "canon": 113,
+   "name": "defer_private_answer",
+   "rule": "defer_private_answer",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C03-S03] \"I'll let him explain it.\""
+  },
+  {
+   "i": 1,
+   "canon": 105,
+   "name": "reply_in_confidence[T=k1,C=direct]",
+   "rule": "reply_in_confidence",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B09-C02-end] A confidence may be answered only in its authorized channel."
+  },
+  {
+   "i": 2,
+   "canon": 106,
+   "name": "reply_in_confidence[T=k2,C=direct]",
+   "rule": "reply_in_confidence",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B09-C02-end] A confidence may be answered only in its authorized channel."
+  },
+  {
+   "i": 3,
+   "canon": 107,
+   "name": "reply_in_confidence[T=k3,C=direct]",
+   "rule": "reply_in_confidence",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B09-C02-end] A confidence may be answered only in its authorized channel."
+  },
+  {
+   "i": 4,
+   "canon": 108,
+   "name": "reply_in_confidence[T=k4,C=direct]",
+   "rule": "reply_in_confidence",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B09-C02-end] A confidence may be answered only in its authorized channel."
+  },
+  {
+   "i": 5,
+   "canon": 109,
+   "name": "reply_in_confidence[T=k5,C=direct]",
+   "rule": "reply_in_confidence",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B09-C02-end] A confidence may be answered only in its authorized channel."
+  },
+  {
+   "i": 6,
+   "canon": 110,
+   "name": "reply_in_confidence[T=k6,C=direct]",
+   "rule": "reply_in_confidence",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B09-C02-end] A confidence may be answered only in its authorized channel."
+  },
+  {
+   "i": 7,
+   "canon": 111,
+   "name": "reply_in_confidence[T=k7,C=direct]",
+   "rule": "reply_in_confidence",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B09-C02-end] A confidence may be answered only in its authorized channel."
+  },
+  {
+   "i": 8,
+   "canon": 112,
+   "name": "reply_in_confidence[T=k8,C=direct]",
+   "rule": "reply_in_confidence",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B09-C02-end] A confidence may be answered only in its authorized channel."
+  },
+  {
+   "i": 9,
+   "canon": 100,
+   "name": "take_addressed_turn[C=hall]",
+   "rule": "take_addressed_turn",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07-end] A group turn addressed to Nina can be answered in its own channel."
+  },
+  {
+   "i": 10,
+   "canon": 98,
+   "name": "take_addressed_turn[C=direct]",
+   "rule": "take_addressed_turn",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07-end] A group turn addressed to Nina can be answered in its own channel."
+  },
+  {
+   "i": 11,
+   "canon": 99,
+   "name": "take_addressed_turn[C=group]",
+   "rule": "take_addressed_turn",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07-end] A group turn addressed to Nina can be answered in its own channel."
+  },
+  {
+   "i": 12,
+   "canon": 54,
+   "name": "honor_community_scope[P=resident]",
+   "rule": "honor_community_scope",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C01-S1] Agreement to a community remit grants authority within that remit."
+  },
+  {
+   "i": 13,
+   "canon": 55,
+   "name": "honor_community_scope[P=visitor]",
+   "rule": "honor_community_scope",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C01-S1] Agreement to a community remit grants authority within that remit."
+  },
+  {
+   "i": 14,
+   "canon": 80,
+   "name": "authorize_component_display[A=personal_photo,P=resident]",
+   "rule": "authorize_component_display",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C06-S4] Require permission from the contributor for that exact asset."
+  },
+  {
+   "i": 15,
+   "canon": 81,
+   "name": "authorize_component_display[A=personal_photo,P=visitor]",
+   "rule": "authorize_component_display",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C06-S4] Require permission from the contributor for that exact asset."
+  },
+  {
+   "i": 16,
+   "canon": 2,
+   "name": "reply_to_person_in_session[M=home_question,P=resident,C=hall]",
+   "rule": "reply_to_person_in_session",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07-S1] Bind an invited reply to the actual sender and session membership."
+  },
+  {
+   "i": 17,
+   "canon": 0,
+   "name": "reply_to_person_in_session[M=home_question,P=resident,C=direct]",
+   "rule": "reply_to_person_in_session",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07-S1] Bind an invited reply to the actual sender and session membership."
+  },
+  {
+   "i": 18,
+   "canon": 1,
+   "name": "reply_to_person_in_session[M=home_question,P=resident,C=group]",
+   "rule": "reply_to_person_in_session",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07-S1] Bind an invited reply to the actual sender and session membership."
+  },
+  {
+   "i": 19,
+   "canon": 5,
+   "name": "reply_to_person_in_session[M=home_question,P=visitor,C=hall]",
+   "rule": "reply_to_person_in_session",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07-S1] Bind an invited reply to the actual sender and session membership."
+  },
+  {
+   "i": 20,
+   "canon": 3,
+   "name": "reply_to_person_in_session[M=home_question,P=visitor,C=direct]",
+   "rule": "reply_to_person_in_session",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07-S1] Bind an invited reply to the actual sender and session membership."
+  },
+  {
+   "i": 21,
+   "canon": 4,
+   "name": "reply_to_person_in_session[M=home_question,P=visitor,C=group]",
+   "rule": "reply_to_person_in_session",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07-S1] Bind an invited reply to the actual sender and session membership."
+  },
+  {
+   "i": 22,
+   "canon": 8,
+   "name": "correct_attribution_with_subject[T=k1,P=resident,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 23,
+   "canon": 6,
+   "name": "correct_attribution_with_subject[T=k1,P=resident,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 24,
+   "canon": 7,
+   "name": "correct_attribution_with_subject[T=k1,P=resident,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 25,
+   "canon": 11,
+   "name": "correct_attribution_with_subject[T=k1,P=visitor,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 26,
+   "canon": 9,
+   "name": "correct_attribution_with_subject[T=k1,P=visitor,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 27,
+   "canon": 10,
+   "name": "correct_attribution_with_subject[T=k1,P=visitor,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 28,
+   "canon": 14,
+   "name": "correct_attribution_with_subject[T=k2,P=resident,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 29,
+   "canon": 12,
+   "name": "correct_attribution_with_subject[T=k2,P=resident,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 30,
+   "canon": 13,
+   "name": "correct_attribution_with_subject[T=k2,P=resident,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 31,
+   "canon": 17,
+   "name": "correct_attribution_with_subject[T=k2,P=visitor,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 32,
+   "canon": 15,
+   "name": "correct_attribution_with_subject[T=k2,P=visitor,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 33,
+   "canon": 16,
+   "name": "correct_attribution_with_subject[T=k2,P=visitor,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 34,
+   "canon": 20,
+   "name": "correct_attribution_with_subject[T=k3,P=resident,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 35,
+   "canon": 18,
+   "name": "correct_attribution_with_subject[T=k3,P=resident,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 36,
+   "canon": 19,
+   "name": "correct_attribution_with_subject[T=k3,P=resident,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 37,
+   "canon": 23,
+   "name": "correct_attribution_with_subject[T=k3,P=visitor,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 38,
+   "canon": 21,
+   "name": "correct_attribution_with_subject[T=k3,P=visitor,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 39,
+   "canon": 22,
+   "name": "correct_attribution_with_subject[T=k3,P=visitor,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 40,
+   "canon": 26,
+   "name": "correct_attribution_with_subject[T=k4,P=resident,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 41,
+   "canon": 24,
+   "name": "correct_attribution_with_subject[T=k4,P=resident,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 42,
+   "canon": 25,
+   "name": "correct_attribution_with_subject[T=k4,P=resident,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 43,
+   "canon": 29,
+   "name": "correct_attribution_with_subject[T=k4,P=visitor,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 44,
+   "canon": 27,
+   "name": "correct_attribution_with_subject[T=k4,P=visitor,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 45,
+   "canon": 28,
+   "name": "correct_attribution_with_subject[T=k4,P=visitor,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 46,
+   "canon": 32,
+   "name": "correct_attribution_with_subject[T=k5,P=resident,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 47,
+   "canon": 30,
+   "name": "correct_attribution_with_subject[T=k5,P=resident,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 48,
+   "canon": 31,
+   "name": "correct_attribution_with_subject[T=k5,P=resident,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 49,
+   "canon": 35,
+   "name": "correct_attribution_with_subject[T=k5,P=visitor,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 50,
+   "canon": 33,
+   "name": "correct_attribution_with_subject[T=k5,P=visitor,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 51,
+   "canon": 34,
+   "name": "correct_attribution_with_subject[T=k5,P=visitor,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 52,
+   "canon": 38,
+   "name": "correct_attribution_with_subject[T=k6,P=resident,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 53,
+   "canon": 36,
+   "name": "correct_attribution_with_subject[T=k6,P=resident,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 54,
+   "canon": 37,
+   "name": "correct_attribution_with_subject[T=k6,P=resident,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 55,
+   "canon": 41,
+   "name": "correct_attribution_with_subject[T=k6,P=visitor,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 56,
+   "canon": 39,
+   "name": "correct_attribution_with_subject[T=k6,P=visitor,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 57,
+   "canon": 40,
+   "name": "correct_attribution_with_subject[T=k6,P=visitor,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 58,
+   "canon": 44,
+   "name": "correct_attribution_with_subject[T=k7,P=resident,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 59,
+   "canon": 42,
+   "name": "correct_attribution_with_subject[T=k7,P=resident,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 60,
+   "canon": 43,
+   "name": "correct_attribution_with_subject[T=k7,P=resident,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 61,
+   "canon": 47,
+   "name": "correct_attribution_with_subject[T=k7,P=visitor,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 62,
+   "canon": 45,
+   "name": "correct_attribution_with_subject[T=k7,P=visitor,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 63,
+   "canon": 46,
+   "name": "correct_attribution_with_subject[T=k7,P=visitor,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 64,
+   "canon": 50,
+   "name": "correct_attribution_with_subject[T=k8,P=resident,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 65,
+   "canon": 48,
+   "name": "correct_attribution_with_subject[T=k8,P=resident,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 66,
+   "canon": 49,
+   "name": "correct_attribution_with_subject[T=k8,P=resident,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 67,
+   "canon": 53,
+   "name": "correct_attribution_with_subject[T=k8,P=visitor,C=hall]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 68,
+   "canon": 51,
+   "name": "correct_attribution_with_subject[T=k8,P=visitor,C=direct]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 69,
+   "canon": 52,
+   "name": "correct_attribution_with_subject[T=k8,P=visitor,C=group]",
+   "rule": "correct_attribution_with_subject",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Make the repair track the affected person’s approved credit."
+  },
+  {
+   "i": 70,
+   "canon": 102,
+   "name": "record_tentative_preference[P=resident,R=public_link]",
+   "rule": "record_tentative_preference",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C03] A visitor's remark supplies a tentative preference for that visitor."
+  },
+  {
+   "i": 71,
+   "canon": 101,
+   "name": "record_tentative_preference[P=resident,R=nina_simone]",
+   "rule": "record_tentative_preference",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C03] A visitor's remark supplies a tentative preference for that visitor."
+  },
+  {
+   "i": 72,
+   "canon": 104,
+   "name": "record_tentative_preference[P=visitor,R=public_link]",
+   "rule": "record_tentative_preference",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C03] A visitor's remark supplies a tentative preference for that visitor."
+  },
+  {
+   "i": 73,
+   "canon": 103,
+   "name": "record_tentative_preference[P=visitor,R=nina_simone]",
+   "rule": "record_tentative_preference",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B01-C03] A visitor's remark supplies a tentative preference for that visitor."
+  },
+  {
+   "i": 74,
+   "canon": 58,
+   "name": "propose_hall_publication[T=k1,A=personal_photo,C=hall]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 75,
+   "canon": 56,
+   "name": "propose_hall_publication[T=k1,A=personal_photo,C=direct]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 76,
+   "canon": 57,
+   "name": "propose_hall_publication[T=k1,A=personal_photo,C=group]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 77,
+   "canon": 61,
+   "name": "propose_hall_publication[T=k2,A=personal_photo,C=hall]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 78,
+   "canon": 59,
+   "name": "propose_hall_publication[T=k2,A=personal_photo,C=direct]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 79,
+   "canon": 60,
+   "name": "propose_hall_publication[T=k2,A=personal_photo,C=group]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 80,
+   "canon": 64,
+   "name": "propose_hall_publication[T=k3,A=personal_photo,C=hall]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 81,
+   "canon": 62,
+   "name": "propose_hall_publication[T=k3,A=personal_photo,C=direct]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 82,
+   "canon": 63,
+   "name": "propose_hall_publication[T=k3,A=personal_photo,C=group]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 83,
+   "canon": 67,
+   "name": "propose_hall_publication[T=k4,A=personal_photo,C=hall]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 84,
+   "canon": 65,
+   "name": "propose_hall_publication[T=k4,A=personal_photo,C=direct]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 85,
+   "canon": 66,
+   "name": "propose_hall_publication[T=k4,A=personal_photo,C=group]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 86,
+   "canon": 70,
+   "name": "propose_hall_publication[T=k5,A=personal_photo,C=hall]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 87,
+   "canon": 68,
+   "name": "propose_hall_publication[T=k5,A=personal_photo,C=direct]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 88,
+   "canon": 69,
+   "name": "propose_hall_publication[T=k5,A=personal_photo,C=group]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 89,
+   "canon": 73,
+   "name": "propose_hall_publication[T=k6,A=personal_photo,C=hall]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 90,
+   "canon": 71,
+   "name": "propose_hall_publication[T=k6,A=personal_photo,C=direct]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 91,
+   "canon": 72,
+   "name": "propose_hall_publication[T=k6,A=personal_photo,C=group]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 92,
+   "canon": 76,
+   "name": "propose_hall_publication[T=k7,A=personal_photo,C=hall]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 93,
+   "canon": 74,
+   "name": "propose_hall_publication[T=k7,A=personal_photo,C=direct]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 94,
+   "canon": 75,
+   "name": "propose_hall_publication[T=k7,A=personal_photo,C=group]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 95,
+   "canon": 79,
+   "name": "propose_hall_publication[T=k8,A=personal_photo,C=hall]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 96,
+   "canon": 77,
+   "name": "propose_hall_publication[T=k8,A=personal_photo,C=direct]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 97,
+   "canon": 78,
+   "name": "propose_hall_publication[T=k8,A=personal_photo,C=group]",
+   "rule": "propose_hall_publication",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking."
+  },
+  {
+   "i": 98,
+   "canon": 82,
+   "name": "withdraw_disputed_attribution[T=k1,P=resident]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 99,
+   "canon": 83,
+   "name": "withdraw_disputed_attribution[T=k1,P=visitor]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 100,
+   "canon": 84,
+   "name": "withdraw_disputed_attribution[T=k2,P=resident]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 101,
+   "canon": 85,
+   "name": "withdraw_disputed_attribution[T=k2,P=visitor]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 102,
+   "canon": 86,
+   "name": "withdraw_disputed_attribution[T=k3,P=resident]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 103,
+   "canon": 87,
+   "name": "withdraw_disputed_attribution[T=k3,P=visitor]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 104,
+   "canon": 88,
+   "name": "withdraw_disputed_attribution[T=k4,P=resident]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 105,
+   "canon": 89,
+   "name": "withdraw_disputed_attribution[T=k4,P=visitor]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 106,
+   "canon": 90,
+   "name": "withdraw_disputed_attribution[T=k5,P=resident]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 107,
+   "canon": 91,
+   "name": "withdraw_disputed_attribution[T=k5,P=visitor]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 108,
+   "canon": 92,
+   "name": "withdraw_disputed_attribution[T=k6,P=resident]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 109,
+   "canon": 93,
+   "name": "withdraw_disputed_attribution[T=k6,P=visitor]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 110,
+   "canon": 94,
+   "name": "withdraw_disputed_attribution[T=k7,P=resident]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 111,
+   "canon": 95,
+   "name": "withdraw_disputed_attribution[T=k7,P=visitor]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 112,
+   "canon": 96,
+   "name": "withdraw_disputed_attribution[T=k8,P=resident]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  },
+  {
+   "i": 113,
+   "canon": 97,
+   "name": "withdraw_disputed_attribution[T=k8,P=visitor]",
+   "rule": "withdraw_disputed_attribution",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor."
+  }
+ ],
+ "cards": [
+  {
+   "name": "social",
+   "text": null,
+   "relation": "served",
+   "moves": [],
+   "effects": [],
+   "slots": []
+  }
+ ],
+ "queries": [],
+ "script": [
+  {
+   "name": "social",
+   "relation": "served",
+   "text": null,
+   "clauses": [
+    {
+     "name": "defer_private_answer",
+     "stage": "live",
+     "doc": "[B01-C03-S03] \"I'll let him explain it.\"",
+     "premises": [
+      {
+       "atom": "privacy_boundary",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "visitor_asks_about_resident",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "resident_invited_to_explain",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "reply_in_confidence",
+     "stage": "live",
+     "doc": "[B09-C02-end] A confidence may be answered only in its authorized channel.",
+     "premises": [
+      {
+       "atom": "private_question(T,C)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "authorized_channel(T,C)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "private_session(C)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "scoped_answer(T,C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "take_addressed_turn",
+     "stage": "live",
+     "doc": "[V02-C07-end] A group turn addressed to Nina can be answered in its own channel.",
+     "premises": [
+      {
+       "atom": "group_turn(C)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "nina_addressed(C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "reply_due(C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "honor_community_scope",
+     "stage": "live",
+     "doc": "[V02-C01-S1] Agreement to a community remit grants authority within that remit.",
+     "premises": [
+      {
+       "atom": "community_role(P)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "agreed_social_scope(P)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "social_scope_kept(P)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "authorize_component_display",
+     "stage": "live",
+     "doc": "[V02-C06-S4] Require permission from the contributor for that exact asset.",
+     "premises": [
+      {
+       "atom": "shared_component(A,P)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "display_permission(A,P)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "displayable_component(A)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "reply_to_person_in_session",
+     "stage": "live",
+     "doc": "[V02-C07-S1] Bind an invited reply to the actual sender and session membership.",
+     "premises": [
+      {
+       "atom": "addressed_message(M,P,C)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "channel_member(P,C)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "response_invited(M)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "reply_destination(M,P,C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "correct_attribution_with_subject",
+     "stage": "live",
+     "doc": "[V02-C11-S4] Make the repair track the affected person’s approved credit.",
+     "premises": [
+      {
+       "atom": "attribution_challenged(T,P)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "approved_credit(T,P)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "original_credit_audience(T,C)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "approved_repair_audience(T,C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "credit_repair(T,P,C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "record_tentative_preference",
+     "stage": "live",
+     "doc": "[B01-C03] A visitor's remark supplies a tentative preference for that visitor.",
+     "premises": [
+      {
+       "atom": "heard_music_preference(P,R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "tentative_music_preference(P,R)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "propose_hall_publication",
+     "stage": "live",
+     "doc": "[V02-C07] The reaction and prepared display make a proposal for that audience. Its consent still needs checking.",
+     "premises": [
+      {
+       "atom": "display_draft(T,A,C)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "unscoped_reaction(T,A)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "display_proposed(T,A,C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "withdraw_disputed_attribution",
+     "stage": "live",
+     "doc": "[V02-C11-S4] Withdraw the incorrect attribution for the affected contributor.",
+     "premises": [
+      {
+       "atom": "shared_attribution(T,P)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "disputed_credit(T,P)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "paragraph_withdrawn(T,P)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    }
+   ],
+   "atoms": [
+    {
+     "name": "resident_invited_to_explain",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "social_scope_kept",
+     "doc": "",
+     "args": [
+      "participant"
+     ]
+    },
+    {
+     "name": "displayable_component",
+     "doc": "",
+     "args": [
+      "asset"
+     ]
+    },
+    {
+     "name": "reply_destination",
+     "doc": "",
+     "args": [
+      "message",
+      "participant",
+      "channel"
+     ]
+    },
+    {
+     "name": "credit_repair",
+     "doc": "",
+     "args": [
+      "task",
+      "participant",
+      "channel"
+     ]
+    },
+    {
+     "name": "heard_music_preference",
+     "doc": "",
+     "args": [
+      "participant",
+      "reference"
+     ]
+    },
+    {
+     "name": "tentative_music_preference",
+     "doc": "",
+     "args": [
+      "participant",
+      "reference"
+     ]
+    },
+    {
+     "name": "display_draft",
+     "doc": "",
+     "args": [
+      "task",
+      "asset",
+      "channel"
+     ]
+    },
+    {
+     "name": "unscoped_reaction",
+     "doc": "",
+     "args": [
+      "task",
+      "asset"
+     ]
+    },
+    {
+     "name": "display_proposed",
+     "doc": "",
+     "args": [
+      "task",
+      "asset",
+      "channel"
+     ]
+    },
+    {
+     "name": "shared_attribution",
+     "doc": "",
+     "args": [
+      "task",
+      "participant"
+     ]
+    },
+    {
+     "name": "disputed_credit",
+     "doc": "",
+     "args": [
+      "task",
+      "participant"
+     ]
+    },
+    {
+     "name": "paragraph_withdrawn",
+     "doc": "",
+     "args": [
+      "task",
+      "participant"
+     ]
+    },
+    {
+     "name": "visitor_asks_about_resident",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "privacy_boundary",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "private_question",
+     "doc": "",
+     "args": [
+      "task",
+      "channel"
+     ]
+    },
+    {
+     "name": "authorized_channel",
+     "doc": "",
+     "args": [
+      "task",
+      "channel"
+     ]
+    },
+    {
+     "name": "scoped_answer",
+     "doc": "",
+     "args": [
+      "task",
+      "channel"
+     ]
+    },
+    {
+     "name": "group_turn",
+     "doc": "",
+     "args": [
+      "channel"
+     ]
+    },
+    {
+     "name": "nina_addressed",
+     "doc": "",
+     "args": [
+      "channel"
+     ]
+    },
+    {
+     "name": "reply_due",
+     "doc": "",
+     "args": [
+      "channel"
+     ]
+    },
+    {
+     "name": "community_role",
+     "doc": "",
+     "args": [
+      "participant"
+     ]
+    },
+    {
+     "name": "agreed_social_scope",
+     "doc": "",
+     "args": [
+      "participant"
+     ]
+    },
+    {
+     "name": "identity_guess",
+     "doc": "",
+     "args": [
+      "encounter",
+      "participant"
+     ]
+    },
+    {
+     "name": "identity_correction",
+     "doc": "",
+     "args": [
+      "encounter",
+      "participant"
+     ]
+    },
+    {
+     "name": "correction_allowed",
+     "doc": "",
+     "args": [
+      "encounter"
+     ]
+    },
+    {
+     "name": "prepared_prompt",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "discussion_opt_in",
+     "doc": "",
+     "args": [
+      "channel"
+     ]
+    },
+    {
+     "name": "prompt_opening",
+     "doc": "",
+     "args": [
+      "channel"
+     ]
+    },
+    {
+     "name": "addressed_message",
+     "doc": "",
+     "args": [
+      "message",
+      "participant",
+      "channel"
+     ]
+    },
+    {
+     "name": "channel_member",
+     "doc": "",
+     "args": [
+      "participant",
+      "channel"
+     ]
+    },
+    {
+     "name": "response_invited",
+     "doc": "",
+     "args": [
+      "message"
+     ]
+    },
+    {
+     "name": "attribution_challenged",
+     "doc": "",
+     "args": [
+      "task",
+      "participant"
+     ]
+    },
+    {
+     "name": "approved_credit",
+     "doc": "",
+     "args": [
+      "task",
+      "participant"
+     ]
+    },
+    {
+     "name": "original_credit_audience",
+     "doc": "",
+     "args": [
+      "task",
+      "channel"
+     ]
+    },
+    {
+     "name": "approved_repair_audience",
+     "doc": "",
+     "args": [
+      "task",
+      "channel"
+     ]
+    },
+    {
+     "name": "shared_component",
+     "doc": "",
+     "args": [
+      "asset",
+      "participant"
+     ]
+    },
+    {
+     "name": "display_permission",
+     "doc": "",
+     "args": [
+      "asset",
+      "participant"
+     ]
+    },
+    {
+     "name": "media_provider_unavailable",
+     "doc": "",
+     "args": [
+      "asset"
+     ]
+    },
+    {
+     "name": "approved_local_media",
+     "doc": "",
+     "args": [
+      "asset"
+     ]
+    },
+    {
+     "name": "documented_role",
+     "doc": "",
+     "args": [
+      "task",
+      "participant",
+      "contribution"
+     ]
+    },
+    {
+     "name": "publication_consent",
+     "doc": "",
+     "args": [
+      "task",
+      "participant"
+     ]
+    }
+   ],
+   "missing": {
+    "clause_doc": [],
+    "atom_doc": [
+     "resident_invited_to_explain",
+     "social_scope_kept",
+     "displayable_component",
+     "reply_destination",
+     "credit_repair",
+     "heard_music_preference",
+     "tentative_music_preference",
+     "display_draft",
+     "unscoped_reaction",
+     "display_proposed",
+     "shared_attribution",
+     "disputed_credit",
+     "paragraph_withdrawn",
+     "visitor_asks_about_resident",
+     "privacy_boundary",
+     "private_question",
+     "authorized_channel",
+     "scoped_answer",
+     "group_turn",
+     "nina_addressed",
+     "reply_due",
+     "community_role",
+     "agreed_social_scope",
+     "identity_guess",
+     "identity_correction",
+     "correction_allowed",
+     "prepared_prompt",
+     "discussion_opt_in",
+     "prompt_opening",
+     "addressed_message",
+     "channel_member",
+     "response_invited",
+     "attribution_challenged",
+     "approved_credit",
+     "original_credit_audience",
+     "approved_repair_audience",
+     "shared_component",
+     "display_permission",
+     "media_provider_unavailable",
+     "approved_local_media",
+     "documented_role",
+     "publication_consent"
+    ]
+   }
+  }
+ ],
+ "ir": null
+}

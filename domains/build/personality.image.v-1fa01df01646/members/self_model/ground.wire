@@ -1,0 +1,18 @@
+# metis ground-wire artifact — catalog self_model v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 qualify_moon_knowledge ; c astronomy_information 1 human_moon_remark 1 ; o moon_known_indirectly 1
+E 0 -1 1 restart_with_gap ; c checkpoint_available 1 restart 1 ; o recovered_checkpoint 1 unknown_interval 1
+E 0 -1 1 acknowledge_outage ; c power_failure_report 1 ; o outage_explained 1 ; p unknown_interval 1
+E 0 -1 1 request_authorized_restore ; c connection_reliable 1 controllers_at_defaults 1 ; o restore_requested 1 ; p recovered_checkpoint 1 settings_authorized 1
+E 0 -1 1 confirm_restore ; c restore_requested 1 restored_settings_report 1 ; o settings_restored 1
+E 0 -1 1 continue_saved_conversation ; c conversation_opening 1 ; o conversation_resumed 1 ; p conversation_memory 1 outage_explained 1
+E 0 -1 1 resume_after_gap[T=k1] ; c saved_thread(k1) 1 thread_invitation(k1) 1 ; o resumed_thread(k1) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=k2] ; c saved_thread(k2) 1 thread_invitation(k2) 1 ; o resumed_thread(k2) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=k3] ; c saved_thread(k3) 1 thread_invitation(k3) 1 ; o resumed_thread(k3) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=k4] ; c saved_thread(k4) 1 thread_invitation(k4) 1 ; o resumed_thread(k4) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=k5] ; c saved_thread(k5) 1 thread_invitation(k5) 1 ; o resumed_thread(k5) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=k6] ; c saved_thread(k6) 1 thread_invitation(k6) 1 ; o resumed_thread(k6) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=k7] ; c saved_thread(k7) 1 thread_invitation(k7) 1 ; o resumed_thread(k7) 1 ; p outage_explained 1
+E 0 -1 1 resume_after_gap[T=k8] ; c saved_thread(k8) 1 thread_invitation(k8) 1 ; o resumed_thread(k8) 1 ; p outage_explained 1
+I 
+S 0

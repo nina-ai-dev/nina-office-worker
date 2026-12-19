@@ -1,0 +1,276 @@
+# metis ground-wire artifact — catalog commitments v1; GENERATED, do not edit.
+N 1 0
+E 0 -1 1 due[T=k1] ; c arrived(k1) 1 ; o ledger(k1,ready) 1
+E 0 -1 1 due[T=k2] ; c arrived(k2) 1 ; o ledger(k2,ready) 1
+E 0 -1 1 due[T=k3] ; c arrived(k3) 1 ; o ledger(k3,ready) 1
+E 0 -1 1 due[T=k4] ; c arrived(k4) 1 ; o ledger(k4,ready) 1
+E 0 -1 1 due[T=k5] ; c arrived(k5) 1 ; o ledger(k5,ready) 1
+E 0 -1 1 due[T=k6] ; c arrived(k6) 1 ; o ledger(k6,ready) 1
+E 0 -1 1 due[T=k7] ; c arrived(k7) 1 ; o ledger(k7,ready) 1
+E 0 -1 1 due[T=k8] ; c arrived(k8) 1 ; o ledger(k8,ready) 1
+E 0 -1 1 offer[T=k1] ; c ledger(k1,ready) 1 ; o ledger(k1,queued) 1 reminder_offer(k1) 1
+E 0 -1 1 offer[T=k2] ; c ledger(k2,ready) 1 ; o ledger(k2,queued) 1 reminder_offer(k2) 1
+E 0 -1 1 offer[T=k3] ; c ledger(k3,ready) 1 ; o ledger(k3,queued) 1 reminder_offer(k3) 1
+E 0 -1 1 offer[T=k4] ; c ledger(k4,ready) 1 ; o ledger(k4,queued) 1 reminder_offer(k4) 1
+E 0 -1 1 offer[T=k5] ; c ledger(k5,ready) 1 ; o ledger(k5,queued) 1 reminder_offer(k5) 1
+E 0 -1 1 offer[T=k6] ; c ledger(k6,ready) 1 ; o ledger(k6,queued) 1 reminder_offer(k6) 1
+E 0 -1 1 offer[T=k7] ; c ledger(k7,ready) 1 ; o ledger(k7,queued) 1 reminder_offer(k7) 1
+E 0 -1 1 offer[T=k8] ; c ledger(k8,ready) 1 ; o ledger(k8,queued) 1 reminder_offer(k8) 1
+E 0 -1 1 heard[T=k1] ; c ledger(k1,queued) 1 uttered(k1) 1 ; o ledger(k1,spoken) 1
+E 0 -1 1 heard[T=k2] ; c ledger(k2,queued) 1 uttered(k2) 1 ; o ledger(k2,spoken) 1
+E 0 -1 1 heard[T=k3] ; c ledger(k3,queued) 1 uttered(k3) 1 ; o ledger(k3,spoken) 1
+E 0 -1 1 heard[T=k4] ; c ledger(k4,queued) 1 uttered(k4) 1 ; o ledger(k4,spoken) 1
+E 0 -1 1 heard[T=k5] ; c ledger(k5,queued) 1 uttered(k5) 1 ; o ledger(k5,spoken) 1
+E 0 -1 1 heard[T=k6] ; c ledger(k6,queued) 1 uttered(k6) 1 ; o ledger(k6,spoken) 1
+E 0 -1 1 heard[T=k7] ; c ledger(k7,queued) 1 uttered(k7) 1 ; o ledger(k7,spoken) 1
+E 0 -1 1 heard[T=k8] ; c ledger(k8,queued) 1 uttered(k8) 1 ; o ledger(k8,spoken) 1
+E 0 -1 1 close[T=k1,S=ready] ; c completion_report(k1) 1 ledger(k1,ready) 1 ; o ledger(k1,closed) 1
+E 0 -1 1 close[T=k1,S=queued] ; c completion_report(k1) 1 ledger(k1,queued) 1 ; o ledger(k1,closed) 1
+E 0 -1 1 close[T=k1,S=spoken] ; c completion_report(k1) 1 ledger(k1,spoken) 1 ; o ledger(k1,closed) 1
+E 0 -1 1 close[T=k1,S=closed] ; c completion_report(k1) 1 ledger(k1,closed) 1 ; o ledger(k1,closed) 1
+E 0 -1 1 close[T=k2,S=ready] ; c completion_report(k2) 1 ledger(k2,ready) 1 ; o ledger(k2,closed) 1
+E 0 -1 1 close[T=k2,S=queued] ; c completion_report(k2) 1 ledger(k2,queued) 1 ; o ledger(k2,closed) 1
+E 0 -1 1 close[T=k2,S=spoken] ; c completion_report(k2) 1 ledger(k2,spoken) 1 ; o ledger(k2,closed) 1
+E 0 -1 1 close[T=k2,S=closed] ; c completion_report(k2) 1 ledger(k2,closed) 1 ; o ledger(k2,closed) 1
+E 0 -1 1 close[T=k3,S=ready] ; c completion_report(k3) 1 ledger(k3,ready) 1 ; o ledger(k3,closed) 1
+E 0 -1 1 close[T=k3,S=queued] ; c completion_report(k3) 1 ledger(k3,queued) 1 ; o ledger(k3,closed) 1
+E 0 -1 1 close[T=k3,S=spoken] ; c completion_report(k3) 1 ledger(k3,spoken) 1 ; o ledger(k3,closed) 1
+E 0 -1 1 close[T=k3,S=closed] ; c completion_report(k3) 1 ledger(k3,closed) 1 ; o ledger(k3,closed) 1
+E 0 -1 1 close[T=k4,S=ready] ; c completion_report(k4) 1 ledger(k4,ready) 1 ; o ledger(k4,closed) 1
+E 0 -1 1 close[T=k4,S=queued] ; c completion_report(k4) 1 ledger(k4,queued) 1 ; o ledger(k4,closed) 1
+E 0 -1 1 close[T=k4,S=spoken] ; c completion_report(k4) 1 ledger(k4,spoken) 1 ; o ledger(k4,closed) 1
+E 0 -1 1 close[T=k4,S=closed] ; c completion_report(k4) 1 ledger(k4,closed) 1 ; o ledger(k4,closed) 1
+E 0 -1 1 close[T=k5,S=ready] ; c completion_report(k5) 1 ledger(k5,ready) 1 ; o ledger(k5,closed) 1
+E 0 -1 1 close[T=k5,S=queued] ; c completion_report(k5) 1 ledger(k5,queued) 1 ; o ledger(k5,closed) 1
+E 0 -1 1 close[T=k5,S=spoken] ; c completion_report(k5) 1 ledger(k5,spoken) 1 ; o ledger(k5,closed) 1
+E 0 -1 1 close[T=k5,S=closed] ; c completion_report(k5) 1 ledger(k5,closed) 1 ; o ledger(k5,closed) 1
+E 0 -1 1 close[T=k6,S=ready] ; c completion_report(k6) 1 ledger(k6,ready) 1 ; o ledger(k6,closed) 1
+E 0 -1 1 close[T=k6,S=queued] ; c completion_report(k6) 1 ledger(k6,queued) 1 ; o ledger(k6,closed) 1
+E 0 -1 1 close[T=k6,S=spoken] ; c completion_report(k6) 1 ledger(k6,spoken) 1 ; o ledger(k6,closed) 1
+E 0 -1 1 close[T=k6,S=closed] ; c completion_report(k6) 1 ledger(k6,closed) 1 ; o ledger(k6,closed) 1
+E 0 -1 1 close[T=k7,S=ready] ; c completion_report(k7) 1 ledger(k7,ready) 1 ; o ledger(k7,closed) 1
+E 0 -1 1 close[T=k7,S=queued] ; c completion_report(k7) 1 ledger(k7,queued) 1 ; o ledger(k7,closed) 1
+E 0 -1 1 close[T=k7,S=spoken] ; c completion_report(k7) 1 ledger(k7,spoken) 1 ; o ledger(k7,closed) 1
+E 0 -1 1 close[T=k7,S=closed] ; c completion_report(k7) 1 ledger(k7,closed) 1 ; o ledger(k7,closed) 1
+E 0 -1 1 close[T=k8,S=ready] ; c completion_report(k8) 1 ledger(k8,ready) 1 ; o ledger(k8,closed) 1
+E 0 -1 1 close[T=k8,S=queued] ; c completion_report(k8) 1 ledger(k8,queued) 1 ; o ledger(k8,closed) 1
+E 0 -1 1 close[T=k8,S=spoken] ; c completion_report(k8) 1 ledger(k8,spoken) 1 ; o ledger(k8,closed) 1
+E 0 -1 1 close[T=k8,S=closed] ; c completion_report(k8) 1 ledger(k8,closed) 1 ; o ledger(k8,closed) 1
+E 0 -1 1 invite[T=k1] ; c ledger(k1,spoken) 1 renewed(k1) 1 ; o ledger(k1,ready) 1
+E 0 -1 1 invite[T=k2] ; c ledger(k2,spoken) 1 renewed(k2) 1 ; o ledger(k2,ready) 1
+E 0 -1 1 invite[T=k3] ; c ledger(k3,spoken) 1 renewed(k3) 1 ; o ledger(k3,ready) 1
+E 0 -1 1 invite[T=k4] ; c ledger(k4,spoken) 1 renewed(k4) 1 ; o ledger(k4,ready) 1
+E 0 -1 1 invite[T=k5] ; c ledger(k5,spoken) 1 renewed(k5) 1 ; o ledger(k5,ready) 1
+E 0 -1 1 invite[T=k6] ; c ledger(k6,spoken) 1 renewed(k6) 1 ; o ledger(k6,ready) 1
+E 0 -1 1 invite[T=k7] ; c ledger(k7,spoken) 1 renewed(k7) 1 ; o ledger(k7,ready) 1
+E 0 -1 1 invite[T=k8] ; c ledger(k8,spoken) 1 renewed(k8) 1 ; o ledger(k8,ready) 1
+E 0 -1 1 change_plan[T=k1,A=original,B=original] ; c change_consent(k1,original) 1 consented_plan(k1,original) 1 ; o consented_plan(k1,original) 1
+E 0 -1 1 change_plan[T=k1,A=original,B=simple] ; c change_consent(k1,simple) 1 consented_plan(k1,original) 1 ; o consented_plan(k1,simple) 1
+E 0 -1 1 change_plan[T=k1,A=simple,B=original] ; c change_consent(k1,original) 1 consented_plan(k1,simple) 1 ; o consented_plan(k1,original) 1
+E 0 -1 1 change_plan[T=k1,A=simple,B=simple] ; c change_consent(k1,simple) 1 consented_plan(k1,simple) 1 ; o consented_plan(k1,simple) 1
+E 0 -1 1 change_plan[T=k2,A=original,B=original] ; c change_consent(k2,original) 1 consented_plan(k2,original) 1 ; o consented_plan(k2,original) 1
+E 0 -1 1 change_plan[T=k2,A=original,B=simple] ; c change_consent(k2,simple) 1 consented_plan(k2,original) 1 ; o consented_plan(k2,simple) 1
+E 0 -1 1 change_plan[T=k2,A=simple,B=original] ; c change_consent(k2,original) 1 consented_plan(k2,simple) 1 ; o consented_plan(k2,original) 1
+E 0 -1 1 change_plan[T=k2,A=simple,B=simple] ; c change_consent(k2,simple) 1 consented_plan(k2,simple) 1 ; o consented_plan(k2,simple) 1
+E 0 -1 1 change_plan[T=k3,A=original,B=original] ; c change_consent(k3,original) 1 consented_plan(k3,original) 1 ; o consented_plan(k3,original) 1
+E 0 -1 1 change_plan[T=k3,A=original,B=simple] ; c change_consent(k3,simple) 1 consented_plan(k3,original) 1 ; o consented_plan(k3,simple) 1
+E 0 -1 1 change_plan[T=k3,A=simple,B=original] ; c change_consent(k3,original) 1 consented_plan(k3,simple) 1 ; o consented_plan(k3,original) 1
+E 0 -1 1 change_plan[T=k3,A=simple,B=simple] ; c change_consent(k3,simple) 1 consented_plan(k3,simple) 1 ; o consented_plan(k3,simple) 1
+E 0 -1 1 change_plan[T=k4,A=original,B=original] ; c change_consent(k4,original) 1 consented_plan(k4,original) 1 ; o consented_plan(k4,original) 1
+E 0 -1 1 change_plan[T=k4,A=original,B=simple] ; c change_consent(k4,simple) 1 consented_plan(k4,original) 1 ; o consented_plan(k4,simple) 1
+E 0 -1 1 change_plan[T=k4,A=simple,B=original] ; c change_consent(k4,original) 1 consented_plan(k4,simple) 1 ; o consented_plan(k4,original) 1
+E 0 -1 1 change_plan[T=k4,A=simple,B=simple] ; c change_consent(k4,simple) 1 consented_plan(k4,simple) 1 ; o consented_plan(k4,simple) 1
+E 0 -1 1 change_plan[T=k5,A=original,B=original] ; c change_consent(k5,original) 1 consented_plan(k5,original) 1 ; o consented_plan(k5,original) 1
+E 0 -1 1 change_plan[T=k5,A=original,B=simple] ; c change_consent(k5,simple) 1 consented_plan(k5,original) 1 ; o consented_plan(k5,simple) 1
+E 0 -1 1 change_plan[T=k5,A=simple,B=original] ; c change_consent(k5,original) 1 consented_plan(k5,simple) 1 ; o consented_plan(k5,original) 1
+E 0 -1 1 change_plan[T=k5,A=simple,B=simple] ; c change_consent(k5,simple) 1 consented_plan(k5,simple) 1 ; o consented_plan(k5,simple) 1
+E 0 -1 1 change_plan[T=k6,A=original,B=original] ; c change_consent(k6,original) 1 consented_plan(k6,original) 1 ; o consented_plan(k6,original) 1
+E 0 -1 1 change_plan[T=k6,A=original,B=simple] ; c change_consent(k6,simple) 1 consented_plan(k6,original) 1 ; o consented_plan(k6,simple) 1
+E 0 -1 1 change_plan[T=k6,A=simple,B=original] ; c change_consent(k6,original) 1 consented_plan(k6,simple) 1 ; o consented_plan(k6,original) 1
+E 0 -1 1 change_plan[T=k6,A=simple,B=simple] ; c change_consent(k6,simple) 1 consented_plan(k6,simple) 1 ; o consented_plan(k6,simple) 1
+E 0 -1 1 change_plan[T=k7,A=original,B=original] ; c change_consent(k7,original) 1 consented_plan(k7,original) 1 ; o consented_plan(k7,original) 1
+E 0 -1 1 change_plan[T=k7,A=original,B=simple] ; c change_consent(k7,simple) 1 consented_plan(k7,original) 1 ; o consented_plan(k7,simple) 1
+E 0 -1 1 change_plan[T=k7,A=simple,B=original] ; c change_consent(k7,original) 1 consented_plan(k7,simple) 1 ; o consented_plan(k7,original) 1
+E 0 -1 1 change_plan[T=k7,A=simple,B=simple] ; c change_consent(k7,simple) 1 consented_plan(k7,simple) 1 ; o consented_plan(k7,simple) 1
+E 0 -1 1 change_plan[T=k8,A=original,B=original] ; c change_consent(k8,original) 1 consented_plan(k8,original) 1 ; o consented_plan(k8,original) 1
+E 0 -1 1 change_plan[T=k8,A=original,B=simple] ; c change_consent(k8,simple) 1 consented_plan(k8,original) 1 ; o consented_plan(k8,simple) 1
+E 0 -1 1 change_plan[T=k8,A=simple,B=original] ; c change_consent(k8,original) 1 consented_plan(k8,simple) 1 ; o consented_plan(k8,original) 1
+E 0 -1 1 change_plan[T=k8,A=simple,B=simple] ; c change_consent(k8,simple) 1 consented_plan(k8,simple) 1 ; o consented_plan(k8,simple) 1
+E 0 -1 1 reconsider[T=k1,A=original] ; c changed_circumstances(k1) 1 ; o reconsideration_offered(k1) 1 ; p consented_plan(k1,original) 1
+E 0 -1 1 reconsider[T=k1,A=simple] ; c changed_circumstances(k1) 1 ; o reconsideration_offered(k1) 1 ; p consented_plan(k1,simple) 1
+E 0 -1 1 reconsider[T=k2,A=original] ; c changed_circumstances(k2) 1 ; o reconsideration_offered(k2) 1 ; p consented_plan(k2,original) 1
+E 0 -1 1 reconsider[T=k2,A=simple] ; c changed_circumstances(k2) 1 ; o reconsideration_offered(k2) 1 ; p consented_plan(k2,simple) 1
+E 0 -1 1 reconsider[T=k3,A=original] ; c changed_circumstances(k3) 1 ; o reconsideration_offered(k3) 1 ; p consented_plan(k3,original) 1
+E 0 -1 1 reconsider[T=k3,A=simple] ; c changed_circumstances(k3) 1 ; o reconsideration_offered(k3) 1 ; p consented_plan(k3,simple) 1
+E 0 -1 1 reconsider[T=k4,A=original] ; c changed_circumstances(k4) 1 ; o reconsideration_offered(k4) 1 ; p consented_plan(k4,original) 1
+E 0 -1 1 reconsider[T=k4,A=simple] ; c changed_circumstances(k4) 1 ; o reconsideration_offered(k4) 1 ; p consented_plan(k4,simple) 1
+E 0 -1 1 reconsider[T=k5,A=original] ; c changed_circumstances(k5) 1 ; o reconsideration_offered(k5) 1 ; p consented_plan(k5,original) 1
+E 0 -1 1 reconsider[T=k5,A=simple] ; c changed_circumstances(k5) 1 ; o reconsideration_offered(k5) 1 ; p consented_plan(k5,simple) 1
+E 0 -1 1 reconsider[T=k6,A=original] ; c changed_circumstances(k6) 1 ; o reconsideration_offered(k6) 1 ; p consented_plan(k6,original) 1
+E 0 -1 1 reconsider[T=k6,A=simple] ; c changed_circumstances(k6) 1 ; o reconsideration_offered(k6) 1 ; p consented_plan(k6,simple) 1
+E 0 -1 1 reconsider[T=k7,A=original] ; c changed_circumstances(k7) 1 ; o reconsideration_offered(k7) 1 ; p consented_plan(k7,original) 1
+E 0 -1 1 reconsider[T=k7,A=simple] ; c changed_circumstances(k7) 1 ; o reconsideration_offered(k7) 1 ; p consented_plan(k7,simple) 1
+E 0 -1 1 reconsider[T=k8,A=original] ; c changed_circumstances(k8) 1 ; o reconsideration_offered(k8) 1 ; p consented_plan(k8,original) 1
+E 0 -1 1 reconsider[T=k8,A=simple] ; c changed_circumstances(k8) 1 ; o reconsideration_offered(k8) 1 ; p consented_plan(k8,simple) 1
+E 0 -1 1 confirm_group_slot[T=k1,C=hall] ; c group_assent(k1,hall) 1 offered_slot(k1,hall) 1 ; o confirmed_slot(k1,hall) 1
+E 0 -1 1 confirm_group_slot[T=k1,C=direct] ; c group_assent(k1,direct) 1 offered_slot(k1,direct) 1 ; o confirmed_slot(k1,direct) 1
+E 0 -1 1 confirm_group_slot[T=k1,C=group] ; c group_assent(k1,group) 1 offered_slot(k1,group) 1 ; o confirmed_slot(k1,group) 1
+E 0 -1 1 confirm_group_slot[T=k2,C=hall] ; c group_assent(k2,hall) 1 offered_slot(k2,hall) 1 ; o confirmed_slot(k2,hall) 1
+E 0 -1 1 confirm_group_slot[T=k2,C=direct] ; c group_assent(k2,direct) 1 offered_slot(k2,direct) 1 ; o confirmed_slot(k2,direct) 1
+E 0 -1 1 confirm_group_slot[T=k2,C=group] ; c group_assent(k2,group) 1 offered_slot(k2,group) 1 ; o confirmed_slot(k2,group) 1
+E 0 -1 1 confirm_group_slot[T=k3,C=hall] ; c group_assent(k3,hall) 1 offered_slot(k3,hall) 1 ; o confirmed_slot(k3,hall) 1
+E 0 -1 1 confirm_group_slot[T=k3,C=direct] ; c group_assent(k3,direct) 1 offered_slot(k3,direct) 1 ; o confirmed_slot(k3,direct) 1
+E 0 -1 1 confirm_group_slot[T=k3,C=group] ; c group_assent(k3,group) 1 offered_slot(k3,group) 1 ; o confirmed_slot(k3,group) 1
+E 0 -1 1 confirm_group_slot[T=k4,C=hall] ; c group_assent(k4,hall) 1 offered_slot(k4,hall) 1 ; o confirmed_slot(k4,hall) 1
+E 0 -1 1 confirm_group_slot[T=k4,C=direct] ; c group_assent(k4,direct) 1 offered_slot(k4,direct) 1 ; o confirmed_slot(k4,direct) 1
+E 0 -1 1 confirm_group_slot[T=k4,C=group] ; c group_assent(k4,group) 1 offered_slot(k4,group) 1 ; o confirmed_slot(k4,group) 1
+E 0 -1 1 confirm_group_slot[T=k5,C=hall] ; c group_assent(k5,hall) 1 offered_slot(k5,hall) 1 ; o confirmed_slot(k5,hall) 1
+E 0 -1 1 confirm_group_slot[T=k5,C=direct] ; c group_assent(k5,direct) 1 offered_slot(k5,direct) 1 ; o confirmed_slot(k5,direct) 1
+E 0 -1 1 confirm_group_slot[T=k5,C=group] ; c group_assent(k5,group) 1 offered_slot(k5,group) 1 ; o confirmed_slot(k5,group) 1
+E 0 -1 1 confirm_group_slot[T=k6,C=hall] ; c group_assent(k6,hall) 1 offered_slot(k6,hall) 1 ; o confirmed_slot(k6,hall) 1
+E 0 -1 1 confirm_group_slot[T=k6,C=direct] ; c group_assent(k6,direct) 1 offered_slot(k6,direct) 1 ; o confirmed_slot(k6,direct) 1
+E 0 -1 1 confirm_group_slot[T=k6,C=group] ; c group_assent(k6,group) 1 offered_slot(k6,group) 1 ; o confirmed_slot(k6,group) 1
+E 0 -1 1 confirm_group_slot[T=k7,C=hall] ; c group_assent(k7,hall) 1 offered_slot(k7,hall) 1 ; o confirmed_slot(k7,hall) 1
+E 0 -1 1 confirm_group_slot[T=k7,C=direct] ; c group_assent(k7,direct) 1 offered_slot(k7,direct) 1 ; o confirmed_slot(k7,direct) 1
+E 0 -1 1 confirm_group_slot[T=k7,C=group] ; c group_assent(k7,group) 1 offered_slot(k7,group) 1 ; o confirmed_slot(k7,group) 1
+E 0 -1 1 confirm_group_slot[T=k8,C=hall] ; c group_assent(k8,hall) 1 offered_slot(k8,hall) 1 ; o confirmed_slot(k8,hall) 1
+E 0 -1 1 confirm_group_slot[T=k8,C=direct] ; c group_assent(k8,direct) 1 offered_slot(k8,direct) 1 ; o confirmed_slot(k8,direct) 1
+E 0 -1 1 confirm_group_slot[T=k8,C=group] ; c group_assent(k8,group) 1 offered_slot(k8,group) 1 ; o confirmed_slot(k8,group) 1
+E 0 -1 1 include_confirmed_guest[T=k1,P=resident] ; c accepted_invite(k1,resident) 1 invited_guest(k1,resident) 1 ; o confirmed_guest(k1,resident) 1
+E 0 -1 1 include_confirmed_guest[T=k1,P=visitor] ; c accepted_invite(k1,visitor) 1 invited_guest(k1,visitor) 1 ; o confirmed_guest(k1,visitor) 1
+E 0 -1 1 include_confirmed_guest[T=k2,P=resident] ; c accepted_invite(k2,resident) 1 invited_guest(k2,resident) 1 ; o confirmed_guest(k2,resident) 1
+E 0 -1 1 include_confirmed_guest[T=k2,P=visitor] ; c accepted_invite(k2,visitor) 1 invited_guest(k2,visitor) 1 ; o confirmed_guest(k2,visitor) 1
+E 0 -1 1 include_confirmed_guest[T=k3,P=resident] ; c accepted_invite(k3,resident) 1 invited_guest(k3,resident) 1 ; o confirmed_guest(k3,resident) 1
+E 0 -1 1 include_confirmed_guest[T=k3,P=visitor] ; c accepted_invite(k3,visitor) 1 invited_guest(k3,visitor) 1 ; o confirmed_guest(k3,visitor) 1
+E 0 -1 1 include_confirmed_guest[T=k4,P=resident] ; c accepted_invite(k4,resident) 1 invited_guest(k4,resident) 1 ; o confirmed_guest(k4,resident) 1
+E 0 -1 1 include_confirmed_guest[T=k4,P=visitor] ; c accepted_invite(k4,visitor) 1 invited_guest(k4,visitor) 1 ; o confirmed_guest(k4,visitor) 1
+E 0 -1 1 include_confirmed_guest[T=k5,P=resident] ; c accepted_invite(k5,resident) 1 invited_guest(k5,resident) 1 ; o confirmed_guest(k5,resident) 1
+E 0 -1 1 include_confirmed_guest[T=k5,P=visitor] ; c accepted_invite(k5,visitor) 1 invited_guest(k5,visitor) 1 ; o confirmed_guest(k5,visitor) 1
+E 0 -1 1 include_confirmed_guest[T=k6,P=resident] ; c accepted_invite(k6,resident) 1 invited_guest(k6,resident) 1 ; o confirmed_guest(k6,resident) 1
+E 0 -1 1 include_confirmed_guest[T=k6,P=visitor] ; c accepted_invite(k6,visitor) 1 invited_guest(k6,visitor) 1 ; o confirmed_guest(k6,visitor) 1
+E 0 -1 1 include_confirmed_guest[T=k7,P=resident] ; c accepted_invite(k7,resident) 1 invited_guest(k7,resident) 1 ; o confirmed_guest(k7,resident) 1
+E 0 -1 1 include_confirmed_guest[T=k7,P=visitor] ; c accepted_invite(k7,visitor) 1 invited_guest(k7,visitor) 1 ; o confirmed_guest(k7,visitor) 1
+E 0 -1 1 include_confirmed_guest[T=k8,P=resident] ; c accepted_invite(k8,resident) 1 invited_guest(k8,resident) 1 ; o confirmed_guest(k8,resident) 1
+E 0 -1 1 include_confirmed_guest[T=k8,P=visitor] ; c accepted_invite(k8,visitor) 1 invited_guest(k8,visitor) 1 ; o confirmed_guest(k8,visitor) 1
+E 0 -1 1 record_confirmed_plan[T=k1,S=first_slot] ; c observed_plan(k1,first_slot) 1 ; o active_plan(k1,first_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k1,S=revised_slot] ; c observed_plan(k1,revised_slot) 1 ; o active_plan(k1,revised_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k2,S=first_slot] ; c observed_plan(k2,first_slot) 1 ; o active_plan(k2,first_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k2,S=revised_slot] ; c observed_plan(k2,revised_slot) 1 ; o active_plan(k2,revised_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k3,S=first_slot] ; c observed_plan(k3,first_slot) 1 ; o active_plan(k3,first_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k3,S=revised_slot] ; c observed_plan(k3,revised_slot) 1 ; o active_plan(k3,revised_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k4,S=first_slot] ; c observed_plan(k4,first_slot) 1 ; o active_plan(k4,first_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k4,S=revised_slot] ; c observed_plan(k4,revised_slot) 1 ; o active_plan(k4,revised_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k5,S=first_slot] ; c observed_plan(k5,first_slot) 1 ; o active_plan(k5,first_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k5,S=revised_slot] ; c observed_plan(k5,revised_slot) 1 ; o active_plan(k5,revised_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k6,S=first_slot] ; c observed_plan(k6,first_slot) 1 ; o active_plan(k6,first_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k6,S=revised_slot] ; c observed_plan(k6,revised_slot) 1 ; o active_plan(k6,revised_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k7,S=first_slot] ; c observed_plan(k7,first_slot) 1 ; o active_plan(k7,first_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k7,S=revised_slot] ; c observed_plan(k7,revised_slot) 1 ; o active_plan(k7,revised_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k8,S=first_slot] ; c observed_plan(k8,first_slot) 1 ; o active_plan(k8,first_slot) 1
+E 0 -1 1 record_confirmed_plan[T=k8,S=revised_slot] ; c observed_plan(k8,revised_slot) 1 ; o active_plan(k8,revised_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k1,A=first_slot,B=revised_slot] ; c active_plan(k1,first_slot) 1 agreed_revision(k1,first_slot,revised_slot) 1 ; o active_plan(k1,revised_slot) 1 plan_revision_kept(k1,first_slot,revised_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k1,A=revised_slot,B=first_slot] ; c active_plan(k1,revised_slot) 1 agreed_revision(k1,revised_slot,first_slot) 1 ; o active_plan(k1,first_slot) 1 plan_revision_kept(k1,revised_slot,first_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k2,A=first_slot,B=revised_slot] ; c active_plan(k2,first_slot) 1 agreed_revision(k2,first_slot,revised_slot) 1 ; o active_plan(k2,revised_slot) 1 plan_revision_kept(k2,first_slot,revised_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k2,A=revised_slot,B=first_slot] ; c active_plan(k2,revised_slot) 1 agreed_revision(k2,revised_slot,first_slot) 1 ; o active_plan(k2,first_slot) 1 plan_revision_kept(k2,revised_slot,first_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k3,A=first_slot,B=revised_slot] ; c active_plan(k3,first_slot) 1 agreed_revision(k3,first_slot,revised_slot) 1 ; o active_plan(k3,revised_slot) 1 plan_revision_kept(k3,first_slot,revised_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k3,A=revised_slot,B=first_slot] ; c active_plan(k3,revised_slot) 1 agreed_revision(k3,revised_slot,first_slot) 1 ; o active_plan(k3,first_slot) 1 plan_revision_kept(k3,revised_slot,first_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k4,A=first_slot,B=revised_slot] ; c active_plan(k4,first_slot) 1 agreed_revision(k4,first_slot,revised_slot) 1 ; o active_plan(k4,revised_slot) 1 plan_revision_kept(k4,first_slot,revised_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k4,A=revised_slot,B=first_slot] ; c active_plan(k4,revised_slot) 1 agreed_revision(k4,revised_slot,first_slot) 1 ; o active_plan(k4,first_slot) 1 plan_revision_kept(k4,revised_slot,first_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k5,A=first_slot,B=revised_slot] ; c active_plan(k5,first_slot) 1 agreed_revision(k5,first_slot,revised_slot) 1 ; o active_plan(k5,revised_slot) 1 plan_revision_kept(k5,first_slot,revised_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k5,A=revised_slot,B=first_slot] ; c active_plan(k5,revised_slot) 1 agreed_revision(k5,revised_slot,first_slot) 1 ; o active_plan(k5,first_slot) 1 plan_revision_kept(k5,revised_slot,first_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k6,A=first_slot,B=revised_slot] ; c active_plan(k6,first_slot) 1 agreed_revision(k6,first_slot,revised_slot) 1 ; o active_plan(k6,revised_slot) 1 plan_revision_kept(k6,first_slot,revised_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k6,A=revised_slot,B=first_slot] ; c active_plan(k6,revised_slot) 1 agreed_revision(k6,revised_slot,first_slot) 1 ; o active_plan(k6,first_slot) 1 plan_revision_kept(k6,revised_slot,first_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k7,A=first_slot,B=revised_slot] ; c active_plan(k7,first_slot) 1 agreed_revision(k7,first_slot,revised_slot) 1 ; o active_plan(k7,revised_slot) 1 plan_revision_kept(k7,first_slot,revised_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k7,A=revised_slot,B=first_slot] ; c active_plan(k7,revised_slot) 1 agreed_revision(k7,revised_slot,first_slot) 1 ; o active_plan(k7,first_slot) 1 plan_revision_kept(k7,revised_slot,first_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k8,A=first_slot,B=revised_slot] ; c active_plan(k8,first_slot) 1 agreed_revision(k8,first_slot,revised_slot) 1 ; o active_plan(k8,revised_slot) 1 plan_revision_kept(k8,first_slot,revised_slot) 1
+E 0 -1 1 acknowledge_revised_plan[T=k8,A=revised_slot,B=first_slot] ; c active_plan(k8,revised_slot) 1 agreed_revision(k8,revised_slot,first_slot) 1 ; o active_plan(k8,first_slot) 1 plan_revision_kept(k8,revised_slot,first_slot) 1
+E 0 -1 1 offer_conditional_invitation[T=k1,P=resident] ; c tentative_reply(k1,resident) 1 ; o conditional_invitation(k1,resident) 1 ; p invited_guest(k1,resident) 1
+E 0 -1 1 offer_conditional_invitation[T=k1,P=visitor] ; c tentative_reply(k1,visitor) 1 ; o conditional_invitation(k1,visitor) 1 ; p invited_guest(k1,visitor) 1
+E 0 -1 1 offer_conditional_invitation[T=k2,P=resident] ; c tentative_reply(k2,resident) 1 ; o conditional_invitation(k2,resident) 1 ; p invited_guest(k2,resident) 1
+E 0 -1 1 offer_conditional_invitation[T=k2,P=visitor] ; c tentative_reply(k2,visitor) 1 ; o conditional_invitation(k2,visitor) 1 ; p invited_guest(k2,visitor) 1
+E 0 -1 1 offer_conditional_invitation[T=k3,P=resident] ; c tentative_reply(k3,resident) 1 ; o conditional_invitation(k3,resident) 1 ; p invited_guest(k3,resident) 1
+E 0 -1 1 offer_conditional_invitation[T=k3,P=visitor] ; c tentative_reply(k3,visitor) 1 ; o conditional_invitation(k3,visitor) 1 ; p invited_guest(k3,visitor) 1
+E 0 -1 1 offer_conditional_invitation[T=k4,P=resident] ; c tentative_reply(k4,resident) 1 ; o conditional_invitation(k4,resident) 1 ; p invited_guest(k4,resident) 1
+E 0 -1 1 offer_conditional_invitation[T=k4,P=visitor] ; c tentative_reply(k4,visitor) 1 ; o conditional_invitation(k4,visitor) 1 ; p invited_guest(k4,visitor) 1
+E 0 -1 1 offer_conditional_invitation[T=k5,P=resident] ; c tentative_reply(k5,resident) 1 ; o conditional_invitation(k5,resident) 1 ; p invited_guest(k5,resident) 1
+E 0 -1 1 offer_conditional_invitation[T=k5,P=visitor] ; c tentative_reply(k5,visitor) 1 ; o conditional_invitation(k5,visitor) 1 ; p invited_guest(k5,visitor) 1
+E 0 -1 1 offer_conditional_invitation[T=k6,P=resident] ; c tentative_reply(k6,resident) 1 ; o conditional_invitation(k6,resident) 1 ; p invited_guest(k6,resident) 1
+E 0 -1 1 offer_conditional_invitation[T=k6,P=visitor] ; c tentative_reply(k6,visitor) 1 ; o conditional_invitation(k6,visitor) 1 ; p invited_guest(k6,visitor) 1
+E 0 -1 1 offer_conditional_invitation[T=k7,P=resident] ; c tentative_reply(k7,resident) 1 ; o conditional_invitation(k7,resident) 1 ; p invited_guest(k7,resident) 1
+E 0 -1 1 offer_conditional_invitation[T=k7,P=visitor] ; c tentative_reply(k7,visitor) 1 ; o conditional_invitation(k7,visitor) 1 ; p invited_guest(k7,visitor) 1
+E 0 -1 1 offer_conditional_invitation[T=k8,P=resident] ; c tentative_reply(k8,resident) 1 ; o conditional_invitation(k8,resident) 1 ; p invited_guest(k8,resident) 1
+E 0 -1 1 offer_conditional_invitation[T=k8,P=visitor] ; c tentative_reply(k8,visitor) 1 ; o conditional_invitation(k8,visitor) 1 ; p invited_guest(k8,visitor) 1
+E 0 -1 1 request_followup_record[T=k1,P=resident] ; c delegated_followup(k1,resident) 1 ; o followup_awaiting_receipt(k1,resident) 1
+E 0 -1 1 request_followup_record[T=k1,P=visitor] ; c delegated_followup(k1,visitor) 1 ; o followup_awaiting_receipt(k1,visitor) 1
+E 0 -1 1 request_followup_record[T=k2,P=resident] ; c delegated_followup(k2,resident) 1 ; o followup_awaiting_receipt(k2,resident) 1
+E 0 -1 1 request_followup_record[T=k2,P=visitor] ; c delegated_followup(k2,visitor) 1 ; o followup_awaiting_receipt(k2,visitor) 1
+E 0 -1 1 request_followup_record[T=k3,P=resident] ; c delegated_followup(k3,resident) 1 ; o followup_awaiting_receipt(k3,resident) 1
+E 0 -1 1 request_followup_record[T=k3,P=visitor] ; c delegated_followup(k3,visitor) 1 ; o followup_awaiting_receipt(k3,visitor) 1
+E 0 -1 1 request_followup_record[T=k4,P=resident] ; c delegated_followup(k4,resident) 1 ; o followup_awaiting_receipt(k4,resident) 1
+E 0 -1 1 request_followup_record[T=k4,P=visitor] ; c delegated_followup(k4,visitor) 1 ; o followup_awaiting_receipt(k4,visitor) 1
+E 0 -1 1 request_followup_record[T=k5,P=resident] ; c delegated_followup(k5,resident) 1 ; o followup_awaiting_receipt(k5,resident) 1
+E 0 -1 1 request_followup_record[T=k5,P=visitor] ; c delegated_followup(k5,visitor) 1 ; o followup_awaiting_receipt(k5,visitor) 1
+E 0 -1 1 request_followup_record[T=k6,P=resident] ; c delegated_followup(k6,resident) 1 ; o followup_awaiting_receipt(k6,resident) 1
+E 0 -1 1 request_followup_record[T=k6,P=visitor] ; c delegated_followup(k6,visitor) 1 ; o followup_awaiting_receipt(k6,visitor) 1
+E 0 -1 1 request_followup_record[T=k7,P=resident] ; c delegated_followup(k7,resident) 1 ; o followup_awaiting_receipt(k7,resident) 1
+E 0 -1 1 request_followup_record[T=k7,P=visitor] ; c delegated_followup(k7,visitor) 1 ; o followup_awaiting_receipt(k7,visitor) 1
+E 0 -1 1 request_followup_record[T=k8,P=resident] ; c delegated_followup(k8,resident) 1 ; o followup_awaiting_receipt(k8,resident) 1
+E 0 -1 1 request_followup_record[T=k8,P=visitor] ; c delegated_followup(k8,visitor) 1 ; o followup_awaiting_receipt(k8,visitor) 1
+E 0 -1 1 acknowledge_followup_record[T=k1,P=resident] ; c followup_awaiting_receipt(k1,resident) 1 followup_receipt(k1,resident) 1 ; o followup_recorded(k1,resident) 1
+E 0 -1 1 acknowledge_followup_record[T=k1,P=visitor] ; c followup_awaiting_receipt(k1,visitor) 1 followup_receipt(k1,visitor) 1 ; o followup_recorded(k1,visitor) 1
+E 0 -1 1 acknowledge_followup_record[T=k2,P=resident] ; c followup_awaiting_receipt(k2,resident) 1 followup_receipt(k2,resident) 1 ; o followup_recorded(k2,resident) 1
+E 0 -1 1 acknowledge_followup_record[T=k2,P=visitor] ; c followup_awaiting_receipt(k2,visitor) 1 followup_receipt(k2,visitor) 1 ; o followup_recorded(k2,visitor) 1
+E 0 -1 1 acknowledge_followup_record[T=k3,P=resident] ; c followup_awaiting_receipt(k3,resident) 1 followup_receipt(k3,resident) 1 ; o followup_recorded(k3,resident) 1
+E 0 -1 1 acknowledge_followup_record[T=k3,P=visitor] ; c followup_awaiting_receipt(k3,visitor) 1 followup_receipt(k3,visitor) 1 ; o followup_recorded(k3,visitor) 1
+E 0 -1 1 acknowledge_followup_record[T=k4,P=resident] ; c followup_awaiting_receipt(k4,resident) 1 followup_receipt(k4,resident) 1 ; o followup_recorded(k4,resident) 1
+E 0 -1 1 acknowledge_followup_record[T=k4,P=visitor] ; c followup_awaiting_receipt(k4,visitor) 1 followup_receipt(k4,visitor) 1 ; o followup_recorded(k4,visitor) 1
+E 0 -1 1 acknowledge_followup_record[T=k5,P=resident] ; c followup_awaiting_receipt(k5,resident) 1 followup_receipt(k5,resident) 1 ; o followup_recorded(k5,resident) 1
+E 0 -1 1 acknowledge_followup_record[T=k5,P=visitor] ; c followup_awaiting_receipt(k5,visitor) 1 followup_receipt(k5,visitor) 1 ; o followup_recorded(k5,visitor) 1
+E 0 -1 1 acknowledge_followup_record[T=k6,P=resident] ; c followup_awaiting_receipt(k6,resident) 1 followup_receipt(k6,resident) 1 ; o followup_recorded(k6,resident) 1
+E 0 -1 1 acknowledge_followup_record[T=k6,P=visitor] ; c followup_awaiting_receipt(k6,visitor) 1 followup_receipt(k6,visitor) 1 ; o followup_recorded(k6,visitor) 1
+E 0 -1 1 acknowledge_followup_record[T=k7,P=resident] ; c followup_awaiting_receipt(k7,resident) 1 followup_receipt(k7,resident) 1 ; o followup_recorded(k7,resident) 1
+E 0 -1 1 acknowledge_followup_record[T=k7,P=visitor] ; c followup_awaiting_receipt(k7,visitor) 1 followup_receipt(k7,visitor) 1 ; o followup_recorded(k7,visitor) 1
+E 0 -1 1 acknowledge_followup_record[T=k8,P=resident] ; c followup_awaiting_receipt(k8,resident) 1 followup_receipt(k8,resident) 1 ; o followup_recorded(k8,resident) 1
+E 0 -1 1 acknowledge_followup_record[T=k8,P=visitor] ; c followup_awaiting_receipt(k8,visitor) 1 followup_receipt(k8,visitor) 1 ; o followup_recorded(k8,visitor) 1
+E 0 -1 1 postpone[T=k1] ; c later(k1) 1 ledger(k1,spoken) 1 ; o ledger(k1,spoken) 1
+E 0 -1 1 postpone[T=k2] ; c later(k2) 1 ledger(k2,spoken) 1 ; o ledger(k2,spoken) 1
+E 0 -1 1 postpone[T=k3] ; c later(k3) 1 ledger(k3,spoken) 1 ; o ledger(k3,spoken) 1
+E 0 -1 1 postpone[T=k4] ; c later(k4) 1 ledger(k4,spoken) 1 ; o ledger(k4,spoken) 1
+E 0 -1 1 postpone[T=k5] ; c later(k5) 1 ledger(k5,spoken) 1 ; o ledger(k5,spoken) 1
+E 0 -1 1 postpone[T=k6] ; c later(k6) 1 ledger(k6,spoken) 1 ; o ledger(k6,spoken) 1
+E 0 -1 1 postpone[T=k7] ; c later(k7) 1 ledger(k7,spoken) 1 ; o ledger(k7,spoken) 1
+E 0 -1 1 postpone[T=k8] ; c later(k8) 1 ledger(k8,spoken) 1 ; o ledger(k8,spoken) 1
+E 0 -1 1 offer_unowned_removal[T=k1] ; c no_task_agreement(k1) 1 task_disputed(k1) 1 ; o removal_candidate(k1) 1 ; p task_entry(k1) 1
+E 0 -1 1 offer_unowned_removal[T=k2] ; c no_task_agreement(k2) 1 task_disputed(k2) 1 ; o removal_candidate(k2) 1 ; p task_entry(k2) 1
+E 0 -1 1 offer_unowned_removal[T=k3] ; c no_task_agreement(k3) 1 task_disputed(k3) 1 ; o removal_candidate(k3) 1 ; p task_entry(k3) 1
+E 0 -1 1 offer_unowned_removal[T=k4] ; c no_task_agreement(k4) 1 task_disputed(k4) 1 ; o removal_candidate(k4) 1 ; p task_entry(k4) 1
+E 0 -1 1 offer_unowned_removal[T=k5] ; c no_task_agreement(k5) 1 task_disputed(k5) 1 ; o removal_candidate(k5) 1 ; p task_entry(k5) 1
+E 0 -1 1 offer_unowned_removal[T=k6] ; c no_task_agreement(k6) 1 task_disputed(k6) 1 ; o removal_candidate(k6) 1 ; p task_entry(k6) 1
+E 0 -1 1 offer_unowned_removal[T=k7] ; c no_task_agreement(k7) 1 task_disputed(k7) 1 ; o removal_candidate(k7) 1 ; p task_entry(k7) 1
+E 0 -1 1 offer_unowned_removal[T=k8] ; c no_task_agreement(k8) 1 task_disputed(k8) 1 ; o removal_candidate(k8) 1 ; p task_entry(k8) 1
+E 0 -1 1 remove_unowned_entry[T=k1] ; c removal_candidate(k1) 1 task_entry(k1) 1 task_unclaimed(k1) 1 ; o entry_withdrawn(k1) 1
+E 0 -1 1 remove_unowned_entry[T=k2] ; c removal_candidate(k2) 1 task_entry(k2) 1 task_unclaimed(k2) 1 ; o entry_withdrawn(k2) 1
+E 0 -1 1 remove_unowned_entry[T=k3] ; c removal_candidate(k3) 1 task_entry(k3) 1 task_unclaimed(k3) 1 ; o entry_withdrawn(k3) 1
+E 0 -1 1 remove_unowned_entry[T=k4] ; c removal_candidate(k4) 1 task_entry(k4) 1 task_unclaimed(k4) 1 ; o entry_withdrawn(k4) 1
+E 0 -1 1 remove_unowned_entry[T=k5] ; c removal_candidate(k5) 1 task_entry(k5) 1 task_unclaimed(k5) 1 ; o entry_withdrawn(k5) 1
+E 0 -1 1 remove_unowned_entry[T=k6] ; c removal_candidate(k6) 1 task_entry(k6) 1 task_unclaimed(k6) 1 ; o entry_withdrawn(k6) 1
+E 0 -1 1 remove_unowned_entry[T=k7] ; c removal_candidate(k7) 1 task_entry(k7) 1 task_unclaimed(k7) 1 ; o entry_withdrawn(k7) 1
+E 0 -1 1 remove_unowned_entry[T=k8] ; c removal_candidate(k8) 1 task_entry(k8) 1 task_unclaimed(k8) 1 ; o entry_withdrawn(k8) 1
+E 0 -1 1 propose_group_booking[T=k1,S=first_slot] ; c planning_requested(k1) 1 suggested_booking(k1,first_slot) 1 ; o booking_proposed(k1,first_slot) 1
+E 0 -1 1 propose_group_booking[T=k1,S=revised_slot] ; c planning_requested(k1) 1 suggested_booking(k1,revised_slot) 1 ; o booking_proposed(k1,revised_slot) 1
+E 0 -1 1 propose_group_booking[T=k2,S=first_slot] ; c planning_requested(k2) 1 suggested_booking(k2,first_slot) 1 ; o booking_proposed(k2,first_slot) 1
+E 0 -1 1 propose_group_booking[T=k2,S=revised_slot] ; c planning_requested(k2) 1 suggested_booking(k2,revised_slot) 1 ; o booking_proposed(k2,revised_slot) 1
+E 0 -1 1 propose_group_booking[T=k3,S=first_slot] ; c planning_requested(k3) 1 suggested_booking(k3,first_slot) 1 ; o booking_proposed(k3,first_slot) 1
+E 0 -1 1 propose_group_booking[T=k3,S=revised_slot] ; c planning_requested(k3) 1 suggested_booking(k3,revised_slot) 1 ; o booking_proposed(k3,revised_slot) 1
+E 0 -1 1 propose_group_booking[T=k4,S=first_slot] ; c planning_requested(k4) 1 suggested_booking(k4,first_slot) 1 ; o booking_proposed(k4,first_slot) 1
+E 0 -1 1 propose_group_booking[T=k4,S=revised_slot] ; c planning_requested(k4) 1 suggested_booking(k4,revised_slot) 1 ; o booking_proposed(k4,revised_slot) 1
+E 0 -1 1 propose_group_booking[T=k5,S=first_slot] ; c planning_requested(k5) 1 suggested_booking(k5,first_slot) 1 ; o booking_proposed(k5,first_slot) 1
+E 0 -1 1 propose_group_booking[T=k5,S=revised_slot] ; c planning_requested(k5) 1 suggested_booking(k5,revised_slot) 1 ; o booking_proposed(k5,revised_slot) 1
+E 0 -1 1 propose_group_booking[T=k6,S=first_slot] ; c planning_requested(k6) 1 suggested_booking(k6,first_slot) 1 ; o booking_proposed(k6,first_slot) 1
+E 0 -1 1 propose_group_booking[T=k6,S=revised_slot] ; c planning_requested(k6) 1 suggested_booking(k6,revised_slot) 1 ; o booking_proposed(k6,revised_slot) 1
+E 0 -1 1 propose_group_booking[T=k7,S=first_slot] ; c planning_requested(k7) 1 suggested_booking(k7,first_slot) 1 ; o booking_proposed(k7,first_slot) 1
+E 0 -1 1 propose_group_booking[T=k7,S=revised_slot] ; c planning_requested(k7) 1 suggested_booking(k7,revised_slot) 1 ; o booking_proposed(k7,revised_slot) 1
+E 0 -1 1 propose_group_booking[T=k8,S=first_slot] ; c planning_requested(k8) 1 suggested_booking(k8,first_slot) 1 ; o booking_proposed(k8,first_slot) 1
+E 0 -1 1 propose_group_booking[T=k8,S=revised_slot] ; c planning_requested(k8) 1 suggested_booking(k8,revised_slot) 1 ; o booking_proposed(k8,revised_slot) 1
+I 
+S 0

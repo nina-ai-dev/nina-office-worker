@@ -1,0 +1,996 @@
+# metis ground-wire artifact — catalog music v1; GENERATED, do not edit.
+N 1 0
+B weight place_mode
+B weight place_mood
+E 0 -1 1 something[O=jazz] ; c cmd_something 1 idle 1 ; o active(jazz) 1 engage(jazz,favoured) 1 ok 1 on 1 ; p favourite(jazz) 1
+E 0 -1 1 something[O=classical] ; c cmd_something 1 idle 1 ; o active(classical) 1 engage(classical,favoured) 1 ok 1 on 1 ; p favourite(classical) 1
+E 0 -1 1 something[O=ambient] ; c cmd_something 1 idle 1 ; o active(ambient) 1 engage(ambient,favoured) 1 ok 1 on 1 ; p favourite(ambient) 1
+E 0 -1 1 something[O=lofi] ; c cmd_something 1 idle 1 ; o active(lofi) 1 engage(lofi,favoured) 1 ok 1 on 1 ; p favourite(lofi) 1
+E 0 -1 1 something[O=rock] ; c cmd_something 1 idle 1 ; o active(rock) 1 engage(rock,favoured) 1 ok 1 on 1 ; p favourite(rock) 1
+E 0 -1 1 something[O=pop] ; c cmd_something 1 idle 1 ; o active(pop) 1 engage(pop,favoured) 1 ok 1 on 1 ; p favourite(pop) 1
+E 0 -1 1 something[O=electronic] ; c cmd_something 1 idle 1 ; o active(electronic) 1 engage(electronic,favoured) 1 ok 1 on 1 ; p favourite(electronic) 1
+E 0 -1 1 something[O=news] ; c cmd_something 1 idle 1 ; o active(news) 1 engage(news,favoured) 1 ok 1 on 1 ; p favourite(news) 1
+E 0 -1 1 something[O=world] ; c cmd_something 1 idle 1 ; o active(world) 1 engage(world,favoured) 1 ok 1 on 1 ; p favourite(world) 1
+E 0 -1 1 something[O=gx] ; c cmd_something 1 idle 1 ; o active(gx) 1 engage(gx,favoured) 1 ok 1 on 1 ; p favourite(gx) 1
+E 0 -1 1 something_new[O=jazz] ; c cmd_something 1 idle 1 ; o active(jazz) 1 engage(jazz,last_time) 1 ok 1 on 1 ; p last_here(jazz) 1 untasted 1
+E 0 -1 1 something_new[O=classical] ; c cmd_something 1 idle 1 ; o active(classical) 1 engage(classical,last_time) 1 ok 1 on 1 ; p last_here(classical) 1 untasted 1
+E 0 -1 1 something_new[O=ambient] ; c cmd_something 1 idle 1 ; o active(ambient) 1 engage(ambient,last_time) 1 ok 1 on 1 ; p last_here(ambient) 1 untasted 1
+E 0 -1 1 something_new[O=lofi] ; c cmd_something 1 idle 1 ; o active(lofi) 1 engage(lofi,last_time) 1 ok 1 on 1 ; p last_here(lofi) 1 untasted 1
+E 0 -1 1 something_new[O=rock] ; c cmd_something 1 idle 1 ; o active(rock) 1 engage(rock,last_time) 1 ok 1 on 1 ; p last_here(rock) 1 untasted 1
+E 0 -1 1 something_new[O=pop] ; c cmd_something 1 idle 1 ; o active(pop) 1 engage(pop,last_time) 1 ok 1 on 1 ; p last_here(pop) 1 untasted 1
+E 0 -1 1 something_new[O=electronic] ; c cmd_something 1 idle 1 ; o active(electronic) 1 engage(electronic,last_time) 1 ok 1 on 1 ; p last_here(electronic) 1 untasted 1
+E 0 -1 1 something_new[O=news] ; c cmd_something 1 idle 1 ; o active(news) 1 engage(news,last_time) 1 ok 1 on 1 ; p last_here(news) 1 untasted 1
+E 0 -1 1 something_new[O=world] ; c cmd_something 1 idle 1 ; o active(world) 1 engage(world,last_time) 1 ok 1 on 1 ; p last_here(world) 1 untasted 1
+E 0 -1 1 something_new[O=gx] ; c cmd_something 1 idle 1 ; o active(gx) 1 engage(gx,last_time) 1 ok 1 on 1 ; p last_here(gx) 1 untasted 1
+E 0 -1 1 something_first[O=jazz] ; c cmd_something 1 idle 1 ; o active(jazz) 1 engage(jazz,to_begin) 1 ok 1 on 1 ; p first_here(jazz) 1 untasted 1
+E 0 -1 1 something_first[O=classical] ; c cmd_something 1 idle 1 ; o active(classical) 1 engage(classical,to_begin) 1 ok 1 on 1 ; p first_here(classical) 1 untasted 1
+E 0 -1 1 something_first[O=ambient] ; c cmd_something 1 idle 1 ; o active(ambient) 1 engage(ambient,to_begin) 1 ok 1 on 1 ; p first_here(ambient) 1 untasted 1
+E 0 -1 1 something_first[O=lofi] ; c cmd_something 1 idle 1 ; o active(lofi) 1 engage(lofi,to_begin) 1 ok 1 on 1 ; p first_here(lofi) 1 untasted 1
+E 0 -1 1 something_first[O=rock] ; c cmd_something 1 idle 1 ; o active(rock) 1 engage(rock,to_begin) 1 ok 1 on 1 ; p first_here(rock) 1 untasted 1
+E 0 -1 1 something_first[O=pop] ; c cmd_something 1 idle 1 ; o active(pop) 1 engage(pop,to_begin) 1 ok 1 on 1 ; p first_here(pop) 1 untasted 1
+E 0 -1 1 something_first[O=electronic] ; c cmd_something 1 idle 1 ; o active(electronic) 1 engage(electronic,to_begin) 1 ok 1 on 1 ; p first_here(electronic) 1 untasted 1
+E 0 -1 1 something_first[O=news] ; c cmd_something 1 idle 1 ; o active(news) 1 engage(news,to_begin) 1 ok 1 on 1 ; p first_here(news) 1 untasted 1
+E 0 -1 1 something_first[O=world] ; c cmd_something 1 idle 1 ; o active(world) 1 engage(world,to_begin) 1 ok 1 on 1 ; p first_here(world) 1 untasted 1
+E 0 -1 1 something_first[O=gx] ; c cmd_something 1 idle 1 ; o active(gx) 1 engage(gx,to_begin) 1 ok 1 on 1 ; p first_here(gx) 1 untasted 1
+E 0 -1 1 something_else[O=jazz] ; c cmd_something 1 on 1 ; o changing 1 engage(jazz,another) 1 next_on(jazz) 1 ok 1 ; p runner_up(jazz) 1
+E 0 -1 1 something_else[O=classical] ; c cmd_something 1 on 1 ; o changing 1 engage(classical,another) 1 next_on(classical) 1 ok 1 ; p runner_up(classical) 1
+E 0 -1 1 something_else[O=ambient] ; c cmd_something 1 on 1 ; o changing 1 engage(ambient,another) 1 next_on(ambient) 1 ok 1 ; p runner_up(ambient) 1
+E 0 -1 1 something_else[O=lofi] ; c cmd_something 1 on 1 ; o changing 1 engage(lofi,another) 1 next_on(lofi) 1 ok 1 ; p runner_up(lofi) 1
+E 0 -1 1 something_else[O=rock] ; c cmd_something 1 on 1 ; o changing 1 engage(rock,another) 1 next_on(rock) 1 ok 1 ; p runner_up(rock) 1
+E 0 -1 1 something_else[O=pop] ; c cmd_something 1 on 1 ; o changing 1 engage(pop,another) 1 next_on(pop) 1 ok 1 ; p runner_up(pop) 1
+E 0 -1 1 something_else[O=electronic] ; c cmd_something 1 on 1 ; o changing 1 engage(electronic,another) 1 next_on(electronic) 1 ok 1 ; p runner_up(electronic) 1
+E 0 -1 1 something_else[O=news] ; c cmd_something 1 on 1 ; o changing 1 engage(news,another) 1 next_on(news) 1 ok 1 ; p runner_up(news) 1
+E 0 -1 1 something_else[O=world] ; c cmd_something 1 on 1 ; o changing 1 engage(world,another) 1 next_on(world) 1 ok 1 ; p runner_up(world) 1
+E 0 -1 1 something_else[O=gx] ; c cmd_something 1 on 1 ; o changing 1 engage(gx,another) 1 next_on(gx) 1 ok 1 ; p runner_up(gx) 1
+E 0 -1 1 something_new_one[O=jazz] ; c cmd_something 1 on 1 ; o changing 1 engage(jazz,another) 1 next_on(jazz) 1 ok 1 ; p explore(jazz) 1
+E 0 -1 1 something_new_one[O=classical] ; c cmd_something 1 on 1 ; o changing 1 engage(classical,another) 1 next_on(classical) 1 ok 1 ; p explore(classical) 1
+E 0 -1 1 something_new_one[O=ambient] ; c cmd_something 1 on 1 ; o changing 1 engage(ambient,another) 1 next_on(ambient) 1 ok 1 ; p explore(ambient) 1
+E 0 -1 1 something_new_one[O=lofi] ; c cmd_something 1 on 1 ; o changing 1 engage(lofi,another) 1 next_on(lofi) 1 ok 1 ; p explore(lofi) 1
+E 0 -1 1 something_new_one[O=rock] ; c cmd_something 1 on 1 ; o changing 1 engage(rock,another) 1 next_on(rock) 1 ok 1 ; p explore(rock) 1
+E 0 -1 1 something_new_one[O=pop] ; c cmd_something 1 on 1 ; o changing 1 engage(pop,another) 1 next_on(pop) 1 ok 1 ; p explore(pop) 1
+E 0 -1 1 something_new_one[O=electronic] ; c cmd_something 1 on 1 ; o changing 1 engage(electronic,another) 1 next_on(electronic) 1 ok 1 ; p explore(electronic) 1
+E 0 -1 1 something_new_one[O=news] ; c cmd_something 1 on 1 ; o changing 1 engage(news,another) 1 next_on(news) 1 ok 1 ; p explore(news) 1
+E 0 -1 1 something_new_one[O=world] ; c cmd_something 1 on 1 ; o changing 1 engage(world,another) 1 next_on(world) 1 ok 1 ; p explore(world) 1
+E 0 -1 1 something_new_one[O=gx] ; c cmd_something 1 on 1 ; o changing 1 engage(gx,another) 1 next_on(gx) 1 ok 1 ; p explore(gx) 1
+E 0 -1 1 again[O=jazz] ; c cmd_again 1 idle 1 ; o active(jazz) 1 engage(jazz,last_time) 1 ok 1 on 1 ; p last_here(jazz) 1
+E 0 -1 1 again[O=classical] ; c cmd_again 1 idle 1 ; o active(classical) 1 engage(classical,last_time) 1 ok 1 on 1 ; p last_here(classical) 1
+E 0 -1 1 again[O=ambient] ; c cmd_again 1 idle 1 ; o active(ambient) 1 engage(ambient,last_time) 1 ok 1 on 1 ; p last_here(ambient) 1
+E 0 -1 1 again[O=lofi] ; c cmd_again 1 idle 1 ; o active(lofi) 1 engage(lofi,last_time) 1 ok 1 on 1 ; p last_here(lofi) 1
+E 0 -1 1 again[O=rock] ; c cmd_again 1 idle 1 ; o active(rock) 1 engage(rock,last_time) 1 ok 1 on 1 ; p last_here(rock) 1
+E 0 -1 1 again[O=pop] ; c cmd_again 1 idle 1 ; o active(pop) 1 engage(pop,last_time) 1 ok 1 on 1 ; p last_here(pop) 1
+E 0 -1 1 again[O=electronic] ; c cmd_again 1 idle 1 ; o active(electronic) 1 engage(electronic,last_time) 1 ok 1 on 1 ; p last_here(electronic) 1
+E 0 -1 1 again[O=news] ; c cmd_again 1 idle 1 ; o active(news) 1 engage(news,last_time) 1 ok 1 on 1 ; p last_here(news) 1
+E 0 -1 1 again[O=world] ; c cmd_again 1 idle 1 ; o active(world) 1 engage(world,last_time) 1 ok 1 on 1 ; p last_here(world) 1
+E 0 -1 1 again[O=gx] ; c cmd_again 1 idle 1 ; o active(gx) 1 engage(gx,last_time) 1 ok 1 on 1 ; p last_here(gx) 1
+E 0 -1 1 again_first[O=jazz] ; c cmd_again 1 idle 1 ; o active(jazz) 1 engage(jazz,to_begin) 1 ok 1 on 1 ; p first_here(jazz) 1
+E 0 -1 1 again_first[O=classical] ; c cmd_again 1 idle 1 ; o active(classical) 1 engage(classical,to_begin) 1 ok 1 on 1 ; p first_here(classical) 1
+E 0 -1 1 again_first[O=ambient] ; c cmd_again 1 idle 1 ; o active(ambient) 1 engage(ambient,to_begin) 1 ok 1 on 1 ; p first_here(ambient) 1
+E 0 -1 1 again_first[O=lofi] ; c cmd_again 1 idle 1 ; o active(lofi) 1 engage(lofi,to_begin) 1 ok 1 on 1 ; p first_here(lofi) 1
+E 0 -1 1 again_first[O=rock] ; c cmd_again 1 idle 1 ; o active(rock) 1 engage(rock,to_begin) 1 ok 1 on 1 ; p first_here(rock) 1
+E 0 -1 1 again_first[O=pop] ; c cmd_again 1 idle 1 ; o active(pop) 1 engage(pop,to_begin) 1 ok 1 on 1 ; p first_here(pop) 1
+E 0 -1 1 again_first[O=electronic] ; c cmd_again 1 idle 1 ; o active(electronic) 1 engage(electronic,to_begin) 1 ok 1 on 1 ; p first_here(electronic) 1
+E 0 -1 1 again_first[O=news] ; c cmd_again 1 idle 1 ; o active(news) 1 engage(news,to_begin) 1 ok 1 on 1 ; p first_here(news) 1
+E 0 -1 1 again_first[O=world] ; c cmd_again 1 idle 1 ; o active(world) 1 engage(world,to_begin) 1 ok 1 on 1 ; p first_here(world) 1
+E 0 -1 1 again_first[O=gx] ; c cmd_again 1 idle 1 ; o active(gx) 1 engage(gx,to_begin) 1 ok 1 on 1 ; p first_here(gx) 1
+E 0 -1 1 again_on[O=jazz] ; c cmd_again 1 ; o no 1 ; p active(jazz) 1 on 1
+E 0 -1 1 again_on[O=classical] ; c cmd_again 1 ; o no 1 ; p active(classical) 1 on 1
+E 0 -1 1 again_on[O=ambient] ; c cmd_again 1 ; o no 1 ; p active(ambient) 1 on 1
+E 0 -1 1 again_on[O=lofi] ; c cmd_again 1 ; o no 1 ; p active(lofi) 1 on 1
+E 0 -1 1 again_on[O=rock] ; c cmd_again 1 ; o no 1 ; p active(rock) 1 on 1
+E 0 -1 1 again_on[O=pop] ; c cmd_again 1 ; o no 1 ; p active(pop) 1 on 1
+E 0 -1 1 again_on[O=electronic] ; c cmd_again 1 ; o no 1 ; p active(electronic) 1 on 1
+E 0 -1 1 again_on[O=news] ; c cmd_again 1 ; o no 1 ; p active(news) 1 on 1
+E 0 -1 1 again_on[O=world] ; c cmd_again 1 ; o no 1 ; p active(world) 1 on 1
+E 0 -1 1 again_on[O=gx] ; c cmd_again 1 ; o no 1 ; p active(gx) 1 on 1
+E 0 -1 1 off[O=jazz] ; c active(jazz) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off[O=classical] ; c active(classical) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off[O=ambient] ; c active(ambient) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off[O=lofi] ; c active(lofi) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off[O=rock] ; c active(rock) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off[O=pop] ; c active(pop) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off[O=electronic] ; c active(electronic) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off[O=news] ; c active(news) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off[O=world] ; c active(world) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off[O=gx] ; c active(gx) 1 cmd_off 1 on 1 ; o idle 1 ok 1 release 1
+E 0 -1 1 off_outside ; c cmd_off 1 ; o ok 1 release 1 ; p going 1 idle 1
+E 0 -1 1 off_none ; c cmd_off 1 ; o no 1 ; p idle 1 still 1
+E 0 -1 1 learn[O=jazz] ; c kept(jazz) 1 ; o learned(jazz) 1 ; p active(jazz) 1 on 1
+E 0 -1 1 learn[O=classical] ; c kept(classical) 1 ; o learned(classical) 1 ; p active(classical) 1 on 1
+E 0 -1 1 learn[O=ambient] ; c kept(ambient) 1 ; o learned(ambient) 1 ; p active(ambient) 1 on 1
+E 0 -1 1 learn[O=lofi] ; c kept(lofi) 1 ; o learned(lofi) 1 ; p active(lofi) 1 on 1
+E 0 -1 1 learn[O=rock] ; c kept(rock) 1 ; o learned(rock) 1 ; p active(rock) 1 on 1
+E 0 -1 1 learn[O=pop] ; c kept(pop) 1 ; o learned(pop) 1 ; p active(pop) 1 on 1
+E 0 -1 1 learn[O=electronic] ; c kept(electronic) 1 ; o learned(electronic) 1 ; p active(electronic) 1 on 1
+E 0 -1 1 learn[O=news] ; c kept(news) 1 ; o learned(news) 1 ; p active(news) 1 on 1
+E 0 -1 1 learn[O=world] ; c kept(world) 1 ; o learned(world) 1 ; p active(world) 1 on 1
+E 0 -1 1 learn[O=gx] ; c kept(gx) 1 ; o learned(gx) 1 ; p active(gx) 1 on 1
+E 0 -1 1 unlearn[O=jazz] ; c skipped(jazz) 1 ; o forgot(jazz) 1
+E 0 -1 1 unlearn[O=classical] ; c skipped(classical) 1 ; o forgot(classical) 1
+E 0 -1 1 unlearn[O=ambient] ; c skipped(ambient) 1 ; o forgot(ambient) 1
+E 0 -1 1 unlearn[O=lofi] ; c skipped(lofi) 1 ; o forgot(lofi) 1
+E 0 -1 1 unlearn[O=rock] ; c skipped(rock) 1 ; o forgot(rock) 1
+E 0 -1 1 unlearn[O=pop] ; c skipped(pop) 1 ; o forgot(pop) 1
+E 0 -1 1 unlearn[O=electronic] ; c skipped(electronic) 1 ; o forgot(electronic) 1
+E 0 -1 1 unlearn[O=news] ; c skipped(news) 1 ; o forgot(news) 1
+E 0 -1 1 unlearn[O=world] ; c skipped(world) 1 ; o forgot(world) 1
+E 0 -1 1 unlearn[O=gx] ; c skipped(gx) 1 ; o forgot(gx) 1
+E 0 -1 1 kept_gone[O=jazz] ; c kept(jazz) 1 ; p idle 1
+E 0 -1 1 kept_gone[O=classical] ; c kept(classical) 1 ; p idle 1
+E 0 -1 1 kept_gone[O=ambient] ; c kept(ambient) 1 ; p idle 1
+E 0 -1 1 kept_gone[O=lofi] ; c kept(lofi) 1 ; p idle 1
+E 0 -1 1 kept_gone[O=rock] ; c kept(rock) 1 ; p idle 1
+E 0 -1 1 kept_gone[O=pop] ; c kept(pop) 1 ; p idle 1
+E 0 -1 1 kept_gone[O=electronic] ; c kept(electronic) 1 ; p idle 1
+E 0 -1 1 kept_gone[O=news] ; c kept(news) 1 ; p idle 1
+E 0 -1 1 kept_gone[O=world] ; c kept(world) 1 ; p idle 1
+E 0 -1 1 kept_gone[O=gx] ; c kept(gx) 1 ; p idle 1
+E 0 -1 1 give_way[A=jazz] ; c active(jazz) 1 changing 1 ; o between 1
+E 0 -1 1 give_way[A=classical] ; c active(classical) 1 changing 1 ; o between 1
+E 0 -1 1 give_way[A=ambient] ; c active(ambient) 1 changing 1 ; o between 1
+E 0 -1 1 give_way[A=lofi] ; c active(lofi) 1 changing 1 ; o between 1
+E 0 -1 1 give_way[A=rock] ; c active(rock) 1 changing 1 ; o between 1
+E 0 -1 1 give_way[A=pop] ; c active(pop) 1 changing 1 ; o between 1
+E 0 -1 1 give_way[A=electronic] ; c active(electronic) 1 changing 1 ; o between 1
+E 0 -1 1 give_way[A=news] ; c active(news) 1 changing 1 ; o between 1
+E 0 -1 1 give_way[A=world] ; c active(world) 1 changing 1 ; o between 1
+E 0 -1 1 give_way[A=gx] ; c active(gx) 1 changing 1 ; o between 1
+E 0 -1 1 take_over[O=jazz] ; c between 1 next_on(jazz) 1 ; o active(jazz) 1 on 1
+E 0 -1 1 take_over[O=classical] ; c between 1 next_on(classical) 1 ; o active(classical) 1 on 1
+E 0 -1 1 take_over[O=ambient] ; c between 1 next_on(ambient) 1 ; o active(ambient) 1 on 1
+E 0 -1 1 take_over[O=lofi] ; c between 1 next_on(lofi) 1 ; o active(lofi) 1 on 1
+E 0 -1 1 take_over[O=rock] ; c between 1 next_on(rock) 1 ; o active(rock) 1 on 1
+E 0 -1 1 take_over[O=pop] ; c between 1 next_on(pop) 1 ; o active(pop) 1 on 1
+E 0 -1 1 take_over[O=electronic] ; c between 1 next_on(electronic) 1 ; o active(electronic) 1 on 1
+E 0 -1 1 take_over[O=news] ; c between 1 next_on(news) 1 ; o active(news) 1 on 1
+E 0 -1 1 take_over[O=world] ; c between 1 next_on(world) 1 ; o active(world) 1 on 1
+E 0 -1 1 take_over[O=gx] ; c between 1 next_on(gx) 1 ; o active(gx) 1 on 1
+E 0 -1 1 take[O=jazz] ; c cmd_take(jazz) 1 idle 1 ; o active(jazz) 1 engage(jazz,asked) 1 ok 1 on 1
+E 0 -1 1 take[O=classical] ; c cmd_take(classical) 1 idle 1 ; o active(classical) 1 engage(classical,asked) 1 ok 1 on 1
+E 0 -1 1 take[O=ambient] ; c cmd_take(ambient) 1 idle 1 ; o active(ambient) 1 engage(ambient,asked) 1 ok 1 on 1
+E 0 -1 1 take[O=lofi] ; c cmd_take(lofi) 1 idle 1 ; o active(lofi) 1 engage(lofi,asked) 1 ok 1 on 1
+E 0 -1 1 take[O=rock] ; c cmd_take(rock) 1 idle 1 ; o active(rock) 1 engage(rock,asked) 1 ok 1 on 1
+E 0 -1 1 take[O=pop] ; c cmd_take(pop) 1 idle 1 ; o active(pop) 1 engage(pop,asked) 1 ok 1 on 1
+E 0 -1 1 take[O=electronic] ; c cmd_take(electronic) 1 idle 1 ; o active(electronic) 1 engage(electronic,asked) 1 ok 1 on 1
+E 0 -1 1 take[O=news] ; c cmd_take(news) 1 idle 1 ; o active(news) 1 engage(news,asked) 1 ok 1 on 1
+E 0 -1 1 take[O=world] ; c cmd_take(world) 1 idle 1 ; o active(world) 1 engage(world,asked) 1 ok 1 on 1
+E 0 -1 1 take[O=gx] ; c cmd_take(gx) 1 idle 1 ; o active(gx) 1 engage(gx,asked) 1 ok 1 on 1
+E 0 -1 1 retake[O=jazz] ; c cmd_take(jazz) 1 on 1 ; o changing 1 engage(jazz,asked) 1 next_on(jazz) 1 ok 1
+E 0 -1 1 retake[O=classical] ; c cmd_take(classical) 1 on 1 ; o changing 1 engage(classical,asked) 1 next_on(classical) 1 ok 1
+E 0 -1 1 retake[O=ambient] ; c cmd_take(ambient) 1 on 1 ; o changing 1 engage(ambient,asked) 1 next_on(ambient) 1 ok 1
+E 0 -1 1 retake[O=lofi] ; c cmd_take(lofi) 1 on 1 ; o changing 1 engage(lofi,asked) 1 next_on(lofi) 1 ok 1
+E 0 -1 1 retake[O=rock] ; c cmd_take(rock) 1 on 1 ; o changing 1 engage(rock,asked) 1 next_on(rock) 1 ok 1
+E 0 -1 1 retake[O=pop] ; c cmd_take(pop) 1 on 1 ; o changing 1 engage(pop,asked) 1 next_on(pop) 1 ok 1
+E 0 -1 1 retake[O=electronic] ; c cmd_take(electronic) 1 on 1 ; o changing 1 engage(electronic,asked) 1 next_on(electronic) 1 ok 1
+E 0 -1 1 retake[O=news] ; c cmd_take(news) 1 on 1 ; o changing 1 engage(news,asked) 1 next_on(news) 1 ok 1
+E 0 -1 1 retake[O=world] ; c cmd_take(world) 1 on 1 ; o changing 1 engage(world,asked) 1 next_on(world) 1 ok 1
+E 0 -1 1 retake[O=gx] ; c cmd_take(gx) 1 on 1 ; o changing 1 engage(gx,asked) 1 next_on(gx) 1 ok 1
+E 0 -1 1 up[O=jazz] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(jazz) 1 on 1
+E 0 -1 1 up[O=classical] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(classical) 1 on 1
+E 0 -1 1 up[O=ambient] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(ambient) 1 on 1
+E 0 -1 1 up[O=lofi] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(lofi) 1 on 1
+E 0 -1 1 up[O=rock] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(rock) 1 on 1
+E 0 -1 1 up[O=pop] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(pop) 1 on 1
+E 0 -1 1 up[O=electronic] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(electronic) 1 on 1
+E 0 -1 1 up[O=news] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(news) 1 on 1
+E 0 -1 1 up[O=world] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(world) 1 on 1
+E 0 -1 1 up[O=gx] ; c cmd_step(up) 1 ; o ok 1 stepped(up) 1 ; p active(gx) 1 on 1
+E 0 -1 1 down[O=jazz] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(jazz) 1 on 1
+E 0 -1 1 down[O=classical] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(classical) 1 on 1
+E 0 -1 1 down[O=ambient] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(ambient) 1 on 1
+E 0 -1 1 down[O=lofi] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(lofi) 1 on 1
+E 0 -1 1 down[O=rock] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(rock) 1 on 1
+E 0 -1 1 down[O=pop] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(pop) 1 on 1
+E 0 -1 1 down[O=electronic] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(electronic) 1 on 1
+E 0 -1 1 down[O=news] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(news) 1 on 1
+E 0 -1 1 down[O=world] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(world) 1 on 1
+E 0 -1 1 down[O=gx] ; c cmd_step(down) 1 ; o ok 1 stepped(down) 1 ; p active(gx) 1 on 1
+E 0 -1 1 step_idle[S=up] ; c cmd_step(up) 1 ; o no 1 ; p idle 1
+E 0 -1 1 step_idle[S=down] ; c cmd_step(down) 1 ; o no 1 ; p idle 1
+E 0 -1 1 play_mute[O=jazz] ; c cmd_take(jazz) 1 ; o no 1 ; p silent 1
+E 0 -1 1 play_mute[O=classical] ; c cmd_take(classical) 1 ; o no 1 ; p silent 1
+E 0 -1 1 play_mute[O=ambient] ; c cmd_take(ambient) 1 ; o no 1 ; p silent 1
+E 0 -1 1 play_mute[O=lofi] ; c cmd_take(lofi) 1 ; o no 1 ; p silent 1
+E 0 -1 1 play_mute[O=rock] ; c cmd_take(rock) 1 ; o no 1 ; p silent 1
+E 0 -1 1 play_mute[O=pop] ; c cmd_take(pop) 1 ; o no 1 ; p silent 1
+E 0 -1 1 play_mute[O=electronic] ; c cmd_take(electronic) 1 ; o no 1 ; p silent 1
+E 0 -1 1 play_mute[O=news] ; c cmd_take(news) 1 ; o no 1 ; p silent 1
+E 0 -1 1 play_mute[O=world] ; c cmd_take(world) 1 ; o no 1 ; p silent 1
+E 0 -1 1 play_mute[O=gx] ; c cmd_take(gx) 1 ; o no 1 ; p silent 1
+E 0 -1 1 something_mute ; c cmd_something 1 ; o no 1 ; p silent 1
+E 0 -1 1 again_mute ; c cmd_again 1 ; o no 1 ; p silent 1
+E 0 -1 1 off_mute ; c cmd_off 1 ; o no 1 ; p silent 1
+E 0 -1 1 step_mute[S=up] ; c cmd_step(up) 1 ; o no 1 ; p silent 1
+E 0 -1 1 step_mute[S=down] ; c cmd_step(down) 1 ; o no 1 ; p silent 1
+E 0 -1 1 yield_mute ; c video_started 1 ; p silent 1
+E 0 -1 1 yield[O=jazz] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(jazz) 1 on 1
+E 0 -1 1 yield[O=classical] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(classical) 1 on 1
+E 0 -1 1 yield[O=ambient] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(ambient) 1 on 1
+E 0 -1 1 yield[O=lofi] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(lofi) 1 on 1
+E 0 -1 1 yield[O=rock] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(rock) 1 on 1
+E 0 -1 1 yield[O=pop] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(pop) 1 on 1
+E 0 -1 1 yield[O=electronic] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(electronic) 1 on 1
+E 0 -1 1 yield[O=news] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(news) 1 on 1
+E 0 -1 1 yield[O=world] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(world) 1 on 1
+E 0 -1 1 yield[O=gx] ; c audible 1 video_started 1 ; o hush 1 hushed 1 ; p active(gx) 1 on 1
+E 0 -1 1 yield_none ; c video_started 1 ; p idle 1
+E 0 -1 1 yield_again ; c video_started 1 ; p hushed 1
+E 0 -1 1 resume[O=jazz] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(jazz) 1 on 1
+E 0 -1 1 resume[O=classical] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(classical) 1 on 1
+E 0 -1 1 resume[O=ambient] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(ambient) 1 on 1
+E 0 -1 1 resume[O=lofi] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(lofi) 1 on 1
+E 0 -1 1 resume[O=rock] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(rock) 1 on 1
+E 0 -1 1 resume[O=pop] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(pop) 1 on 1
+E 0 -1 1 resume[O=electronic] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(electronic) 1 on 1
+E 0 -1 1 resume[O=news] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(news) 1 on 1
+E 0 -1 1 resume[O=world] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(world) 1 on 1
+E 0 -1 1 resume[O=gx] ; c hushed 1 video_ended 1 ; o audible 1 back 1 ; p active(gx) 1 on 1
+E 0 -1 1 resume_none ; c hushed 1 video_ended 1 ; o audible 1 ; p idle 1
+E 0 -1 1 resume_free ; c video_ended 1 ; p audible 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=jazz] ; c idle 1 moodseen(cozy) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=classical] ; c idle 1 moodseen(cozy) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=ambient] ; c idle 1 moodseen(cozy) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=lofi] ; c idle 1 moodseen(cozy) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=rock] ; c idle 1 moodseen(cozy) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=pop] ; c idle 1 moodseen(cozy) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=electronic] ; c idle 1 moodseen(cozy) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=news] ; c idle 1 moodseen(cozy) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=world] ; c idle 1 moodseen(cozy) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=cozy,O=gx] ; c idle 1 moodseen(cozy) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=jazz] ; c idle 1 moodseen(focus) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=classical] ; c idle 1 moodseen(focus) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=ambient] ; c idle 1 moodseen(focus) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=lofi] ; c idle 1 moodseen(focus) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=rock] ; c idle 1 moodseen(focus) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=pop] ; c idle 1 moodseen(focus) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=electronic] ; c idle 1 moodseen(focus) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=news] ; c idle 1 moodseen(focus) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=world] ; c idle 1 moodseen(focus) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=focus,O=gx] ; c idle 1 moodseen(focus) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=jazz] ; c idle 1 moodseen(lively) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=classical] ; c idle 1 moodseen(lively) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=ambient] ; c idle 1 moodseen(lively) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=lofi] ; c idle 1 moodseen(lively) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=rock] ; c idle 1 moodseen(lively) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=pop] ; c idle 1 moodseen(lively) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=electronic] ; c idle 1 moodseen(lively) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=news] ; c idle 1 moodseen(lively) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=world] ; c idle 1 moodseen(lively) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=lively,O=gx] ; c idle 1 moodseen(lively) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=jazz] ; c idle 1 moodseen(sleep) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=classical] ; c idle 1 moodseen(sleep) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=ambient] ; c idle 1 moodseen(sleep) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=lofi] ; c idle 1 moodseen(sleep) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=rock] ; c idle 1 moodseen(sleep) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=pop] ; c idle 1 moodseen(sleep) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=electronic] ; c idle 1 moodseen(sleep) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=news] ; c idle 1 moodseen(sleep) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=world] ; c idle 1 moodseen(sleep) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=sleep,O=gx] ; c idle 1 moodseen(sleep) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=jazz] ; c idle 1 moodseen(wake) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=classical] ; c idle 1 moodseen(wake) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=ambient] ; c idle 1 moodseen(wake) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=lofi] ; c idle 1 moodseen(wake) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=rock] ; c idle 1 moodseen(wake) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=pop] ; c idle 1 moodseen(wake) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=electronic] ; c idle 1 moodseen(wake) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=news] ; c idle 1 moodseen(wake) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=world] ; c idle 1 moodseen(wake) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=wake,O=gx] ; c idle 1 moodseen(wake) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=jazz] ; c idle 1 moodseen(none) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=classical] ; c idle 1 moodseen(none) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=ambient] ; c idle 1 moodseen(none) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=lofi] ; c idle 1 moodseen(none) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=rock] ; c idle 1 moodseen(none) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=pop] ; c idle 1 moodseen(none) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=electronic] ; c idle 1 moodseen(none) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=news] ; c idle 1 moodseen(none) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=world] ; c idle 1 moodseen(none) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=calm,X=none,O=gx] ; c idle 1 moodseen(none) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 on 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=jazz] ; c idle 1 moodseen(calm) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=classical] ; c idle 1 moodseen(calm) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=ambient] ; c idle 1 moodseen(calm) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=lofi] ; c idle 1 moodseen(calm) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=rock] ; c idle 1 moodseen(calm) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=pop] ; c idle 1 moodseen(calm) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=electronic] ; c idle 1 moodseen(calm) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=news] ; c idle 1 moodseen(calm) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=world] ; c idle 1 moodseen(calm) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=calm,O=gx] ; c idle 1 moodseen(calm) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=jazz] ; c idle 1 moodseen(focus) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=classical] ; c idle 1 moodseen(focus) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=ambient] ; c idle 1 moodseen(focus) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=lofi] ; c idle 1 moodseen(focus) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=rock] ; c idle 1 moodseen(focus) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=pop] ; c idle 1 moodseen(focus) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=electronic] ; c idle 1 moodseen(focus) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=news] ; c idle 1 moodseen(focus) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=world] ; c idle 1 moodseen(focus) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=focus,O=gx] ; c idle 1 moodseen(focus) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=jazz] ; c idle 1 moodseen(lively) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=classical] ; c idle 1 moodseen(lively) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=ambient] ; c idle 1 moodseen(lively) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=lofi] ; c idle 1 moodseen(lively) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=rock] ; c idle 1 moodseen(lively) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=pop] ; c idle 1 moodseen(lively) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=electronic] ; c idle 1 moodseen(lively) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=news] ; c idle 1 moodseen(lively) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=world] ; c idle 1 moodseen(lively) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=lively,O=gx] ; c idle 1 moodseen(lively) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=jazz] ; c idle 1 moodseen(sleep) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=classical] ; c idle 1 moodseen(sleep) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=ambient] ; c idle 1 moodseen(sleep) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=lofi] ; c idle 1 moodseen(sleep) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=rock] ; c idle 1 moodseen(sleep) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=pop] ; c idle 1 moodseen(sleep) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=electronic] ; c idle 1 moodseen(sleep) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=news] ; c idle 1 moodseen(sleep) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=world] ; c idle 1 moodseen(sleep) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=sleep,O=gx] ; c idle 1 moodseen(sleep) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=jazz] ; c idle 1 moodseen(wake) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=classical] ; c idle 1 moodseen(wake) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=ambient] ; c idle 1 moodseen(wake) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=lofi] ; c idle 1 moodseen(wake) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=rock] ; c idle 1 moodseen(wake) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=pop] ; c idle 1 moodseen(wake) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=electronic] ; c idle 1 moodseen(wake) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=news] ; c idle 1 moodseen(wake) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=world] ; c idle 1 moodseen(wake) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=wake,O=gx] ; c idle 1 moodseen(wake) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=jazz] ; c idle 1 moodseen(none) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=classical] ; c idle 1 moodseen(none) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=ambient] ; c idle 1 moodseen(none) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=lofi] ; c idle 1 moodseen(none) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=rock] ; c idle 1 moodseen(none) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=pop] ; c idle 1 moodseen(none) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=electronic] ; c idle 1 moodseen(none) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=news] ; c idle 1 moodseen(none) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=world] ; c idle 1 moodseen(none) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=cozy,X=none,O=gx] ; c idle 1 moodseen(none) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 on 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=jazz] ; c idle 1 moodseen(calm) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=classical] ; c idle 1 moodseen(calm) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=ambient] ; c idle 1 moodseen(calm) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=lofi] ; c idle 1 moodseen(calm) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=rock] ; c idle 1 moodseen(calm) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=pop] ; c idle 1 moodseen(calm) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=electronic] ; c idle 1 moodseen(calm) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=news] ; c idle 1 moodseen(calm) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=world] ; c idle 1 moodseen(calm) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=calm,O=gx] ; c idle 1 moodseen(calm) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=jazz] ; c idle 1 moodseen(cozy) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=classical] ; c idle 1 moodseen(cozy) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=ambient] ; c idle 1 moodseen(cozy) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=lofi] ; c idle 1 moodseen(cozy) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=rock] ; c idle 1 moodseen(cozy) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=pop] ; c idle 1 moodseen(cozy) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=electronic] ; c idle 1 moodseen(cozy) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=news] ; c idle 1 moodseen(cozy) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=world] ; c idle 1 moodseen(cozy) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=cozy,O=gx] ; c idle 1 moodseen(cozy) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=jazz] ; c idle 1 moodseen(lively) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=classical] ; c idle 1 moodseen(lively) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=ambient] ; c idle 1 moodseen(lively) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=lofi] ; c idle 1 moodseen(lively) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=rock] ; c idle 1 moodseen(lively) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=pop] ; c idle 1 moodseen(lively) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=electronic] ; c idle 1 moodseen(lively) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=news] ; c idle 1 moodseen(lively) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=world] ; c idle 1 moodseen(lively) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=lively,O=gx] ; c idle 1 moodseen(lively) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=jazz] ; c idle 1 moodseen(sleep) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=classical] ; c idle 1 moodseen(sleep) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=ambient] ; c idle 1 moodseen(sleep) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=lofi] ; c idle 1 moodseen(sleep) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=rock] ; c idle 1 moodseen(sleep) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=pop] ; c idle 1 moodseen(sleep) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=electronic] ; c idle 1 moodseen(sleep) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=news] ; c idle 1 moodseen(sleep) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=world] ; c idle 1 moodseen(sleep) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=sleep,O=gx] ; c idle 1 moodseen(sleep) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=jazz] ; c idle 1 moodseen(wake) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=classical] ; c idle 1 moodseen(wake) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=ambient] ; c idle 1 moodseen(wake) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=lofi] ; c idle 1 moodseen(wake) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=rock] ; c idle 1 moodseen(wake) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=pop] ; c idle 1 moodseen(wake) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=electronic] ; c idle 1 moodseen(wake) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=news] ; c idle 1 moodseen(wake) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=world] ; c idle 1 moodseen(wake) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=wake,O=gx] ; c idle 1 moodseen(wake) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=jazz] ; c idle 1 moodseen(none) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=classical] ; c idle 1 moodseen(none) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=ambient] ; c idle 1 moodseen(none) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=lofi] ; c idle 1 moodseen(none) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=rock] ; c idle 1 moodseen(none) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=pop] ; c idle 1 moodseen(none) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=electronic] ; c idle 1 moodseen(none) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=news] ; c idle 1 moodseen(none) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=world] ; c idle 1 moodseen(none) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=focus,X=none,O=gx] ; c idle 1 moodseen(none) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 on 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=jazz] ; c idle 1 moodseen(calm) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=classical] ; c idle 1 moodseen(calm) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=ambient] ; c idle 1 moodseen(calm) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=lofi] ; c idle 1 moodseen(calm) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=rock] ; c idle 1 moodseen(calm) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=pop] ; c idle 1 moodseen(calm) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=electronic] ; c idle 1 moodseen(calm) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=news] ; c idle 1 moodseen(calm) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=world] ; c idle 1 moodseen(calm) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=calm,O=gx] ; c idle 1 moodseen(calm) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=jazz] ; c idle 1 moodseen(cozy) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=classical] ; c idle 1 moodseen(cozy) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=ambient] ; c idle 1 moodseen(cozy) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=lofi] ; c idle 1 moodseen(cozy) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=rock] ; c idle 1 moodseen(cozy) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=pop] ; c idle 1 moodseen(cozy) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=electronic] ; c idle 1 moodseen(cozy) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=news] ; c idle 1 moodseen(cozy) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=world] ; c idle 1 moodseen(cozy) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=cozy,O=gx] ; c idle 1 moodseen(cozy) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=jazz] ; c idle 1 moodseen(focus) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=classical] ; c idle 1 moodseen(focus) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=ambient] ; c idle 1 moodseen(focus) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=lofi] ; c idle 1 moodseen(focus) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=rock] ; c idle 1 moodseen(focus) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=pop] ; c idle 1 moodseen(focus) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=electronic] ; c idle 1 moodseen(focus) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=news] ; c idle 1 moodseen(focus) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=world] ; c idle 1 moodseen(focus) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=focus,O=gx] ; c idle 1 moodseen(focus) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=jazz] ; c idle 1 moodseen(sleep) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=classical] ; c idle 1 moodseen(sleep) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=ambient] ; c idle 1 moodseen(sleep) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=lofi] ; c idle 1 moodseen(sleep) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=rock] ; c idle 1 moodseen(sleep) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=pop] ; c idle 1 moodseen(sleep) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=electronic] ; c idle 1 moodseen(sleep) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=news] ; c idle 1 moodseen(sleep) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=world] ; c idle 1 moodseen(sleep) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=sleep,O=gx] ; c idle 1 moodseen(sleep) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=jazz] ; c idle 1 moodseen(wake) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=classical] ; c idle 1 moodseen(wake) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=ambient] ; c idle 1 moodseen(wake) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=lofi] ; c idle 1 moodseen(wake) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=rock] ; c idle 1 moodseen(wake) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=pop] ; c idle 1 moodseen(wake) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=electronic] ; c idle 1 moodseen(wake) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=news] ; c idle 1 moodseen(wake) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=world] ; c idle 1 moodseen(wake) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=wake,O=gx] ; c idle 1 moodseen(wake) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=jazz] ; c idle 1 moodseen(none) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=classical] ; c idle 1 moodseen(none) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=ambient] ; c idle 1 moodseen(none) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=lofi] ; c idle 1 moodseen(none) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=rock] ; c idle 1 moodseen(none) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=pop] ; c idle 1 moodseen(none) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=electronic] ; c idle 1 moodseen(none) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=news] ; c idle 1 moodseen(none) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=world] ; c idle 1 moodseen(none) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=lively,X=none,O=gx] ; c idle 1 moodseen(none) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 on 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=jazz] ; c idle 1 moodseen(calm) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=classical] ; c idle 1 moodseen(calm) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=ambient] ; c idle 1 moodseen(calm) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=lofi] ; c idle 1 moodseen(calm) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=rock] ; c idle 1 moodseen(calm) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=pop] ; c idle 1 moodseen(calm) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=electronic] ; c idle 1 moodseen(calm) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=news] ; c idle 1 moodseen(calm) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=world] ; c idle 1 moodseen(calm) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=calm,O=gx] ; c idle 1 moodseen(calm) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=jazz] ; c idle 1 moodseen(cozy) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=classical] ; c idle 1 moodseen(cozy) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=ambient] ; c idle 1 moodseen(cozy) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=lofi] ; c idle 1 moodseen(cozy) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=rock] ; c idle 1 moodseen(cozy) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=pop] ; c idle 1 moodseen(cozy) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=electronic] ; c idle 1 moodseen(cozy) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=news] ; c idle 1 moodseen(cozy) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=world] ; c idle 1 moodseen(cozy) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=cozy,O=gx] ; c idle 1 moodseen(cozy) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=jazz] ; c idle 1 moodseen(focus) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=classical] ; c idle 1 moodseen(focus) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=ambient] ; c idle 1 moodseen(focus) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=lofi] ; c idle 1 moodseen(focus) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=rock] ; c idle 1 moodseen(focus) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=pop] ; c idle 1 moodseen(focus) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=electronic] ; c idle 1 moodseen(focus) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=news] ; c idle 1 moodseen(focus) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=world] ; c idle 1 moodseen(focus) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=focus,O=gx] ; c idle 1 moodseen(focus) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=jazz] ; c idle 1 moodseen(lively) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=classical] ; c idle 1 moodseen(lively) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=ambient] ; c idle 1 moodseen(lively) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=lofi] ; c idle 1 moodseen(lively) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=rock] ; c idle 1 moodseen(lively) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=pop] ; c idle 1 moodseen(lively) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=electronic] ; c idle 1 moodseen(lively) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=news] ; c idle 1 moodseen(lively) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=world] ; c idle 1 moodseen(lively) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=lively,O=gx] ; c idle 1 moodseen(lively) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=jazz] ; c idle 1 moodseen(wake) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=classical] ; c idle 1 moodseen(wake) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=ambient] ; c idle 1 moodseen(wake) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=lofi] ; c idle 1 moodseen(wake) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=rock] ; c idle 1 moodseen(wake) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=pop] ; c idle 1 moodseen(wake) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=electronic] ; c idle 1 moodseen(wake) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=news] ; c idle 1 moodseen(wake) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=world] ; c idle 1 moodseen(wake) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=wake,O=gx] ; c idle 1 moodseen(wake) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=jazz] ; c idle 1 moodseen(none) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=classical] ; c idle 1 moodseen(none) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=ambient] ; c idle 1 moodseen(none) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=lofi] ; c idle 1 moodseen(none) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=rock] ; c idle 1 moodseen(none) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=pop] ; c idle 1 moodseen(none) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=electronic] ; c idle 1 moodseen(none) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=news] ; c idle 1 moodseen(none) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=world] ; c idle 1 moodseen(none) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=sleep,X=none,O=gx] ; c idle 1 moodseen(none) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 on 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=jazz] ; c idle 1 moodseen(calm) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=classical] ; c idle 1 moodseen(calm) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=ambient] ; c idle 1 moodseen(calm) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=lofi] ; c idle 1 moodseen(calm) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=rock] ; c idle 1 moodseen(calm) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=pop] ; c idle 1 moodseen(calm) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=electronic] ; c idle 1 moodseen(calm) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=news] ; c idle 1 moodseen(calm) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=world] ; c idle 1 moodseen(calm) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=calm,O=gx] ; c idle 1 moodseen(calm) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=jazz] ; c idle 1 moodseen(cozy) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=classical] ; c idle 1 moodseen(cozy) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=ambient] ; c idle 1 moodseen(cozy) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=lofi] ; c idle 1 moodseen(cozy) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=rock] ; c idle 1 moodseen(cozy) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=pop] ; c idle 1 moodseen(cozy) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=electronic] ; c idle 1 moodseen(cozy) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=news] ; c idle 1 moodseen(cozy) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=world] ; c idle 1 moodseen(cozy) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=cozy,O=gx] ; c idle 1 moodseen(cozy) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=jazz] ; c idle 1 moodseen(focus) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=classical] ; c idle 1 moodseen(focus) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=ambient] ; c idle 1 moodseen(focus) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=lofi] ; c idle 1 moodseen(focus) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=rock] ; c idle 1 moodseen(focus) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=pop] ; c idle 1 moodseen(focus) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=electronic] ; c idle 1 moodseen(focus) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=news] ; c idle 1 moodseen(focus) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=world] ; c idle 1 moodseen(focus) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=focus,O=gx] ; c idle 1 moodseen(focus) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=jazz] ; c idle 1 moodseen(lively) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=classical] ; c idle 1 moodseen(lively) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=ambient] ; c idle 1 moodseen(lively) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=lofi] ; c idle 1 moodseen(lively) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=rock] ; c idle 1 moodseen(lively) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=pop] ; c idle 1 moodseen(lively) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=electronic] ; c idle 1 moodseen(lively) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=news] ; c idle 1 moodseen(lively) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=world] ; c idle 1 moodseen(lively) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=lively,O=gx] ; c idle 1 moodseen(lively) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=jazz] ; c idle 1 moodseen(sleep) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=classical] ; c idle 1 moodseen(sleep) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=ambient] ; c idle 1 moodseen(sleep) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=lofi] ; c idle 1 moodseen(sleep) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=rock] ; c idle 1 moodseen(sleep) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=pop] ; c idle 1 moodseen(sleep) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=electronic] ; c idle 1 moodseen(sleep) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=news] ; c idle 1 moodseen(sleep) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=world] ; c idle 1 moodseen(sleep) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=sleep,O=gx] ; c idle 1 moodseen(sleep) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=jazz] ; c idle 1 moodseen(none) 1 ; o active(jazz) 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=classical] ; c idle 1 moodseen(none) 1 ; o active(classical) 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=ambient] ; c idle 1 moodseen(none) 1 ; o active(ambient) 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=lofi] ; c idle 1 moodseen(none) 1 ; o active(lofi) 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=rock] ; c idle 1 moodseen(none) 1 ; o active(rock) 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=pop] ; c idle 1 moodseen(none) 1 ; o active(pop) 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=electronic] ; c idle 1 moodseen(none) 1 ; o active(electronic) 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=news] ; c idle 1 moodseen(none) 1 ; o active(news) 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=world] ; c idle 1 moodseen(none) 1 ; o active(world) 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_on[M=wake,X=none,O=gx] ; c idle 1 moodseen(none) 1 ; o active(gx) 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 on 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=jazz] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(jazz) 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=classical] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(classical) 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=ambient] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(ambient) 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=lofi] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(lofi) 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=rock] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(rock) 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=pop] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(pop) 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=electronic] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(electronic) 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=news] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(news) 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=world] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(world) 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=cozy,O=gx] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(gx) 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=jazz] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(jazz) 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=classical] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(classical) 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=ambient] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(ambient) 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=lofi] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(lofi) 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=rock] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(rock) 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=pop] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(pop) 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=electronic] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(electronic) 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=news] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(news) 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=world] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(world) 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=focus,O=gx] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(gx) 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=jazz] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(jazz) 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=classical] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(classical) 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=ambient] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(ambient) 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=lofi] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(lofi) 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=rock] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(rock) 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=pop] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(pop) 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=electronic] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(electronic) 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=news] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(news) 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=world] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(world) 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=lively,O=gx] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(gx) 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=jazz] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(jazz) 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=classical] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(classical) 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=ambient] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(ambient) 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=lofi] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(lofi) 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=rock] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(rock) 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=pop] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(pop) 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=electronic] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(electronic) 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=news] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(news) 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=world] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(world) 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=sleep,O=gx] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(gx) 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=jazz] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(jazz) 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=classical] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(classical) 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=ambient] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(ambient) 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=lofi] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(lofi) 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=rock] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(rock) 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=pop] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(pop) 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=electronic] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(electronic) 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=news] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(news) 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=world] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(world) 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=wake,O=gx] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(gx) 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=jazz] ; c moodseen(none) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(jazz) 1 ; p mood_pick(calm,jazz) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=classical] ; c moodseen(none) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(classical) 1 ; p mood_pick(calm,classical) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=ambient] ; c moodseen(none) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(ambient) 1 ; p mood_pick(calm,ambient) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=lofi] ; c moodseen(none) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(lofi) 1 ; p mood_pick(calm,lofi) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=rock] ; c moodseen(none) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(rock) 1 ; p mood_pick(calm,rock) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=pop] ; c moodseen(none) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(pop) 1 ; p mood_pick(calm,pop) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=electronic] ; c moodseen(none) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(electronic) 1 ; p mood_pick(calm,electronic) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=news] ; c moodseen(none) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(news) 1 ; p mood_pick(calm,news) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=world] ; c moodseen(none) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(world) 1 ; p mood_pick(calm,world) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=calm,X=none,O=gx] ; c moodseen(none) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(calm) 1 moody(calm) 1 next_on(gx) 1 ; p mood_pick(calm,gx) 1 place_mood(yes,calm) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=jazz] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(jazz) 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=classical] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(classical) 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=ambient] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(ambient) 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=lofi] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(lofi) 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=rock] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(rock) 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=pop] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(pop) 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=electronic] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(electronic) 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=news] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(news) 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=world] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(world) 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=calm,O=gx] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(gx) 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=jazz] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(jazz) 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=classical] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(classical) 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=ambient] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(ambient) 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=lofi] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(lofi) 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=rock] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(rock) 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=pop] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(pop) 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=electronic] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(electronic) 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=news] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(news) 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=world] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(world) 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=focus,O=gx] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(gx) 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=jazz] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(jazz) 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=classical] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(classical) 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=ambient] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(ambient) 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=lofi] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(lofi) 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=rock] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(rock) 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=pop] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(pop) 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=electronic] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(electronic) 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=news] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(news) 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=world] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(world) 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=lively,O=gx] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(gx) 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=jazz] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(jazz) 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=classical] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(classical) 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=ambient] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(ambient) 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=lofi] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(lofi) 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=rock] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(rock) 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=pop] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(pop) 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=electronic] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(electronic) 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=news] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(news) 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=world] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(world) 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=sleep,O=gx] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(gx) 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=jazz] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(jazz) 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=classical] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(classical) 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=ambient] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(ambient) 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=lofi] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(lofi) 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=rock] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(rock) 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=pop] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(pop) 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=electronic] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(electronic) 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=news] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(news) 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=world] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(world) 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=wake,O=gx] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(gx) 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=jazz] ; c moodseen(none) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(jazz) 1 ; p mood_pick(cozy,jazz) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=classical] ; c moodseen(none) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(classical) 1 ; p mood_pick(cozy,classical) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=ambient] ; c moodseen(none) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(ambient) 1 ; p mood_pick(cozy,ambient) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=lofi] ; c moodseen(none) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(lofi) 1 ; p mood_pick(cozy,lofi) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=rock] ; c moodseen(none) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(rock) 1 ; p mood_pick(cozy,rock) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=pop] ; c moodseen(none) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(pop) 1 ; p mood_pick(cozy,pop) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=electronic] ; c moodseen(none) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(electronic) 1 ; p mood_pick(cozy,electronic) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=news] ; c moodseen(none) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(news) 1 ; p mood_pick(cozy,news) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=world] ; c moodseen(none) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(world) 1 ; p mood_pick(cozy,world) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=cozy,X=none,O=gx] ; c moodseen(none) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(cozy) 1 moody(cozy) 1 next_on(gx) 1 ; p mood_pick(cozy,gx) 1 place_mood(yes,cozy) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=jazz] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(jazz) 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=classical] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(classical) 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=ambient] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(ambient) 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=lofi] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(lofi) 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=rock] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(rock) 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=pop] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(pop) 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=electronic] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(electronic) 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=news] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(news) 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=world] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(world) 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=calm,O=gx] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(gx) 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=jazz] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(jazz) 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=classical] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(classical) 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=ambient] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(ambient) 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=lofi] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(lofi) 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=rock] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(rock) 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=pop] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(pop) 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=electronic] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(electronic) 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=news] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(news) 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=world] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(world) 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=cozy,O=gx] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(gx) 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=jazz] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(jazz) 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=classical] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(classical) 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=ambient] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(ambient) 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=lofi] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(lofi) 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=rock] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(rock) 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=pop] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(pop) 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=electronic] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(electronic) 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=news] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(news) 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=world] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(world) 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=lively,O=gx] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(gx) 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=jazz] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(jazz) 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=classical] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(classical) 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=ambient] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(ambient) 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=lofi] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(lofi) 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=rock] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(rock) 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=pop] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(pop) 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=electronic] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(electronic) 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=news] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(news) 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=world] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(world) 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=sleep,O=gx] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(gx) 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=jazz] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(jazz) 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=classical] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(classical) 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=ambient] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(ambient) 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=lofi] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(lofi) 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=rock] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(rock) 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=pop] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(pop) 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=electronic] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(electronic) 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=news] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(news) 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=world] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(world) 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=wake,O=gx] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(gx) 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=jazz] ; c moodseen(none) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(jazz) 1 ; p mood_pick(focus,jazz) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=classical] ; c moodseen(none) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(classical) 1 ; p mood_pick(focus,classical) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=ambient] ; c moodseen(none) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(ambient) 1 ; p mood_pick(focus,ambient) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=lofi] ; c moodseen(none) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(lofi) 1 ; p mood_pick(focus,lofi) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=rock] ; c moodseen(none) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(rock) 1 ; p mood_pick(focus,rock) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=pop] ; c moodseen(none) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(pop) 1 ; p mood_pick(focus,pop) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=electronic] ; c moodseen(none) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(electronic) 1 ; p mood_pick(focus,electronic) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=news] ; c moodseen(none) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(news) 1 ; p mood_pick(focus,news) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=world] ; c moodseen(none) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(world) 1 ; p mood_pick(focus,world) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=focus,X=none,O=gx] ; c moodseen(none) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(focus) 1 moody(focus) 1 next_on(gx) 1 ; p mood_pick(focus,gx) 1 place_mood(yes,focus) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=jazz] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(jazz) 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=classical] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(classical) 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=ambient] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(ambient) 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=lofi] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(lofi) 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=rock] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(rock) 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=pop] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(pop) 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=electronic] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(electronic) 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=news] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(news) 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=world] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(world) 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=calm,O=gx] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(gx) 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=jazz] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(jazz) 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=classical] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(classical) 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=ambient] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(ambient) 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=lofi] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(lofi) 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=rock] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(rock) 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=pop] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(pop) 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=electronic] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(electronic) 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=news] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(news) 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=world] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(world) 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=cozy,O=gx] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(gx) 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=jazz] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(jazz) 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=classical] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(classical) 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=ambient] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(ambient) 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=lofi] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(lofi) 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=rock] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(rock) 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=pop] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(pop) 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=electronic] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(electronic) 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=news] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(news) 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=world] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(world) 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=focus,O=gx] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(gx) 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=jazz] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(jazz) 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=classical] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(classical) 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=ambient] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(ambient) 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=lofi] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(lofi) 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=rock] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(rock) 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=pop] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(pop) 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=electronic] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(electronic) 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=news] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(news) 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=world] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(world) 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=sleep,O=gx] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(gx) 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=jazz] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(jazz) 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=classical] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(classical) 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=ambient] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(ambient) 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=lofi] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(lofi) 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=rock] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(rock) 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=pop] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(pop) 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=electronic] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(electronic) 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=news] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(news) 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=world] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(world) 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=wake,O=gx] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(gx) 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=jazz] ; c moodseen(none) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(jazz) 1 ; p mood_pick(lively,jazz) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=classical] ; c moodseen(none) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(classical) 1 ; p mood_pick(lively,classical) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=ambient] ; c moodseen(none) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(ambient) 1 ; p mood_pick(lively,ambient) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=lofi] ; c moodseen(none) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(lofi) 1 ; p mood_pick(lively,lofi) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=rock] ; c moodseen(none) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(rock) 1 ; p mood_pick(lively,rock) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=pop] ; c moodseen(none) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(pop) 1 ; p mood_pick(lively,pop) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=electronic] ; c moodseen(none) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(electronic) 1 ; p mood_pick(lively,electronic) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=news] ; c moodseen(none) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(news) 1 ; p mood_pick(lively,news) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=world] ; c moodseen(none) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(world) 1 ; p mood_pick(lively,world) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=lively,X=none,O=gx] ; c moodseen(none) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(lively) 1 moody(lively) 1 next_on(gx) 1 ; p mood_pick(lively,gx) 1 place_mood(yes,lively) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=jazz] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(jazz) 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=classical] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(classical) 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=ambient] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(ambient) 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=lofi] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(lofi) 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=rock] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(rock) 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=pop] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(pop) 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=electronic] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(electronic) 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=news] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(news) 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=world] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(world) 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=calm,O=gx] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(gx) 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=jazz] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(jazz) 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=classical] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(classical) 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=ambient] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(ambient) 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=lofi] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(lofi) 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=rock] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(rock) 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=pop] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(pop) 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=electronic] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(electronic) 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=news] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(news) 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=world] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(world) 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=cozy,O=gx] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(gx) 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=jazz] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(jazz) 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=classical] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(classical) 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=ambient] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(ambient) 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=lofi] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(lofi) 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=rock] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(rock) 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=pop] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(pop) 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=electronic] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(electronic) 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=news] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(news) 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=world] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(world) 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=focus,O=gx] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(gx) 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=jazz] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(jazz) 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=classical] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(classical) 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=ambient] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(ambient) 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=lofi] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(lofi) 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=rock] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(rock) 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=pop] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(pop) 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=electronic] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(electronic) 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=news] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(news) 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=world] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(world) 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=lively,O=gx] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(gx) 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=jazz] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(jazz) 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=classical] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(classical) 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=ambient] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(ambient) 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=lofi] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(lofi) 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=rock] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(rock) 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=pop] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(pop) 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=electronic] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(electronic) 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=news] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(news) 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=world] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(world) 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=wake,O=gx] ; c moodseen(wake) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(gx) 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=jazz] ; c moodseen(none) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(jazz) 1 ; p mood_pick(sleep,jazz) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=classical] ; c moodseen(none) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(classical) 1 ; p mood_pick(sleep,classical) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=ambient] ; c moodseen(none) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(ambient) 1 ; p mood_pick(sleep,ambient) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=lofi] ; c moodseen(none) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(lofi) 1 ; p mood_pick(sleep,lofi) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=rock] ; c moodseen(none) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(rock) 1 ; p mood_pick(sleep,rock) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=pop] ; c moodseen(none) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(pop) 1 ; p mood_pick(sleep,pop) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=electronic] ; c moodseen(none) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(electronic) 1 ; p mood_pick(sleep,electronic) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=news] ; c moodseen(none) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(news) 1 ; p mood_pick(sleep,news) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=world] ; c moodseen(none) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(world) 1 ; p mood_pick(sleep,world) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=sleep,X=none,O=gx] ; c moodseen(none) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(sleep) 1 moody(sleep) 1 next_on(gx) 1 ; p mood_pick(sleep,gx) 1 place_mood(yes,sleep) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=jazz] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(jazz) 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=classical] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(classical) 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=ambient] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(ambient) 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=lofi] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(lofi) 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=rock] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(rock) 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=pop] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(pop) 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=electronic] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(electronic) 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=news] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(news) 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=world] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(world) 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=calm,O=gx] ; c moodseen(calm) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(gx) 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=jazz] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(jazz) 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=classical] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(classical) 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=ambient] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(ambient) 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=lofi] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(lofi) 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=rock] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(rock) 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=pop] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(pop) 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=electronic] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(electronic) 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=news] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(news) 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=world] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(world) 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=cozy,O=gx] ; c moodseen(cozy) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(gx) 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=jazz] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(jazz) 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=classical] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(classical) 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=ambient] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(ambient) 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=lofi] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(lofi) 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=rock] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(rock) 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=pop] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(pop) 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=electronic] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(electronic) 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=news] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(news) 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=world] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(world) 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=focus,O=gx] ; c moodseen(focus) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(gx) 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=jazz] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(jazz) 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=classical] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(classical) 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=ambient] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(ambient) 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=lofi] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(lofi) 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=rock] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(rock) 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=pop] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(pop) 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=electronic] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(electronic) 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=news] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(news) 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=world] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(world) 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=lively,O=gx] ; c moodseen(lively) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(gx) 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=jazz] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(jazz) 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=classical] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(classical) 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=ambient] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(ambient) 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=lofi] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(lofi) 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=rock] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(rock) 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=pop] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(pop) 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=electronic] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(electronic) 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=news] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(news) 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=world] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(world) 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=sleep,O=gx] ; c moodseen(sleep) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(gx) 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=jazz] ; c moodseen(none) 1 on 1 ; o changing 1 engage(jazz,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(jazz) 1 ; p mood_pick(wake,jazz) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=classical] ; c moodseen(none) 1 on 1 ; o changing 1 engage(classical,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(classical) 1 ; p mood_pick(wake,classical) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=ambient] ; c moodseen(none) 1 on 1 ; o changing 1 engage(ambient,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(ambient) 1 ; p mood_pick(wake,ambient) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=lofi] ; c moodseen(none) 1 on 1 ; o changing 1 engage(lofi,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(lofi) 1 ; p mood_pick(wake,lofi) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=rock] ; c moodseen(none) 1 on 1 ; o changing 1 engage(rock,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(rock) 1 ; p mood_pick(wake,rock) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=pop] ; c moodseen(none) 1 on 1 ; o changing 1 engage(pop,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(pop) 1 ; p mood_pick(wake,pop) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=electronic] ; c moodseen(none) 1 on 1 ; o changing 1 engage(electronic,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(electronic) 1 ; p mood_pick(wake,electronic) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=news] ; c moodseen(none) 1 on 1 ; o changing 1 engage(news,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(news) 1 ; p mood_pick(wake,news) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=world] ; c moodseen(none) 1 on 1 ; o changing 1 engage(world,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(world) 1 ; p mood_pick(wake,world) 1 place_mood(yes,wake) 1
+E 0 -1 1 mood_change[M=wake,X=none,O=gx] ; c moodseen(none) 1 on 1 ; o changing 1 engage(gx,of_mood) 1 moodseen(wake) 1 moody(wake) 1 next_on(gx) 1 ; p mood_pick(wake,gx) 1 place_mood(yes,wake) 1
+E 0 -1 1 night[M=present,O=jazz] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(jazz) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=present,O=classical] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(classical) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=present,O=ambient] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(ambient) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=present,O=lofi] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(lofi) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=present,O=rock] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(rock) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=present,O=pop] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(pop) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=present,O=electronic] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(electronic) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=present,O=news] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(news) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=present,O=world] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(world) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=present,O=gx] ; c swept(present) 1 ; o swept(quiet) 1 whisper 1 ; p active(gx) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=jazz] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(jazz) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=classical] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(classical) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=ambient] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(ambient) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=lofi] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(lofi) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=rock] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(rock) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=pop] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(pop) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=electronic] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(electronic) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=news] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(news) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=world] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(world) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 night[M=absent,O=gx] ; c swept(absent) 1 ; o swept(quiet) 1 whisper 1 ; p active(gx) 1 on 1 place_mode(yes,quiet) 1
+E 0 -1 1 quiet_idle[M=present] ; c swept(present) 1 ; o swept(quiet) 1 ; p idle 1 place_mode(yes,quiet) 1
+E 0 -1 1 quiet_idle[M=absent] ; c swept(absent) 1 ; o swept(quiet) 1 ; p idle 1 place_mode(yes,quiet) 1
+E 0 -1 1 away[M=present,O=jazz] ; c active(jazz) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=present,O=classical] ; c active(classical) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=present,O=ambient] ; c active(ambient) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=present,O=lofi] ; c active(lofi) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=present,O=rock] ; c active(rock) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=present,O=pop] ; c active(pop) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=present,O=electronic] ; c active(electronic) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=present,O=news] ; c active(news) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=present,O=world] ; c active(world) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=present,O=gx] ; c active(gx) 1 on 1 swept(present) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=jazz] ; c active(jazz) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=classical] ; c active(classical) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=ambient] ; c active(ambient) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=lofi] ; c active(lofi) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=rock] ; c active(rock) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=pop] ; c active(pop) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=electronic] ; c active(electronic) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=news] ; c active(news) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=world] ; c active(world) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 away[M=quiet,O=gx] ; c active(gx) 1 on 1 swept(quiet) 1 ; o idle 1 release 1 swept(absent) 1 ; p place_mode(yes,absent) 1
+E 0 -1 1 absent_idle[M=present] ; c swept(present) 1 ; o swept(absent) 1 ; p idle 1 place_mode(yes,absent) 1
+E 0 -1 1 absent_idle[M=quiet] ; c swept(quiet) 1 ; o swept(absent) 1 ; p idle 1 place_mode(yes,absent) 1
+E 0 -1 1 place_present[M=absent] ; c swept(absent) 1 ; o swept(present) 1 ; p place_mode(yes,present) 1
+E 0 -1 1 place_present[M=quiet] ; c swept(quiet) 1 ; o swept(present) 1 ; p place_mode(yes,present) 1
+I audible 1 idle 1 moodseen(none) 1 swept(present) 1
+S 0

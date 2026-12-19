@@ -1,0 +1,1040 @@
+{
+ "format": "metis-sidecar/1",
+ "catalog": "attention",
+ "key": "3e4a1e7863d77423a1e08f596132de4578d9371974d67123d7a16179d40bd281",
+ "extensions": [],
+ "init": {
+  "available": 1
+ },
+ "steps": 0,
+ "stages": [
+  "live"
+ ],
+ "events": [
+  {
+   "i": 0,
+   "canon": 42,
+   "name": "enqueue[T=k1]",
+   "rule": "enqueue",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C06-S01. Keep the proposed reminder until an actual speaking opportunity."
+  },
+  {
+   "i": 1,
+   "canon": 43,
+   "name": "enqueue[T=k2]",
+   "rule": "enqueue",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C06-S01. Keep the proposed reminder until an actual speaking opportunity."
+  },
+  {
+   "i": 2,
+   "canon": 44,
+   "name": "enqueue[T=k3]",
+   "rule": "enqueue",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C06-S01. Keep the proposed reminder until an actual speaking opportunity."
+  },
+  {
+   "i": 3,
+   "canon": 45,
+   "name": "enqueue[T=k4]",
+   "rule": "enqueue",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C06-S01. Keep the proposed reminder until an actual speaking opportunity."
+  },
+  {
+   "i": 4,
+   "canon": 46,
+   "name": "enqueue[T=k5]",
+   "rule": "enqueue",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C06-S01. Keep the proposed reminder until an actual speaking opportunity."
+  },
+  {
+   "i": 5,
+   "canon": 47,
+   "name": "enqueue[T=k6]",
+   "rule": "enqueue",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C06-S01. Keep the proposed reminder until an actual speaking opportunity."
+  },
+  {
+   "i": 6,
+   "canon": 48,
+   "name": "enqueue[T=k7]",
+   "rule": "enqueue",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C06-S01. Keep the proposed reminder until an actual speaking opportunity."
+  },
+  {
+   "i": 7,
+   "canon": 49,
+   "name": "enqueue[T=k8]",
+   "rule": "enqueue",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C06-S01. Keep the proposed reminder until an actual speaking opportunity."
+  },
+  {
+   "i": 8,
+   "canon": 0,
+   "name": "speak[T=k1]",
+   "rule": "speak",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C01-S03. Spend the floor once on an outstanding reminder."
+  },
+  {
+   "i": 9,
+   "canon": 1,
+   "name": "speak[T=k2]",
+   "rule": "speak",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C01-S03. Spend the floor once on an outstanding reminder."
+  },
+  {
+   "i": 10,
+   "canon": 2,
+   "name": "speak[T=k3]",
+   "rule": "speak",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C01-S03. Spend the floor once on an outstanding reminder."
+  },
+  {
+   "i": 11,
+   "canon": 3,
+   "name": "speak[T=k4]",
+   "rule": "speak",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C01-S03. Spend the floor once on an outstanding reminder."
+  },
+  {
+   "i": 12,
+   "canon": 4,
+   "name": "speak[T=k5]",
+   "rule": "speak",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C01-S03. Spend the floor once on an outstanding reminder."
+  },
+  {
+   "i": 13,
+   "canon": 5,
+   "name": "speak[T=k6]",
+   "rule": "speak",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C01-S03. Spend the floor once on an outstanding reminder."
+  },
+  {
+   "i": 14,
+   "canon": 6,
+   "name": "speak[T=k7]",
+   "rule": "speak",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C01-S03. Spend the floor once on an outstanding reminder."
+  },
+  {
+   "i": 15,
+   "canon": 7,
+   "name": "speak[T=k8]",
+   "rule": "speak",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C01-S03. Spend the floor once on an outstanding reminder."
+  },
+  {
+   "i": 16,
+   "canon": 50,
+   "name": "finish[T=k1]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "live",
+   "line": "The speaker acknowledges this utterance."
+  },
+  {
+   "i": 17,
+   "canon": 51,
+   "name": "finish[T=k2]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "live",
+   "line": "The speaker acknowledges this utterance."
+  },
+  {
+   "i": 18,
+   "canon": 52,
+   "name": "finish[T=k3]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "live",
+   "line": "The speaker acknowledges this utterance."
+  },
+  {
+   "i": 19,
+   "canon": 53,
+   "name": "finish[T=k4]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "live",
+   "line": "The speaker acknowledges this utterance."
+  },
+  {
+   "i": 20,
+   "canon": 54,
+   "name": "finish[T=k5]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "live",
+   "line": "The speaker acknowledges this utterance."
+  },
+  {
+   "i": 21,
+   "canon": 55,
+   "name": "finish[T=k6]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "live",
+   "line": "The speaker acknowledges this utterance."
+  },
+  {
+   "i": 22,
+   "canon": 56,
+   "name": "finish[T=k7]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "live",
+   "line": "The speaker acknowledges this utterance."
+  },
+  {
+   "i": 23,
+   "canon": 57,
+   "name": "finish[T=k8]",
+   "rule": "finish",
+   "kind": "clause",
+   "stage": "live",
+   "line": "The speaker acknowledges this utterance."
+  },
+  {
+   "i": 24,
+   "canon": 58,
+   "name": "save_topic",
+   "rule": "save_topic",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C05-S03. A research offer can wait for a separate opening."
+  },
+  {
+   "i": 25,
+   "canon": 16,
+   "name": "mention",
+   "rule": "mention",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C05-S03. Spend this opening to bring up the optional topic."
+  },
+  {
+   "i": 26,
+   "canon": 41,
+   "name": "hold_for_listener[P=guest]",
+   "rule": "hold_for_listener",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[B02-C06-end] A present person can be unavailable for this conversation."
+  },
+  {
+   "i": 27,
+   "canon": 19,
+   "name": "offer_in_opted_channel[T=k1,C=hall]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 28,
+   "canon": 17,
+   "name": "offer_in_opted_channel[T=k1,C=direct]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 29,
+   "canon": 18,
+   "name": "offer_in_opted_channel[T=k1,C=group]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 30,
+   "canon": 22,
+   "name": "offer_in_opted_channel[T=k2,C=hall]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 31,
+   "canon": 20,
+   "name": "offer_in_opted_channel[T=k2,C=direct]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 32,
+   "canon": 21,
+   "name": "offer_in_opted_channel[T=k2,C=group]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 33,
+   "canon": 25,
+   "name": "offer_in_opted_channel[T=k3,C=hall]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 34,
+   "canon": 23,
+   "name": "offer_in_opted_channel[T=k3,C=direct]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 35,
+   "canon": 24,
+   "name": "offer_in_opted_channel[T=k3,C=group]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 36,
+   "canon": 28,
+   "name": "offer_in_opted_channel[T=k4,C=hall]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 37,
+   "canon": 26,
+   "name": "offer_in_opted_channel[T=k4,C=direct]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 38,
+   "canon": 27,
+   "name": "offer_in_opted_channel[T=k4,C=group]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 39,
+   "canon": 31,
+   "name": "offer_in_opted_channel[T=k5,C=hall]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 40,
+   "canon": 29,
+   "name": "offer_in_opted_channel[T=k5,C=direct]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 41,
+   "canon": 30,
+   "name": "offer_in_opted_channel[T=k5,C=group]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 42,
+   "canon": 34,
+   "name": "offer_in_opted_channel[T=k6,C=hall]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 43,
+   "canon": 32,
+   "name": "offer_in_opted_channel[T=k6,C=direct]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 44,
+   "canon": 33,
+   "name": "offer_in_opted_channel[T=k6,C=group]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 45,
+   "canon": 37,
+   "name": "offer_in_opted_channel[T=k7,C=hall]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 46,
+   "canon": 35,
+   "name": "offer_in_opted_channel[T=k7,C=direct]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 47,
+   "canon": 36,
+   "name": "offer_in_opted_channel[T=k7,C=group]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 48,
+   "canon": 40,
+   "name": "offer_in_opted_channel[T=k8,C=hall]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 49,
+   "canon": 38,
+   "name": "offer_in_opted_channel[T=k8,C=direct]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 50,
+   "canon": 39,
+   "name": "offer_in_opted_channel[T=k8,C=group]",
+   "rule": "offer_in_opted_channel",
+   "kind": "clause",
+   "stage": "live",
+   "line": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening."
+  },
+  {
+   "i": 51,
+   "canon": 8,
+   "name": "withdraw[T=k1]",
+   "rule": "withdraw",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C08-S02. Remove a pending reminder when its completion is reported."
+  },
+  {
+   "i": 52,
+   "canon": 9,
+   "name": "withdraw[T=k2]",
+   "rule": "withdraw",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C08-S02. Remove a pending reminder when its completion is reported."
+  },
+  {
+   "i": 53,
+   "canon": 10,
+   "name": "withdraw[T=k3]",
+   "rule": "withdraw",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C08-S02. Remove a pending reminder when its completion is reported."
+  },
+  {
+   "i": 54,
+   "canon": 11,
+   "name": "withdraw[T=k4]",
+   "rule": "withdraw",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C08-S02. Remove a pending reminder when its completion is reported."
+  },
+  {
+   "i": 55,
+   "canon": 12,
+   "name": "withdraw[T=k5]",
+   "rule": "withdraw",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C08-S02. Remove a pending reminder when its completion is reported."
+  },
+  {
+   "i": 56,
+   "canon": 13,
+   "name": "withdraw[T=k6]",
+   "rule": "withdraw",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C08-S02. Remove a pending reminder when its completion is reported."
+  },
+  {
+   "i": 57,
+   "canon": 14,
+   "name": "withdraw[T=k7]",
+   "rule": "withdraw",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C08-S02. Remove a pending reminder when its completion is reported."
+  },
+  {
+   "i": 58,
+   "canon": 15,
+   "name": "withdraw[T=k8]",
+   "rule": "withdraw",
+   "kind": "clause",
+   "stage": "live",
+   "line": "B01-C08-S02. Remove a pending reminder when its completion is reported."
+  }
+ ],
+ "cards": [
+  {
+   "name": "attention",
+   "text": null,
+   "relation": "served",
+   "moves": [],
+   "effects": [],
+   "slots": [
+    "listener"
+   ]
+  }
+ ],
+ "queries": [],
+ "script": [
+  {
+   "name": "attention",
+   "relation": "served",
+   "text": null,
+   "clauses": [
+    {
+     "name": "enqueue",
+     "stage": "live",
+     "doc": "B01-C06-S01. Keep the proposed reminder until an actual speaking opportunity.",
+     "premises": [
+      {
+       "atom": "reminder_offer(T)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "pending(T)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "speak",
+     "stage": "live",
+     "doc": "B01-C01-S03. Spend the floor once on an outstanding reminder.",
+     "premises": [
+      {
+       "atom": "pending(T)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "floor",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "available",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "speaking(T)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "finish",
+     "stage": "live",
+     "doc": "The speaker acknowledges this utterance.",
+     "premises": [
+      {
+       "atom": "speaking(T)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "available",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "uttered(T)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "save_topic",
+     "stage": "live",
+     "doc": "B01-C05-S03. A research offer can wait for a separate opening.",
+     "premises": [
+      {
+       "atom": "topic_offer",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "topic_pending",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "mention",
+     "stage": "live",
+     "doc": "B01-C05-S03. Spend this opening to bring up the optional topic.",
+     "premises": [
+      {
+       "atom": "topic_pending",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "floor",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "available",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
+     "name": "hold_for_listener",
+     "stage": "live",
+     "doc": "[B02-C06-end] A present person can be unavailable for this conversation.",
+     "premises": [
+      {
+       "atom": "proposed_turn(P)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "person_present(P)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "busy_listener(P)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "held_turn(P)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "offer_in_opted_channel",
+     "stage": "live",
+     "doc": "[V02-C04-S2] Use an opt-in discussion channel with an actual opening.",
+     "premises": [
+      {
+       "atom": "prepared_prompt(T)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "discussion_opt_in(C)",
+       "n": 1,
+       "kept": true
+      },
+      {
+       "atom": "prompt_opening(C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "eligible_prompt(T,C)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "withdraw",
+     "stage": "live",
+     "doc": "B01-C08-S02. Remove a pending reminder when its completion is reported.",
+     "premises": [
+      {
+       "atom": "pending(T)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "completion_report(T)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [],
+     "target": null
+    }
+   ],
+   "atoms": [
+    {
+     "name": "available",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "speaking",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "pending",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "topic_pending",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "eligible_prompt",
+     "doc": "",
+     "args": [
+      "task",
+      "channel"
+     ]
+    },
+    {
+     "name": "reminder_offer",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "uttered",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "floor",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "arrived",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "later",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "renewed",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "completion_report",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "addressed",
+     "doc": "",
+     "args": [
+      "channel"
+     ]
+    },
+    {
+     "name": "topic_offer",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "person_present",
+     "doc": "",
+     "args": [
+      "listener"
+     ]
+    },
+    {
+     "name": "busy_listener",
+     "doc": "",
+     "args": [
+      "listener"
+     ]
+    },
+    {
+     "name": "proposed_turn",
+     "doc": "",
+     "args": [
+      "listener"
+     ]
+    },
+    {
+     "name": "held_turn",
+     "doc": "",
+     "args": [
+      "listener"
+     ]
+    },
+    {
+     "name": "community_role",
+     "doc": "",
+     "args": [
+      "participant"
+     ]
+    },
+    {
+     "name": "agreed_social_scope",
+     "doc": "",
+     "args": [
+      "participant"
+     ]
+    },
+    {
+     "name": "identity_guess",
+     "doc": "",
+     "args": [
+      "encounter",
+      "participant"
+     ]
+    },
+    {
+     "name": "identity_correction",
+     "doc": "",
+     "args": [
+      "encounter",
+      "participant"
+     ]
+    },
+    {
+     "name": "correction_allowed",
+     "doc": "",
+     "args": [
+      "encounter"
+     ]
+    },
+    {
+     "name": "prepared_prompt",
+     "doc": "",
+     "args": [
+      "task"
+     ]
+    },
+    {
+     "name": "discussion_opt_in",
+     "doc": "",
+     "args": [
+      "channel"
+     ]
+    },
+    {
+     "name": "prompt_opening",
+     "doc": "",
+     "args": [
+      "channel"
+     ]
+    },
+    {
+     "name": "addressed_message",
+     "doc": "",
+     "args": [
+      "message",
+      "participant",
+      "channel"
+     ]
+    },
+    {
+     "name": "channel_member",
+     "doc": "",
+     "args": [
+      "participant",
+      "channel"
+     ]
+    },
+    {
+     "name": "response_invited",
+     "doc": "",
+     "args": [
+      "message"
+     ]
+    },
+    {
+     "name": "attribution_challenged",
+     "doc": "",
+     "args": [
+      "task",
+      "participant"
+     ]
+    },
+    {
+     "name": "approved_credit",
+     "doc": "",
+     "args": [
+      "task",
+      "participant"
+     ]
+    },
+    {
+     "name": "original_credit_audience",
+     "doc": "",
+     "args": [
+      "task",
+      "channel"
+     ]
+    },
+    {
+     "name": "approved_repair_audience",
+     "doc": "",
+     "args": [
+      "task",
+      "channel"
+     ]
+    }
+   ],
+   "missing": {
+    "clause_doc": [],
+    "atom_doc": [
+     "available",
+     "speaking",
+     "pending",
+     "topic_pending",
+     "eligible_prompt",
+     "reminder_offer",
+     "uttered",
+     "floor",
+     "arrived",
+     "later",
+     "renewed",
+     "completion_report",
+     "addressed",
+     "topic_offer",
+     "person_present",
+     "busy_listener",
+     "proposed_turn",
+     "held_turn",
+     "community_role",
+     "agreed_social_scope",
+     "identity_guess",
+     "identity_correction",
+     "correction_allowed",
+     "prepared_prompt",
+     "discussion_opt_in",
+     "prompt_opening",
+     "addressed_message",
+     "channel_member",
+     "response_invited",
+     "attribution_challenged",
+     "approved_credit",
+     "original_credit_audience",
+     "approved_repair_audience"
+    ]
+   }
+  }
+ ],
+ "ir": null
+}

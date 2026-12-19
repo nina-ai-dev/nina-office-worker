@@ -1,0 +1,365 @@
+{
+ "format": "metis-sidecar/1",
+ "catalog": "habits",
+ "key": "55878e1e55d995f7362a1554b409ec90dfbca477f643a6e245c37a05eb83f274",
+ "extensions": [],
+ "init": {},
+ "steps": 0,
+ "stages": [
+  "serve"
+ ],
+ "events": [
+  {
+   "i": 0,
+   "canon": 0,
+   "name": "repeat",
+   "rule": "repeat",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Let me see what you did last."
+  },
+  {
+   "i": 1,
+   "canon": 1,
+   "name": "usual",
+   "rule": "usual",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "Let me see what you usually do at this hour."
+  },
+  {
+   "i": 2,
+   "canon": 5,
+   "name": "replay_it[D=timers]",
+   "rule": "replay_it",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "As before: {D}."
+  },
+  {
+   "i": 3,
+   "canon": 3,
+   "name": "replay_it[D=music]",
+   "rule": "replay_it",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "As before: {D}."
+  },
+  {
+   "i": 4,
+   "canon": 2,
+   "name": "replay_once[D=habits]",
+   "rule": "replay_once",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I won't repeat that: it would put it on {D} twice."
+  },
+  {
+   "i": 5,
+   "canon": 4,
+   "name": "replay_once[D=temperament]",
+   "rule": "replay_once",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I won't repeat that: it would put it on {D} twice."
+  },
+  {
+   "i": 6,
+   "canon": 6,
+   "name": "replay_none",
+   "rule": "replay_none",
+   "kind": "clause",
+   "stage": "serve",
+   "line": "I don't know what you mean yet: you haven't asked me for it before."
+  }
+ ],
+ "cards": [
+  {
+   "name": "habits",
+   "text": "habits: again and the usual, in any domain, from the history of the person's requests",
+   "relation": "served",
+   "moves": [],
+   "effects": [],
+   "slots": [
+    "habits_act"
+   ]
+  }
+ ],
+ "queries": [],
+ "script": [
+  {
+   "name": "habits",
+   "relation": "served",
+   "text": "habits: again and the usual, in any domain, from the history of the person's requests",
+   "clauses": [
+    {
+     "name": "repeat",
+     "stage": "serve",
+     "doc": "Let me see what you did last.",
+     "premises": [
+      {
+       "atom": "cmd_repeat",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "seeking",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "done(habits)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "usual",
+     "stage": "serve",
+     "doc": "Let me see what you usually do at this hour.",
+     "premises": [
+      {
+       "atom": "cmd_usual",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [
+      {
+       "atom": "seeking",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "done(habits)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "replay_it",
+     "stage": "serve",
+     "doc": "As before: {D}.",
+     "premises": [
+      {
+       "atom": "found(D)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "seeking",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "repeatable(D)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [
+      {
+       "atom": "replay(D)",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "target": null
+    },
+    {
+     "name": "replay_once",
+     "stage": "serve",
+     "doc": "I won't repeat that: it would put it on {D} twice.",
+     "premises": [
+      {
+       "atom": "found(D)",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "seeking",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "once(D)",
+       "n": 1,
+       "kept": true
+      }
+     ],
+     "effects": [],
+     "target": null
+    },
+    {
+     "name": "replay_none",
+     "stage": "serve",
+     "doc": "I don't know what you mean yet: you haven't asked me for it before.",
+     "premises": [
+      {
+       "atom": "nothing",
+       "n": 1,
+       "kept": false
+      },
+      {
+       "atom": "seeking",
+       "n": 1,
+       "kept": false
+      }
+     ],
+     "effects": [],
+     "target": null
+    }
+   ],
+   "atoms": [
+    {
+     "name": "place_mode",
+     "doc": "",
+     "args": [
+      "sure",
+      "scene"
+     ]
+    },
+    {
+     "name": "place_mood",
+     "doc": "",
+     "args": [
+      "sure",
+      "mood"
+     ]
+    },
+    {
+     "name": "mode_b",
+     "doc": "",
+     "args": [
+      "scene"
+     ]
+    },
+    {
+     "name": "mood_b",
+     "doc": "",
+     "args": [
+      "mood"
+     ]
+    },
+    {
+     "name": "swept",
+     "doc": "",
+     "args": [
+      "scene"
+     ]
+    },
+    {
+     "name": "moodseen",
+     "doc": "",
+     "args": [
+      "mood"
+     ]
+    },
+    {
+     "name": "ask_timers",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "ask_music",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "ask_habits",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "ask_temperament",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "ask_escalate",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "cmd_repeat",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "cmd_usual",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "seeking",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "found",
+     "doc": "",
+     "args": [
+      "domain"
+     ]
+    },
+    {
+     "name": "nothing",
+     "doc": "",
+     "args": []
+    },
+    {
+     "name": "replay",
+     "doc": "",
+     "args": [
+      "domain"
+     ]
+    },
+    {
+     "name": "done",
+     "doc": "",
+     "args": [
+      "habits_act"
+     ]
+    },
+    {
+     "name": "refused",
+     "doc": "",
+     "args": [
+      "habits_act"
+     ]
+    }
+   ],
+   "missing": {
+    "clause_doc": [],
+    "atom_doc": [
+     "place_mode",
+     "place_mood",
+     "mode_b",
+     "mood_b",
+     "swept",
+     "moodseen",
+     "ask_timers",
+     "ask_music",
+     "ask_habits",
+     "ask_temperament",
+     "ask_escalate",
+     "cmd_repeat",
+     "cmd_usual",
+     "seeking",
+     "found",
+     "nothing",
+     "replay",
+     "done",
+     "refused"
+    ]
+   }
+  }
+ ],
+ "ir": null
+}

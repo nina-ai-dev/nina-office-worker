@@ -1,11 +1,6 @@
-# Opening hours: 08:00 to 19:00 (the maintainer, 2026-12-07). A timed socket powers the Pi off outside them, so
-# nothing has to keep her quiet then: she is not there.
-opening_hours: {from: "08:00", to: "19:00"}
-outside_opening_hours: off   # the socket's
-# Somebody coming in after the studio was empty this long is greeted, in her own words and by no name, unless
-# quiet is asked (her rules: the ontology's arrival); still there two minutes later with nobody speaking, they may hear
-# one remark of hers (small talk). An invited visitor's welcome is the calendar's.
-arrivals: {greet_after: 10m, small_talk_after: 2m, invited: welcome}
-meetings: confirmed_participants
-lunch: opt_in_invitation
-end_of_day: outstanding_promises_to_their_recipients
+# Somebody coming in after the place was empty this long is greeted, in her own words and by no name, unless quiet is
+# asked (her rules: the ontology's arrival); still there two minutes later with nobody speaking, they may hear one
+# remark of hers (small talk). Kept here as the office's day had it, until greeting is her own setting, scaled by her
+# mood and off unless the person turns it on (nina-narratives methodology/PREMISES-AND-ROLES.md, phase 2). With the
+# household plugin installed its day is read, not this one: nobody is greeted at home, as before.
+arrivals: {greet_after: 10m, small_talk_after: 2m}
