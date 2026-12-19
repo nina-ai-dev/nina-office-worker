@@ -16,8 +16,8 @@ import build_paths  # noqa: E402
 def lock_as_metisc_writes_it(domains, iface):
     """The shape of metisc's image.lock (office.image.v-f204ed9fc1db's): members with their path and includes, each
     include in a place, and the places themselves."""
-    return json.dumps({"members": [{"name": "office_director",
-                                    "source": {"place": "dir", "path": "%s/office_director" % domains},
+    return json.dumps({"members": [{"name": "director",
+                                    "source": {"place": "dir", "path": "%s/director" % domains},
                                     "includes": [{"name": "iface/director_domain.llp", "place": "std",
                                                   "path": "%s/director_domain.llp" % iface},
                                                  {"name": "../shared/home_map.llp", "place": "root",
@@ -44,7 +44,7 @@ class NeutralLock(unittest.TestCase):
         text = self.lock.read_text()
         self.assertNotIn(self.tmp.name, text)
         self.assertEqual(build_paths.carrying([self.lock]), [])
-        self.assertIn('"/build/personality-plugin/domains/office_director"', text)
+        self.assertIn('"/build/personality-plugin/domains/director"', text)
         self.assertIn('"/build/metis-lang/iface/director_domain.llp"', text)
         self.assertEqual(json.loads(text)["places"], {"root": "/build/personality-plugin/domains",
                                                       "std": "/build/metis-lang/iface",
@@ -72,7 +72,7 @@ class NeutralLock(unittest.TestCase):
         other = Path(self.tmp.name) / "home" / "someone" / "elsewhere" / "domains"
         self.lock.write_text(lock_as_metisc_writes_it(other, self.iface))
         self.assertEqual(build_paths.neutral(self.domains), [])
-        self.assertIn('"/build/personality-plugin/domains/office_director"', self.lock.read_text())
+        self.assertIn('"/build/personality-plugin/domains/director"', self.lock.read_text())
 
     def test_a_neutral_lock_stays_as_it_is(self):
         build_paths.neutral(self.domains)
